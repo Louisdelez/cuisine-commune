@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import compactCredits from '../data/photo-credits.json'
 import japaneseIllustrations from '../data/japanese-illustrations.json'
+import chineseIllustrations from '../data/chinese-illustrations.json'
 import { recipes } from '../data/recipes'
 import { RECIPE_IMAGE_PLACEHOLDER, getRecipePhotoAssetId, getRecipePhotoCredit, getRecipePhotoPath, isRecipeImagePending } from './recipePhotos'
 
@@ -52,9 +53,23 @@ describe('index compact des photos de recettes', () => {
     expect(new Set(paths).size).toBe(800)
   })
 
-  it('conserve les chemins et crédits photographiques des 7 200 autres recettes', () => {
-    const others = recipes.filter(recipe => ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'].includes(recipe.country) && recipe.country !== 'JP')
-    expect(others).toHaveLength(7_200)
+  it('couvre les 800 variantes chinoises avec 800 illustrations différentes et un crédit honnête', () => {
+    const chinese = recipes.filter(recipe => recipe.country === 'CN')
+    expect(chinese).toHaveLength(800)
+    expect(chineseIllustrations.count).toBe(800)
+    const paths = chinese.map(recipe => getRecipePhotoPath(recipe.id, 480))
+    expect(paths.every(path => path?.startsWith('/recipe-illustrations/cn/480/'))).toBe(true)
+    expect(new Set(paths).size).toBe(800)
+    expect(getRecipePhotoCredit(chinese[0].id)).toMatchObject({
+      kind: 'illustration',
+      author: 'Imagegen',
+      licenseUrl: '/recipe-illustrations/cn/manifest.json',
+    })
+  })
+
+  it('conserve les chemins et crédits photographiques des 6 400 autres recettes', () => {
+    const others = recipes.filter(recipe => ['TH', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'].includes(recipe.country))
+    expect(others).toHaveLength(6_400)
     const index = compactCredits as unknown as { recipePhotos: Record<string, string> }
     for (const recipe of others) {
       expect(getRecipePhotoPath(recipe.id, 480)).toBe(`/recipe-images/480/${index.recipePhotos[recipe.id]}-c4x3-v1.webp`)

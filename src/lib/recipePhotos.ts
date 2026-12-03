@@ -1,5 +1,6 @@
 import photoCredits from '../data/photo-credits.json'
 import japaneseIllustrations from '../data/japanese-illustrations.json'
+import chineseIllustrations from '../data/chinese-illustrations.json'
 
 export type RecipePhotoSize = 160 | 480 | 960
 
@@ -23,15 +24,26 @@ interface CompactPhotoCredits {
 }
 
 const manifest = photoCredits as CompactPhotoCredits
-const illustrations = japaneseIllustrations.illustrations as Record<string, {
+
+interface IllustrationEntry {
   assetId: string
   title: string
   sha256: string
   generatedAt: string
-}>
+}
+
+/** Collections d’illustrations originales : une image par recette, servie sous /recipe-illustrations/<code>/. */
+const illustrationCollections = [
+  { code: 'jp', entries: japaneseIllustrations.illustrations as Record<string, IllustrationEntry> },
+  { code: 'cn', entries: chineseIllustrations.illustrations as Record<string, IllustrationEntry> },
+] as const
+
+const illustrations = new Map<string, IllustrationEntry & { collection: string }>(
+  illustrationCollections.flatMap(({ code, entries }) => Object.entries(entries).map(([id, entry]) => [id, { ...entry, collection: code }] as const)),
+)
 
 export function getRecipePhotoCredit(recipeId: string): RecipePhotoCredit | undefined {
-  const illustration = illustrations[recipeId]
+  const illustration = illustrations.get(recipeId)
   if (illustration) {
     return {
       kind: 'illustration',
@@ -39,8 +51,8 @@ export function getRecipePhotoCredit(recipeId: string): RecipePhotoCredit | unde
       author: 'Imagegen',
       credit: 'Illustration originale générée pour Cuisine Commune',
       license: 'Générée par IA',
-      licenseUrl: '/recipe-illustrations/jp/manifest.json',
-      sourceUrl: `/recipe-illustrations/jp/960/${illustration.assetId}.webp`,
+      licenseUrl: `/recipe-illustrations/${illustration.collection}/manifest.json`,
+      sourceUrl: `/recipe-illustrations/${illustration.collection}/960/${illustration.assetId}.webp`,
       sha1: illustration.sha256.slice(0, 40),
     }
   }
@@ -50,20 +62,22 @@ export function getRecipePhotoCredit(recipeId: string): RecipePhotoCredit | unde
 }
 
 export function getRecipePhotoAssetId(recipeId: string): string | undefined {
-  if (illustrations[recipeId]) return illustrations[recipeId].assetId
+  const illustration = illustrations.get(recipeId)
+  if (illustration) return illustration.assetId
   const sha1 = manifest.recipePhotos[recipeId]
   return sha1 ? `${sha1}-${manifest.assetSuffix}` : undefined
 }
 
 export function getRecipePhotoPath(recipeId: string, size: RecipePhotoSize): string | undefined {
   const assetId = getRecipePhotoAssetId(recipeId)
-  if (illustrations[recipeId]) return `/recipe-illustrations/jp/${size}/${assetId}.webp`
+  const illustration = illustrations.get(recipeId)
+  if (illustration) return `/recipe-illustrations/${illustration.collection}/${size}/${assetId}.webp`
   return assetId ? `/recipe-images/${size}/${assetId}.webp` : undefined
 }
 
 /**
  * Emplacement gris uni affiché tant qu’une recette n’a ni photo ni illustration
- * (catalogue français en attente de ses images). Fichier unique au format 4:3,
+ * (catalogues ajoutés en attente de leurs images). Fichier unique au format 4:3,
  * précaché par le service worker pour rester disponible hors ligne.
  */
 export const RECIPE_IMAGE_PLACEHOLDER = '/recipe-placeholders/image-a-venir.png'
