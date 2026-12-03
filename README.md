@@ -1,5 +1,7 @@
 # Cuisine Commune — cuisines du monde
 
+**Site : [cuisine.delez.ovh](https://cuisine.delez.ovh)** · Licence : [MIT](LICENSE) · Documentation : [docs/](docs/README.md)
+
 Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 8 000 recettes de dix pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
 
 ## Démarrer le projet
@@ -136,3 +138,14 @@ Références de cadrage :
 Les textes de recettes sont originaux. Les photographies proviennent de [Wikimedia Commons](https://commons.wikimedia.org/) et sont limitées aux licences CC0, domaine public, CC BY ou CC BY-SA. L’auteur, la licence et la page source sont affichés sur les fiches. `src/data/photo-credits.json` est l’index compact dédupliqué chargé par l’application ; `public/recipe-images/credits.json` conserve le manifeste complet, recette par recette, pour la provenance et la rétrocompatibilité.
 
 Certaines variantes du catalogue sont des compositions éditoriales sans photographie publique exacte. Dans ce cas, Cuisine Commune réutilise une photo réelle et contrôlée de la même famille culinaire plutôt que d’afficher une image approximative ou hors sujet.
+
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [Catalogue de recettes et ajout d’un pays](docs/catalogue-recettes.md)
+- [Images, crédits et emplacements en attente](docs/images.md)
+- [Déploiement](docs/deploiement.md)
+
+## Licence
+
+Le code et les textes originaux de ce dépôt sont publiés sous licence [MIT](LICENSE). Les photographies de recettes restent sous la licence de leurs auteurs (Wikimedia Commons, crédits dans `public/recipe-images/credits.json`) et les drapeaux sous la licence MIT de flag-icons.
