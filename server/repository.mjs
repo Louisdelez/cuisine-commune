@@ -56,6 +56,7 @@ function rowUser(row) {
     email: row.email,
     name: row.name,
     passwordHash: row.password_hash,
+    supabaseUserId: row.supabase_user_id ?? null,
     createdAt: iso(row.created_at),
     updatedAt: iso(row.updated_at),
   }
@@ -137,7 +138,7 @@ export class PostgresRepository {
   }
 
   async createUser({
-    id = randomUUID(), email, name, passwordHash, createdAt = new Date().toISOString(),
+    id = randomUUID(), email, name, passwordHash = null, supabaseUserId = null, createdAt = new Date().toISOString(),
     intent = 'create', emailHash = sourceHash(email),
   }) {
     if (!['create', 'legacy-migration'].includes(intent)) throw new TypeError('Intent de création invalide.')
@@ -152,10 +153,10 @@ export class PostgresRepository {
       }
       if (intent === 'create') await client.query('DELETE FROM cuisine.account_deletions WHERE email_hash = $1', [emailHash])
       const inserted = await client.query(`
-        INSERT INTO cuisine.users(id, email, password_hash, name, created_at, updated_at)
-        VALUES ($1, $2, $3, $4, $5, $5)
+        INSERT INTO cuisine.users(id, email, password_hash, supabase_user_id, name, created_at, updated_at)
+        VALUES ($1, $2, $3, $6, $4, $5, $5)
         RETURNING *
-      `, [id, email, passwordHash, name, createdAt])
+      `, [id, email, passwordHash, name, createdAt, supabaseUserId])
       const user = rowUser(inserted.rows[0])
       const snapshot = defaultSnapshot(user)
       await client.query(`
@@ -175,6 +176,20 @@ export class PostgresRepository {
 
   async findUserByEmail(email) {
     const result = await this.pool.query('SELECT * FROM cuisine.users WHERE email = $1', [email])
+    return result.rowCount ? rowUser(result.rows[0]) : null
+  }
+
+  async findUserBySupabaseId(supabaseUserId) {
+    const result = await this.pool.query('SELECT * FROM cuisine.users WHERE supabase_user_id = $1', [supabaseUserId])
+    return result.rowCount ? rowUser(result.rows[0]) : null
+  }
+
+  /** Relie un ancien compte à Supabase et efface son empreinte locale. */
+  async linkSupabase(userId, supabaseUserId) {
+    const result = await this.pool.query(`
+      UPDATE cuisine.users SET supabase_user_id = $2, password_hash = NULL, updated_at = now()
+      WHERE id = $1 AND supabase_user_id IS NULL RETURNING *
+    `, [userId, supabaseUserId])
     return result.rowCount ? rowUser(result.rows[0]) : null
   }
 
@@ -495,7 +510,7 @@ export class MemoryRepository {
   async close() {}
 
   async createUser({
-    id = randomUUID(), email, name, passwordHash, createdAt = new Date().toISOString(),
+    id = randomUUID(), email, name, passwordHash = null, supabaseUserId = null, createdAt = new Date().toISOString(),
     intent = 'create', emailHash = sourceHash(email),
   }) {
     if (!['create', 'legacy-migration'].includes(intent)) throw new TypeError('Intent de création invalide.')
@@ -511,7 +526,10 @@ export class MemoryRepository {
           if (entry.emailHash === emailHash) this.accountDeletions.delete(deletionId)
         }
       }
-      const user = { id, email, name, passwordHash, createdAt, updatedAt: createdAt }
+      if (supabaseUserId && [...this.users.values()].some((u) => u.supabaseUserId === supabaseUserId)) {
+        throw new HttpError(409, 'Un compte existe déjà avec cette adresse.', {}, 'email_exists')
+      }
+      const user = { id, email, name, passwordHash, supabaseUserId, createdAt, updatedAt: createdAt }
       const state = { revision: 0, snapshot: defaultSnapshot(user), updatedAt: createdAt }
       this.users.set(id, user)
       this.emailIds.set(email, id)
@@ -523,6 +541,20 @@ export class MemoryRepository {
   async findUserByEmail(email) {
     const id = this.emailIds.get(email)
     return id ? structuredClone(this.users.get(id)) : null
+  }
+
+  async findUserBySupabaseId(supabaseUserId) {
+    const user = [...this.users.values()].find((u) => u.supabaseUserId === supabaseUserId)
+    return user ? structuredClone(user) : null
+  }
+
+  async linkSupabase(userId, supabaseUserId) {
+    return this.serialize(() => {
+      const user = this.users.get(userId)
+      if (!user || user.supabaseUserId) return null
+      Object.assign(user, { supabaseUserId, passwordHash: null, updatedAt: new Date().toISOString() })
+      return structuredClone(user)
+    })
   }
 
   async createSession(session, maximumSessions = 10) {

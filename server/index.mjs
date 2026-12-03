@@ -3,6 +3,7 @@ import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createApplicationServer } from './app-server.mjs'
 import { createPostgresRepository } from './repository.mjs'
+import { createSupabaseAuth } from './supabase-auth.mjs'
 
 const serverDirectory = dirname(fileURLToPath(import.meta.url))
 const projectDirectory = resolve(serverDirectory, '..')
@@ -26,6 +27,16 @@ if (!databaseUrlFile) throw new Error('DATABASE_URL_FILE est obligatoire.')
 const connectionString = (await readFile(databaseUrlFile, 'utf8')).trim()
 if (!connectionString || /[\r\n\0]/.test(connectionString)) throw new Error('DATABASE_URL_FILE est vide ou invalide.')
 
+// Comptes Supabase du serveur : URL interne de GoTrue + clé service_role (fichier secret).
+let supabaseAuth = null
+if (process.env.SUPABASE_AUTH_URL) {
+  const keyFile = process.env.SUPABASE_SERVICE_KEY_FILE
+  if (!keyFile) throw new Error('SUPABASE_SERVICE_KEY_FILE est obligatoire avec SUPABASE_AUTH_URL.')
+  const serviceKey = (await readFile(keyFile, 'utf8')).trim()
+  if (!serviceKey || /[\r\n\0]/.test(serviceKey)) throw new Error('SUPABASE_SERVICE_KEY_FILE est vide ou invalide.')
+  supabaseAuth = createSupabaseAuth({ url: process.env.SUPABASE_AUTH_URL, serviceKey })
+}
+
 const repository = await createPostgresRepository({
   connectionString,
   migrationsDir: resolve(serverDirectory, 'migrations'),
@@ -47,6 +58,7 @@ const application = await createApplicationServer({
   maxSessionsPerUser: positiveInteger('CUISINE_COMMUNE_MAX_SESSIONS_PER_USER', 10),
   publishRateLimit: positiveInteger('CUISINE_COMMUNE_PUBLISH_RATE_LIMIT', 30),
   storyReadRateLimit: positiveInteger('CUISINE_COMMUNE_STORY_READ_RATE_LIMIT', 10_000),
+  supabaseAuth,
 })
 
 const address = await application.listen(port, host)

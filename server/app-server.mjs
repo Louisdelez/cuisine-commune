@@ -311,6 +311,8 @@ export async function createApplicationServer({
   storyReadRateLimit = 10_000,
   cleanupIntervalMs = 60_000,
   requestTimeoutMs = DEFAULT_REQUEST_TIMEOUT_MS,
+  // Comptes Supabase du serveur (createSupabaseAuth) ; null = comptes locaux seulement (tests, dev).
+  supabaseAuth = null,
 } = {}) {
   if (!repository) throw new TypeError('repository est requis.')
   const origins = normalizedOrigins(allowedOrigins)
@@ -326,6 +328,49 @@ export async function createApplicationServer({
   const authLimiter = createRateLimiter({ maximum: authRateLimit })
   const authGlobalLimiter = createRateLimiter({ maximum: authGlobalRateLimit, maxKeys: 1 })
   const authGate = createConcurrencyGate(authConcurrency)
+
+  async function localLogin(email, password) {
+    const user = await repository.findUserByEmail(email)
+    const valid = await authGate.run(() => verifyPassword(password, user?.passwordHash ?? dummyPasswordHash))
+    return user && valid ? user : null
+  }
+
+  // Connexion avec les comptes Supabase. Ancien compte local (empreinte PBKDF2, pas encore relié) :
+  // vérifié localement puis migré vers Supabase avec le même mot de passe, sans rien demander à l'utilisateur.
+  async function supabaseLogin(email, password) {
+    const local = await repository.findUserByEmail(email)
+    if (local && !local.supabaseUserId) {
+      const valid = await authGate.run(() => verifyPassword(password, local.passwordHash ?? dummyPasswordHash))
+      if (!valid) return null
+      let account = null
+      try {
+        account = await authGate.run(() => supabaseAuth.createUser({ email, password, name: local.name }))
+      } catch (error) {
+        if (error?.code !== 'email_exists') throw error
+        account = await authGate.run(() => supabaseAuth.passwordLogin({ email, password }))
+      }
+      // Compte Supabase existant avec un autre mot de passe : pas de liaison, connexion locale conservée.
+      if (!account) return local
+      return (await repository.linkSupabase(local.id, account.id)) ?? local
+    }
+    const account = await authGate.run(() => supabaseAuth.passwordLogin({ email, password }))
+    if (!account) return null
+    if (local) return local.supabaseUserId === account.id ? local : null
+    // Compte Supabase d'une autre app du serveur : profil Cuisine Commune créé à la première connexion.
+    const existing = await repository.findUserBySupabaseId(account.id)
+    if (existing) return existing
+    const name = (account.name || email.split('@')[0]).slice(0, 60) || 'Cuisinier'
+    const created = await repository.createUser({ email, name, supabaseUserId: account.id, intent: 'create', emailHash: sha256(email) })
+    return created.user
+  }
+
+  async function checkPassword(user, password) {
+    if (supabaseAuth && user.supabaseUserId) {
+      const account = await authGate.run(() => supabaseAuth.passwordLogin({ email: user.email, password }))
+      return account?.id === user.supabaseUserId
+    }
+    return authGate.run(() => verifyPassword(password, user.passwordHash ?? dummyPasswordHash))
+  }
   const publishLimiter = createRateLimiter({ maximum: publishRateLimit })
   const storyLimiter = createRateLimiter({ maximum: storyReadRateLimit })
   const dummyPasswordHash = await hashPassword(randomBytes(24).toString('base64url'))
@@ -459,8 +504,24 @@ export async function createApplicationServer({
         }
         const name = cleanText(body.name, 60, 'Nom du profil', { required: true })
         const password = validatePassword(body.password)
-        const passwordHash = await authGate.run(() => hashPassword(password))
-        const created = await repository.createUser({ email, name, passwordHash, intent: body.intent, emailHash: sha256(email) })
+        let created
+        if (supabaseAuth) {
+          // Profil local déjà présent : jamais de second compte (ni de liaison sans son mot de passe).
+          if (await repository.findUserByEmail(email)) throw new HttpError(409, 'Un compte existe déjà avec cette adresse.', {}, 'email_exists')
+          let account
+          try {
+            account = await authGate.run(() => supabaseAuth.createUser({ email, password, name }))
+          } catch (error) {
+            if (error?.code !== 'email_exists') throw error
+            // Compte Supabase créé par une autre app du serveur : on le reprend avec son mot de passe.
+            account = await authGate.run(() => supabaseAuth.passwordLogin({ email, password }))
+            if (!account) throw new HttpError(409, 'Un compte existe déjà avec cette adresse : connectez-vous avec son mot de passe.', {}, 'email_exists')
+          }
+          created = await repository.createUser({ email, name, supabaseUserId: account.id, intent: body.intent, emailHash: sha256(email) })
+        } else {
+          const passwordHash = await authGate.run(() => hashPassword(password))
+          created = await repository.createUser({ email, name, passwordHash, intent: body.intent, emailHash: sha256(email) })
+        }
         const issued = await issueSession(created.user, created.state)
         return sendJson(response, 201, issued.payload, { 'Set-Cookie': sessionCookie(issued.rawToken, Math.floor(sessionTtlMs / 1_000)) })
       }
@@ -472,9 +533,10 @@ export async function createApplicationServer({
         const email = normalizeEmail(body.email)
         authLimiter.check(`${requestAddress(request, trustProxy)}\0${email}`, 'Trop de tentatives pour ce compte. Réessayez plus tard.')
         const password = validatePassword(body.password)
-        const user = await repository.findUserByEmail(email)
-        const valid = await authGate.run(() => verifyPassword(password, user?.passwordHash ?? dummyPasswordHash))
-        if (!user || !valid) throw new HttpError(401, 'E-mail ou mot de passe incorrect.')
+        const user = supabaseAuth
+          ? await supabaseLogin(email, password)
+          : await localLogin(email, password)
+        if (!user) throw new HttpError(401, 'E-mail ou mot de passe incorrect.')
         const sync = await repository.getSync(user.id)
         const issued = await issueSession(user, { revision: sync.revision, snapshot: sync.user, updatedAt: sync.updatedAt })
         return sendJson(response, 200, issued.payload, { 'Set-Cookie': sessionCookie(issued.rawToken, Math.floor(sessionTtlMs / 1_000)) })
@@ -510,7 +572,7 @@ export async function createApplicationServer({
         authGlobalLimiter.check('all', 'Le service de connexion reçoit trop de demandes. Réessayez plus tard.')
         authLimiter.check(`${requestAddress(request, trustProxy)}\0${session.user.email}\0delete`, 'Trop de tentatives de suppression. Réessayez plus tard.')
         const password = validatePassword(body.password)
-        const valid = await authGate.run(() => verifyPassword(password, session.user.passwordHash))
+        const valid = await checkPassword(session.user, password)
         if (!valid) throw new HttpError(403, 'Mot de passe incorrect.', {}, 'invalid_password')
         const deleted = await repository.deleteUser(session.user.id, {
           deletionId: body.deletionId,
