@@ -98,3 +98,12 @@ Correctif inclus dans l’image `.3` du 3 septembre 2026 : la déconnexion rest
 - Les noms techniques historiques « meshi » et « miatlas » peuvent rester tant que la migration de données, de serveur et de cache n'est pas explicitement planifiée.
 - Pour un déploiement multi-instance, déplacer les rate limits en mémoire dans un stockage partagé et placer les médias sous un stockage commun. L’état privé et la révocation des sessions sont déjà centralisés dans PostgreSQL.
 - La validation des uploads vérifie leur structure, leurs dimensions et leur format 9:16, mais ne remplace pas un décodage complet ni un scan antivirus si le service devient public à grande échelle.
+
+
+## Livraison des illustrations japonaises — 3 décembre 2026
+
+800 illustrations Imagegen individuelles et 2 400 WebP sont intégrés et déployés sur https://cuisine.delez.ovh. Les anciennes photos sont conservées ; leurs 4 368 fichiers correspondent exactement au manifeste SHA-256. Source livrée : `944a26c41f1f399c91f936ad6f64536f567d5fdc`. Image frontend NAS : `delez/cuisine-commune-pwa:jp-800-20261203-v1` (`sha256:3b6606a2f14d36639cd2a8e9edb9b060638b3228c8cda7116dc952c33cc5251d`). Elle hérite du serveur existant sans changer PostgreSQL, les volumes ou les comptes.
+
+Validation : 185/185 tests frontend, 27 tests serveur réussis et 1 intégration PostgreSQL ignorée faute de base isolée, build PWA, vérification exhaustive des images. Contrôles navigateur locaux puis publics sur cinq formats (320×568, 390×844, 820×1180, 1440×900, 844×390), chargement de variantes japonaises, conservation des photos thaïlandaises et lecture hors ligne réussis. Les 2 400 URL WebP publiques, le manifeste, les empreintes du frontend et la santé API/base sont vérifiés ; surveillance saine pendant deux minutes. Aucun compte de production créé pour les tests.
+
+Déploiement et retour arrière sont documentés dans `/home/louis/prod-control/docs/changes/cuisine-japon-800-illustrations-20261202.md`. Les sources PNG restent sous `output/imagegen/japanese/` et la provenance publique sous `public/recipe-illustrations/jp/manifest.json`.
