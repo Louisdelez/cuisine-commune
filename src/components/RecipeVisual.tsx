@@ -1,5 +1,5 @@
 import type { Recipe } from '../types'
-import { getRecipePhotoCredit, getRecipePhotoPath } from '../lib/recipePhotos'
+import { RECIPE_IMAGE_PLACEHOLDER, getRecipePhotoCredit, getRecipePhotoPath, isRecipeImagePending } from '../lib/recipePhotos'
 
 interface RecipeVisualProps {
   recipe: Recipe
@@ -10,11 +10,12 @@ interface RecipeVisualProps {
 export function RecipeVisual({ recipe, size = 'card', className = '' }: RecipeVisualProps) {
   const credit = getRecipePhotoCredit(recipe.id)
   const isIllustration = credit?.kind === 'illustration'
-  const miniPhoto = getRecipePhotoPath(recipe.id, 160) ?? `/recipe-images/160/${recipe.id}.webp`
-  const smallPhoto = getRecipePhotoPath(recipe.id, 480) ?? `/recipe-images/480/${recipe.id}.webp`
-  const largePhoto = getRecipePhotoPath(recipe.id, 960) ?? `/recipe-images/960/${recipe.id}.webp`
+  const isPending = isRecipeImagePending(recipe.id)
+  const miniPhoto = getRecipePhotoPath(recipe.id, 160) ?? RECIPE_IMAGE_PLACEHOLDER
+  const smallPhoto = getRecipePhotoPath(recipe.id, 480) ?? RECIPE_IMAGE_PLACEHOLDER
+  const largePhoto = getRecipePhotoPath(recipe.id, 960) ?? RECIPE_IMAGE_PLACEHOLDER
   const photoSource = size === 'mini' ? miniPhoto : smallPhoto
-  const photoSrcSet = size === 'mini' ? undefined : `${smallPhoto} 480w, ${largePhoto} 960w`
+  const photoSrcSet = size === 'mini' || isPending ? undefined : `${smallPhoto} 480w, ${largePhoto} 960w`
   const photoSizes = size === 'hero'
     ? '(max-width: 1099px) 100vw, 53vw'
     : '(max-width: 760px) 100vw, 360px'
@@ -27,13 +28,13 @@ export function RecipeVisual({ recipe, size = 'card', className = '' }: RecipeVi
     : credit?.author
 
   return (
-    <Container className={`recipe-visual recipe-visual--${size} ${className}`}>
+    <Container className={`recipe-visual recipe-visual--${size}${isPending ? ' recipe-visual--pending' : ''} ${className}`} data-image-pending={isPending ? 'true' : undefined}>
       <picture>
         <img
           src={photoSource}
           srcSet={photoSrcSet}
           sizes={photoSrcSet ? photoSizes : undefined}
-          alt={size === 'hero' ? `${isIllustration ? 'Illustration de' : 'Photo de'} ${recipe.title}` : ''}
+          alt={size === 'hero' ? (isPending ? `Image à venir pour ${recipe.title}` : `${isIllustration ? 'Illustration de' : 'Photo de'} ${recipe.title}`) : ''}
           loading={size === 'hero' ? 'eager' : 'lazy'}
           decoding="async"
           fetchPriority={size === 'hero' ? 'high' : 'auto'}

@@ -16,8 +16,10 @@ export function getRecipeVideoSearchQuery(recipe: SearchableRecipe): string {
     BR: 'recette brésilienne',
     RU: 'recette russe',
     IL: 'recette israélienne',
+    FR: 'recette française',
   }[recipe.country]
-  return `${recipe.title} ${recipe.romanizedTitle} ${cuisine}`
+  const names = recipe.romanizedTitle && recipe.romanizedTitle !== recipe.title ? `${recipe.title} ${recipe.romanizedTitle}` : recipe.title
+  return `${names} ${cuisine}`
     .replace(/\s+/g, ' ')
     .trim()
 }

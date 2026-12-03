@@ -23,7 +23,11 @@ const expectedCountryCatalog = {
   BR: { recipes: 800, families: 80, recipesPerFamily: 10 },
   RU: { recipes: 800, families: 80, recipesPerFamily: 10 },
   IL: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  FR: { recipes: 800, families: 80, recipesPerFamily: 10 },
 }
+// Pays dont les images arriveront plus tard : aucune photo Commons, emplacement gris uni.
+const imagePendingCountries = new Set(['FR'])
+const placeholderPath = resolve(root, 'public/recipe-placeholders/image-a-venir.png')
 const expectedCatalogSize = Object.values(expectedCountryCatalog)
   .reduce((total, country) => total + country.recipes, 0)
 const acceptedLicense = /^(CC0|Public domain|Public Domain Mark|CC BY(?:-SA)?(?: |$)|Free Art License|FAL(?: |$))/i
@@ -77,7 +81,7 @@ const vite = await createServer({
 })
 
 try {
-  const { recipes } = await vite.ssrLoadModule('/src/data/recipes.ts')
+  const { recipes: catalogRecipes } = await vite.ssrLoadModule('/src/data/recipes.ts')
   const [compactCreditsBytes, publicCreditsBytes] = await Promise.all([
     readFile(compactCreditsPath),
     readFile(publicCreditsPath),
@@ -89,22 +93,15 @@ try {
     JSON.stringify(compactCredits) === JSON.stringify(expectedCompactCredits),
     'Le manifeste photo compact ne correspond pas au manifeste public complet',
   )
-  const recipeIds = recipes.map((recipe) => recipe.id)
-  const uniqueRecipeIds = new Set(recipeIds)
-  const creditIds = Object.keys(credits.photos ?? {})
-  const compactRecipeIds = Object.keys(compactCredits.recipePhotos ?? {})
-  const compactSourceIds = Object.keys(compactCredits.photos ?? {})
-
-  assert(recipes.length === expectedCatalogSize, `Le catalogue contient ${recipes.length} recettes au lieu de ${expectedCatalogSize}`)
-  assert(uniqueRecipeIds.size === recipes.length, 'Les identifiants de recettes ne sont pas tous uniques')
-
+  assert(catalogRecipes.length === expectedCatalogSize, `Le catalogue contient ${catalogRecipes.length} recettes au lieu de ${expectedCatalogSize}`)
+  assert(new Set(catalogRecipes.map((recipe) => recipe.id)).size === catalogRecipes.length, 'Les identifiants de recettes ne sont pas tous uniques')
   const supportedCountries = Object.keys(expectedCountryCatalog)
-  const unknownCountries = [...new Set(recipes.map((recipe) => recipe.country))]
+  const unknownCountries = [...new Set(catalogRecipes.map((recipe) => recipe.country))]
     .filter((country) => !supportedCountries.includes(country))
   assert(unknownCountries.length === 0, `Pays inattendus dans le catalogue : ${unknownCountries.join(', ')}`)
 
   for (const [country, expected] of Object.entries(expectedCountryCatalog)) {
-    const countryRecipes = recipes.filter((recipe) => recipe.country === country)
+    const countryRecipes = catalogRecipes.filter((recipe) => recipe.country === country)
     const families = Map.groupBy(countryRecipes, (recipe) => recipe.familyKey)
     assert(countryRecipes.length === expected.recipes, `Le catalogue ${country} contient ${countryRecipes.length} recettes au lieu de ${expected.recipes}`)
     assert(families.size === expected.families, `Le catalogue ${country} contient ${families.size} familles au lieu de ${expected.families}`)
@@ -114,6 +111,20 @@ try {
     assert(invalidFamilies.length === 0, `Familles ${country} sans exactement ${expected.recipesPerFamily} recettes : ${invalidFamilies.join(', ')}`)
     assert([...families.entries()].every(([, familyRecipes]) => familyRecipes.every((recipe) => recipe.country === country)), `Une famille ${country} mélange plusieurs pays`)
   }
+
+  const pendingRecipeIds = catalogRecipes.filter((recipe) => imagePendingCountries.has(recipe.country)).map((recipe) => recipe.id)
+  const placeholder = await stat(placeholderPath)
+  assert(placeholder.isFile() && placeholder.size > 100, 'Emplacement gris absent : public/recipe-placeholders/image-a-venir.png')
+  const { stdout: placeholderSize } = await execFileAsync('magick', ['identify', '-format', '%w %h', placeholderPath])
+  assert(placeholderSize.trim() === '960 720', `Emplacement gris aux dimensions invalides (${placeholderSize.trim()})`)
+
+  // Le reste du contrôle porte uniquement sur les recettes photographiées.
+  const recipes = catalogRecipes.filter((recipe) => !imagePendingCountries.has(recipe.country))
+  const recipeIds = recipes.map((recipe) => recipe.id)
+  const uniqueRecipeIds = new Set(recipeIds)
+  const creditIds = Object.keys(credits.photos ?? {})
+  const compactRecipeIds = Object.keys(compactCredits.recipePhotos ?? {})
+  const compactSourceIds = Object.keys(compactCredits.photos ?? {})
 
   assert(credits.count === recipes.length && creditIds.length === recipes.length, `Le manifeste photo ne couvre pas exactement ${recipes.length} recettes`)
   assert(credits.transform?.includes(transformVersion), 'La version de transformation photo est absente du manifeste')
@@ -141,7 +152,8 @@ try {
   await verifyDimensions('480', assetIds, 480, 360)
   await verifyDimensions('960', assetIds, 960, 720)
 
-  console.log(`Photos vérifiées : ${recipes.length} recettes, ${assetIds.length} sources, 3 formats WebP.`)
+  assert(pendingRecipeIds.every((id) => !credits.photos[id] && !compactCredits.recipePhotos[id]), 'Une recette en attente d’image possède déjà une photo dans le manifeste')
+  console.log(`Photos vérifiées : ${recipes.length} recettes, ${assetIds.length} sources, 3 formats WebP; ${pendingRecipeIds.length} recettes en attente d’image avec emplacement gris.`)
 } finally {
   await vite.close()
 }

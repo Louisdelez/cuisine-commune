@@ -3,9 +3,9 @@ import { describe, expect, it } from 'vitest'
 import { countries, countryCodes, getCountryGreeting, getCountryMetadata } from './countries'
 
 describe('pays disponibles', () => {
-  it('propose dix cuisines avec 800 recettes chacune', () => {
-    expect(countryCodes).toEqual(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'])
-    expect(countryCodes.map((code) => countries[code].recipeCount)).toEqual([800, 800, 800, 800, 800, 800, 800, 800, 800, 800])
+  it('propose onze cuisines avec 800 recettes chacune', () => {
+    expect(countryCodes).toEqual(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR'])
+    expect(countryCodes.map((code) => countries[code].recipeCount)).toEqual([800, 800, 800, 800, 800, 800, 800, 800, 800, 800, 800])
     expect(getCountryMetadata('IL')).toMatchObject({
       name: 'Israël',
       adjective: 'israélienne',
@@ -60,5 +60,12 @@ describe('pays disponibles', () => {
     expect(getCountryGreeting('IL', 8)).toBe('Boker tov')
     expect(getCountryGreeting('IL', 14)).toBe('Shalom')
     expect(getCountryGreeting('IL', 21)).toBe('Erev tov')
+  })
+
+  it('utilise les salutations françaises selon le moment de la journée', () => {
+    expect(getCountryMetadata('FR')).toMatchObject({ name: 'France', adjective: 'française', language: 'fr' })
+    expect(getCountryGreeting('FR', 8)).toBe('Bonjour')
+    expect(getCountryGreeting('FR', 14)).toBe('Bonjour')
+    expect(getCountryGreeting('FR', 21)).toBe('Bonsoir')
   })
 })

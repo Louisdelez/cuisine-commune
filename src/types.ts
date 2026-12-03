@@ -1,5 +1,5 @@
 export type MealType = 'breakfast' | 'lunch' | 'snack' | 'dinner' | 'dessert'
-export type CountryCode = 'JP' | 'TH' | 'CN' | 'KR' | 'DZ' | 'IT' | 'IN' | 'BR' | 'RU' | 'IL'
+export type CountryCode = 'JP' | 'TH' | 'CN' | 'KR' | 'DZ' | 'IT' | 'IN' | 'BR' | 'RU' | 'IL' | 'FR'
 export type CuisineSelection = CountryCode | 'ALL'
 export type PlanCountry = CountryCode | 'MIXED'
 export type PlanningPeriod = 'day' | 'week' | 'month'

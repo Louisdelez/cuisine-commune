@@ -60,3 +60,14 @@ export function getRecipePhotoPath(recipeId: string, size: RecipePhotoSize): str
   if (illustrations[recipeId]) return `/recipe-illustrations/jp/${size}/${assetId}.webp`
   return assetId ? `/recipe-images/${size}/${assetId}.webp` : undefined
 }
+
+/**
+ * Emplacement gris uni affiché tant qu’une recette n’a ni photo ni illustration
+ * (catalogue français en attente de ses images). Fichier unique au format 4:3,
+ * précaché par le service worker pour rester disponible hors ligne.
+ */
+export const RECIPE_IMAGE_PLACEHOLDER = '/recipe-placeholders/image-a-venir.png'
+
+export function isRecipeImagePending(recipeId: string): boolean {
+  return getRecipePhotoAssetId(recipeId) === undefined
+}

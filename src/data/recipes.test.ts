@@ -1,13 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
 import type { CountryCode, MealType } from '../types'
-import { algerianRecipes, brazilianRecipes, chineseRecipes, indianRecipes, israeliRecipes, italianRecipes, japaneseRecipes, koreanRecipes, recipePhotoQueries, recipes, recipesByCountry, russianRecipes, thaiRecipes } from './recipes'
+import { algerianRecipes, brazilianRecipes, chineseRecipes, frenchRecipes, indianRecipes, israeliRecipes, italianRecipes, japaneseRecipes, koreanRecipes, recipePhotoQueries, recipes, recipesByCountry, russianRecipes, thaiRecipes } from './recipes'
 
-const countries: CountryCode[] = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL']
+const countries: CountryCode[] = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR']
 
 describe('catalogue multi-pays', () => {
-  it('exporte exactement 800 recettes pour chacune des dix cuisines', () => {
-    expect(recipes).toHaveLength(8000)
+  it('exporte exactement 800 recettes pour chacune des onze cuisines', () => {
+    expect(recipes).toHaveLength(8800)
+    expect(frenchRecipes).toHaveLength(800)
+    expect(recipesByCountry.FR).toBe(frenchRecipes)
+    expect(frenchRecipes.every((recipe) => recipe.country === 'FR')).toBe(true)
     expect(japaneseRecipes).toHaveLength(800)
     expect(thaiRecipes).toHaveLength(800)
     expect(chineseRecipes).toHaveLength(800)
@@ -44,7 +47,7 @@ describe('catalogue multi-pays', () => {
     expect(new Set(recipes.map((recipe) => recipe.id)).size).toBe(recipes.length)
     // Keep this exactly aligned with server/domain.mjs RECIPE_ID: every
     // catalogue identifier accepted offline must also survive server sync.
-    const serverRecipeId = /^(?:jp|th|cn|kr|dz|it|in|br|ru|il)-[\p{Ll}\d]+(?:-[\p{Ll}\d]+)*$/u
+    const serverRecipeId = /^(?:jp|th|cn|kr|dz|it|in|br|ru|il|fr)-[\p{Ll}\d]+(?:-[\p{Ll}\d]+)*$/u
     const invalidServerIds = recipes.filter((recipe) => !serverRecipeId.test(recipe.id)
       || !recipe.id.startsWith(`${recipe.country.toLowerCase()}-`)).map((recipe) => recipe.id)
     expect(invalidServerIds).toEqual([])
@@ -131,7 +134,37 @@ describe('catalogue multi-pays', () => {
     expect(israeliRecipes.every((recipe) => recipe.ingredients.length >= 6 && recipe.steps.length >= 5)).toBe(true)
   })
 
-  it('utilise les écritures natives des dix cuisines', () => {
+  it('verrouille les 800 fiches françaises : numérotation, familles, allergènes et régimes', () => {
+    expect(frenchRecipes.map((recipe) => Number(recipe.id.slice(3, 6)))).toEqual(
+      Array.from({ length: 800 }, (_, index) => index + 1),
+    )
+    const families = new Map<string, number>()
+    for (const recipe of frenchRecipes) families.set(recipe.familyKey, (families.get(recipe.familyKey) ?? 0) + 1)
+    expect(families.size).toBe(80)
+    expect([...families.values()].every((count) => count === 10)).toBe(true)
+
+    const allergenPatterns = [
+      ['Œuf', /(?:^|[^\p{L}])(?:œufs?|oeufs?)(?!\s+de\s+(?:saumon|truite|cabillaud|lump))(?=$|[^\p{L}])|mayonnaise/iu],
+      ['Lait', /(?:^|[^\p{L}])(?:beurre(?! de cacahuète)|crème fraîche|fromage|comté|emmental|gruyère|reblochon|parmesan|yaourts?|lait entier|lait demi-écrémé)(?=$|[^\p{L}])/iu],
+      ['Gluten', /farine de blé|pain de campagne|baguette|chapelure|pâte brisée|pâte feuilletée|coquillettes/iu],
+      ['Poisson', /cabillaud|saumon|colin|thon|morue|sardines?|maquereau|truite|merlan|haddock/iu],
+      ['Mollusques', /moules de bouchot|moules marinières|saint-jacques|calamars?|encornets?/iu],
+      ['Fruits à coque', /amandes?|noisettes?|pistaches?|cerneaux de noix/iu],
+      ['Moutarde', /moutarde/iu],
+    ] as const
+    const meat = /(?:^|[^\p{L}])(?:bœuf|veau|porc|poulet|dinde|agneau|canard|lapin|jambon|lardons?|saucisses?|chorizo)(?=$|[^\p{L}])/iu
+    for (const recipe of frenchRecipes) {
+      const text = recipe.ingredients.map(({ item }) => item.toLocaleLowerCase('fr')).join(' · ')
+      for (const [allergen, pattern] of allergenPatterns) {
+        if (pattern.test(text)) expect(recipe.allergens, `${recipe.id} devrait signaler ${allergen}`).toContain(allergen)
+      }
+      if (meat.test(text)) expect(recipe.dietary, recipe.id).toEqual(['Omnivore'])
+      expect(recipe.nativeTitle).toBe(recipe.romanizedTitle)
+      expect(recipe.nativeTitle).toBe(recipe.title)
+    }
+  })
+
+  it('utilise les écritures natives des onze cuisines', () => {
     expect(japaneseRecipes.every((recipe) => /[\u3040-\u30ff\u3400-\u9fff]/u.test(recipe.nativeTitle))).toBe(true)
     expect(thaiRecipes.every((recipe) => /[\u0e00-\u0e7f]/u.test(recipe.nativeTitle))).toBe(true)
     expect(chineseRecipes.every((recipe) => /[\u3400-\u9fff]/u.test(recipe.nativeTitle))).toBe(true)
@@ -142,6 +175,7 @@ describe('catalogue multi-pays', () => {
     expect(brazilianRecipes.every((recipe) => /[A-Za-zÀ-ÖØ-öø-ÿ]/u.test(recipe.nativeTitle))).toBe(true)
     expect(russianRecipes.every((recipe) => /[\u0400-\u04ff]/u.test(recipe.nativeTitle))).toBe(true)
     expect(israeliRecipes.every((recipe) => /[\u0590-\u05ff]/u.test(recipe.nativeTitle))).toBe(true)
+    expect(frenchRecipes.every((recipe) => /[A-Za-zÀ-ÖØ-öø-ÿŒœ]/u.test(recipe.nativeTitle))).toBe(true)
   })
 
   it('fournit toutes les informations nécessaires pour cuisiner et planifier', () => {

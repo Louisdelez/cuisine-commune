@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import compactCredits from '../data/photo-credits.json'
 import japaneseIllustrations from '../data/japanese-illustrations.json'
 import { recipes } from '../data/recipes'
-import { getRecipePhotoAssetId, getRecipePhotoCredit, getRecipePhotoPath } from './recipePhotos'
+import { RECIPE_IMAGE_PLACEHOLDER, getRecipePhotoAssetId, getRecipePhotoCredit, getRecipePhotoPath, isRecipeImagePending } from './recipePhotos'
 
 const knownRecipeId = 'jp-001-ochazuke-saumon-grille'
 const illustrated = japaneseIllustrations.illustrations[knownRecipeId]
@@ -53,7 +53,7 @@ describe('index compact des photos de recettes', () => {
   })
 
   it('conserve les chemins et crédits photographiques des 7 200 autres recettes', () => {
-    const others = recipes.filter(recipe => recipe.country !== 'JP')
+    const others = recipes.filter(recipe => recipe.country !== 'JP' && recipe.country !== 'FR')
     expect(others).toHaveLength(7_200)
     const index = compactCredits as unknown as { recipePhotos: Record<string, string> }
     for (const recipe of others) {
@@ -61,6 +61,18 @@ describe('index compact des photos de recettes', () => {
       expect(getRecipePhotoCredit(recipe.id)?.sourceUrl).toMatch(/^https:\/\/commons\.wikimedia\.org\//)
       expect(getRecipePhotoCredit(recipe.id)?.kind).not.toBe('illustration')
     }
+  })
+
+  it('laisse un emplacement gris uni aux 800 recettes françaises en attente d’images', () => {
+    const french = recipes.filter(recipe => recipe.country === 'FR')
+    expect(french).toHaveLength(800)
+    expect(RECIPE_IMAGE_PLACEHOLDER).toBe('/recipe-placeholders/image-a-venir.png')
+    for (const recipe of french) {
+      expect(isRecipeImagePending(recipe.id)).toBe(true)
+      expect(getRecipePhotoPath(recipe.id, 480)).toBeUndefined()
+      expect(getRecipePhotoCredit(recipe.id)).toBeUndefined()
+    }
+    expect(recipes.filter(recipe => recipe.country !== 'FR').some(recipe => isRecipeImagePending(recipe.id))).toBe(false)
   })
 
   it('retourne undefined pour une recette inconnue', () => {

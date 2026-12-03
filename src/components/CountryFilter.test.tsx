@@ -10,7 +10,7 @@ afterEach(() => {
 })
 
 describe('CountryFilter', () => {
-  it('propose Tous les pays et les dix cuisines avec leurs compteurs', async () => {
+  it('propose Tous les pays et les onze cuisines avec leurs compteurs', async () => {
     const onChange = vi.fn()
     const counts = countByCountry([
       { country: 'JP' as const },
@@ -29,7 +29,7 @@ describe('CountryFilter', () => {
 
     expect(trigger).toHaveAttribute('aria-expanded', 'true')
     expect(screen.getByRole('listbox', { name: 'Filtrer par pays' })).toBeInTheDocument()
-    expect(screen.getAllByRole('option')).toHaveLength(11)
+    expect(screen.getAllByRole('option')).toHaveLength(12)
     expect(screen.getByRole('option', { name: /Tous les pays · 3/ })).toBeInTheDocument()
     expect(screen.getByRole('option', { name: /Japon · 2/ })).toBeInTheDocument()
     expect(screen.getByRole('option', { name: /Israël · 1/ })).toBeInTheDocument()

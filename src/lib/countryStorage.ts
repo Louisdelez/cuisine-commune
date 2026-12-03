@@ -2,10 +2,10 @@ import { countryCodes } from '../data/countries'
 import { defaultPreferences, type CountryCode, type FlexibleMealCounts, type MealCountsByCountry, type PlannedMeal, type PlanCountry, type PublicUser, type ShoppingChecklist, type UserPreferences, type WeeklyPlan } from '../types'
 import { clampExtraMealCount, parseFlexibleSlotKey, type FlexibleMealType } from './mealSlots'
 
-const COUNTRY_PREFIX = /^(JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL):/
+const COUNTRY_PREFIX = /^(JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR):/
 
 export function isCountryCode(value: unknown): value is CountryCode {
-  return value === 'JP' || value === 'TH' || value === 'CN' || value === 'KR' || value === 'DZ' || value === 'IT' || value === 'IN' || value === 'BR' || value === 'RU' || value === 'IL'
+  return value === 'JP' || value === 'TH' || value === 'CN' || value === 'KR' || value === 'DZ' || value === 'IT' || value === 'IN' || value === 'BR' || value === 'RU' || value === 'IL' || value === 'FR'
 }
 
 export function getCountryPlanKey(country: CountryCode, weekKey: string): string {

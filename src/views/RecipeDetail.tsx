@@ -63,7 +63,7 @@ export function RecipeDetail({ recipe, recipes, user, onBack, onFavorite, onReci
   }, [recipe.id, recipe.servings])
 
   const share = async () => {
-    const data = { title: recipe.title, text: `${recipe.title} (${recipe.romanizedTitle}) — ${recipe.description}`, url: window.location.href }
+    const data = { title: recipe.title, text: `${recipe.romanizedTitle !== recipe.title ? `${recipe.title} (${recipe.romanizedTitle})` : recipe.title} — ${recipe.description}`, url: window.location.href }
     try {
       if (navigator.share) await navigator.share(data)
       else {
@@ -96,9 +96,9 @@ export function RecipeDetail({ recipe, recipes, user, onBack, onFavorite, onReci
             </span>
             <span>{recipe.style}</span><span>{recipe.region}</span><span>{recipe.role}</span>
           </div>
-          <p className="detail-native" lang={countryMetadata.language}>{recipe.nativeTitle}</p>
+          {recipe.nativeTitle !== recipe.title && <p className="detail-native" lang={countryMetadata.language}>{recipe.nativeTitle}</p>}
           <h1 ref={titleRef} tabIndex={-1}>{recipe.title}<span className="title-dot">.</span></h1>
-          <p className="detail-romanized">{recipe.romanizedTitle}</p>
+          {recipe.romanizedTitle !== recipe.title && recipe.romanizedTitle !== recipe.nativeTitle && <p className="detail-romanized">{recipe.romanizedTitle}</p>}
           <p className="detail-description">{recipe.description}</p>
           <div className="detail-facts">
             <div><span><Clock3 size={20} /></span><small>Temps total</small><strong>{recipe.totalTime} min</strong></div>

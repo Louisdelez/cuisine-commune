@@ -1,8 +1,8 @@
 # Drapeaux locaux
 
-Les dix fichiers SVG de ce dossier proviennent du projet open source [flag-icons](https://github.com/lipis/flag-icons), collection `4x3`.
+Les onze fichiers SVG de ce dossier proviennent du projet open source [flag-icons](https://github.com/lipis/flag-icons), collection `4x3`.
 
-- Pays : Brésil, Chine, Algérie, Israël, Inde, Italie, Japon, Corée du Sud, Russie et Thaïlande.
+- Pays : Brésil, Chine, Algérie, Israël, Inde, Italie, Japon, Corée du Sud, Russie, Thaïlande et France.
 - Source téléchargée : `flags/4x3/{code}.svg`.
 - Licence : MIT, reproduite dans `LICENSE.flag-icons.txt`.
 

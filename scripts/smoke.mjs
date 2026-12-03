@@ -80,9 +80,9 @@ async function assertLocalCountryFlags(targetPage, rootSelector, label, expected
   return flags
 }
 
-const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL']
+const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR']
 const catalogSortValues = ['popular', 'quick', 'alpha', 'country']
-const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL']
+const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR']
 const primaryRecipeNoteText = 'Test Aiko · sauce à part · moins épicé'
 const smokeSuffix = `${Date.now().toString(36)}-${process.pid.toString(36)}`
 const smokeEmail = `aiko-${smokeSuffix}@example.test`
@@ -328,8 +328,8 @@ try {
     introTop: Math.round(document.querySelector('.home-global-intro')?.getBoundingClientRect().top ?? -1),
   }))
   await assert(homeStructure.scope === 'global', `L’accueil devrait être global : ${JSON.stringify(homeStructure)}.`)
-  await assert(homeStructure.countryTiles.join('|') === 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL',
-    `Les dix tuiles de découverte sont incomplètes : ${homeStructure.countryTiles.join(', ')}.`)
+  await assert(homeStructure.countryTiles.join('|') === 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR',
+    `Les onze tuiles de découverte sont incomplètes : ${homeStructure.countryTiles.join(', ')}.`)
   await assert(homeStructure.weekDays === 7, `Sept jours attendus dans l’aperçu de la semaine, reçu ${homeStructure.weekDays}.`)
   await assert(homeStructure.navItems === 7 && homeStructure.navCountrySelectors === 0,
     `La barre basse doit contenir sept rubriques, dont Social au centre, et aucun choix de pays : ${JSON.stringify(homeStructure)}.`)

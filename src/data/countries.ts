@@ -4,7 +4,7 @@ export interface CountryMetadata {
   code: CountryCode
   name: string
   adjective: string
-  language: 'ja' | 'th' | 'zh' | 'ko' | 'ar' | 'it' | 'hi' | 'pt' | 'ru' | 'he'
+  language: 'ja' | 'th' | 'zh' | 'ko' | 'ar' | 'it' | 'hi' | 'pt' | 'ru' | 'he' | 'fr'
   recipeCount: number
   brand: {
     mark: string
@@ -37,7 +37,7 @@ export interface CountryMetadata {
   shoppingMark: string
 }
 
-export const countryCodes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'] as const satisfies readonly CountryCode[]
+export const countryCodes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR'] as const satisfies readonly CountryCode[]
 
 export const countries: Record<CountryCode, CountryMetadata> = {
   JP: {
@@ -399,6 +399,42 @@ export const countries: Record<CountryCode, CountryMetadata> = {
       sourceUrl: 'https://www.nli.org.il/he/discover/israel-culture-and-society/israeli-food',
     },
     shoppingMark: 'קניות',
+  },
+  FR: {
+    code: 'FR',
+    name: 'France',
+    adjective: 'française',
+    language: 'fr',
+    recipeCount: 800,
+    brand: {
+      mark: 'F',
+      subtitle: 'la cuisine de tous les jours',
+    },
+    greetings: {
+      morning: 'Bonjour',
+      daytime: 'Bonjour',
+      evening: 'Bonsoir',
+    },
+    home: {
+      breakfastTitle: 'Le matin en France',
+      snackEyebrow: 'Le goûter à la française',
+      dessertTitle: 'Desserts français',
+    },
+    catalog: {
+      eyebrow: 'Cuisine française actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts français à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'FR',
+      culturalEyebrow: 'À la maison en France',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien français',
+      approachDescription: 'Le catalogue réunit la cuisine familiale de toutes les régions, des tartines et viennoiseries du matin aux plats mijotés, gratins, soupes du soir, goûters et desserts de la maison.',
+      sourceLabel: 'Le repas gastronomique des Français (UNESCO) ↗',
+      sourceUrl: 'https://ich.unesco.org/fr/RL/le-repas-gastronomique-des-francais-00437',
+    },
+    shoppingMark: 'courses',
   },
 }
 

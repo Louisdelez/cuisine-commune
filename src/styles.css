@@ -994,6 +994,15 @@ h3 {
   transform: scale(1.035);
 }
 
+/* Emplacement gris uni en attendant l’image définitive (catalogue français). */
+.recipe-visual--pending {
+  background: #d4d4d4;
+}
+
+.recipe-card:hover .recipe-visual--pending img {
+  transform: none;
+}
+
 .photo-credit {
   position: absolute;
   z-index: 2;

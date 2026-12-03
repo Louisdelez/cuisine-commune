@@ -14,7 +14,7 @@ function decodeSlug(value: string): string {
 }
 
 export function parseRecipeHash(hash: string): RecipeLinkTarget | null {
-  const countryRoute = hash.match(/^#recette\/(JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL)\/([^/?#]+)$/)
+  const countryRoute = hash.match(/^#recette\/(JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR)\/([^/?#]+)$/)
   if (countryRoute) {
     return {
       country: countryRoute[1] as CountryCode,

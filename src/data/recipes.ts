@@ -44,6 +44,10 @@ import { israeliBreakfastLunchPhotoQueries, israeliBreakfastLunchRecipes } from 
 import { israeliDinnerPhotoQueries, israeliDinnerRecipes } from './israeli-dinner-recipes'
 import { israeliSnackPhotoQueries, israeliSnackRecipes } from './israeli-snack-recipes'
 import { israeliDessertPhotoQueries, israeliDessertRecipes } from './israeli-dessert-recipes'
+import { frenchBreakfastLunchRecipes } from './french-recipes'
+import { frenchDinnerRecipes } from './french-dinner-recipes'
+import { frenchSnackRecipes } from './french-snack-recipes'
+import { frenchDessertRecipes } from './french-dessert-recipes'
 
 type DietLevel = 'vegan' | 'vegetarian' | 'pescetarian' | 'omnivore'
 
@@ -1170,6 +1174,17 @@ export const israeliRecipes: Recipe[] = [
   ...israeliDessertRecipes,
 ]
 
+/**
+ * Catalogue français : 600 plats principaux + 100 goûters + 100 desserts.
+ * Les images arriveront plus tard : en attendant, chaque fiche affiche un emplacement gris uni.
+ */
+export const frenchRecipes: Recipe[] = [
+  ...frenchBreakfastLunchRecipes,
+  ...frenchDinnerRecipes,
+  ...frenchSnackRecipes,
+  ...frenchDessertRecipes,
+]
+
 /** Catalogue complet, indexé aussi par pays pour les vues et les recherches. */
 export const recipesByCountry: Record<CountryCode, Recipe[]> = {
   JP: japaneseRecipes,
@@ -1182,9 +1197,10 @@ export const recipesByCountry: Record<CountryCode, Recipe[]> = {
   BR: brazilianRecipes,
   RU: russianRecipes,
   IL: israeliRecipes,
+  FR: frenchRecipes,
 }
 
-export const recipes: Recipe[] = [...japaneseRecipes, ...thaiRecipes, ...chineseRecipes, ...koreanRecipes, ...algerianRecipes, ...italianRecipes, ...indianRecipes, ...brazilianRecipes, ...russianRecipes, ...israeliRecipes]
+export const recipes: Recipe[] = [...japaneseRecipes, ...thaiRecipes, ...chineseRecipes, ...koreanRecipes, ...algerianRecipes, ...italianRecipes, ...indianRecipes, ...brazilianRecipes, ...russianRecipes, ...israeliRecipes, ...frenchRecipes]
 
 /** Requêtes explicites utilisées par le pipeline de photographies locales. */
 export const recipePhotoQueries: Record<string, readonly string[]> = {
@@ -1280,8 +1296,12 @@ if (israeliBreakfastLunchRecipes.length !== 400 || israeliDinnerRecipes.length !
   throw new Error(`Le catalogue israélien doit contenir exactement 800 recettes, reçu : ${israeliRecipes.length}.`)
 }
 
-if (recipes.length !== 8000) {
-  throw new Error(`Le catalogue multi-pays doit contenir exactement 8 000 recettes, reçu : ${recipes.length}.`)
+if (frenchRecipes.length !== 800) {
+  throw new Error(`Le catalogue français doit contenir exactement 800 recettes, reçu : ${frenchRecipes.length}.`)
+}
+
+if (recipes.length !== 8800) {
+  throw new Error(`Le catalogue multi-pays doit contenir exactement 8 800 recettes, reçu : ${recipes.length}.`)
 }
 
 if (new Set(recipes.map((recipe) => recipe.id)).size !== recipes.length) {

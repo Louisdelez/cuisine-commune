@@ -9,11 +9,11 @@ const samples = [
 ]
 
 describe('catalog country helpers', () => {
-  it('compte le catalogue global et chacune des dix cuisines', () => {
+  it('compte le catalogue global et chacune des onze cuisines', () => {
     const counts = countByCountry(samples)
 
     expect(counts).toMatchObject({ all: 4, JP: 2, TH: 1, IL: 1 })
-    expect(Object.keys(counts)).toHaveLength(11)
+    expect(Object.keys(counts)).toHaveLength(12)
     expect(counts.CN).toBe(0)
   })
 

@@ -58,6 +58,9 @@ const expectedCountryCatalog = {
   RU: { recipes: 800, families: 80, recipesPerFamily: 10 },
   IL: { recipes: 800, families: 80, recipesPerFamily: 10 },
 }
+// Le catalogue français (FR) n’utilise pas de photos Commons : ses images seront
+// générées séparément. En attendant, la PWA affiche un emplacement gris uni.
+const imagePendingCountries = new Set(['FR'])
 
 const familyQueries = {
   // Israël : titres Commons contrôlés visuellement. Lorsqu'aucune source ne
@@ -1742,7 +1745,7 @@ try {
     await vite.close()
   }
   mergeExportedPhotoQueries(module)
-  const catalogRecipes = module.recipes
+  const catalogRecipes = module.recipes.filter((recipe) => !imagePendingCountries.has(recipe.country))
   assertCatalogShape(catalogRecipes)
   const catalogRecipeIds = new Set(catalogRecipes.map((recipe) => recipe.id))
   if (catalogRecipeIds.size !== catalogRecipes.length) {

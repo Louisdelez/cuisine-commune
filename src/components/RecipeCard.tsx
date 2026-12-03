@@ -24,8 +24,10 @@ export function RecipeCard({ recipe, favorite, onOpen, onFavorite, compact = fal
           <div className="recipe-card__kicker">
             {showCountry && <span className="recipe-card__country"><CountryFlag country={recipe.country} decorative width={14} /> {country.name}</span>}
             <span>{recipe.category}</span>
-            <span aria-hidden="true">·</span>
-            <span>{recipe.romanizedTitle}</span>
+            {recipe.romanizedTitle !== recipe.title && <>
+              <span aria-hidden="true">·</span>
+              <span>{recipe.romanizedTitle}</span>
+            </>}
           </div>
           <h3>{recipe.title}</h3>
           <p className="recipe-card__description">{recipe.description}</p>

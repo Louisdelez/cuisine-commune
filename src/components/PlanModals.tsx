@@ -148,7 +148,7 @@ export function QuickPlanModal({ open, onClose, recipe, onConfirm }: {
   if (!recipe) return null
   return (
     <Modal open={open} onClose={onClose} eyebrow="Ajouter au planning" title={recipe.title}>
-      <div className="quick-plan-recipe"><RecipeVisual recipe={recipe} size="mini" /><div><small>{recipe.nativeTitle} · {recipe.romanizedTitle}</small><strong>{recipe.totalTime} min · {recipe.servings} portions</strong></div></div>
+      <div className="quick-plan-recipe"><RecipeVisual recipe={recipe} size="mini" /><div><small>{recipe.nativeTitle !== recipe.romanizedTitle ? `${recipe.nativeTitle} · ${recipe.romanizedTitle}` : recipe.nativeTitle}</small><strong>{recipe.totalTime} min · {recipe.servings} portions</strong></div></div>
       <div className="quick-plan-fields">
         <label><span>Quel jour&nbsp;?</span><input type="date" value={dateValue} min={minimumDate} max={maximumDate} required aria-invalid={dateValue ? !dateIsValid : undefined} onChange={(event) => setDateValue(event.target.value)} /></label>
         <div className="field-group"><span id="quick-plan-meal-label">Quel repas&nbsp;?</span><div className="segmented-control" role="group" aria-labelledby="quick-plan-meal-label">

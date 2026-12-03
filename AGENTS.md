@@ -12,8 +12,8 @@ Ce fichier est la mémoire opérationnelle du projet pour les prochains agents. 
 
 ## Invariants fonctionnels
 
-- Le catalogue contient **10 pays** : Japon, Thaïlande, Chine, Corée du Sud, Algérie, Italie, Inde, Brésil, Russie et Israël.
-- Chaque pays contient **800 recettes** : 600 repas, 100 goûters et 100 desserts, soit **8 000 recettes** au total.
+- Le catalogue contient **11 pays** : Japon, Thaïlande, Chine, Corée du Sud, Algérie, Italie, Inde, Brésil, Russie, Israël et France (ajoutée le 3 décembre 2026).
+- Chaque pays contient **800 recettes** : 600 repas, 100 goûters et 100 desserts, soit **8 800 recettes** au total.
 - Les recettes hors Japon utilisent des photos réelles téléchargées et servies localement en WebP, avec crédits courts et discrets. Ne pas remplacer ces photos par des illustrations génériques.
 - Demande propriétaire du 2 décembre 2026 : les **800 recettes japonaises** doivent chacune avoir **leur propre illustration originale Imagegen**, manga/anime culinaire inspiré de Food Wars. Ne pas partager une image entre dix variantes d’une famille. Les visuels, garnitures et ingrédients doivent correspondre à chaque recette. La collection est séparée sous `public/recipe-illustrations/jp/{160,480,960}` ; index embarqué `src/data/japanese-illustrations.json`, provenance/prompts dans le manifeste public. Les anciennes photos Commons restent archivées sans être utilisées pour ces 800 recettes. Les neuf autres pays restent photographiques.
 - L'accueil est global et personnalisé. Recherche et favoris se filtrent par pays.
@@ -111,3 +111,13 @@ Déploiement et retour arrière sont documentés dans `/home/louis/prod-control/
 ## Demande Chine — 3 décembre 2026
 
 Louis demande désormais aussi une illustration Imagegen originale pour chacune des 800 recettes chinoises, dans le même style manga/anime culinaire que le Japon, avec les ingrédients et la préparation de chaque variante. Générer d'abord les 800 sources avant de passer à l'intégration et à la mise en ligne. Les sources préparatoires sont sous `output/imagegen/chinese/` ; prompts et états sous `/home/louis/Documents/Cuisine-Chine-Anime-20261203/`. La collection japonaise est conservée. Les huit autres pays conservent leurs photographies.
+
+
+## Ajout de la France — 3 décembre 2026 (local, non publié)
+
+Demande de Louis : ajouter la France comme onzième pays, 800 recettes du quotidien des foyers français, exactement sur le modèle des autres pays, **sans image pour l’instant** et **sans publication**. Travail sur la branche `france-800-recettes`. Validation du 3 décembre 2026 : 188/188 tests Vitest, 27 tests serveur réussis + 1 intégration PostgreSQL ignorée, build PWA (8 000 photos vérifiées, 800 fiches françaises avec emplacement gris), contrôle navigateur local mobile/ordinateur sans débordement.
+
+- Moteur commun : `src/data/french-catalog.ts` (familles de 10 variantes, validations strictes, inférence allergènes/régimes adaptée au vocabulaire français). Familles rédigées dans `src/data/french/*.ts`, assemblées par `french-recipes.ts` (fr-001–fr-400), `french-dinner-recipes.ts` (fr-401–fr-600), `french-snack-recipes.ts` (fr-601–fr-700) et `french-dessert-recipes.ts` (fr-701–fr-800). Contrôle d’un fichier : `node scripts/check-french-families.mjs <fichier> <meal> <start>`.
+- Titres : `title` = `nativeTitle` = `romanizedTitle` = nom usuel français + libellé de variante (« Coquillettes au jambon et à l’emmental »). Quand l’assemblage sonne faux, un nom d’usage est fixé dans `src/data/french/titles.ts` (« Sole meunière »), vérifié au build. L’interface masque les lignes « écriture locale » et « romanisation » lorsqu’elles répètent le titre.
+- Images : aucune photo Commons. Tant qu’une recette n’a ni photo ni illustration, `RecipeVisual` affiche `public/recipe-placeholders/image-a-venir.png` (gris uni 960×720, précaché). `photos:fetch` ignore la France ; `photos:verify` vérifie l’emplacement gris et qu’aucune fiche française n’a de photo. Pour brancher les futures images françaises, suivre le modèle japonais (index embarqué + manifeste) dans `src/lib/recipePhotos.ts`.
+- Le serveur accepte désormais `FR`/`fr-` (domain, app-server, social-server) : un déploiement de la France nécessitera donc aussi l’image serveur, pas seulement le frontend.
