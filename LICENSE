@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-party content keeps its own license:
-
-- Recipe photographs (downloaded locally, not stored in this repository) come
-  from Wikimedia Commons under CC0, public domain, CC BY or CC BY-SA. Author,
-  license and source page are listed in public/recipe-images/credits.json and
-  shown on each recipe.
-- Country flags in public/flags/ come from flag-icons (MIT), see
-  public/flags/LICENSE.flag-icons.txt.
