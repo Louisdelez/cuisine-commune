@@ -148,4 +148,4 @@ Certaines variantes du catalogue sont des compositions éditoriales sans photogr
 
 ## Licence
 
-Le code et les textes originaux de ce dépôt sont publiés sous licence [MIT](LICENSE). Les photographies de recettes restent sous la licence de leurs auteurs (Wikimedia Commons, crédits dans `public/recipe-images/credits.json`) et les drapeaux sous la licence MIT de flag-icons.
+Le code et les textes originaux de ce dépôt sont publiés sous licence [MIT](LICENSE). Les photographies de recettes restent sous la licence de leurs auteurs (Wikimedia Commons, crédits dans `public/recipe-images/credits.json`) et les drapeaux sous la licence MIT de flag-icons (détails dans [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
