@@ -147,3 +147,14 @@ Demande de Louis : même chose que la France et la Suisse pour Allemagne, Grèce
 
 Les 800 illustrations Imagegen chinoises (générées dans une autre session, même style manga/anime culinaire) sont intégrées localement : 2 400 WebP sous `public/recipe-illustrations/cn/{160,480,960}`, index `src/data/chinese-illustrations.json`, manifeste de provenance `public/recipe-illustrations/cn/manifest.json`, script réutilisable `scripts/build-recipe-illustrations.py`, vérification `scripts/verify-chinese-illustrations.mjs` (appelée par `illustrations:verify`), cache runtime `cuisine-chinese-illustrations-v1`. Les photos Commons chinoises restent dans les manifestes photo mais ne sont plus affichées. Trois images connues comme inexactes restent à régénérer (tranches de bœuf visibles alors que le bœuf n’est que dans le bouillon) : `cn-076-lanzhou-niuroumian-zao-jidan`, `cn-078-lanzhou-niuroumian-zao-xianggu`, `cn-079-lanzhou-niuroumian-zao-shicai`. Rien n’est déployé sur le NAS.
 
+## Production déplacée sur epic-01 — 3 décembre 2026
+
+À la demande de Louis, le service a quitté le NAS : il tourne sur **epic-01** avec la base **Supabase** et le domaine **https://cuisine.dowze.ch** ; `cuisine.delez.ovh` redirige en 301 (chemin conservé). Version en ligne : `main` (commit `23aad75e5bda`), image `delez/cuisine-commune-pwa:23aad75e5bda` construite sur epic-01 (`sha256:2de2efd0568a…`), soit les 29 pays (23 200 recettes) et les illustrations japonaises et chinoises.
+
+- Base : schéma `cuisine` du PostgreSQL de Supabase (`supabase-db`, hôte `db` du réseau `supabase_default`), rôle `cuisine` sans privilège global (CONNECT + CREATE sur la base `postgres`, `statement_timeout` 30 s, `lock_timeout` 10 s). Secret : `/srv/epicube/cuisine/config/secrets/database-url` (`root:1000`, `0440`), généré sur le serveur, jamais affiché ni versionné.
+- Données migrées depuis le dump officiel du NAS (10 tables, comptages identiques, migrations 001–004). Coupure : environ une minute (11 h 26 → 11 h 27).
+- Réseau : conteneur publié sur `10.0.0.4:30884`, ouvert seulement à edge-01 (`10.0.0.1`, règle firewalld) ; edge-01 : Traefik SNI `cuisine.dowze.ch` → nginx `127.0.0.1:8558` (certificat `cuisine-dowze`, renouvellement automatique) → WireGuard.
+- Configuration et scripts : dépôt `prod-control`, `apps/epic-01/cuisine/` et `ops/cuisine-epic/` (préparation, restauration, démarrage, bascule et retour arrière edge-01).
+- NAS : conteneur `cuisine-app` arrêté (non supprimé), base `cuisine` du `pwa-postgres` conservée pour un retour arrière.
+- Note : depuis epic-01 lui-même, `curl 10.0.0.4:<port publié>` échoue (comportement préexistant) ; tester depuis edge-01 ou l’IP du conteneur.
+

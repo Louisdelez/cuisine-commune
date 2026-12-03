@@ -11,6 +11,10 @@ npm run build        # contrôle aussi photos et illustrations avant le build
 
 `npm start` sert ensuite l’application, l’API et les médias sociaux sur `http://127.0.0.1:8787`.
 
+## Production actuelle
+
+Depuis le 3 décembre 2026 : serveur epic-01, base PostgreSQL de Supabase (schéma `cuisine`), domaine `https://cuisine.dowze.ch`. Détails dans le README (section « Production : epic-01 et Supabase »).
+
 ## Conteneur
 
 Le `Dockerfile` produit une image Node non-root ; `compose.yaml` montre une configuration durcie : système de fichiers en lecture seule, `cap_drop: ALL`, `no-new-privileges`, aucun port publié sur l’hôte (accès par reverse proxy), limites mémoire et processus, healthcheck sur `/api/health`.
