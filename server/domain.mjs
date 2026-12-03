@@ -9,14 +9,14 @@ export const SESSION_TTL_MS = 30 * 24 * 60 * 60 * 1_000
 export const STORY_TTL_MS = 24 * 60 * 60 * 1_000
 export const MAX_SNAPSHOT_BYTES = 3 * 1024 * 1024
 
-const COUNTRIES = new Set(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR'])
+const COUNTRIES = new Set(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH'])
 const BUDGETS = new Set(['Tous', 'Petit', 'Moyen', 'Généreux'])
 const DIETS = new Set(['Tous', 'Végétarien', 'Végétalien', 'Pescétarien'])
 const VARIETIES = new Set(['Douce', 'Équilibrée', 'Maximale'])
 const MAX_TIMES = new Set([20, 30, 45, 60, 90])
-export const RECIPE_ID = /^(?:jp|th|cn|kr|dz|it|in|br|ru|il|fr)-[\p{Ll}\d]+(?:-[\p{Ll}\d]+)*$/u
+export const RECIPE_ID = /^(?:jp|th|cn|kr|dz|it|in|br|ru|il|fr|ch)-[\p{Ll}\d]+(?:-[\p{Ll}\d]+)*$/u
 const WEEK_KEY = /^\d{4}-W(?:0[1-9]|[1-4]\d|5[0-3])$/
-const SLOT_KEY = /^\d{4}-\d{2}-\d{2}:(?:breakfast|lunch|snack(?::[1-3])?|dinner|dessert(?::[1-3])?)(?::imported:(?:JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR)(?::\d+)?)?$/
+const SLOT_KEY = /^\d{4}-\d{2}-\d{2}:(?:breakfast|lunch|snack(?::[1-3])?|dinner|dessert(?::[1-3])?)(?::imported:(?:JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR|CH)(?::\d+)?)?$/
 
 export class HttpError extends Error {
   constructor(status, message, headers = {}, code = undefined) {

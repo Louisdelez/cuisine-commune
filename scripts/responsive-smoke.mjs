@@ -207,9 +207,9 @@ async function measureRecipeNoteControl(selector, label) {
   return measurement
 }
 
-const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR']
+const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH']
 const catalogSortValues = ['popular', 'quick', 'alpha', 'country']
-const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR']
+const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH']
 const responsiveRecipeNoteText = 'Note responsive · sauce séparée'
 
 function meshiSelectSelectors(name) {
@@ -450,7 +450,7 @@ try {
       countries: [...document.querySelectorAll('[data-home-country]')].map((tile) => tile.getAttribute('data-home-country')),
     }))
     assert(homeStructure.scope === 'global' && homeStructure.weekDays === 7
-      && homeStructure.countries.join('|') === 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR',
+      && homeStructure.countries.join('|') === 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR|CH',
     `Accueil global incomplet en ${width}x${height} : ${JSON.stringify(homeStructure)}.`)
     await assertLocalCountryFlags('.home-view', `Accueil ${width}x${height}`, catalogCountryValues.slice(1))
     const navigation = await measureFixedElement('.app-nav')

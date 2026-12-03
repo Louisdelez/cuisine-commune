@@ -12,7 +12,7 @@ function makeUser(overrides: Partial<PublicUser> = {}): PublicUser {
     createdAt: '2026-09-02T00:00:00.000Z',
     activeCountry: 'JP',
     preferences: { ...defaultPreferences },
-    mealCountsByCountry: Object.fromEntries(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR'].map((country) => [country, { snacksPerDay: 1, dessertsPerDay: 1 }])) as PublicUser['mealCountsByCountry'],
+    mealCountsByCountry: Object.fromEntries(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH'].map((country) => [country, { snacksPerDay: 1, dessertsPerDay: 1 }])) as PublicUser['mealCountsByCountry'],
     favorites: [],
     plans: {},
     recentlyViewed: [],

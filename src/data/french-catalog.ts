@@ -151,7 +151,7 @@ const word = (pattern: string) => new RegExp(`(?<!${L})(?:${pattern})(?!${L})`, 
 
 const meatPattern = word([
   'bœuf', 'boeuf', 'veau', 'porc', 'agneau', 'mouton', 'poulet', 'poule', 'chapon', 'volailles?', 'dinde', 'canard', 'pintade', 'caille',
-  'lapin', 'gibier', 'jambons?', 'lardons?', 'lard', 'bacon', 'saucisses?(?! végétales?)', 'saucissons?', 'chipolatas?(?! végétales?)', 'chorizo', 'merguez(?! végétales?)', 'diots?', 'oies?', 'cuisses? d’oie',
+  'lapin', 'gibier', 'jambons?', 'jambonneaux?', 'lardons?', 'lard', 'bacon', 'saucisses?(?! végétales?)', 'saucissons?', 'chipolatas?(?! végétales?)', 'chorizo', 'merguez(?! végétales?)', 'diots?', 'oies?', 'cuisses? d’oie',
   'andouillettes?', 'andouille', 'boudins?', 'pancetta', 'coppa', 'viandes?', 'steaks?', 'bavette', 'onglet', 'rumsteck', 'entrecôtes?',
   'côtes? de (?:bœuf|porc|veau|agneau)', 'côtelettes?', 'magrets?', 'confits? de canard', 'gésiers?', 'foies? de volaille', 'foie gras',
   'rognons?', 'poitrine (?:fumée|de porc|salée|demi-sel)', 'échine', 'jarrets?', 'paleron', 'gîte', 'plat de côtes', 'joues? de (?:bœuf|porc)',
@@ -159,26 +159,26 @@ const meatPattern = word([
   'hauts? de cuisses?', 'pilons?', 'blancs? de (?:poulet|dinde|volaille)', 'bouillon de (?:volaille|bœuf|poule|veau)', 'fond de (?:veau|volaille)',
   'graisse de canard', 'graisse d’oie', 'saindoux', 'gélatine', 'feuilles? de gélatine', 'chair à saucisse', 'pieds? de porc', 'couenne', 'cervelas', 'knacks?',
   'paupiettes?(?! de (?:poisson|saumon|limande|cabillaud|lotte|colin))', 'quenelles? de (?:volaille|veau)', 'pâté', 'rillettes', 'tête de veau', 'grenouilles?', 'osso-buco', 'tendrons?', 'noix de veau',
-  'quasi', 'carré d’agneau', 'navarin', 'poitrine de veau', 'collier', 'basse côte', 'macreuse', 'hampe', 'filet de bœuf', 'filet de porc',
+  'quasi', 'carré d’agneau', 'navarin', 'viande séchée', 'viande des Grisons', 'speck', 'salsiz', 'landjäger', 'saucissons? vaudois', 'longeoles?', 'atriaux', 'cervelas', 'schüblig', 'wienerlis?', 'saucisses? de veau', 'bratwurst', 'lard paysan', 'jambon de campagne', 'émincé de (?:veau|porc|bœuf|poulet)', 'ragoût de (?:bœuf|porc|veau)', 'poitrine de veau', 'collier', 'basse côte', 'macreuse', 'hampe', 'filet de bœuf', 'filet de porc',
 ].join('|'))
 
 const fishPattern = word([
   'poissons?', 'saumon', 'cabillaud', 'colin', 'merlu', 'lieu(?: noir| jaune)?', 'merlans?', 'soles?', 'truites?', 'thon', 'sardines?', 'maquereaux?',
   'harengs?', 'anchois', 'morue', 'haddock', 'dorade', 'daurade', 'bar', 'loup', 'lotte', 'rougets?', 'carrelet', 'flétan', 'églefin', 'limandes?',
   'surimi', 'fumet de poisson', 'brandade', 'raie', 'turbot', 'sandre', 'brochet', 'perche', 'tacaud', 'grondin', 'congre', 'rascasse',
-  'œufs de (?:saumon|truite|cabillaud|lump)', 'tarama', 'poutargue',
+  'œufs de (?:saumon|truite|cabillaud|lump)', 'tarama', 'poutargue', 'féras?', 'corégones?', 'felchen', 'ombles?(?: chevaliers?)?', 'palées?', 'brochets?',
 ].join('|'))
 
 const crustaceanPattern = word(['crevettes?', 'langoustines?', 'crabes?', 'homards?', 'écrevisses?', 'tourteaux?', 'étrilles?', 'gambas', 'araignée de mer', 'bisque'].join('|'))
-const molluscPattern = word(['(?<!pour (?:les|le|la) )(?<!graisser (?:les|le) )moules?(?! (?:à|en|de \\d|pour|beurrés?|chemisés?))', 'coques?', 'huîtres?', 'calamars?', 'encornets?', 'seiches?', 'poulpes?', 'saint-jacques', 'bulots?', 'palourdes?', 'escargots?', 'praires?', 'pétoncles?', 'bigorneaux?', 'tellines?', 'ormeaux?'].join('|'))
+const molluscPattern = word(['(?<!pour (?:les|le|la) )(?<!graisser (?:les|le) )moules?(?! (?:à|en|de \\d|pour|beurrés?|chemisés?))', 'coques?(?! de (?:meringue|noix|chocolat|noisettes?))', 'huîtres?', 'calamars?', 'encornets?', 'seiches?', 'poulpes?', 'saint-jacques', 'bulots?', 'palourdes?', 'escargots?', 'praires?', 'pétoncles?', 'bigorneaux?', 'tellines?', 'ormeaux?'].join('|'))
 const eggPattern = word(['œufs?(?! de (?:saumon|truite|cabillaud|lump))', 'oeufs?', 'jaunes? d’œufs?', 'blancs? d’œufs?', 'mayonnaise', 'meringues?', 'sauce béarnaise', 'sauce hollandaise', 'pâte à choux', 'biscuits? à la cuillère', 'pâtes? aux œufs'].join('|'))
 const dairyPattern = word([
   'laits?(?! de (?:coco|soja|riz|avoine|amande|noisette))(?! d’(?:amande|avoine))', 'lait concentré', 'lait en poudre', 'beurre(?! de (?:cacahuète|cacahuètes|arachide|cacao))',
   'crème(?! de (?:marrons?|coco|cassis|soja|avoine|riz|châtaigne))', 'crème fraîche', 'crème liquide', 'chantilly', 'béchamel', 'fromages?', 'fromage blanc',
-  'faisselle', 'petits?-suisses?', 'yaourts?', 'yaourt', 'comté', 'gruyère', 'emmental', 'reblochon', 'roquefort', 'chèvre(?! frais végétal)', 'bûche de chèvre', 'crottin',
+  'faisselle', 'petits?-suisses?', 'yaourts?(?! (?:de soja|au soja|végétal))', 'yogourts?(?! (?:de soja|au soja|végétal))', 'emmentaler', 'tilsiter', 'alpkäse', 'bergkäse', 'sbrinz', 'gruyère AOP', 'mascarpone', 'comté', 'gruyère', 'emmental', 'reblochon', 'roquefort', 'chèvre(?! frais végétal)', 'bûche de chèvre', 'crottin',
   'parmesan', 'mozzarella', 'camembert', 'brie', 'raclette', 'beaufort', 'cantal', 'munster', 'mascarpone', 'ricotta', 'bleu d’auvergne', 'fourme',
   'tomme', 'morbier', 'mimolette', 'saint-nectaire', 'maroilles', 'mont-d’or', 'ossau-iraty', 'abondance', 'feta', 'coulommiers', 'saint-marcellin',
-  'tome fraîche', 'caillé', 'babeurre', 'lactosérum', 'chocolat au lait', 'chocolat blanc', 'caramel au beurre salé', 'pâte feuilletée', 'pâte brisée',
+  'tome fraîche', 'caillé', 'séré', 'quark', 'appenzeller', 'vacherin', 'sbrinz', 'tête de moine', 'tilsit', 'formaggini', 'double crème', 'fromage d’alpage', 'fromage à fondue', 'gorgonzola', 'bagnes', 'fromage de montagne', 'fromage d’Italie', 'babeurre', 'lactosérum', 'chocolat au lait', 'chocolat blanc', 'caramel au beurre salé', 'pâte feuilletée', 'pâte brisée',
   'pâte sablée', 'brioche', 'pain au lait', 'pains au lait', 'pain de mie', 'boursin', 'cancoillotte', 'kiri', 'gouda', 'cheddar', 'neufchâtel', 'langres', 'époisses',
   'pont-l’évêque', 'livarot', 'salers', 'laguiole', 'brocciu', 'sérac', 'petit-lait', 'crème anglaise', 'crème pâtissière', 'glace à la vanille', 'pâte à tartiner',
 ].join('|'))
@@ -186,14 +186,14 @@ const honeyPattern = word('miel')
 const glutenPattern = word([
   'farine(?! de (?:riz|maïs|sarrasin|châtaigne|châtaignes|pois chiches?|coco|amandes?|noisettes?|lentilles|millet|quinoa))', 'farines?(?! de (?:riz|maïs|sarrasin|châtaigne|pois chiches?))',
   'pains?(?! de (?:sucre|savon))', 'baguettes?', 'brioches?', 'biscottes?', 'biscuits?', 'chapelure', 'croûtons?', 'pâtes?(?! de (?:fruits?|coings?|amandes?|pistache|cacao|curry|piment))(?! d’(?:amandes?|arachide))(?! à tartiner)',
-  'coquillettes', 'vermicelles?(?! de riz)', 'spaghetti', 'macaronis?', 'tagliatelles?', 'penne', 'nouilles', 'lasagnes?', 'raviolis?', 'gnocchis?', 'semoule', 'boulgour', 'blé', 'épeautre', 'seigle',
+  'coquillettes', 'vermicelles?(?! de riz)', 'spaghetti', 'macaronis?', 'tagliatelles?', 'penne', 'nouilles', 'lasagnes?', 'raviolis?', 'gnocchis?', 'semoule(?! de (?:maïs|riz))', 'boulgour', 'blé', 'épeautre', 'seigle',
   'orge', 'avoine', 'flocons d’avoine', 'muesli', 'granola', 'malt', 'bière', 'sauce soja', 'pâte feuilletée', 'pâte brisée', 'pâte sablée', 'pâte à pizza',
   'croissants?', 'chouquettes?', 'crêpes?', 'galettes? de blé', 'fond de tarte', 'cakes?', 'gaufres?', 'pain d’épices', 'speculoos', 'biscuits? à la cuillère',
-  'madeleines?', 'quenelles?', 'chapelure', 'panure', 'roux', 'tortillas?', 'blinis?', 'sablés?', 'boudoirs?', 'gaufrettes?', 'génoise', 'pâte à choux', 'bouchées à la reine',
-  'vol-au-vent', 'feuilles de brick', 'petit épeautre',
+  'madeleines?', 'quenelles?', 'chapelure', 'panure', 'roux (?:blanc|brun|blond)', 'tortillas?', 'blinis?', 'sablés?', 'boudoirs?', 'gaufrettes?', 'génoise', 'pâte à choux', 'bouchées à la reine',
+  'vol-au-vent', 'feuilles de brick', 'petit épeautre', 'spätzli', 'knöpfli', 'zwieback', 'pizokel', 'croûtes?', 'zopf', 'tresse', 'gipfelis?', 'weggli', 'pâte à gâteau', 'pâte à pain', 'pâte levée', 'magronen', 'cornettes', 'hörnli',
 ].join('|'))
 const sarrasinOnlyPattern = /farine de sarrasin/iu
-const treeNutPattern = word(['amandes?', 'poudre d’amandes?', 'noisettes?', 'noix(?! de (?:coco|muscade|saint-jacques|veau|beurre|jambon))', 'cerneaux de noix', 'pistaches?', 'noix de cajou', 'cajou', 'noix de pécan', 'pécan', 'macadamia', 'praliné', 'pralin', 'pralines?', 'nougatine', 'frangipane', 'massepain', 'pâte d’amandes', 'gianduja', 'pâte à tartiner'].join('|'))
+const treeNutPattern = word(['amandes?', 'poudre d’amandes?', '(?<!beurre )noisettes?', 'noix(?! de (?:coco|muscade|saint-jacques|veau|beurre|jambon))', 'cerneaux de noix', 'pistaches?', 'noix de cajou', 'cajou', 'noix de pécan', 'pécan', 'macadamia', 'praliné', 'pralin', 'pralines?', 'nougatine', 'frangipane', 'massepain', 'pâte d’amandes', 'gianduja', 'pâte à tartiner', 'amaretti'].join('|'))
 const peanutPattern = word(['cacahuètes?', 'arachides?', 'beurre de cacahuètes?', 'huile d’arachide'].join('|'))
 const sesamePattern = word(['sésame', 'tahin', 'tahini'].join('|'))
 const soyPattern = word(['soja', 'tofu', 'tamari', 'edamame', 'miso', 'tempeh', 'sauce soja'].join('|'))

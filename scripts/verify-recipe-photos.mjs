@@ -24,9 +24,10 @@ const expectedCountryCatalog = {
   RU: { recipes: 800, families: 80, recipesPerFamily: 10 },
   IL: { recipes: 800, families: 80, recipesPerFamily: 10 },
   FR: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  CH: { recipes: 800, families: 80, recipesPerFamily: 10 },
 }
 // Pays dont les images arriveront plus tard : aucune photo Commons, emplacement gris uni.
-const imagePendingCountries = new Set(['FR'])
+const imagePendingCountries = new Set(['FR', 'CH'])
 const placeholderPath = resolve(root, 'public/recipe-placeholders/image-a-venir.png')
 const expectedCatalogSize = Object.values(expectedCountryCatalog)
   .reduce((total, country) => total + country.recipes, 0)

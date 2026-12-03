@@ -34,7 +34,7 @@ export default defineConfig(({ mode }) => {
         id: '/',
         name: 'Cuisine Commune — Cuisines du monde',
         short_name: 'Cuisine Commune',
-        description: '8 800 recettes japonaises, thaïlandaises, chinoises, sud-coréennes, algériennes, italiennes, indiennes, brésiliennes, russes, israéliennes et françaises, avec goûters, desserts et planning personnalisé.',
+        description: '9 600 recettes japonaises, thaïlandaises, chinoises, sud-coréennes, algériennes, italiennes, indiennes, brésiliennes, russes, israéliennes, françaises et suisses, avec goûters, desserts et planning personnalisé.',
         theme_color: '#173d32',
         background_color: '#173d32',
         display: 'standalone',

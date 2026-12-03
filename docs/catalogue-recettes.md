@@ -39,4 +39,8 @@ La France utilise un moteur dédié, `src/data/french-catalog.ts` :
 - l’écriture locale étant le français, `nativeTitle` et `romanizedTitle` reprennent le titre, et l’interface n’affiche pas ces lignes en double ;
 - un fichier se contrôle seul avec `node scripts/check-french-families.mjs src/data/french/<fichier>.ts <repas> <premier numéro>`.
 
-Les 800 fiches françaises n’ont pas encore d’image : elles affichent l’emplacement gris décrit dans [images.md](images.md).
+Les 800 fiches françaises (et les 800 fiches suisses) n’ont pas encore d’image : elles affichent l’emplacement gris décrit dans [images.md](images.md).
+
+## Cas de la Suisse
+
+La Suisse suit le même modèle que la France avec `src/data/swiss-catalog.ts`. Le titre est en français ; le nom local est donné dans la langue d’origine du plat (allemand ou suisse allemand, français, italien, romanche) et la recette porte sa langue (`nativeLanguage`), utilisée par l’interface pour l’attribut `lang`. Contrôle d’un fichier : `node scripts/check-swiss-families.mjs src/data/swiss/<fichier>.ts <repas> <premier numéro>`.

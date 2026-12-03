@@ -137,7 +137,7 @@ export function CatalogView({ recipes, user, onOpenRecipe, onFavorite, favorites
       ? 'Toutes vos recettes préférées, réunies au même endroit.'
       : `Vos recettes préférées de ${countryMetadata.name}.`
     : allCountries
-      ? `Explorez ${numberFormat.format(countryCounts.all)} recettes du quotidien à travers onze cuisines, sans changer de page.`
+      ? `Explorez ${numberFormat.format(countryCounts.all)} recettes du quotidien à travers douze cuisines, sans changer de page.`
       : countryMetadata.catalog.description
   const noFavoritesAtAll = favoritesOnly && scopeRecipes.length === 0
   const noFavoritesForCountry = favoritesOnly && scopeRecipes.length > 0 && selectedCount === 0

@@ -96,7 +96,7 @@ export function RecipeDetail({ recipe, recipes, user, onBack, onFavorite, onReci
             </span>
             <span>{recipe.style}</span><span>{recipe.region}</span><span>{recipe.role}</span>
           </div>
-          {recipe.nativeTitle !== recipe.title && <p className="detail-native" lang={countryMetadata.language}>{recipe.nativeTitle}</p>}
+          {recipe.nativeTitle !== recipe.title && <p className="detail-native" lang={recipe.nativeLanguage ?? countryMetadata.language}>{recipe.nativeTitle}</p>}
           <h1 ref={titleRef} tabIndex={-1}>{recipe.title}<span className="title-dot">.</span></h1>
           {recipe.romanizedTitle !== recipe.title && recipe.romanizedTitle !== recipe.nativeTitle && <p className="detail-romanized">{recipe.romanizedTitle}</p>}
           <p className="detail-description">{recipe.description}</p>

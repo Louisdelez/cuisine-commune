@@ -45,16 +45,16 @@ export function AuthWelcome({ onAuthenticated, onGuest }: AuthWelcomeProps) {
             <span className="brand-copy"><strong>cuisine commune</strong><small>cuisines du monde</small></span>
           </div>
           <div className="auth-copy">
-            <p className="eyebrow eyebrow--light">Onze cuisines, vraiment quotidiennes</p>
+            <p className="eyebrow eyebrow--light">Douze cuisines, vraiment quotidiennes</p>
             <h1>Bien manger,<br /><em>toute la semaine.</em></h1>
-            <p>8 800 recettes inspirées des tables japonaises, thaïlandaises, chinoises, sud-coréennes, algériennes, italiennes, indiennes, brésiliennes, russes, israéliennes et françaises, du petit-déjeuner au dessert — et un planning qui pense avec vous.</p>
+            <p>9 600 recettes inspirées des tables japonaises, thaïlandaises, chinoises, sud-coréennes, algériennes, italiennes, indiennes, brésiliennes, russes, israéliennes, françaises et suisses, du petit-déjeuner au dessert — et un planning qui pense avec vous.</p>
           </div>
           <div className="auth-preview auth-preview--artwork" aria-hidden="true">
             <WorldTableArtwork decorative />
-            <span className="auth-preview__label">Une table · onze cuisines · toute la semaine</span>
+            <span className="auth-preview__label">Une table · douze cuisines · toute la semaine</span>
           </div>
           <div className="auth-features">
-            <span><Check size={16} /> 8 800 recettes</span>
+            <span><Check size={16} /> 9 600 recettes</span>
             <span><Check size={16} /> Planning intelligent</span>
             <span><Check size={16} /> Disponible hors ligne</span>
           </div>

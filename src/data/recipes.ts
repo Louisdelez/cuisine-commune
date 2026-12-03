@@ -48,6 +48,10 @@ import { frenchBreakfastLunchRecipes } from './french-recipes'
 import { frenchDinnerRecipes } from './french-dinner-recipes'
 import { frenchSnackRecipes } from './french-snack-recipes'
 import { frenchDessertRecipes } from './french-dessert-recipes'
+import { swissBreakfastLunchRecipes } from './swiss-recipes'
+import { swissDinnerRecipes } from './swiss-dinner-recipes'
+import { swissSnackRecipes } from './swiss-snack-recipes'
+import { swissDessertRecipes } from './swiss-dessert-recipes'
 
 type DietLevel = 'vegan' | 'vegetarian' | 'pescetarian' | 'omnivore'
 
@@ -1185,6 +1189,17 @@ export const frenchRecipes: Recipe[] = [
   ...frenchDessertRecipes,
 ]
 
+/**
+ * Catalogue suisse : 600 plats principaux + 100 goûters + 100 desserts, noms locaux
+ * en allemand, français, italien ou romanche. Images à venir : emplacement gris uni.
+ */
+export const swissRecipes: Recipe[] = [
+  ...swissBreakfastLunchRecipes,
+  ...swissDinnerRecipes,
+  ...swissSnackRecipes,
+  ...swissDessertRecipes,
+]
+
 /** Catalogue complet, indexé aussi par pays pour les vues et les recherches. */
 export const recipesByCountry: Record<CountryCode, Recipe[]> = {
   JP: japaneseRecipes,
@@ -1198,9 +1213,10 @@ export const recipesByCountry: Record<CountryCode, Recipe[]> = {
   RU: russianRecipes,
   IL: israeliRecipes,
   FR: frenchRecipes,
+  CH: swissRecipes,
 }
 
-export const recipes: Recipe[] = [...japaneseRecipes, ...thaiRecipes, ...chineseRecipes, ...koreanRecipes, ...algerianRecipes, ...italianRecipes, ...indianRecipes, ...brazilianRecipes, ...russianRecipes, ...israeliRecipes, ...frenchRecipes]
+export const recipes: Recipe[] = [...japaneseRecipes, ...thaiRecipes, ...chineseRecipes, ...koreanRecipes, ...algerianRecipes, ...italianRecipes, ...indianRecipes, ...brazilianRecipes, ...russianRecipes, ...israeliRecipes, ...frenchRecipes, ...swissRecipes]
 
 /** Requêtes explicites utilisées par le pipeline de photographies locales. */
 export const recipePhotoQueries: Record<string, readonly string[]> = {
@@ -1300,8 +1316,12 @@ if (frenchRecipes.length !== 800) {
   throw new Error(`Le catalogue français doit contenir exactement 800 recettes, reçu : ${frenchRecipes.length}.`)
 }
 
-if (recipes.length !== 8800) {
-  throw new Error(`Le catalogue multi-pays doit contenir exactement 8 800 recettes, reçu : ${recipes.length}.`)
+if (swissRecipes.length !== 800) {
+  throw new Error(`Le catalogue suisse doit contenir exactement 800 recettes, reçu : ${swissRecipes.length}.`)
+}
+
+if (recipes.length !== 9600) {
+  throw new Error(`Le catalogue multi-pays doit contenir exactement 9 600 recettes, reçu : ${recipes.length}.`)
 }
 
 if (new Set(recipes.map((recipe) => recipe.id)).size !== recipes.length) {

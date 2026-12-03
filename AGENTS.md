@@ -12,8 +12,8 @@ Ce fichier est la mémoire opérationnelle du projet pour les prochains agents. 
 
 ## Invariants fonctionnels
 
-- Le catalogue contient **11 pays** : Japon, Thaïlande, Chine, Corée du Sud, Algérie, Italie, Inde, Brésil, Russie, Israël et France (ajoutée le 3 décembre 2026).
-- Chaque pays contient **800 recettes** : 600 repas, 100 goûters et 100 desserts, soit **8 800 recettes** au total.
+- Le catalogue contient **12 pays** : Japon, Thaïlande, Chine, Corée du Sud, Algérie, Italie, Inde, Brésil, Russie, Israël, France et Suisse (ajoutées le 3 décembre 2026).
+- Chaque pays contient **800 recettes** : 600 repas, 100 goûters et 100 desserts, soit **9 600 recettes** au total.
 - Les recettes hors Japon utilisent des photos réelles téléchargées et servies localement en WebP, avec crédits courts et discrets. Ne pas remplacer ces photos par des illustrations génériques.
 - Demande propriétaire du 2 décembre 2026 : les **800 recettes japonaises** doivent chacune avoir **leur propre illustration originale Imagegen**, manga/anime culinaire inspiré de Food Wars. Ne pas partager une image entre dix variantes d’une famille. Les visuels, garnitures et ingrédients doivent correspondre à chaque recette. La collection est séparée sous `public/recipe-illustrations/jp/{160,480,960}` ; index embarqué `src/data/japanese-illustrations.json`, provenance/prompts dans le manifeste public. Les anciennes photos Commons restent archivées sans être utilisées pour ces 800 recettes. Les neuf autres pays restent photographiques.
 - L'accueil est global et personnalisé. Recherche et favoris se filtrent par pays.
@@ -121,3 +121,13 @@ Demande de Louis : ajouter la France comme onzième pays, 800 recettes du quotid
 - Titres : `title` = `nativeTitle` = `romanizedTitle` = nom usuel français + libellé de variante (« Coquillettes au jambon et à l’emmental »). Quand l’assemblage sonne faux, un nom d’usage est fixé dans `src/data/french/titles.ts` (« Sole meunière »), vérifié au build. L’interface masque les lignes « écriture locale » et « romanisation » lorsqu’elles répètent le titre.
 - Images : aucune photo Commons. Tant qu’une recette n’a ni photo ni illustration, `RecipeVisual` affiche `public/recipe-placeholders/image-a-venir.png` (gris uni 960×720, précaché). `photos:fetch` ignore la France ; `photos:verify` vérifie l’emplacement gris et qu’aucune fiche française n’a de photo. Pour brancher les futures images françaises, suivre le modèle japonais (index embarqué + manifeste) dans `src/lib/recipePhotos.ts`.
 - Le serveur accepte désormais `FR`/`fr-` (domain, app-server, social-server) : un déploiement de la France nécessitera donc aussi l’image serveur, pas seulement le frontend.
+
+## Ajout de la Suisse — 3 décembre 2026 (local, non publié sur le site)
+
+Même demande et même méthode que la France : 800 recettes du quotidien des foyers suisses, images grises en attendant, aucune mise en ligne. Branche `suisse-800-recettes` (construite sur `france-800-recettes`). Validation du 3 décembre 2026 : 190/190 tests Vitest, 27 tests serveur + 1 intégration ignorée, build PWA (8 000 photos vérifiées, 1 600 fiches FR/CH avec emplacement gris), contrôle navigateur local (noms locaux de/it avec attribut `lang`, catalogue « Suisse · 800 », sans débordement).
+
+- Moteur `src/data/swiss-catalog.ts` (`chFamily`, `chVariant`, `chIngredients`), familles dans `src/data/swiss/*.ts`, assemblées par `swiss-recipes.ts` (ch-001–ch-400), `swiss-dinner-recipes.ts` (ch-401–ch-600), `swiss-snack-recipes.ts` (ch-601–ch-700), `swiss-dessert-recipes.ts` (ch-701–ch-800). Contrôle : `node scripts/check-swiss-families.mjs <fichier> <meal> <start>`.
+- Titre affiché en français (`name` + libellé, ou nom d’usage dans `src/data/swiss/titles.ts`) ; `nativeTitle` = `romanizedTitle` = nom local dans la langue du plat (`nativeLanguage` : de, fr, it ou rm, exposé sur la recette et utilisé comme attribut `lang`).
+- Allergènes et régimes : mêmes règles que la France (`inferFrenchAllergens`/`inferFrenchDietary`, enrichies du vocabulaire suisse : séré, sbrinz, vacherin, viande séchée, spätzli…).
+- Images : emplacement gris uni comme la France ; `photos:fetch` ignore FR et CH, `photos:verify` les contrôle. Le serveur accepte `CH`/`ch-`.
+

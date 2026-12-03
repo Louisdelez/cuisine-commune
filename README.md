@@ -2,7 +2,7 @@
 
 **Site : [cuisine.delez.ovh](https://cuisine.delez.ovh)** · Licence : [MIT](LICENSE) · Documentation : [docs/](docs/README.md)
 
-Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 8 800 recettes de onze pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
+Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 9 600 recettes de douze pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
 
 ## Démarrer le projet
 
@@ -37,9 +37,9 @@ Les quotas se règlent avec `CUISINE_COMMUNE_AUTH_RATE_LIMIT` (clé IP + e-mail)
 ## Fonctionnalités
 
 - 800 recettes par pays — 600 repas, 100 goûters et 100 desserts — avec nom français, écriture locale, romanisation, ingrédients quantifiés, étapes, temps, saison, budget, allergènes et repères nutritionnels.
-- Une photographie culinaire réelle (ou une illustration pour le Japon) pour les 8 000 fiches des dix premiers pays — les 800 fiches françaises affichent pour l’instant un emplacement gris uni en attendant leurs images — déclinée en WebP 160, 480 et 960 px avec source, auteur et licence conservés.
+- Une photographie culinaire réelle (ou une illustration pour le Japon) pour les 8 000 fiches des dix premiers pays — les 1 600 fiches françaises et suisses affichent pour l’instant un emplacement gris uni en attendant leurs images — déclinée en WebP 160, 480 et 960 px avec source, auteur et licence conservés.
 - Trois recherches discrètes sur chaque recette : TikTok, YouTube et Google Images. Google Images s’ouvre dans un nouvel onglet avec le nom du plat déjà saisi, sans importer ni recopier d’image distante dans l’application.
-- Accueil global avec recommandations liées au profil, repas à venir, aperçu de la semaine, historique récent et découverte des onze cuisines.
+- Accueil global avec recommandations liées au profil, repas à venir, aperçu de la semaine, historique récent et découverte des douze cuisines.
 - Recherche par plat, ingrédient, romanisation ou pays, avec filtres matin/midi/goûter/soir/dessert, catégorie, durée et alimentation.
 - Favoris réunis dans une seule vue, filtrables et triables par pays comme le catalogue.
 - Planning multi-pays configurable avec 0 à 3 goûters et 0 à 3 desserts par jour, ajout et remplacement manuel, choix de cuisine dans chaque sélecteur, verrouillage et navigation par semaine.
@@ -89,7 +89,7 @@ Le volume `/data` et le dump PostgreSQL `cuisine` doivent être sauvegardés ens
 ```text
 src/
   components/       composants partagés et modales
-  data/             catalogue déterministe des 8 800 recettes
+  data/             catalogue déterministe des 9 600 recettes
   lib/              comptes, dates, planning, stockage et client social
   views/            accueil, catalogue, planning, social, courses, profil et recette
   App.tsx            orchestration et état de l’application
@@ -113,7 +113,7 @@ Les photos peuvent être régénérées avec `npm run photos:fetch`, puis contr�
 
 ## Méthode éditoriale
 
-Le catalogue vise les tables quotidiennes japonaise, thaïlandaise, chinoise, sud-coréenne, algérienne, italienne, indienne, brésilienne, russe, israélienne et française. Pour Israël, il explicite les origines juives diasporiques, palestiniennes, arabes et levantines ainsi que les traditions partagées, sans présenter un héritage commun comme une invention nationale exclusive.
+Le catalogue vise les tables quotidiennes japonaise, thaïlandaise, chinoise, sud-coréenne, algérienne, italienne, indienne, brésilienne, russe, israélienne, française et suisse. Pour Israël, il explicite les origines juives diasporiques, palestiniennes, arabes et levantines ainsi que les traditions partagées, sans présenter un héritage commun comme une invention nationale exclusive.
 
 Références de cadrage :
 
@@ -136,6 +136,7 @@ Références de cadrage :
 - [Archives sur l’alimentation en Israël, Bibliothèque nationale d’Israël](https://www.nli.org.il/he/discover/israel-culture-and-society/israeli-food)
 - [Cuisine d’Israël, Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Cuisine_of_Israel)
 - [Le repas gastronomique des Français, UNESCO](https://ich.unesco.org/fr/RL/le-repas-gastronomique-des-francais-00437)
+- [Patrimoine culinaire suisse](https://www.patrimoineculinaire.ch/)
 
 Les textes de recettes sont originaux. Les photographies proviennent de [Wikimedia Commons](https://commons.wikimedia.org/) et sont limitées aux licences CC0, domaine public, CC BY ou CC BY-SA. L’auteur, la licence et la page source sont affichés sur les fiches. `src/data/photo-credits.json` est l’index compact dédupliqué chargé par l’application ; `public/recipe-images/credits.json` conserve le manifeste complet, recette par recette, pour la provenance et la rétrocompatibilité.
 

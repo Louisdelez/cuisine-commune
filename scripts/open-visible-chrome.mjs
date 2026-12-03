@@ -20,9 +20,9 @@ const browser = await puppeteer.launch({
 
 const [page] = await browser.pages()
 
-const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR']
+const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH']
 const catalogSortValues = ['popular', 'quick', 'alpha', 'country']
-const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR']
+const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH']
 
 function meshiSelectSelectors(name) {
   return {
@@ -256,12 +256,12 @@ const homeStructure = await page.evaluate(() => ({
   countries: [...document.querySelectorAll('[data-home-country]')].map((tile) => tile.getAttribute('data-home-country')),
   weekDays: document.querySelectorAll('.home-week__days > button').length,
 }))
-if (homeStructure.countries.join('|') !== 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR' || homeStructure.weekDays !== 7) {
+if (homeStructure.countries.join('|') !== 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR|CH' || homeStructure.weekDays !== 7) {
   throw new Error(`Accueil global incomplet : ${JSON.stringify(homeStructure)}`)
 }
 
 const requestedCountry = process.env.MESHI_COUNTRY
-if (requestedCountry && !['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR'].includes(requestedCountry)) {
+if (requestedCountry && !['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH'].includes(requestedCountry)) {
   throw new Error(`Pays inconnu : ${requestedCountry}`)
 }
 const requestedCatalogMenu = process.env.MESHI_OPEN_CATALOG_MENU

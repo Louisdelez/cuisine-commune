@@ -4,7 +4,7 @@ export interface CountryMetadata {
   code: CountryCode
   name: string
   adjective: string
-  language: 'ja' | 'th' | 'zh' | 'ko' | 'ar' | 'it' | 'hi' | 'pt' | 'ru' | 'he' | 'fr'
+  language: 'ja' | 'th' | 'zh' | 'ko' | 'ar' | 'it' | 'hi' | 'pt' | 'ru' | 'he' | 'fr' | 'de'
   recipeCount: number
   brand: {
     mark: string
@@ -37,7 +37,7 @@ export interface CountryMetadata {
   shoppingMark: string
 }
 
-export const countryCodes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR'] as const satisfies readonly CountryCode[]
+export const countryCodes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH'] as const satisfies readonly CountryCode[]
 
 export const countries: Record<CountryCode, CountryMetadata> = {
   JP: {
@@ -435,6 +435,42 @@ export const countries: Record<CountryCode, CountryMetadata> = {
       sourceUrl: 'https://ich.unesco.org/fr/RL/le-repas-gastronomique-des-francais-00437',
     },
     shoppingMark: 'courses',
+  },
+  CH: {
+    code: 'CH',
+    name: 'Suisse',
+    adjective: 'suisse',
+    language: 'de',
+    recipeCount: 800,
+    brand: {
+      mark: 'CH',
+      subtitle: 'Zmorge, Zmittag, Znacht',
+    },
+    greetings: {
+      morning: 'Guete Morge',
+      daytime: 'Grüezi',
+      evening: 'Guete Abig',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Suisse',
+      snackEyebrow: 'Le Zvieri, goûter suisse',
+      dessertTitle: 'Desserts suisses',
+    },
+    catalog: {
+      eyebrow: 'Cuisine suisse actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts suisses de toutes les régions linguistiques à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'CH',
+      culturalEyebrow: 'À la maison en Suisse',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien suisse',
+      approachDescription: 'Le catalogue traverse la Suisse alémanique, romande, italienne et romanche, des tresses et birchermüesli du matin aux rösti, fondues, risottos, soupes de chalet, gâteaux et douceurs du goûter.',
+      sourceLabel: 'Découvrir le patrimoine culinaire suisse ↗',
+      sourceUrl: 'https://www.patrimoineculinaire.ch/',
+    },
+    shoppingMark: 'commissions',
   },
 }
 

@@ -17,6 +17,7 @@ export function getRecipeVideoSearchQuery(recipe: SearchableRecipe): string {
     RU: 'recette russe',
     IL: 'recette israélienne',
     FR: 'recette française',
+    CH: 'recette suisse',
   }[recipe.country]
   const names = recipe.romanizedTitle && recipe.romanizedTitle !== recipe.title ? `${recipe.title} ${recipe.romanizedTitle}` : recipe.title
   return `${names} ${cuisine}`
