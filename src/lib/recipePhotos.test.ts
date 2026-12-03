@@ -1,0 +1,71 @@
+import { describe, expect, it } from 'vitest'
+
+import compactCredits from '../data/photo-credits.json'
+import japaneseIllustrations from '../data/japanese-illustrations.json'
+import { recipes } from '../data/recipes'
+import { getRecipePhotoAssetId, getRecipePhotoCredit, getRecipePhotoPath } from './recipePhotos'
+
+const knownRecipeId = 'jp-001-ochazuke-saumon-grille'
+const illustrated = japaneseIllustrations.illustrations[knownRecipeId]
+const compactIndex = compactCredits as unknown as {
+  version: number
+  count: number
+  sourceCount: number
+  recipePhotos: Record<string, string>
+  photos: Record<string, unknown>
+}
+
+describe('index compact des photos de recettes', () => {
+  it('couvre strictement les 8 000 recettes avec les 1 456 sources', () => {
+    expect(compactCredits.version).toBe(2)
+    expect(compactCredits.count).toBe(8_000)
+    expect(compactCredits.sourceCount).toBe(1_456)
+    expect(Object.keys(compactIndex.recipePhotos)).toHaveLength(8_000)
+    expect(Object.keys(compactIndex.photos)).toHaveLength(1_456)
+    expect(Object.values(compactIndex.recipePhotos).every((sha1) => Boolean(compactIndex.photos[sha1]))).toBe(true)
+  })
+
+  it('affiche un crédit Imagegen honnête pour une illustration japonaise', () => {
+    expect(getRecipePhotoCredit(knownRecipeId)).toMatchObject({
+      kind: 'illustration',
+      title: 'Ochazuke du matin — saumon grillé',
+      author: 'Imagegen',
+      license: 'Générée par IA',
+      sourceUrl: `/recipe-illustrations/jp/960/${illustrated.assetId}.webp`,
+    })
+  })
+
+  it('construit les trois chemins WebP à partir du même actif', () => {
+    const assetId = illustrated.assetId
+    expect(getRecipePhotoAssetId(knownRecipeId)).toBe(assetId)
+    expect(getRecipePhotoPath(knownRecipeId, 160)).toBe(`/recipe-illustrations/jp/160/${assetId}.webp`)
+    expect(getRecipePhotoPath(knownRecipeId, 480)).toBe(`/recipe-illustrations/jp/480/${assetId}.webp`)
+    expect(getRecipePhotoPath(knownRecipeId, 960)).toBe(`/recipe-illustrations/jp/960/${assetId}.webp`)
+  })
+
+  it('couvre les 800 variantes japonaises avec 800 illustrations différentes', () => {
+    const japanese = recipes.filter(recipe => recipe.country === 'JP')
+    expect(japanese).toHaveLength(800)
+    expect(japaneseIllustrations.count).toBe(800)
+    const paths = japanese.map(recipe => getRecipePhotoPath(recipe.id, 480))
+    expect(paths.every(path => path?.startsWith('/recipe-illustrations/jp/480/'))).toBe(true)
+    expect(new Set(paths).size).toBe(800)
+  })
+
+  it('conserve les chemins et crédits photographiques des 7 200 autres recettes', () => {
+    const others = recipes.filter(recipe => recipe.country !== 'JP')
+    expect(others).toHaveLength(7_200)
+    const index = compactCredits as unknown as { recipePhotos: Record<string, string> }
+    for (const recipe of others) {
+      expect(getRecipePhotoPath(recipe.id, 480)).toBe(`/recipe-images/480/${index.recipePhotos[recipe.id]}-c4x3-v1.webp`)
+      expect(getRecipePhotoCredit(recipe.id)?.sourceUrl).toMatch(/^https:\/\/commons\.wikimedia\.org\//)
+      expect(getRecipePhotoCredit(recipe.id)?.kind).not.toBe('illustration')
+    }
+  })
+
+  it('retourne undefined pour une recette inconnue', () => {
+    expect(getRecipePhotoCredit('recette-inconnue')).toBeUndefined()
+    expect(getRecipePhotoAssetId('recette-inconnue')).toBeUndefined()
+    expect(getRecipePhotoPath('recette-inconnue', 480)).toBeUndefined()
+  })
+})

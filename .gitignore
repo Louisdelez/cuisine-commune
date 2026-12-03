@@ -1,0 +1,15 @@
+node_modules
+/output/
+/dist
+.DS_Store
+coverage
+*.local
+.env*
+.audit-runtime/
+*.tsbuildinfo
+/server/data/
+/data/
+/secrets/
+/public/recipe-images/160/
+/public/recipe-images/480/
+/public/recipe-images/960/

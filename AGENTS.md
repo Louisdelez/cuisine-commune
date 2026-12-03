@@ -1,0 +1,100 @@
+# Contexte durable — Cuisine Commune
+
+Ce fichier est la mémoire opérationnelle du projet pour les prochains agents. Le produit et les commandes générales sont décrits dans [README.md](README.md) ; ne pas dupliquer inutilement ce contenu ici.
+
+## Identité et intention produit
+
+- Le produit s'appelle **Cuisine Commune** depuis le 2 septembre 2026. Ce nom, choisi par l'utilisateur, remplace les anciennes marques « Miatlas » et « Meshi » dans toute l'interface et les métadonnées PWA.
+- Le nom officiel s'écrit **Cuisine Commune**. Le wordmark de l'interface reste volontairement en minuscules (`cuisine commune`) avec la signature `cuisines du monde` ; ne pas réintroduire « Miatlas » dans les textes visibles.
+- Cuisine Commune est une PWA de recettes et de planification, conçue d'abord pour smartphone et tablette en format vertical, avec une version PC complète.
+- L'utilisateur travaille en français, préfère Chrome à Safari pour les essais et attend une vérification visuelle dans une vraie fenêtre Chrome lorsqu'il la demande.
+- L'interface doit rester moderne, élégante, ergonomique et sobre. Les contrôles secondaires, crédits photo et liens vidéo doivent être petits et discrets.
+
+## Invariants fonctionnels
+
+- Le catalogue contient **10 pays** : Japon, Thaïlande, Chine, Corée du Sud, Algérie, Italie, Inde, Brésil, Russie et Israël.
+- Chaque pays contient **800 recettes** : 600 repas, 100 goûters et 100 desserts, soit **8 000 recettes** au total.
+- Les recettes hors Japon utilisent des photos réelles téléchargées et servies localement en WebP, avec crédits courts et discrets. Ne pas remplacer ces photos par des illustrations génériques.
+- Demande propriétaire du 2 décembre 2026 : les **800 recettes japonaises** doivent chacune avoir **leur propre illustration originale Imagegen**, manga/anime culinaire inspiré de Food Wars. Ne pas partager une image entre dix variantes d’une famille. Les visuels, garnitures et ingrédients doivent correspondre à chaque recette. La collection est séparée sous `public/recipe-illustrations/jp/{160,480,960}` ; index embarqué `src/data/japanese-illustrations.json`, provenance/prompts dans le manifeste public. Les anciennes photos Commons restent archivées sans être utilisées pour ces 800 recettes. Les neuf autres pays restent photographiques.
+- L'accueil est global et personnalisé. Recherche et favoris se filtrent par pays.
+- Le planning manuel et automatique accepte jour, semaine ou mois, une cuisine globale ou des pays différents selon les jours.
+- Les quantités de goûters et desserts (0 à 3) se règlent uniquement dans la fenêtre de génération automatique. Sur la page Planning, un petit `+` en bas ouvre le choix Goûter/Dessert ; chaque module ajouté doit pouvoir être supprimé.
+- La liste de courses fonctionne par jour, semaine et mois.
+- Chaque recette propose trois recherches discrètes côte à côte : TikTok, YouTube et Google Images. TikTok/YouTube ouvrent un nouvel onglet sur ordinateur et l'application quand le système mobile le permet ; Google Images ouvre toujours un nouvel onglet avec la recherche du plat préremplie. Ne pas transformer ce lien en galerie distante, proxy ou téléchargement automatique sans nouvelle demande explicite.
+- Chaque recette affiche le vrai drapeau local du pays comme premier tag.
+- Chaque compte possède une note personnelle privée par recette, placée immédiatement sous « Le conseil Cuisine Commune », modifiable/supprimable, persistante et limitée à **5 000 caractères**.
+- La rubrique **Social** occupe le centre exact de la barre basse. Elle affiche des stories culinaires exclusivement verticales en 9:16, visibles pendant 24 heures.
+- Une story peut être créée depuis Social ou depuis le bouton placé en bas d’une recette. Depuis Social, la recette se choisit par recherche avant de publier.
+- Une story peut contenir une recette liée et une copie de la note personnelle de son auteur. Le partage de cette copie est toujours désactivé par défaut et exige un consentement explicite ; la note privée originale reste séparée.
+- Le bouton recette d’une story ouvre la fiche avec la copie partagée de la note de l’auteur, sans remplacer la note privée du compte qui consulte.
+
+## Invariants UI et responsive
+
+- La barre principale de catégories est présente sur toutes les pages et flotte au-dessus du bord inférieur avec une marge visible et les safe areas iOS. Elle ne doit jamais être collée, coupée ou chevaucher le contenu.
+- La barre basse ne contient aucun sélecteur de pays. Le pays se choisit dans Recettes/Recherche, Favoris et Planning ; Social reste au centre exact.
+- Les actions « Courses » et « Planifier » d'une recette sont placées en haut de la fiche, pas dans la barre de navigation basse.
+- Le bloc de partage Story placé en bas d'une recette conserve les mêmes marges latérales responsives que le contenu principal ; il ne doit jamais être bord à bord.
+- Toute résolution de 320×568 à 1920×1080 doit rester utilisable sans débordement horizontal ni contenu inaccessible. Vérifier aussi les formats paysage.
+- Aucun `<select>` natif ne doit réapparaître. Les choix passent par les menus Cuisine Commune accessibles (`SelectPopover`) : défilement intérieur, ouverture vers le haut ou le bas selon l'espace, et aucun chevauchement avec la barre basse.
+- Aucun emoji ne doit servir d'icône. Utiliser Lucide ou les assets locaux.
+- Les drapeaux sont de vrais SVG locaux sous `public/flags/`, jamais des emojis.
+- L'identité visuelle ImageGen est sous `public/brand/` et sa provenance est documentée dans `public/brand/README.md`.
+
+## Compatibilité à préserver pendant le rebranding
+
+- Ne pas effectuer de remplacement aveugle de `meshi` dans le dépôt.
+- Les clés `localStorage` historiques `meshi.*` et `miatlas.*`, les champs History API `meshiRecipeId` et `miatlasSocialStoryId`, les attributs QA `data-meshi-*`, le cache Workbox `meshi-recipe-photos-v3`, les anciennes variables d'environnement `MESHI_*` et `MIATLAS_*`, ainsi que les noms de fichiers d'assets `meshi-*`, sont conservés volontairement comme identifiants techniques rétrocompatibles.
+- L'identifiant de santé du serveur reste `service: 'miatlas-social'` pour les clients existants ; le champ lisible `name: 'Cuisine Commune'` porte la nouvelle marque.
+- Changer ces identifiants exige une migration avec fallback et tests ; ne jamais sacrifier les comptes, favoris, notes, plannings, historique ou cache hors ligne existants pour un renommage interne.
+- Conserver `manifest.id`, `start_url` et `scope` à `/` afin que les installations PWA existantes soient mises à jour au lieu d'être dupliquées.
+
+## Données et contraintes techniques
+
+- PostgreSQL, schéma `cuisine`, est la source de vérité des comptes, sessions, snapshots synchronisés, mutations idempotentes, migrations legacy, stories et consentements. Les médias des stories seuls vivent sous `/data/uploads` ; ne pas réintroduire un état JSON de production.
+- Le navigateur garde un snapshot serveur et un journal hors ligne granulaire. Les conflits se rebasent par ressource (ajout/retrait de listes, propriété, semaine/créneau, recette ou scope de courses) ; ne jamais revenir au remplacement aveugle d’un snapshot complet.
+- Les comptes utilisent PBKDF2-SHA-256 à 600 000 itérations, sessions opaques en cookie sécurisé, Origin exact et CSRF. Les dérivations simultanées, les tentatives et les sessions par utilisateur sont plafonnées. Aucun hash/sel historique ne doit quitter le navigateur comme authentifiant.
+- La migration automatique d’un compte `meshi.users.v1` doit envoyer `intent: legacy-migration`. Un tombstone PostgreSQL durable par empreinte d’e-mail bloque toute résurrection depuis un autre appareil ; seule une création explicitement choisie (`intent: create`) peut effacer ce marqueur.
+- Les suppressions de compte redemandent le mot de passe et utilisent un identifiant idempotent. Les tombstones logout/suppression côté navigateur priment même hors ligne ou face à une réponse perdue ; ne jamais restaurer un cache après une sortie de compte en cours.
+- Le serveur valide signature et dimensions des photos, limite leur taille à 2 Mo, plafonne publications actives et stockage, refuse les origines inconnues et rend toute photo expirée inaccessible avant même son effacement physique.
+- L’API et l’application sont servies sous la même origine HTTPS. `CUISINE_COMMUNE_TRUST_PROXY=true` suppose que Nginx Proxy Manager écrase `X-Real-IP` et que le conteneur n’est pas joignable directement depuis Internet ; l’API ignore `X-Forwarded-For`.
+- Le package s'appelle `cuisine-commune-pwa`. Le serveur, Vite et les URL de QA migrées utilisent désormais le préfixe `CUISINE_COMMUNE_*`, avec fallback sur `MIATLAS_*`/`MESHI_*`. Certains réglages internes de QA et de téléchargement photo restent volontairement uniquement en `MESHI_*`.
+- Les photos sont sous `public/recipe-images/{160,480,960}` et ne doivent pas toutes être précachées ; le cache runtime les conserve à la demande.
+- `src/data/photo-credits.json` est un index compact dédupliqué (8 000 associations vers 1 456 sources). Le manifeste public complet `public/recipe-images/credits.json` reste la référence exhaustive de provenance et ne doit pas être supprimé.
+- Le bundle de recettes est volumineux à cause des 8 000 entrées. Un avertissement de taille de chunk n'est pas à lui seul un échec de build.
+- Préserver les modifications existantes du workspace et ne jamais régénérer ou écraser les 8 000 recettes/photos sans demande explicite.
+
+## Dernières décisions confirmées
+
+- L’idée d’un carrousel alimenté automatiquement par Google Images ou un autre fournisseur d’images en direct a été explicitement abandonnée par l’utilisateur. Ne pas ajouter d’API d’images, de proxy, de hotlinking, de scraper ou de téléchargement automatique pour cette fonction sans une nouvelle demande explicite.
+- La solution retenue est uniquement le petit bouton **Google Images** placé à côté de TikTok et YouTube sur la fiche recette. Il construit une recherche à partir du titre français, de la romanisation et du pays, puis l’ouvre dans un nouvel onglet sécurisé. L’implémentation de référence se trouve dans `src/lib/imageSearch.ts` et `src/views/RecipeDetail.tsx`.
+- Le dernier travail remplace le stockage privé local et le serveur social JSON par une API Node même origine, une authentification centralisée et PostgreSQL, tout en conservant les données hors ligne et la migration des installations historiques. Le service reste une seule instance applicative : les quotas sont en mémoire et doivent passer dans un stockage partagé avant tout déploiement multi-réplique.
+
+## Validation attendue
+
+Avant de déclarer une modification importante terminée, exécuter en proportion du risque :
+
+```bash
+npm test
+npm run server:test
+npm run build
+npm run smoke
+npm run social:smoke
+npm run responsive
+```
+
+Utiliser `npm run chrome:open` pour le contrôle visuel dans Chrome. Baseline complète du 2 septembre 2026 avant le dernier rebranding : 130/130 tests Vitest, 6/6 tests serveur, build PWA réussi, smokes Chrome général et social réussis, et matrice responsive validée de 320×568 à 1920×1080.
+
+Contrôle post-rebranding **Cuisine Commune** du 2 septembre 2026 : 130/130 tests Vitest, 6/6 tests serveur, `npm run build` et `npm run smoke` réussis. Le wordmark a été contrôlé à 320×568 sans débordement ni coupure. Après correction du bloc Story en bas des recettes, le build a été relancé et ses marges ont été mesurées dans Chrome à 16 px par côté sur 390 px et 32 px par côté sur 900 px. La version a été rouverte dans Google Chrome sur `http://127.0.0.1:4173/`. Mettre cette référence à jour lorsque de nouveaux tests sont ajoutés.
+
+Audit complet du 2 septembre 2026 après ajout de Google Images : **170/170 tests Vitest** et **15/15 tests serveur**, build PWA, smoke général, smoke social et matrice responsive réussis. Les dix résolutions de 320×568 à 1920×1080 passent ; la barre basse conserve 14 px de marge sur smartphone et 32 px sur tablette/PC. Les crédits embarqués ont été compactés de 5,88 Mo à 1,21 Mo (-79,3 %) tout en conservant le manifeste public complet. Le bundle principal produit mesure 3 901,45 kB (975,50 kB gzip). Le serveur social a été renforcé contre les états corrompus, les conflits entre publication et nettoyage, les uploads invalides ou concurrents, les proxys non approuvés, les chemins statiques et les liens symboliques. Le bouton Google Images a été vérifié dans la vraie fenêtre Chrome avec `target="_blank"`, `noopener noreferrer` et une recherche `tbm=isch` encodée.
+
+Livraison PostgreSQL/auth/synchronisation du 3 septembre 2026 : **180/180 tests Vitest**, **27 tests serveur découverts : 26 réussis et 1 intégration PostgreSQL conditionnelle ignorée faute de `TEST_DATABASE_URL`**, puis **1/1 intégration PostgreSQL 17 réelle** avec migrations 001–004. `npm run build`, smoke Chrome général, smoke Social et matrice responsive 320×568 à 1920×1080 réussissent. Le build vérifie 8 000 recettes, 1 456 sources et trois formats WebP ; le bundle principal mesure 3 917,02 kB (979,87 kB gzip). L’image de production `delez/cuisine-commune-pwa:2026-09-03.3` (`sha256:6f96c2743c4c999689bb160784052daf00dfffb873910c2973ca0da25ad31c54`) a démarré en lecture seule comme UID 1000 + GID 12000, lu le secret `0440`, appliqué les quatre migrations, servi `/api/health`, créé puis supprimé un compte réel et n’a publié aucun port PostgreSQL ni port applicatif dans sa configuration de production.
+
+Correctif inclus dans l’image `.3` du 3 septembre 2026 : la déconnexion reste fail-closed quand `localStorage` est plein, invalide toujours l’interface et tente toujours de révoquer le cookie serveur ; la suppression de compte conserve son journal obligatoire avant mutation. Le pool PostgreSQL absorbe désormais les erreurs de clients idle (dont `57P01`) et ne journalise qu’un code et un message nettoyés, sans objet `Client`, secret ni DSN. L’image a été reconstruite, déployée et vérifiée derrière le domaine public.
+
+## Dette connue non bloquante
+
+- Une partie du CSS historique des anciens sélecteurs et de l'ancienne navigation reste neutralisée plus bas dans la cascade ; la nettoyer seulement avec une validation visuelle complète.
+- Les noms techniques historiques « meshi » et « miatlas » peuvent rester tant que la migration de données, de serveur et de cache n'est pas explicitement planifiée.
+- Pour un déploiement multi-instance, déplacer les rate limits en mémoire dans un stockage partagé et placer les médias sous un stockage commun. L’état privé et la révocation des sessions sont déjà centralisés dans PostgreSQL.
+- La validation des uploads vérifie leur structure, leurs dimensions et leur format 9:16, mais ne remplace pas un décodage complet ni un scan antivirus si le service devient public à grande échelle.

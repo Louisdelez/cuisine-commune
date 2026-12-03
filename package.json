@@ -1,0 +1,48 @@
+{
+  "name": "cuisine-commune-pwa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:all": "node scripts/dev-all.mjs",
+    "server": "node server/index.mjs",
+    "server:test": "node --test server/*.test.mjs",
+    "start": "node server/index.mjs",
+    "prebuild": "npm run photos:verify && npm run illustrations:verify",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "node scripts/smoke.mjs",
+    "social:smoke": "node scripts/social-smoke.mjs",
+    "responsive": "node scripts/responsive-smoke.mjs",
+    "chrome:open": "node scripts/open-visible-chrome.mjs",
+    "photos:fetch": "node scripts/fetch-recipe-photos.mjs",
+    "photos:verify": "node scripts/verify-recipe-photos.mjs",
+    "illustrations:verify": "node scripts/verify-japanese-illustrations.mjs"
+  },
+  "dependencies": {
+    "date-fns": "latest",
+    "lucide-react": "latest",
+    "pg": "8.23.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "latest",
+    "@testing-library/react": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "^6.1.1",
+    "jsdom": "latest",
+    "puppeteer-core": "^25.9.0",
+    "typescript": "latest",
+    "vite": "latest",
+    "vite-plugin-pwa": "latest",
+    "vitest": "latest"
+  }
+}

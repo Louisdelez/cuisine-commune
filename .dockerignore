@@ -1,0 +1,17 @@
+node_modules
+dist
+server/data
+data/**
+!src/data/**
+secrets
+.DS_Store
+**/.DS_Store
+.env
+.env.*
+*.local
+*.tsbuildinfo
+refinement-sessions
+pro-exemplars
+learning-data
+build-projects
+voxel-flow

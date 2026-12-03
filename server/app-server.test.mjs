@@ -1,0 +1,343 @@
+import assert from 'node:assert/strict'
+import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import test from 'node:test'
+import { createApplicationServer } from './app-server.mjs'
+import {
+  HttpError,
+  PASSWORD_ITERATIONS,
+  defaultSnapshot,
+  hashPassword,
+  normalizeSnapshot,
+  verifyPassword,
+} from './domain.mjs'
+import { MemoryRepository } from './repository.mjs'
+
+const ORIGIN = 'https://cuisine.delez.ovh'
+const STORY_PNG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAKAAQMAAACL1HDkAAAAA1BMVEUXPTIcLJERAAAAM0lEQVR42u3BgQAAAADDoPlTn+AGVQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAN3MAAAFOwNHMAAAAAElFTkSuQmCC'
+
+function cookieFrom(response) {
+  return String(response.headers.get('set-cookie') ?? '').split(';', 1)[0]
+}
+
+async function api(baseUrl, pathname, { method = 'GET', body, cookie, csrf, origin = method === 'GET' || method === 'HEAD' ? undefined : ORIGIN, headers = {} } = {}) {
+  const response = await fetch(`${baseUrl}${pathname}`, {
+    method,
+    headers: {
+      ...(origin ? { Origin: origin } : {}),
+      ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
+      ...(cookie ? { Cookie: cookie } : {}),
+      ...(csrf ? { 'X-CSRF-Token': csrf } : {}),
+      ...headers,
+    },
+    ...(body !== undefined ? { body: JSON.stringify(body) } : {}),
+  })
+  const payload = response.status === 204 ? null : await response.json()
+  return { response, payload }
+}
+
+async function fixture(context, options = {}) {
+  const root = await mkdtemp(join(tmpdir(), 'cuisine-api-test-'))
+  const distDir = join(root, 'dist')
+  await mkdir(distDir)
+  await writeFile(join(distDir, 'index.html'), '<!doctype html><title>Cuisine Commune</title>')
+  const repository = new MemoryRepository()
+  const app = await createApplicationServer({
+    repository, dataDir: join(root, 'data'), distDir, allowedOrigins: [ORIGIN], cleanupIntervalMs: 60_000,
+    ...options,
+  })
+  const address = await app.listen(0)
+  context.after(async () => {
+    await app.close()
+    await rm(root, { recursive: true, force: true })
+  })
+  return { app, repository, baseUrl: `http://127.0.0.1:${address.port}` }
+}
+
+async function register(baseUrl, suffix = 'alice') {
+  const result = await api(baseUrl, '/api/auth/register', {
+    method: 'POST', body: {
+      name: suffix, email: `${suffix}@example.test`, password: 'Mot-de-passe-solide-2026', intent: 'create',
+    },
+  })
+  assert.equal(result.response.status, 201)
+  return { ...result, cookie: cookieFrom(result.response), csrf: result.payload.csrfToken }
+}
+
+test('primitives mot de passe et validation stricte du snapshot', async () => {
+  const encoded = await hashPassword('Mot-de-passe-solide-2026')
+  assert.match(encoded, new RegExp(`^pbkdf2-sha256\\$${PASSWORD_ITERATIONS}\\$`))
+  assert.equal(await verifyPassword('Mot-de-passe-solide-2026', encoded), true)
+  assert.equal(await verifyPassword('incorrect-mais-long', encoded), false)
+  assert.equal(await verifyPassword('Mot-de-passe-solide-2026', encoded.replace('$600000$', '$1$')), false)
+
+  const user = { id: '00000000-0000-4000-8000-000000000001', name: 'Alice', email: 'alice@example.test', createdAt: '2026-09-03T08:00:00.000Z' }
+  const snapshot = defaultSnapshot(user)
+  snapshot.favorites = ['jp-001-recette-test']
+  snapshot.plans = {
+    '2026-W36': {
+      weekKey: '2026-W36', country: 'JP', generatedAt: '2026-09-03T08:01:02.000Z',
+      slots: { '2026-09-03:dinner': { recipeId: 'jp-001-recette-test', country: 'JP', servings: 2, locked: false } },
+    },
+  }
+  assert.equal(normalizeSnapshot(snapshot, user).plans['2026-W36'].generatedAt, '2026-09-03T08:01:02.000Z')
+
+  assert.throws(
+    () => normalizeSnapshot({ ...snapshot, plans: { '2026-W36': { ...snapshot.plans['2026-W36'], generatedAt: 'date-impossible' } } }, user),
+    (error) => error instanceof HttpError && error.status === 400 && /date de génération/.test(error.message),
+  )
+  assert.throws(() => normalizeSnapshot({ ...snapshot, favorites: ['../../secret'] }, user), HttpError)
+
+  const source = await readFile(new URL('./domain.mjs', import.meta.url))
+  assert.equal([...source].some((byte) => (byte < 32 && ![9, 10, 13].includes(byte)) || byte === 127), false)
+})
+
+test('authentifie par cookie sécurisé, impose Origin/CSRF et plafonne les sessions', async (context) => {
+  const { baseUrl, repository } = await fixture(context, { maxSessionsPerUser: 2 })
+
+  const missingOrigin = await api(baseUrl, '/api/auth/register', {
+    method: 'POST', origin: null,
+    body: { name: 'Alice', email: 'alice@example.test', password: 'Mot-de-passe-solide-2026', intent: 'create' },
+  })
+  assert.equal(missingOrigin.response.status, 403)
+  const spoofedHost = await api(baseUrl, '/api/auth/register', {
+    method: 'POST', origin: 'https://evil.example',
+    headers: { 'X-Forwarded-Host': 'evil.example', 'X-Forwarded-Proto': 'https' },
+    body: { name: 'Alice', email: 'alice@example.test', password: 'Mot-de-passe-solide-2026', intent: 'create' },
+  })
+  assert.equal(spoofedHost.response.status, 403)
+
+  const created = await register(baseUrl)
+  const setCookie = created.response.headers.get('set-cookie') ?? ''
+  assert.match(setCookie, /^__Host-cuisine_session=[A-Za-z0-9_-]{43};/)
+  assert.match(setCookie, /Path=\//)
+  assert.match(setCookie, /HttpOnly/)
+  assert.match(setCookie, /Secure/)
+  assert.match(setCookie, /SameSite=Strict/)
+  assert.equal(JSON.stringify(created.payload).includes('password'), false)
+
+  const session = await api(baseUrl, '/api/auth/session', { cookie: created.cookie })
+  assert.equal(session.response.status, 200)
+  assert.equal(session.payload.user.email, 'alice@example.test')
+  assert.equal(session.payload.csrfToken, created.csrf)
+
+  const rejectedCsrf = await api(baseUrl, '/api/auth/logout', { method: 'POST', cookie: created.cookie, csrf: 'x'.repeat(43) })
+  assert.equal(rejectedCsrf.response.status, 403)
+
+  const firstLogin = await api(baseUrl, '/api/auth/login', {
+    method: 'POST', body: { email: 'alice@example.test', password: 'Mot-de-passe-solide-2026' },
+  })
+  assert.equal(firstLogin.response.status, 200)
+  const secondLogin = await api(baseUrl, '/api/auth/login', {
+    method: 'POST', body: { email: 'alice@example.test', password: 'Mot-de-passe-solide-2026' },
+  })
+  assert.equal(secondLogin.response.status, 200)
+  assert.equal(repository.sessions.size, 2)
+  assert.equal((await api(baseUrl, '/api/auth/session', { cookie: created.cookie })).response.status, 401)
+
+  const latestCookie = cookieFrom(secondLogin.response)
+  const logout = await api(baseUrl, '/api/auth/logout', { method: 'POST', cookie: latestCookie, csrf: secondLogin.payload.csrfToken })
+  assert.equal(logout.response.status, 204)
+  assert.match(logout.response.headers.get('set-cookie') ?? '', /Max-Age=0/)
+  assert.equal((await api(baseUrl, '/api/auth/session', { cookie: latestCookie })).response.status, 401)
+})
+
+test('une requête upload invalide ne déclenche pas de nettoyage PostgreSQL', async (context) => {
+  const { baseUrl, repository } = await fixture(context)
+  let pruneCalls = 0
+  const originalPrune = repository.pruneExpiredStories.bind(repository)
+  repository.pruneExpiredStories = async (...args) => {
+    pruneCalls += 1
+    return originalPrune(...args)
+  }
+
+  const response = await fetch(`${baseUrl}/uploads/fichier-invalide`)
+
+  assert.equal(response.status, 404)
+  assert.equal(pruneCalls, 0)
+})
+
+test('rate-limit auth isole les e-mails derrière une même IP proxy', async (context) => {
+  const { baseUrl } = await fixture(context, { authRateLimit: 1, authGlobalRateLimit: 20, trustProxy: true })
+  const first = await api(baseUrl, '/api/auth/register', {
+    method: 'POST', headers: { 'X-Real-IP': '10.0.0.1', 'X-Forwarded-For': '198.51.100.10' },
+    body: { name: 'A', email: 'a@example.test', password: 'Mot-de-passe-solide-2026', intent: 'create' },
+  })
+  const otherEmail = await api(baseUrl, '/api/auth/register', {
+    method: 'POST', headers: { 'X-Real-IP': '10.0.0.1', 'X-Forwarded-For': '198.51.100.11' },
+    body: { name: 'B', email: 'b@example.test', password: 'Mot-de-passe-solide-2026', intent: 'create' },
+  })
+  const repeatedIdentity = await api(baseUrl, '/api/auth/login', {
+    method: 'POST', headers: { 'X-Real-IP': '10.0.0.1', 'X-Forwarded-For': '203.0.113.99' },
+    body: { email: 'a@example.test', password: 'Mot-de-passe-solide-2026' },
+  })
+  assert.equal(first.response.status, 201)
+  assert.equal(otherEmail.response.status, 201)
+  assert.equal(repeatedIdentity.response.status, 429)
+  assert.match(repeatedIdentity.response.headers.get('retry-after') ?? '', /^\d+$/)
+})
+
+test('refuse un ancien client sans intent explicite et plafonne les PBKDF2 en vol', async (context) => {
+  const { baseUrl } = await fixture(context, { authConcurrency: 1, authRateLimit: 100, authGlobalRateLimit: 100 })
+  const missingIntent = await api(baseUrl, '/api/auth/register', {
+    method: 'POST', body: { name: 'Ancien', email: 'ancien@example.test', password: 'Mot-de-passe-solide-2026' },
+  })
+  assert.equal(missingIntent.response.status, 400)
+  assert.equal(missingIntent.payload.code, 'invalid_registration_intent')
+
+  const attempts = await Promise.all(Array.from({ length: 6 }, (_, index) => api(baseUrl, '/api/auth/register', {
+    method: 'POST',
+    body: {
+      name: `Parallèle ${index}`,
+      email: `parallel-${index}@example.test`,
+      password: 'Mot-de-passe-solide-2026',
+      intent: 'create',
+    },
+  })))
+  const accepted = attempts.filter(({ response }) => response.status === 201)
+  const busy = attempts.filter(({ response, payload }) => response.status === 429 && payload.code === 'auth_busy')
+  assert.equal(accepted.length, 1)
+  assert.equal(busy.length, attempts.length - 1)
+  for (const result of busy) assert.equal(result.response.headers.get('retry-after'), '1')
+})
+
+test('exige le mot de passe courant avant de supprimer le compte', async (context) => {
+  const { baseUrl, repository } = await fixture(context)
+  const account = await register(baseUrl, 'delete-me')
+  const deletionId = '40000000-0000-4000-8000-000000000004'
+  const wrong = await api(baseUrl, '/api/account', {
+    method: 'DELETE', cookie: account.cookie, csrf: account.csrf,
+    body: { password: 'mauvais-mot-de-passe', deletionId },
+  })
+  assert.equal(wrong.response.status, 403)
+  assert.equal(wrong.payload.code, 'invalid_password')
+  assert.equal((await api(baseUrl, '/api/auth/session', { cookie: account.cookie })).response.status, 200)
+
+  const deleted = await api(baseUrl, '/api/account', {
+    method: 'DELETE', cookie: account.cookie, csrf: account.csrf,
+    body: { password: 'Mot-de-passe-solide-2026', deletionId },
+  })
+  assert.equal(deleted.response.status, 204)
+  assert.match(deleted.response.headers.get('set-cookie') ?? '', /Max-Age=0/)
+  assert.equal(repository.users.size, 0)
+  assert.equal(repository.sessions.size, 0)
+  const status = await api(baseUrl, '/api/account/deletion-status', {
+    method: 'POST', body: { deletionId },
+  })
+  assert.equal(status.payload.completed, true)
+  assert.equal((await api(baseUrl, '/api/auth/session', { cookie: account.cookie })).response.status, 401)
+
+  const blockedLegacyDevice = await api(baseUrl, '/api/auth/register', {
+    method: 'POST',
+    body: {
+      name: 'Copie historique', email: 'delete-me@example.test', password: 'Mot-de-passe-solide-2026',
+      intent: 'legacy-migration',
+    },
+  })
+  assert.equal(blockedLegacyDevice.response.status, 410)
+  assert.equal(blockedLegacyDevice.payload.code, 'legacy_account_deleted')
+  assert.equal(repository.users.size, 0)
+  assert.equal((await api(baseUrl, '/api/account/deletion-status', {
+    method: 'POST', body: { deletionId },
+  })).payload.completed, true)
+
+  const deliberateRecreation = await api(baseUrl, '/api/auth/register', {
+    method: 'POST',
+    body: {
+      name: 'Nouveau compte', email: 'delete-me@example.test', password: 'Autre-mot-de-passe-2026', intent: 'create',
+    },
+  })
+  assert.equal(deliberateRecreation.response.status, 201)
+  assert.equal(repository.users.size, 1)
+  assert.equal((await api(baseUrl, '/api/account/deletion-status', {
+    method: 'POST', body: { deletionId },
+  })).payload.completed, false)
+})
+
+test('synchronise avec révision optimiste, déduplique et renvoie 400 sur date invalide', async (context) => {
+  const { baseUrl } = await fixture(context)
+  const account = await register(baseUrl, 'sync')
+  const firstSnapshot = structuredClone(account.payload.user)
+  firstSnapshot.favorites = ['jp-001-recette-test']
+  firstSnapshot.recipeNotes = { 'jp-001-recette-test': 'Moins salé' }
+  const mutationId = '10000000-0000-4000-8000-000000000001'
+  const first = await api(baseUrl, '/api/sync', {
+    method: 'PUT', cookie: account.cookie, csrf: account.csrf,
+    body: { baseRevision: 0, mutationId, snapshot: firstSnapshot },
+  })
+  assert.equal(first.response.status, 200)
+  assert.equal(first.payload.revision, 1)
+
+  const duplicate = await api(baseUrl, '/api/sync', {
+    method: 'PUT', cookie: account.cookie, csrf: account.csrf,
+    body: { baseRevision: 0, mutationId, snapshot: firstSnapshot },
+  })
+  assert.equal(duplicate.response.status, 200)
+  assert.equal(duplicate.payload.duplicate, true)
+  assert.equal(duplicate.payload.revision, 1)
+
+  const conflict = await api(baseUrl, '/api/sync', {
+    method: 'PUT', cookie: account.cookie, csrf: account.csrf,
+    body: { baseRevision: 0, mutationId: '20000000-0000-4000-8000-000000000002', snapshot: account.payload.user },
+  })
+  assert.equal(conflict.response.status, 409)
+  assert.deepEqual(conflict.payload.user.favorites, firstSnapshot.favorites)
+
+  const invalid = structuredClone(first.payload.user)
+  invalid.plans = {
+    '2026-W36': {
+      weekKey: '2026-W36', country: 'JP', generatedAt: 'not-a-date',
+      slots: { '2026-09-03:dinner': { recipeId: 'jp-001-recette-test', country: 'JP', servings: 2, locked: false } },
+    },
+  }
+  const rejected = await api(baseUrl, '/api/sync', {
+    method: 'PUT', cookie: account.cookie, csrf: account.csrf,
+    body: { baseRevision: 1, mutationId: '30000000-0000-4000-8000-000000000003', snapshot: invalid },
+  })
+  assert.equal(rejected.response.status, 400)
+  assert.match(rejected.payload.error, /date de génération/)
+})
+
+test('isole les comptes et conserve TTL, photo et consentement des stories', async (context) => {
+  const { baseUrl } = await fixture(context, { storyTtlMs: 100 })
+  const alice = await register(baseUrl, 'story-alice')
+  const bob = await register(baseUrl, 'story-bob')
+
+  const missingConsent = await api(baseUrl, '/api/social/stories', {
+    method: 'POST', cookie: alice.cookie, csrf: alice.csrf,
+    body: {
+      photoDataUrl: STORY_PNG, caption: 'Dîner', recipeId: 'it-001-pasta-test', recipeCountry: 'IT',
+      recipeTitle: 'Pasta', sharedNote: 'Ajouter du citron',
+    },
+  })
+  assert.equal(missingConsent.response.status, 400)
+  assert.match(missingConsent.payload.error, /consentement explicite/)
+
+  const created = await api(baseUrl, '/api/social/stories', {
+    method: 'POST', cookie: alice.cookie, csrf: alice.csrf,
+    body: {
+      photoDataUrl: STORY_PNG, caption: 'Dîner', recipeId: 'it-001-pasta-test', recipeCountry: 'IT',
+      recipeTitle: 'Pasta', sharedNote: 'Ajouter du citron', shareNoteConsent: true,
+    },
+  })
+  assert.equal(created.response.status, 201)
+  assert.equal(created.payload.story.sharedNote, 'Ajouter du citron')
+  assert.equal(Date.parse(created.payload.story.expiresAt) - Date.parse(created.payload.story.createdAt), 100)
+
+  const listed = await api(baseUrl, '/api/social/stories')
+  assert.equal(listed.payload.stories.length, 1)
+  const photo = await fetch(`${baseUrl}${created.payload.story.photoUrl}`)
+  assert.equal(photo.status, 200)
+  assert.equal(photo.headers.get('cache-control'), 'no-store')
+
+  const otherDelete = await api(baseUrl, `/api/social/stories/${created.payload.story.id}`, {
+    method: 'DELETE', cookie: bob.cookie, csrf: bob.csrf,
+  })
+  assert.equal(otherDelete.response.status, 404)
+  const ownDelete = await api(baseUrl, `/api/social/stories/${created.payload.story.id}`, {
+    method: 'DELETE', cookie: alice.cookie, csrf: alice.csrf,
+  })
+  assert.equal(ownDelete.response.status, 204)
+  assert.equal((await fetch(`${baseUrl}${created.payload.story.photoUrl}`)).status, 404)
+})

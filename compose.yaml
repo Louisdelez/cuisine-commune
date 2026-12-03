@@ -1,0 +1,76 @@
+name: cuisine
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # .2 reste disponible pour rollback avant le durcissement logout/pool PostgreSQL.
+    image: delez/cuisine-commune-pwa:2026-09-03.3
+    container_name: cuisine-app
+    restart: unless-stopped
+    init: true
+    read_only: true
+    user: "1000:1000"
+    environment:
+      NODE_ENV: production
+      TZ: Europe/Zurich
+      CUISINE_COMMUNE_HOST: 0.0.0.0
+      CUISINE_COMMUNE_PORT: "8787"
+      CUISINE_COMMUNE_DATA_DIR: /data
+      CUISINE_COMMUNE_ALLOWED_ORIGINS: https://cuisine.delez.ovh
+      CUISINE_COMMUNE_TRUST_PROXY: "true"
+      DATABASE_URL_FILE: /run/secrets/database_url
+      # L'auth combine IP+e-mail afin que le proxy 10.0.0.1 ne partage pas un
+      # petit quota unique entre tous les visiteurs, avec un plafond global.
+      CUISINE_COMMUNE_AUTH_RATE_LIMIT: "60"
+      CUISINE_COMMUNE_AUTH_GLOBAL_RATE_LIMIT: "3000"
+      CUISINE_COMMUNE_AUTH_CONCURRENCY: "4"
+      CUISINE_COMMUNE_MAX_SESSIONS_PER_USER: "10"
+      CUISINE_COMMUNE_PUBLISH_RATE_LIMIT: "30"
+      CUISINE_COMMUNE_STORY_READ_RATE_LIMIT: "10000"
+    group_add:
+      - "12000"
+    secrets:
+      - database_url
+    volumes:
+      - ./data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    expose:
+      - "8787"
+    networks:
+      - npm
+      - backend
+    mem_limit: 768m
+    pids_limit: 120
+    stop_grace_period: 30s
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/api/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    labels:
+      com.centurylinklabs.watchtower.enable: "false"
+
+networks:
+  npm:
+    external: true
+    name: docker_default
+  backend:
+    external: true
+    name: pwa_backend
+
+secrets:
+  database_url:
+    file: /opt/docker/pwa-postgres/runtime-secrets/cuisine_database_url
