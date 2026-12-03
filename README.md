@@ -1,6 +1,6 @@
 # Cuisine Commune — cuisines du monde
 
-**Site : [cuisine.delez.ovh](https://cuisine.delez.ovh)** · Licence : [MIT](LICENSE) · Documentation : [docs/](docs/README.md)
+**Site : [cuisine.dowze.ch](https://cuisine.dowze.ch)** · Licence : [MIT](LICENSE) · Documentation : [docs/](docs/README.md)
 
 Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 23 200 recettes de vingt-neuf pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
 
@@ -30,7 +30,7 @@ Après le build, `npm start` sert l’application, l’API et les photos sociale
 CUISINE_COMMUNE_HOST=0.0.0.0 DATABASE_URL_FILE=/chemin/vers/cuisine_database_url npm run dev:all
 ```
 
-Le déploiement public utilise HTTPS et la même origine `https://cuisine.delez.ovh` pour l’application, `/api` et `/uploads`. `CUISINE_COMMUNE_PORT`, `CUISINE_COMMUNE_DATA_DIR` et `CUISINE_COMMUNE_ALLOWED_ORIGINS` adaptent le port, le stockage et l’unique allowlist d’Origin. N’activer `CUISINE_COMMUNE_TRUST_PROXY=true` que derrière Nginx Proxy Manager maîtrisé, inaccessible directement depuis Internet et configuré pour **écraser** `X-Real-IP` : l’API ignore `X-Forwarded-For`, qui reste contrôlable par le client. Si cette frontière n’est pas garantie, laisser `TRUST_PROXY=false`. Les anciennes variables frontend `MIATLAS_*` restent reconnues pour préserver les installations existantes.
+Le déploiement public utilise HTTPS et la même origine `https://cuisine.dowze.ch` pour l’application, `/api` et `/uploads`. `CUISINE_COMMUNE_PORT`, `CUISINE_COMMUNE_DATA_DIR` et `CUISINE_COMMUNE_ALLOWED_ORIGINS` adaptent le port, le stockage et l’unique allowlist d’Origin. N’activer `CUISINE_COMMUNE_TRUST_PROXY=true` que derrière Nginx Proxy Manager maîtrisé, inaccessible directement depuis Internet et configuré pour **écraser** `X-Real-IP` : l’API ignore `X-Forwarded-For`, qui reste contrôlable par le client. Si cette frontière n’est pas garantie, laisser `TRUST_PROXY=false`. Les anciennes variables frontend `MIATLAS_*` restent reconnues pour préserver les installations existantes.
 
 Les quotas se règlent avec `CUISINE_COMMUNE_AUTH_RATE_LIMIT` (clé IP + e-mail), `CUISINE_COMMUNE_AUTH_GLOBAL_RATE_LIMIT`, `CUISINE_COMMUNE_PUBLISH_RATE_LIMIT` et `CUISINE_COMMUNE_STORY_READ_RATE_LIMIT`. `CUISINE_COMMUNE_AUTH_CONCURRENCY` (4 par défaut) borne aussi les dérivations PBKDF2 simultanées et répond `429 auth_busy` à un burst excédentaire. `CUISINE_COMMUNE_MAX_SESSIONS_PER_USER` plafonne et évince atomiquement les anciennes sessions. Cette combinaison évite qu’une adresse proxy partagée (`10.0.0.1`) impose à tous les visiteurs un petit quota commun sans laisser un burst de mots de passe saturer la file de travail Node.
 
@@ -78,11 +78,13 @@ Il n’existe pas encore de récupération de mot de passe par e-mail. Une story
 - `DELETE /api/account` avec mot de passe + identifiant idempotent, et `POST /api/account/deletion-status` pour résoudre une réponse perdue.
 - `GET|POST /api/social/stories`, `DELETE /api/social/stories/:id`, `GET|HEAD /uploads/:fichier`.
 
-### NAS, secrets et sauvegardes
+### Production : epic-01 et Supabase
 
-Le compose ne publie aucun port hôte. Le conteneur rejoint `docker_default` pour Nginx Proxy Manager et le réseau Docker externe interne `pwa_backend` pour `pwa-postgres`. Son seul montage de secret est `/opt/docker/pwa-postgres/runtime-secrets/cuisine_database_url` sous `/run/secrets/database_url` ; le volume persistant `./data:/data` contient uniquement les médias sociaux. Sur le NAS, ce secret est `root:pwa-secrets` en `0440`; le processus reste UID 1000 et reçoit uniquement le groupe supplémentaire GID 12000. `DATABASE_URL_FILE` pointe vers ce montage. Le tag de cette livraison est `delez/cuisine-commune-pwa:2026-09-03.3`, distinct des tags précédents pour permettre le rollback.
+Depuis le 3 décembre 2026, le service tourne sur le serveur epic-01 (ancien hébergement : NAS, domaine `cuisine.delez.ovh`, désormais redirigé). La base est le PostgreSQL de Supabase : schéma `cuisine` appartenant au rôle `cuisine`, sans privilège global, non exposé par l’API REST de Supabase. Le conteneur rejoint le réseau `supabase_default` (hôte `db`) et publie seulement `10.0.0.4:30884`, joignable uniquement depuis edge-01 par WireGuard ; edge-01 termine le TLS de `cuisine.dowze.ch` et écrase `X-Real-IP`.
 
-Le volume `/data` et le dump PostgreSQL `cuisine` doivent être sauvegardés ensemble. La procédure de l’infrastructure suspend brièvement les deux écrivains, crée les dumps PostgreSQL custom validés avec `pg_restore --list`, prend un snapshot par hardlinks des deux volumes, puis reprend les applications avant l’envoi Restic. Ne restaurer ni la base ni les médias isolément sans accepter une éventuelle story orpheline. Vérifications minimales avant mise en ligne : `docker compose config --quiet`, lecture du secret par UID 1000 + GID 12000, santé `/api/health`, présence des migrations 001–004 et absence de socket hôte `:5432`.
+Le seul secret est l’URL PostgreSQL du rôle `cuisine`, montée en lecture seule sous `/run/secrets/database_url` (fichier `root:1000`, `0440`, généré sur le serveur et jamais versionné). Le volume `/srv/epicube/cuisine/data` contient uniquement les médias sociaux. Chaque livraison utilise un tag d’image immuable ; le précédent reste disponible pour un retour arrière.
+
+Le schéma `cuisine` de Supabase et le volume `/data` doivent être sauvegardés ensemble. Vérifications minimales avant mise en ligne : `docker compose config --quiet`, lecture du secret par l’UID 1000, santé `/api/health`, présence des migrations 001–004 et absence de port PostgreSQL exposé.
 
 ## Structure
 
