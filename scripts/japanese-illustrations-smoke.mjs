@@ -4,7 +4,7 @@ import { writeFile } from 'node:fs/promises'
 import assert from 'node:assert/strict'
 
 const base = process.env.CUISINE_COMMUNE_URL ?? 'http://127.0.0.1:4173'
-const output = '/home/louis/Documents/Cuisine-Japon-Anime-20261202'
+const output = process.env.CUISINE_COMMUNE_QA_OUTPUT ?? 'output/qa-japanese-illustrations'
 const vite = await createServer({ configFile: false, logLevel: 'silent', server: { middlewareMode: true }, appType: 'custom' })
 let recipes
 try { ({ recipes } = await vite.ssrLoadModule('/src/data/recipes.ts')) } finally { await vite.close() }

@@ -1,5 +1,7 @@
 # Cuisine Commune — cuisines du monde
 
+**Site : [cuisine.delez.ovh](https://cuisine.delez.ovh)** · Licence : [MIT](LICENSE) · Documentation : [docs/](docs/README.md)
+
 Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 8 800 recettes de onze pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
 
 ## Démarrer le projet
@@ -94,6 +96,7 @@ src/
   styles.css         système visuel responsive
 public/
   recipe-images/     photos WebP optimisées et manifeste public des crédits
+  recipe-placeholders/ emplacement gris uni des recettes en attente d’image
 server/
   index.mjs          configuration, secret PostgreSQL et lancement
   app-server.mjs     API même origine, sécurité, uploads et fichiers statiques
@@ -110,7 +113,7 @@ Les photos peuvent être régénérées avec `npm run photos:fetch`, puis contr�
 
 ## Méthode éditoriale
 
-Le catalogue vise les tables quotidiennes japonaise, thaïlandaise, chinoise, sud-coréenne, algérienne, italienne, indienne, brésilienne, russe et israélienne. Pour Israël, il explicite les origines juives diasporiques, palestiniennes, arabes et levantines ainsi que les traditions partagées, sans présenter un héritage commun comme une invention nationale exclusive.
+Le catalogue vise les tables quotidiennes japonaise, thaïlandaise, chinoise, sud-coréenne, algérienne, italienne, indienne, brésilienne, russe, israélienne et française. Pour Israël, il explicite les origines juives diasporiques, palestiniennes, arabes et levantines ainsi que les traditions partagées, sans présenter un héritage commun comme une invention nationale exclusive.
 
 Références de cadrage :
 
@@ -132,7 +135,19 @@ Références de cadrage :
 - [Cuisine de Russie, Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Cuisine_of_Russia)
 - [Archives sur l’alimentation en Israël, Bibliothèque nationale d’Israël](https://www.nli.org.il/he/discover/israel-culture-and-society/israeli-food)
 - [Cuisine d’Israël, Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Cuisine_of_Israel)
+- [Le repas gastronomique des Français, UNESCO](https://ich.unesco.org/fr/RL/le-repas-gastronomique-des-francais-00437)
 
 Les textes de recettes sont originaux. Les photographies proviennent de [Wikimedia Commons](https://commons.wikimedia.org/) et sont limitées aux licences CC0, domaine public, CC BY ou CC BY-SA. L’auteur, la licence et la page source sont affichés sur les fiches. `src/data/photo-credits.json` est l’index compact dédupliqué chargé par l’application ; `public/recipe-images/credits.json` conserve le manifeste complet, recette par recette, pour la provenance et la rétrocompatibilité.
 
 Certaines variantes du catalogue sont des compositions éditoriales sans photographie publique exacte. Dans ce cas, Cuisine Commune réutilise une photo réelle et contrôlée de la même famille culinaire plutôt que d’afficher une image approximative ou hors sujet.
+
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [Catalogue de recettes et ajout d’un pays](docs/catalogue-recettes.md)
+- [Images, crédits et emplacements en attente](docs/images.md)
+- [Déploiement](docs/deploiement.md)
+
+## Licence
+
+Le code et les textes originaux de ce dépôt sont publiés sous licence [MIT](LICENSE). Les photographies de recettes restent sous la licence de leurs auteurs (Wikimedia Commons, crédits dans `public/recipe-images/credits.json`) et les drapeaux sous la licence MIT de flag-icons.
