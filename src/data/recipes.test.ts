@@ -3,11 +3,11 @@ import { describe, expect, it } from 'vitest'
 import type { CountryCode, MealType } from '../types'
 import { algerianRecipes, brazilianRecipes, chineseRecipes, frenchRecipes, swissRecipes, indianRecipes, israeliRecipes, italianRecipes, japaneseRecipes, koreanRecipes, recipePhotoQueries, recipes, recipesByCountry, russianRecipes, thaiRecipes } from './recipes'
 
-const countries: CountryCode[] = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH']
+const countries: CountryCode[] = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP']
 
 describe('catalogue multi-pays', () => {
-  it('exporte exactement 800 recettes pour chacune des douze cuisines', () => {
-    expect(recipes).toHaveLength(9600)
+  it('exporte exactement 800 recettes pour chacune des vingt-neuf cuisines', () => {
+    expect(recipes).toHaveLength(23200)
     expect(swissRecipes).toHaveLength(800)
     expect(recipesByCountry.CH).toBe(swissRecipes)
     expect(swissRecipes.every((recipe) => recipe.country === 'CH')).toBe(true)
@@ -50,7 +50,7 @@ describe('catalogue multi-pays', () => {
     expect(new Set(recipes.map((recipe) => recipe.id)).size).toBe(recipes.length)
     // Keep this exactly aligned with server/domain.mjs RECIPE_ID: every
     // catalogue identifier accepted offline must also survive server sync.
-    const serverRecipeId = /^(?:jp|th|cn|kr|dz|it|in|br|ru|il|fr|ch)-[\p{Ll}\d]+(?:-[\p{Ll}\d]+)*$/u
+    const serverRecipeId = /^(?:jp|th|cn|kr|dz|it|in|br|ru|il|fr|ch|de|gr|pt|se|no|be|es|ua|gb|ma|us|ca|au|vn|mx|bo|np)-[\p{Ll}\d]+(?:-[\p{Ll}\d]+)*$/u
     const invalidServerIds = recipes.filter((recipe) => !serverRecipeId.test(recipe.id)
       || !recipe.id.startsWith(`${recipe.country.toLowerCase()}-`)).map((recipe) => recipe.id)
     expect(invalidServerIds).toEqual([])
@@ -186,7 +186,25 @@ describe('catalogue multi-pays', () => {
     }
   })
 
-  it('utilise les écritures natives des douze cuisines', () => {
+  it('verrouille les 17 catalogues monde : 800 fiches numérotées, 80 familles, langues et écritures locales', () => {
+    const scripts: Partial<Record<CountryCode, RegExp>> = { GR: /[\u0370-\u03ff]/u, UA: /[\u0400-\u04ff]/u, MA: /[\u0600-\u06ff]/u, NP: /[\u0900-\u097f]/u }
+    const meat = /(?:^|[^\p{L}])(?:bœuf|veau|porc|poulet|dinde|agneau|lard|lardons?|jambon|saucisses?(?! végétales?)|chorizo|viande)(?=$|[^\p{L}])/iu
+    for (const country of ['DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP'] as const) {
+      const countryRecipes = recipesByCountry[country]
+      expect(countryRecipes, country).toHaveLength(800)
+      expect(countryRecipes.map((recipe) => Number(recipe.id.slice(3, 6)))).toEqual(Array.from({ length: 800 }, (_, index) => index + 1))
+      expect(new Set(countryRecipes.map((recipe) => recipe.familyKey)).size).toBe(80)
+      expect(countryRecipes.every((recipe) => recipe.country === country && recipe.nativeLanguage && recipe.nativeTitle === recipe.romanizedTitle)).toBe(true)
+      const script = scripts[country]
+      if (script) expect(countryRecipes.every((recipe) => script.test(recipe.nativeTitle)), country).toBe(true)
+      for (const recipe of countryRecipes) {
+        const text = recipe.ingredients.map(({ item }) => item.toLocaleLowerCase('fr')).join(' · ')
+        if (meat.test(text)) expect(recipe.dietary, recipe.id).toEqual(['Omnivore'])
+      }
+    }
+  }, 30_000)
+
+  it('utilise les écritures natives des vingt-neuf cuisines', () => {
     expect(japaneseRecipes.every((recipe) => /[\u3040-\u30ff\u3400-\u9fff]/u.test(recipe.nativeTitle))).toBe(true)
     expect(thaiRecipes.every((recipe) => /[\u0e00-\u0e7f]/u.test(recipe.nativeTitle))).toBe(true)
     expect(chineseRecipes.every((recipe) => /[\u3400-\u9fff]/u.test(recipe.nativeTitle))).toBe(true)
@@ -229,7 +247,7 @@ describe('catalogue multi-pays', () => {
       else expect(['Repas complet', 'Plat principal', 'Soupe']).toContain(recipe.role)
       expect(recipe.palette).toHaveLength(2)
     }
-  }, 15_000)
+  }, 60_000)
 
   it('conserve des allergènes coréens précis et des listes d’ingrédients sans doublon', () => {
     const byNumber = (number: number) => {

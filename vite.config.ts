@@ -6,6 +6,27 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '')
   const webHost = env.CUISINE_COMMUNE_WEB_HOST || env.CUISINE_COMMUNE_HOST || env.MIATLAS_WEB_HOST || env.MIATLAS_HOST || '127.0.0.1'
   return {
+  build: {
+    rolldownOptions: {
+      output: {
+        // Catalogue découpé par pays : chaque fichier reste sous la limite de précache
+        // du service worker (8 Mo) et l’application principale reste légère.
+        advancedChunks: {
+          groups: [
+            { name: 'catalog-core', priority: 30, test: /[\\/]src[\\/]data[\\/](?:world-catalog|french-catalog|swiss-catalog|world[\\/]config|french[\\/]titles|swiss[\\/]titles)\.ts$/ },
+            { name: 'catalog-historique', priority: 10, test: /[\\/]src[\\/]data[\\/](?:japanese|thai|chinese|korean|algerian|italian|indian|brazilian|russian|israeli|snack-dessert|recipes)[-.]/ },
+            { name: 'catalog-french', priority: 40, test: /[\\/]src[\\/]data[\\/]french[\\/-]/ },
+            { name: 'catalog-swiss', priority: 40, test: /[\\/]src[\\/]data[\\/]swiss[\\/-]/ },
+            ...['de', 'gr', 'pt', 'se', 'no', 'be', 'es', 'ua', 'gb', 'ma', 'us', 'ca', 'au', 'vn', 'mx', 'bo', 'np'].map((code) => ({
+              name: `catalog-${code}`,
+              priority: 40,
+              test: new RegExp(`[\\\\/]src[\\\\/]data[\\\\/]world[\\\\/]${code}[\\\\/]`),
+            })),
+          ],
+        },
+      },
+    },
+  },
   server: {
     host: webHost,
     proxy: {
@@ -34,7 +55,7 @@ export default defineConfig(({ mode }) => {
         id: '/',
         name: 'Cuisine Commune — Cuisines du monde',
         short_name: 'Cuisine Commune',
-        description: '9 600 recettes japonaises, thaïlandaises, chinoises, sud-coréennes, algériennes, italiennes, indiennes, brésiliennes, russes, israéliennes, françaises et suisses, avec goûters, desserts et planning personnalisé.',
+        description: '23 200 recettes du quotidien de vingt-neuf pays, d’Asie, d’Europe, d’Afrique, des Amériques et d’Océanie, avec goûters, desserts et planning personnalisé.',
         theme_color: '#173d32',
         background_color: '#173d32',
         display: 'standalone',

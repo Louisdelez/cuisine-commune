@@ -53,7 +53,7 @@ describe('index compact des photos de recettes', () => {
   })
 
   it('conserve les chemins et crédits photographiques des 7 200 autres recettes', () => {
-    const others = recipes.filter(recipe => recipe.country !== 'JP' && recipe.country !== 'FR' && recipe.country !== 'CH')
+    const others = recipes.filter(recipe => ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'].includes(recipe.country) && recipe.country !== 'JP')
     expect(others).toHaveLength(7_200)
     const index = compactCredits as unknown as { recipePhotos: Record<string, string> }
     for (const recipe of others) {
@@ -75,7 +75,10 @@ describe('index compact des photos de recettes', () => {
     const swiss = recipes.filter(recipe => recipe.country === 'CH')
     expect(swiss).toHaveLength(800)
     expect(swiss.every(recipe => isRecipeImagePending(recipe.id) && getRecipePhotoCredit(recipe.id) === undefined)).toBe(true)
-    expect(recipes.filter(recipe => recipe.country !== 'FR' && recipe.country !== 'CH').some(recipe => isRecipeImagePending(recipe.id))).toBe(false)
+    const pendingCountries = recipes.filter(recipe => !['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'].includes(recipe.country))
+    expect(pendingCountries).toHaveLength(15_200)
+    expect(pendingCountries.every(recipe => isRecipeImagePending(recipe.id))).toBe(true)
+    expect(recipes.filter(recipe => ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'].includes(recipe.country)).some(recipe => isRecipeImagePending(recipe.id))).toBe(false)
   })
 
   it('retourne undefined pour une recette inconnue', () => {

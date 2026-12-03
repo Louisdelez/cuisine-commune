@@ -2,7 +2,7 @@
 
 **Site : [cuisine.delez.ovh](https://cuisine.delez.ovh)** · Licence : [MIT](LICENSE) · Documentation : [docs/](docs/README.md)
 
-Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 9 600 recettes de douze pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
+Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 23 200 recettes de vingt-neuf pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
 
 ## Démarrer le projet
 
@@ -37,9 +37,9 @@ Les quotas se règlent avec `CUISINE_COMMUNE_AUTH_RATE_LIMIT` (clé IP + e-mail)
 ## Fonctionnalités
 
 - 800 recettes par pays — 600 repas, 100 goûters et 100 desserts — avec nom français, écriture locale, romanisation, ingrédients quantifiés, étapes, temps, saison, budget, allergènes et repères nutritionnels.
-- Une photographie culinaire réelle (ou une illustration pour le Japon) pour les 8 000 fiches des dix premiers pays — les 1 600 fiches françaises et suisses affichent pour l’instant un emplacement gris uni en attendant leurs images — déclinée en WebP 160, 480 et 960 px avec source, auteur et licence conservés.
+- Une photographie culinaire réelle (ou une illustration pour le Japon) pour les 8 000 fiches des dix premiers pays — les 15 200 fiches des dix-neuf pays ajoutés ensuite affichent pour l’instant un emplacement gris uni en attendant leurs images — déclinée en WebP 160, 480 et 960 px avec source, auteur et licence conservés.
 - Trois recherches discrètes sur chaque recette : TikTok, YouTube et Google Images. Google Images s’ouvre dans un nouvel onglet avec le nom du plat déjà saisi, sans importer ni recopier d’image distante dans l’application.
-- Accueil global avec recommandations liées au profil, repas à venir, aperçu de la semaine, historique récent et découverte des douze cuisines.
+- Accueil global avec recommandations liées au profil, repas à venir, aperçu de la semaine, historique récent et découverte des vingt-neuf cuisines.
 - Recherche par plat, ingrédient, romanisation ou pays, avec filtres matin/midi/goûter/soir/dessert, catégorie, durée et alimentation.
 - Favoris réunis dans une seule vue, filtrables et triables par pays comme le catalogue.
 - Planning multi-pays configurable avec 0 à 3 goûters et 0 à 3 desserts par jour, ajout et remplacement manuel, choix de cuisine dans chaque sélecteur, verrouillage et navigation par semaine.
@@ -89,7 +89,7 @@ Le volume `/data` et le dump PostgreSQL `cuisine` doivent être sauvegardés ens
 ```text
 src/
   components/       composants partagés et modales
-  data/             catalogue déterministe des 9 600 recettes
+  data/             catalogue déterministe des 23 200 recettes
   lib/              comptes, dates, planning, stockage et client social
   views/            accueil, catalogue, planning, social, courses, profil et recette
   App.tsx            orchestration et état de l’application
@@ -113,7 +113,7 @@ Les photos peuvent être régénérées avec `npm run photos:fetch`, puis contr�
 
 ## Méthode éditoriale
 
-Le catalogue vise les tables quotidiennes japonaise, thaïlandaise, chinoise, sud-coréenne, algérienne, italienne, indienne, brésilienne, russe, israélienne, française et suisse. Pour Israël, il explicite les origines juives diasporiques, palestiniennes, arabes et levantines ainsi que les traditions partagées, sans présenter un héritage commun comme une invention nationale exclusive.
+Le catalogue vise les tables quotidiennes japonaise, thaïlandaise, chinoise, sud-coréenne, algérienne, italienne, indienne, brésilienne, russe, israélienne, française et suisse, puis celles de l’Allemagne, la Grèce, le Portugal, la Suède, la Norvège, la Belgique, l’Espagne, l’Ukraine, le Royaume-Uni, le Maroc, les États-Unis, le Canada, l’Australie, le Vietnam, le Mexique, la Bolivie et le Népal. Pour Israël, il explicite les origines juives diasporiques, palestiniennes, arabes et levantines ainsi que les traditions partagées, sans présenter un héritage commun comme une invention nationale exclusive.
 
 Références de cadrage :
 

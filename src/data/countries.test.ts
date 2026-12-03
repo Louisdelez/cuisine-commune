@@ -3,9 +3,9 @@ import { describe, expect, it } from 'vitest'
 import { countries, countryCodes, getCountryGreeting, getCountryMetadata } from './countries'
 
 describe('pays disponibles', () => {
-  it('propose douze cuisines avec 800 recettes chacune', () => {
-    expect(countryCodes).toEqual(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH'])
-    expect(countryCodes.map((code) => countries[code].recipeCount)).toEqual([800, 800, 800, 800, 800, 800, 800, 800, 800, 800, 800, 800])
+  it('propose vingt-neuf cuisines avec 800 recettes chacune', () => {
+    expect(countryCodes).toEqual(['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP'])
+    expect(countryCodes.map((code) => countries[code].recipeCount)).toEqual(Array.from({ length: 29 }, () => 800))
     expect(getCountryMetadata('IL')).toMatchObject({
       name: 'Israël',
       adjective: 'israélienne',

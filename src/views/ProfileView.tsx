@@ -175,7 +175,7 @@ export function ProfileView({ user, syncStatus, pendingSyncCount = 0, onPreferen
             <div className="data-summary"><Database size={17} /><span><strong>{user.favorites.length}</strong> favoris · <strong>{Object.keys(user.plans).length}</strong> semaines</span></div>
           </section>
           <section className="source-card source-card--global" data-country-mark="10">
-            <p className="eyebrow">Notre approche</p><h3>Douze cuisines, un seul profil</h3><p>Vos contraintes, votre foyer et vos habitudes personnalisent les recommandations dans tout le catalogue, quel que soit le pays.</p>
+            <p className="eyebrow">Notre approche</p><h3>Vingt-neuf cuisines, un seul profil</h3><p>Vos contraintes, votre foyer et vos habitudes personnalisent les recommandations dans tout le catalogue, quel que soit le pays.</p>
             <button className="text-button" type="button" onClick={() => onToast('Les sources culturelles et photo sont indiquées sur chaque fiche recette')}><Globe2 size={15} /> Sources indiquées sur chaque recette</button>
           </section>
           <div className="profile-session-actions">

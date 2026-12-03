@@ -18,6 +18,23 @@ export function getRecipeVideoSearchQuery(recipe: SearchableRecipe): string {
     IL: 'recette israélienne',
     FR: 'recette française',
     CH: 'recette suisse',
+    DE: 'recette allemande',
+    GR: 'recette grecque',
+    PT: 'recette portugaise',
+    SE: 'recette suédoise',
+    NO: 'recette norvégienne',
+    BE: 'recette belge',
+    ES: 'recette espagnole',
+    UA: 'recette ukrainienne',
+    GB: 'recette britannique',
+    MA: 'recette marocaine',
+    US: 'recette américaine',
+    CA: 'recette canadienne',
+    AU: 'recette australienne',
+    VN: 'recette vietnamienne',
+    MX: 'recette mexicaine',
+    BO: 'recette bolivienne',
+    NP: 'recette népalaise',
   }[recipe.country]
   const names = recipe.romanizedTitle && recipe.romanizedTitle !== recipe.title ? `${recipe.title} ${recipe.romanizedTitle}` : recipe.title
   return `${names} ${cuisine}`

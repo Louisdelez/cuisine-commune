@@ -79,7 +79,7 @@ export function HomeView({ user, recipes, onNavigate, onExploreCountry, onOpenRe
         <div>
           <p className="eyebrow">{format(now, 'EEEE d MMMM', { locale: fr })} · votre sélection</p>
           <h1>{greeting(now.getHours())}, {displayName}<span className="title-dot">.</span></h1>
-          <p>Vos envies, vos habitudes et douze cuisines du monde réunies au même endroit.</p>
+          <p>Vos envies, vos habitudes et vingt-neuf cuisines du monde réunies au même endroit.</p>
         </div>
         <button className="avatar desktop-avatar" type="button" onClick={() => onNavigate('profile')} aria-label="Ouvrir le profil">
           {user.name.slice(0, 1).toUpperCase()}
@@ -191,7 +191,7 @@ export function HomeView({ user, recipes, onNavigate, onExploreCountry, onOpenRe
           <WorldTableArtwork decorative />
           <div className="cuisine-discovery__artwork-copy">
             <p className="eyebrow">Une même table, mille habitudes</p>
-            <h3>Douze cuisines à mélanger librement.</h3>
+            <h3>Vingt-neuf cuisines à mélanger librement.</h3>
             <p>Découvrez un pays, composez une semaine ou laissez vos favoris guider les prochaines recommandations.</p>
           </div>
         </div>

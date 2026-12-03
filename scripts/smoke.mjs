@@ -80,9 +80,9 @@ async function assertLocalCountryFlags(targetPage, rootSelector, label, expected
   return flags
 }
 
-const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH']
+const catalogCountryValues = ['all', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP']
 const catalogSortValues = ['popular', 'quick', 'alpha', 'country']
-const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH']
+const cuisineValues = ['ALL', 'JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP']
 const primaryRecipeNoteText = 'Test Aiko · sauce à part · moins épicé'
 const smokeSuffix = `${Date.now().toString(36)}-${process.pid.toString(36)}`
 const smokeEmail = `aiko-${smokeSuffix}@example.test`
@@ -328,8 +328,8 @@ try {
     introTop: Math.round(document.querySelector('.home-global-intro')?.getBoundingClientRect().top ?? -1),
   }))
   await assert(homeStructure.scope === 'global', `L’accueil devrait être global : ${JSON.stringify(homeStructure)}.`)
-  await assert(homeStructure.countryTiles.join('|') === 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR|CH',
-    `Les douze tuiles de découverte sont incomplètes : ${homeStructure.countryTiles.join(', ')}.`)
+  await assert(homeStructure.countryTiles.join('|') === 'JP|TH|CN|KR|DZ|IT|IN|BR|RU|IL|FR|CH|DE|GR|PT|SE|NO|BE|ES|UA|GB|MA|US|CA|AU|VN|MX|BO|NP',
+    `Les vingt-neuf tuiles de découverte sont incomplètes : ${homeStructure.countryTiles.join(', ')}.`)
   await assert(homeStructure.weekDays === 7, `Sept jours attendus dans l’aperçu de la semaine, reçu ${homeStructure.weekDays}.`)
   await assert(homeStructure.navItems === 7 && homeStructure.navCountrySelectors === 0,
     `La barre basse doit contenir sept rubriques, dont Social au centre, et aucun choix de pays : ${JSON.stringify(homeStructure)}.`)

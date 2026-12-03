@@ -44,3 +44,12 @@ Les 800 fiches françaises (et les 800 fiches suisses) n’ont pas encore d’im
 ## Cas de la Suisse
 
 La Suisse suit le même modèle que la France avec `src/data/swiss-catalog.ts`. Le titre est en français ; le nom local est donné dans la langue d’origine du plat (allemand ou suisse allemand, français, italien, romanche) et la recette porte sa langue (`nativeLanguage`), utilisée par l’interface pour l’attribut `lang`. Contrôle d’un fichier : `node scripts/check-swiss-families.mjs src/data/swiss/<fichier>.ts <repas> <premier numéro>`.
+
+## Pays « monde » (moteur générique)
+
+Depuis le 3 décembre 2026, les nouveaux pays utilisent `src/data/world-catalog.ts`. Ajouter un pays :
+
+1. Code dans `CountryCode` (`src/types.ts`), métadonnées et `countryCodes` (`src/data/countries.ts`), drapeau `public/flags/<code>.svg`, entrée dans `src/data/world/config.ts`.
+2. Dossier `src/data/world/<code>/` : `breakfast-a/b`, `lunch-a/b`, `dinner-a/b`, `snack`, `dessert` (10 familles chacun), `titles.ts`, `index.ts` (`buildWorldCountry`) ; l’ajouter au registre `src/data/world/index.ts`.
+3. Code pays côté serveur (`server/domain.mjs`, `app-server.mjs`, `social-server.mjs`), recherche vidéo (`src/lib/videoSearch.ts`) et listes des scripts de contrôle.
+4. `node scripts/check-world-country.mjs <code>`, puis `npm test` et `npm run build`.

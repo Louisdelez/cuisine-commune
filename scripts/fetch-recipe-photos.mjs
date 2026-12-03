@@ -60,7 +60,7 @@ const expectedCountryCatalog = {
 }
 // Les catalogues français (FR) et suisse (CH) n’utilisent pas de photos Commons : ses images seront
 // générées séparément. En attendant, la PWA affiche un emplacement gris uni.
-const imagePendingCountries = new Set(['FR', 'CH'])
+const imagePendingCountries = new Set(['FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP'])
 
 const familyQueries = {
   // Israël : titres Commons contrôlés visuellement. Lorsqu'aucune source ne

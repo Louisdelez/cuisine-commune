@@ -25,9 +25,26 @@ const expectedCountryCatalog = {
   IL: { recipes: 800, families: 80, recipesPerFamily: 10 },
   FR: { recipes: 800, families: 80, recipesPerFamily: 10 },
   CH: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  DE: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  GR: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  PT: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  SE: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  NO: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  BE: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  ES: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  UA: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  GB: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  MA: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  US: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  CA: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  AU: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  VN: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  MX: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  BO: { recipes: 800, families: 80, recipesPerFamily: 10 },
+  NP: { recipes: 800, families: 80, recipesPerFamily: 10 },
 }
 // Pays dont les images arriveront plus tard : aucune photo Commons, emplacement gris uni.
-const imagePendingCountries = new Set(['FR', 'CH'])
+const imagePendingCountries = new Set(['FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP'])
 const placeholderPath = resolve(root, 'public/recipe-placeholders/image-a-venir.png')
 const expectedCatalogSize = Object.values(expectedCountryCatalog)
   .reduce((total, country) => total + country.recipes, 0)

@@ -141,7 +141,7 @@ describe('pays actif des sessions', () => {
     localStorage.setItem('meshi.guest.v1', JSON.stringify({
       id: 'guest',
       name: 'Invité',
-      activeCountry: 'US',
+      activeCountry: 'ZZ',
     }))
     expect(getGuest().activeCountry).toBe('JP')
   })

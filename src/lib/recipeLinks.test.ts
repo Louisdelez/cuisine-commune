@@ -50,7 +50,7 @@ describe('liens profonds des recettes', () => {
   })
 
   it('rejette les pays inconnus et les routes ambiguës', () => {
-    expect(parseRecipeHash('#recette/US/plat')).toBeNull()
+    expect(parseRecipeHash('#recette/ZZ/plat')).toBeNull()
     expect(parseRecipeHash('#recette/TH/plat/extra')).toBeNull()
     expect(parseRecipeHash('#recette/TH/')).toBeNull()
   })

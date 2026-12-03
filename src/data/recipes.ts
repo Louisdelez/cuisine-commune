@@ -52,6 +52,7 @@ import { swissBreakfastLunchRecipes } from './swiss-recipes'
 import { swissDinnerRecipes } from './swiss-dinner-recipes'
 import { swissSnackRecipes } from './swiss-snack-recipes'
 import { swissDessertRecipes } from './swiss-dessert-recipes'
+import { worldRecipesByCountry } from './world'
 
 type DietLevel = 'vegan' | 'vegetarian' | 'pescetarian' | 'omnivore'
 
@@ -1214,9 +1215,10 @@ export const recipesByCountry: Record<CountryCode, Recipe[]> = {
   IL: israeliRecipes,
   FR: frenchRecipes,
   CH: swissRecipes,
+  ...worldRecipesByCountry,
 }
 
-export const recipes: Recipe[] = [...japaneseRecipes, ...thaiRecipes, ...chineseRecipes, ...koreanRecipes, ...algerianRecipes, ...italianRecipes, ...indianRecipes, ...brazilianRecipes, ...russianRecipes, ...israeliRecipes, ...frenchRecipes, ...swissRecipes]
+export const recipes: Recipe[] = [...japaneseRecipes, ...thaiRecipes, ...chineseRecipes, ...koreanRecipes, ...algerianRecipes, ...italianRecipes, ...indianRecipes, ...brazilianRecipes, ...russianRecipes, ...israeliRecipes, ...frenchRecipes, ...swissRecipes, ...Object.values(worldRecipesByCountry).flat()]
 
 /** Requêtes explicites utilisées par le pipeline de photographies locales. */
 export const recipePhotoQueries: Record<string, readonly string[]> = {
@@ -1320,8 +1322,12 @@ if (swissRecipes.length !== 800) {
   throw new Error(`Le catalogue suisse doit contenir exactement 800 recettes, reçu : ${swissRecipes.length}.`)
 }
 
-if (recipes.length !== 9600) {
-  throw new Error(`Le catalogue multi-pays doit contenir exactement 9 600 recettes, reçu : ${recipes.length}.`)
+for (const [country, countryRecipes] of Object.entries(worldRecipesByCountry)) {
+  if (countryRecipes.length !== 800) throw new Error(`Le catalogue ${country} doit contenir exactement 800 recettes, reçu : ${countryRecipes.length}.`)
+}
+
+if (recipes.length !== 23200) {
+  throw new Error(`Le catalogue multi-pays doit contenir exactement 23 200 recettes, reçu : ${recipes.length}.`)
 }
 
 if (new Set(recipes.map((recipe) => recipe.id)).size !== recipes.length) {

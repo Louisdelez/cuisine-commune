@@ -12,8 +12,8 @@ Ce fichier est la mémoire opérationnelle du projet pour les prochains agents. 
 
 ## Invariants fonctionnels
 
-- Le catalogue contient **12 pays** : Japon, Thaïlande, Chine, Corée du Sud, Algérie, Italie, Inde, Brésil, Russie, Israël, France et Suisse (ajoutées le 3 décembre 2026).
-- Chaque pays contient **800 recettes** : 600 repas, 100 goûters et 100 desserts, soit **9 600 recettes** au total.
+- Le catalogue contient **29 pays** : Japon, Thaïlande, Chine, Corée du Sud, Algérie, Italie, Inde, Brésil, Russie, Israël, puis (3 décembre 2026) France, Suisse, Allemagne, Grèce, Portugal, Suède, Norvège, Belgique, Espagne, Ukraine, Royaume-Uni, Maroc, États-Unis, Canada, Australie, Vietnam, Mexique, Bolivie et Népal.
+- Chaque pays contient **800 recettes** : 600 repas, 100 goûters et 100 desserts, soit **23 200 recettes** au total.
 - Les recettes hors Japon utilisent des photos réelles téléchargées et servies localement en WebP, avec crédits courts et discrets. Ne pas remplacer ces photos par des illustrations génériques.
 - Demande propriétaire du 2 décembre 2026 : les **800 recettes japonaises** doivent chacune avoir **leur propre illustration originale Imagegen**, manga/anime culinaire inspiré de Food Wars. Ne pas partager une image entre dix variantes d’une famille. Les visuels, garnitures et ingrédients doivent correspondre à chaque recette. La collection est séparée sous `public/recipe-illustrations/jp/{160,480,960}` ; index embarqué `src/data/japanese-illustrations.json`, provenance/prompts dans le manifeste public. Les anciennes photos Commons restent archivées sans être utilisées pour ces 800 recettes. Les neuf autres pays restent photographiques.
 - L'accueil est global et personnalisé. Recherche et favoris se filtrent par pays.
@@ -130,4 +130,16 @@ Même demande et même méthode que la France : 800 recettes du quotidien des fo
 - Titre affiché en français (`name` + libellé, ou nom d’usage dans `src/data/swiss/titles.ts`) ; `nativeTitle` = `romanizedTitle` = nom local dans la langue du plat (`nativeLanguage` : de, fr, it ou rm, exposé sur la recette et utilisé comme attribut `lang`).
 - Allergènes et régimes : mêmes règles que la France (`inferFrenchAllergens`/`inferFrenchDietary`, enrichies du vocabulaire suisse : séré, sbrinz, vacherin, viande séchée, spätzli…).
 - Images : emplacement gris uni comme la France ; `photos:fetch` ignore FR et CH, `photos:verify` les contrôle. Le serveur accepte `CH`/`ch-`.
+
+## Ajout de 17 pays « monde » — 3 décembre 2026 (local, non publié sur le site)
+
+Demande de Louis : même chose que la France et la Suisse pour Allemagne, Grèce, Portugal, Suède, Norvège, Belgique, Espagne, Ukraine, Royaume-Uni (choisi plutôt que « Angleterre » seule : Union Jack, quatre nations), Maroc, États-Unis, Canada, Australie, Vietnam, Mexique, Bolivie et Népal. Branche `monde-17-pays` (sur `suisse-800-recettes`).
+
+- Moteur générique `src/data/world-catalog.ts` (`wFamily`, `wVariant`, `wIngredients`, `buildWorldCountry`) dérivé du moteur suisse ; configuration des pays dans `src/data/world/config.ts` (nom français, écriture locale exigée : grec, cyrillique, arabe, devanagari). Chaque pays vit dans `src/data/world/<code>/` (8 fichiers de familles, `titles.ts`, `index.ts`) ; registre `src/data/world/index.ts`.
+- Contrôles : `node scripts/check-world-families.mjs <CODE> <fichier> <meal> <start>` et `node scripts/check-world-country.mjs <code>`.
+- Rédaction orchestrée par un workflow : par pays, un plan de 80 familles, 8 rédacteurs, puis un assemblage qui corrige doublons et titres.
+- Les listes de pays côté client dérivent désormais de `countryCodes` (`countryStorage`, `recipeLinks`). Le serveur accepte les 29 codes.
+- Drapeaux : 17 SVG flag-icons (MIT) téléchargés avec l’accord de Louis, vérifiés sans contenu actif.
+- Bundle : le catalogue est découpé par pays (`build.rolldownOptions.output.advancedChunks`, groupes avec priorités : `manualChunks` fusionnait plusieurs pays) ; plus gros fichier 2,6 Mo, chaque pays ≈ 450 Ko, tout reste sous la limite de précache de 8 Mo. Dette : un chargement à la demande par pays réduirait le premier téléchargement (≈ 4,5 Mo gzip au total).
+- Validation du 3 décembre 2026 : 17 × 800 fiches contrôlées pays par pays, 191/191 tests Vitest, 27 tests serveur + 1 ignoré, `tsc` sans erreur, build PWA (8 000 photos vérifiées, 15 200 fiches avec emplacement gris), contrôle navigateur local (Népal en devanagari, Maroc en arabe, 800 fiches par pays, mobile sans débordement).
 

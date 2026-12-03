@@ -26,8 +26,8 @@ describe('stockage global multi-pays', () => {
     expect(plans['2026-W36'].slots['2026-08-31:dinner'].country).toBe('JP')
   })
 
-  it('fusionne les douze anciens plannings et conserve même les créneaux en conflit', () => {
-    const codes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH'] as const
+  it('fusionne les vingt-neuf anciens plannings et conserve même les créneaux en conflit', () => {
+    const codes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP'] as const
     const plans = normalizePlans(Object.fromEntries(codes.map((country) => [
       `${country}:2026-W36`,
       {
@@ -56,8 +56,8 @@ describe('stockage global multi-pays', () => {
     expect(getCountryPlanKey('CH', '2026-W36')).toBe('CH:2026-W36')
     expect(Object.keys(plans)).toEqual(['2026-W36'])
     expect(plans['2026-W36'].country).toBe('MIXED')
-    expect(Object.keys(plans['2026-W36'].slots)).toHaveLength(12)
-    expect(Object.keys(plans['2026-W36'].slots).filter((key) => key.includes(':imported:'))).toHaveLength(11)
+    expect(Object.keys(plans['2026-W36'].slots)).toHaveLength(29)
+    expect(Object.keys(plans['2026-W36'].slots).filter((key) => key.includes(':imported:'))).toHaveLength(28)
     for (const country of codes) {
       expect(Object.values(getCountryPlans(plans, country)['2026-W36'].slots)).toHaveLength(1)
     }

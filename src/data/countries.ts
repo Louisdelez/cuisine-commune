@@ -4,7 +4,7 @@ export interface CountryMetadata {
   code: CountryCode
   name: string
   adjective: string
-  language: 'ja' | 'th' | 'zh' | 'ko' | 'ar' | 'it' | 'hi' | 'pt' | 'ru' | 'he' | 'fr' | 'de'
+  language: 'ja' | 'th' | 'zh' | 'ko' | 'ar' | 'it' | 'hi' | 'pt' | 'ru' | 'he' | 'fr' | 'de' | 'el' | 'sv' | 'nb' | 'nl' | 'es' | 'uk' | 'en' | 'vi' | 'ne'
   recipeCount: number
   brand: {
     mark: string
@@ -37,7 +37,7 @@ export interface CountryMetadata {
   shoppingMark: string
 }
 
-export const countryCodes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH'] as const satisfies readonly CountryCode[]
+export const countryCodes = ['JP', 'TH', 'CN', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL', 'FR', 'CH', 'DE', 'GR', 'PT', 'SE', 'NO', 'BE', 'ES', 'UA', 'GB', 'MA', 'US', 'CA', 'AU', 'VN', 'MX', 'BO', 'NP'] as const satisfies readonly CountryCode[]
 
 export const countries: Record<CountryCode, CountryMetadata> = {
   JP: {
@@ -471,6 +471,618 @@ export const countries: Record<CountryCode, CountryMetadata> = {
       sourceUrl: 'https://www.patrimoineculinaire.ch/',
     },
     shoppingMark: 'commissions',
+  },
+  DE: {
+    code: 'DE',
+    name: 'Allemagne',
+    adjective: 'allemande',
+    language: 'de',
+    recipeCount: 800,
+    brand: {
+      mark: 'D',
+      subtitle: 'Essen für jeden Tag',
+    },
+    greetings: {
+      morning: 'Guten Morgen',
+      daytime: 'Guten Tag',
+      evening: 'Guten Abend',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Allemagne',
+      snackEyebrow: 'Petites faims allemandes',
+      dessertTitle: 'Desserts allemands',
+    },
+    catalog: {
+      eyebrow: 'Cuisine allemande actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Allemagne à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'DE',
+      culturalEyebrow: 'À la maison en Allemagne',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien allemand',
+      approachDescription: 'Le catalogue traverse la Bavière, la Souabe, la Rhénanie, la Saxe, Berlin et le Nord, du pain et des Brötchen du matin aux plats mijotés, Eintöpfe, Kaffee und Kuchen et desserts de saison.',
+      sourceLabel: 'Découvrir la cuisine allemande ↗',
+      sourceUrl: 'https://www.germany.travel/en/culinary/culinary.html',
+    },
+    shoppingMark: 'Einkauf',
+  },
+  GR: {
+    code: 'GR',
+    name: 'Grèce',
+    adjective: 'grecque',
+    language: 'el',
+    recipeCount: 800,
+    brand: {
+      mark: 'Ε',
+      subtitle: 'φαγητό κάθε μέρας',
+    },
+    greetings: {
+      morning: 'Kaliméra',
+      daytime: 'Yia sas',
+      evening: 'Kalispéra',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Grèce',
+      snackEyebrow: 'Petites faims grecques',
+      dessertTitle: 'Desserts grecs',
+    },
+    catalog: {
+      eyebrow: 'Cuisine grecque actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Grèce à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'ΕΛ',
+      culturalEyebrow: 'À la maison en Grèce',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien grec',
+      approachDescription: 'Le catalogue traverse l’Attique, le Péloponnèse, la Crète, les îles, la Macédoine et l’Épire, des petits-déjeuners et tourtes aux ladera, plats au four, poissons, mezzés et douceurs au miel.',
+      sourceLabel: 'Découvrir la Grèce gourmande ↗',
+      sourceUrl: 'https://www.visitgreece.gr/',
+    },
+    shoppingMark: 'ψώνια',
+  },
+  PT: {
+    code: 'PT',
+    name: 'Portugal',
+    adjective: 'portugaise',
+    language: 'pt',
+    recipeCount: 800,
+    brand: {
+      mark: 'P',
+      subtitle: 'comida de todos os dias',
+    },
+    greetings: {
+      morning: 'Bom dia',
+      daytime: 'Boa tarde',
+      evening: 'Boa noite',
+    },
+    home: {
+      breakfastTitle: 'Le matin au Portugal',
+      snackEyebrow: 'Petites faims portugaises',
+      dessertTitle: 'Desserts portugais',
+    },
+    catalog: {
+      eyebrow: 'Cuisine portugaise actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien au Portugal à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'PT',
+      culturalEyebrow: 'À la maison au Portugal',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien portugais',
+      approachDescription: 'Le catalogue traverse le Minho, le Douro, Lisbonne, l’Alentejo, l’Algarve, Madère et les Açores, du café com leite aux sopas, bacalhau, poissons grillés, cozidos et doçaria conventuelle.',
+      sourceLabel: 'Découvrir la gastronomie portugaise ↗',
+      sourceUrl: 'https://www.visitportugal.com/en/experiencias/gastronomia-e-vinhos',
+    },
+    shoppingMark: 'compras',
+  },
+  SE: {
+    code: 'SE',
+    name: 'Suède',
+    adjective: 'suédoise',
+    language: 'sv',
+    recipeCount: 800,
+    brand: {
+      mark: 'S',
+      subtitle: 'vardagsmat',
+    },
+    greetings: {
+      morning: 'God morgon',
+      daytime: 'Hej',
+      evening: 'God kväll',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Suède',
+      snackEyebrow: 'La fika suédoise',
+      dessertTitle: 'Desserts suédois',
+    },
+    catalog: {
+      eyebrow: 'Cuisine suédoise actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Suède à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'SE',
+      culturalEyebrow: 'À la maison en Suède',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien suédois',
+      approachDescription: 'Le catalogue réunit le Norrland, le Svealand, le Götaland et la Scanie, des tartines et porridges du matin au husmanskost, aux poissons de la Baltique, à la fika et aux desserts de saison.',
+      sourceLabel: 'Découvrir la cuisine suédoise ↗',
+      sourceUrl: 'https://visitsweden.com/what-to-do/food-drink/',
+    },
+    shoppingMark: 'handla',
+  },
+  NO: {
+    code: 'NO',
+    name: 'Norvège',
+    adjective: 'norvégienne',
+    language: 'nb',
+    recipeCount: 800,
+    brand: {
+      mark: 'N',
+      subtitle: 'hverdagsmat',
+    },
+    greetings: {
+      morning: 'God morgen',
+      daytime: 'Hei',
+      evening: 'God kveld',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Norvège',
+      snackEyebrow: 'Petites faims norvégiennes',
+      dessertTitle: 'Desserts norvégiens',
+    },
+    catalog: {
+      eyebrow: 'Cuisine norvégienne actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Norvège à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'NO',
+      culturalEyebrow: 'À la maison en Norvège',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien norvégien',
+      approachDescription: 'Le catalogue traverse l’Østlandet, le Vestlandet, le Trøndelag et le Nord, des tartines ouvertes et brunost aux poissons, ragoûts, gibier, gaufres et desserts aux baies.',
+      sourceLabel: 'Découvrir la cuisine norvégienne ↗',
+      sourceUrl: 'https://www.visitnorway.com/things-to-do/food-and-drink/',
+    },
+    shoppingMark: 'handle',
+  },
+  BE: {
+    code: 'BE',
+    name: 'Belgique',
+    adjective: 'belge',
+    language: 'nl',
+    recipeCount: 800,
+    brand: {
+      mark: 'B',
+      subtitle: 'dagelijkse kost',
+    },
+    greetings: {
+      morning: 'Goedemorgen',
+      daytime: 'Bonjour',
+      evening: 'Goedenavond',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Belgique',
+      snackEyebrow: 'Le quatre-heures belge',
+      dessertTitle: 'Desserts belges',
+    },
+    catalog: {
+      eyebrow: 'Cuisine belge actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Belgique à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'BE',
+      culturalEyebrow: 'À la maison en Belgique',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien belge',
+      approachDescription: 'Le catalogue réunit la Flandre, Bruxelles et la Wallonie, des tartines et couques du matin aux stoemps, carbonnades, moules, waterzooi, gaufres et douceurs au spéculoos.',
+      sourceLabel: 'Découvrir la Belgique gourmande ↗',
+      sourceUrl: 'https://www.visitflanders.com/en/',
+    },
+    shoppingMark: 'courses',
+  },
+  ES: {
+    code: 'ES',
+    name: 'Espagne',
+    adjective: 'espagnole',
+    language: 'es',
+    recipeCount: 800,
+    brand: {
+      mark: 'E',
+      subtitle: 'comida de cada día',
+    },
+    greetings: {
+      morning: 'Buenos días',
+      daytime: 'Buenas tardes',
+      evening: 'Buenas noches',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Espagne',
+      snackEyebrow: 'La merienda espagnole',
+      dessertTitle: 'Desserts espagnols',
+    },
+    catalog: {
+      eyebrow: 'Cuisine espagnole actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Espagne à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'ES',
+      culturalEyebrow: 'À la maison en Espagne',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien espagnol',
+      approachDescription: 'Le catalogue traverse l’Andalousie, la Catalogne, le Pays basque, la Galice, Valence, la Castille et les îles, des tostadas du matin aux guisos, riz, tortillas, légumineuses, poissons et postres.',
+      sourceLabel: 'Découvrir la gastronomie espagnole ↗',
+      sourceUrl: 'https://www.spain.info/en/top/gastronomy-spain/',
+    },
+    shoppingMark: 'compra',
+  },
+  UA: {
+    code: 'UA',
+    name: 'Ukraine',
+    adjective: 'ukrainienne',
+    language: 'uk',
+    recipeCount: 800,
+    brand: {
+      mark: 'У',
+      subtitle: 'щоденна їжа',
+    },
+    greetings: {
+      morning: 'Dobryi ranok',
+      daytime: 'Dobryi den',
+      evening: 'Dobryi vechir',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Ukraine',
+      snackEyebrow: 'Petites faims ukrainiennes',
+      dessertTitle: 'Desserts ukrainiens',
+    },
+    catalog: {
+      eyebrow: 'Cuisine ukrainienne actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Ukraine à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'УК',
+      culturalEyebrow: 'À la maison en Ukraine',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien ukrainien',
+      approachDescription: 'Le catalogue traverse la Galicie, la Podolie, Kyiv, la Poltava, les Carpates et le Sud, des syrnyky et kachas du matin au bortch, varenyky, holubtsi, plats mijotés et douceurs aux fruits.',
+      sourceLabel: 'Découvrir la cuisine ukrainienne ↗',
+      sourceUrl: 'https://ukraine.ua/',
+    },
+    shoppingMark: 'pokupky',
+  },
+  GB: {
+    code: 'GB',
+    name: 'Royaume-Uni',
+    adjective: 'britannique',
+    language: 'en',
+    recipeCount: 800,
+    brand: {
+      mark: 'UK',
+      subtitle: 'everyday cooking',
+    },
+    greetings: {
+      morning: 'Good morning',
+      daytime: 'Hello',
+      evening: 'Good evening',
+    },
+    home: {
+      breakfastTitle: 'Le matin au Royaume-Uni',
+      snackEyebrow: 'Le tea time britannique',
+      dessertTitle: 'Desserts britanniques',
+    },
+    catalog: {
+      eyebrow: 'Cuisine britannique actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien au Royaume-Uni à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'UK',
+      culturalEyebrow: 'À la maison au Royaume-Uni',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien britannique',
+      approachDescription: 'Le catalogue réunit l’Angleterre, l’Écosse, le pays de Galles et l’Irlande du Nord, du breakfast et du porridge aux pies, roasts, soupes, currys britanniques, scones et puddings.',
+      sourceLabel: 'Découvrir la cuisine britannique ↗',
+      sourceUrl: 'https://www.visitbritain.com/en/things-to-do/food-and-drink',
+    },
+    shoppingMark: 'shopping',
+  },
+  MA: {
+    code: 'MA',
+    name: 'Maroc',
+    adjective: 'marocaine',
+    language: 'ar',
+    recipeCount: 800,
+    brand: {
+      mark: 'م',
+      subtitle: 'ماكلة كل نهار',
+    },
+    greetings: {
+      morning: 'Sbah lkhir',
+      daytime: 'Salam',
+      evening: 'Msa lkhir',
+    },
+    home: {
+      breakfastTitle: 'Le matin au Maroc',
+      snackEyebrow: 'Petites faims marocaines',
+      dessertTitle: 'Desserts marocains',
+    },
+    catalog: {
+      eyebrow: 'Cuisine marocaine actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien au Maroc à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'مغ',
+      culturalEyebrow: 'À la maison au Maroc',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien marocain',
+      approachDescription: 'Le catalogue traverse Fès, Marrakech, le Souss, le Rif, l’Atlas et la côte atlantique, des msemen et baghrir du matin aux tajines, couscous du vendredi, harira, poissons et pâtisseries au miel.',
+      sourceLabel: 'Découvrir la cuisine marocaine ↗',
+      sourceUrl: 'https://www.visitmorocco.com/en/travel-info/gastronomy',
+    },
+    shoppingMark: 'tqdia',
+  },
+  US: {
+    code: 'US',
+    name: 'États-Unis',
+    adjective: 'américaine',
+    language: 'en',
+    recipeCount: 800,
+    brand: {
+      mark: 'US',
+      subtitle: 'everyday cooking',
+    },
+    greetings: {
+      morning: 'Good morning',
+      daytime: 'Hello',
+      evening: 'Good evening',
+    },
+    home: {
+      breakfastTitle: 'Le matin aux États-Unis',
+      snackEyebrow: 'Snacks américains',
+      dessertTitle: 'Desserts américains',
+    },
+    catalog: {
+      eyebrow: 'Cuisine américaine actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien aux États-Unis à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'US',
+      culturalEyebrow: 'À la maison aux États-Unis',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien américain',
+      approachDescription: 'Le catalogue traverse la Nouvelle-Angleterre, le Sud, le Midwest, le Texas, le Sud-Ouest et la Californie, des pancakes du matin aux casseroles, chilis, barbecues, soupes, cookies et pies maison.',
+      sourceLabel: 'Découvrir les cuisines américaines ↗',
+      sourceUrl: 'https://www.gousa.com/',
+    },
+    shoppingMark: 'groceries',
+  },
+  CA: {
+    code: 'CA',
+    name: 'Canada',
+    adjective: 'canadienne',
+    language: 'en',
+    recipeCount: 800,
+    brand: {
+      mark: 'CA',
+      subtitle: 'everyday cooking',
+    },
+    greetings: {
+      morning: 'Good morning',
+      daytime: 'Bonjour',
+      evening: 'Good evening',
+    },
+    home: {
+      breakfastTitle: 'Le matin au Canada',
+      snackEyebrow: 'Petites faims canadiennes',
+      dessertTitle: 'Desserts canadiens',
+    },
+    catalog: {
+      eyebrow: 'Cuisine canadienne actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien au Canada à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'CA',
+      culturalEyebrow: 'À la maison au Canada',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien canadien',
+      approachDescription: 'Le catalogue traverse le Québec, l’Ontario, les Prairies, la Colombie-Britannique et les provinces de l’Atlantique, des crêpes au sirop d’érable aux tourtières, pâtés, chaudrées, poissons et carrés maison.',
+      sourceLabel: 'Découvrir le Canada gourmand ↗',
+      sourceUrl: 'https://travel.destinationcanada.com/',
+    },
+    shoppingMark: 'épicerie',
+  },
+  AU: {
+    code: 'AU',
+    name: 'Australie',
+    adjective: 'australienne',
+    language: 'en',
+    recipeCount: 800,
+    brand: {
+      mark: 'AU',
+      subtitle: 'everyday cooking',
+    },
+    greetings: {
+      morning: 'Good morning',
+      daytime: 'G’day',
+      evening: 'Good evening',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Australie',
+      snackEyebrow: 'Le smoko australien',
+      dessertTitle: 'Desserts australiens',
+    },
+    catalog: {
+      eyebrow: 'Cuisine australienne actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Australie à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'AU',
+      culturalEyebrow: 'À la maison en Australie',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien australien',
+      approachDescription: 'Le catalogue traverse la Nouvelle-Galles du Sud, le Victoria, le Queensland, l’Australie-Occidentale et la Tasmanie, des toasts du matin aux barbecues, pies, plats familiaux inspirés des diasporas, lamingtons et pavlovas.',
+      sourceLabel: 'Découvrir l’Australie gourmande ↗',
+      sourceUrl: 'https://www.australia.com/en/things-to-do/food-and-drink.html',
+    },
+    shoppingMark: 'groceries',
+  },
+  VN: {
+    code: 'VN',
+    name: 'Vietnam',
+    adjective: 'vietnamienne',
+    language: 'vi',
+    recipeCount: 800,
+    brand: {
+      mark: 'V',
+      subtitle: 'cơm nhà mỗi ngày',
+    },
+    greetings: {
+      morning: 'Chào buổi sáng',
+      daytime: 'Xin chào',
+      evening: 'Chào buổi tối',
+    },
+    home: {
+      breakfastTitle: 'Le matin au Vietnam',
+      snackEyebrow: 'Petites faims vietnamiennes',
+      dessertTitle: 'Desserts vietnamiens',
+    },
+    catalog: {
+      eyebrow: 'Cuisine vietnamienne actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien au Vietnam à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'VN',
+      culturalEyebrow: 'À la maison au Vietnam',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien vietnamien',
+      approachDescription: 'Le catalogue traverse le Nord, le Centre et le Sud du Vietnam, des soupes et xôi du matin au cơm gia đình, kho, canh, rau, nouilles, en-cas de rue et chè.',
+      sourceLabel: 'Découvrir la cuisine vietnamienne ↗',
+      sourceUrl: 'https://vietnam.travel/things-to-do/vietnamese-food',
+    },
+    shoppingMark: 'đi chợ',
+  },
+  MX: {
+    code: 'MX',
+    name: 'Mexique',
+    adjective: 'mexicaine',
+    language: 'es',
+    recipeCount: 800,
+    brand: {
+      mark: 'M',
+      subtitle: 'comida de todos los días',
+    },
+    greetings: {
+      morning: 'Buenos días',
+      daytime: 'Buenas tardes',
+      evening: 'Buenas noches',
+    },
+    home: {
+      breakfastTitle: 'Le matin au Mexique',
+      snackEyebrow: 'Antojitos mexicains',
+      dessertTitle: 'Desserts mexicains',
+    },
+    catalog: {
+      eyebrow: 'Cuisine mexicaine actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien au Mexique à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'MX',
+      culturalEyebrow: 'À la maison au Mexique',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien mexicain',
+      approachDescription: 'Le catalogue traverse le Nord, le Centre, Oaxaca, le Yucatán et la côte, des chilaquiles du matin aux guisados, moles, sopas, tamales, antojitos et postres de la maison.',
+      sourceLabel: 'Découvrir la gastronomie mexicaine ↗',
+      sourceUrl: 'https://www.visitmexico.com/',
+    },
+    shoppingMark: 'mandado',
+  },
+  BO: {
+    code: 'BO',
+    name: 'Bolivie',
+    adjective: 'bolivienne',
+    language: 'es',
+    recipeCount: 800,
+    brand: {
+      mark: 'BO',
+      subtitle: 'comida de cada día',
+    },
+    greetings: {
+      morning: 'Buenos días',
+      daytime: 'Buenas tardes',
+      evening: 'Buenas noches',
+    },
+    home: {
+      breakfastTitle: 'Le matin en Bolivie',
+      snackEyebrow: 'Petites faims boliviennes',
+      dessertTitle: 'Desserts boliviens',
+    },
+    catalog: {
+      eyebrow: 'Cuisine bolivienne actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien en Bolivie à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'BO',
+      culturalEyebrow: 'À la maison en Bolivie',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien bolivien',
+      approachDescription: 'Le catalogue traverse l’Altiplano, les vallées de Cochabamba et Sucre, et les basses terres de Santa Cruz et du Beni, des api et salteñas du matin aux sopas, platos paceños, guisos et douceurs.',
+      sourceLabel: 'Découvrir les cuisines de Bolivie ↗',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/Category:Cuisine_of_Bolivia',
+    },
+    shoppingMark: 'mercado',
+  },
+  NP: {
+    code: 'NP',
+    name: 'Népal',
+    adjective: 'népalaise',
+    language: 'ne',
+    recipeCount: 800,
+    brand: {
+      mark: 'न',
+      subtitle: 'दैनिक खाना',
+    },
+    greetings: {
+      morning: 'Namaste',
+      daytime: 'Namaste',
+      evening: 'Namaste',
+    },
+    home: {
+      breakfastTitle: 'Le matin au Népal',
+      snackEyebrow: 'Petites faims népalaises',
+      dessertTitle: 'Desserts népalais',
+    },
+    catalog: {
+      eyebrow: 'Cuisine népalaise actuelle',
+      description: 'Des petits-déjeuners, des plats familiaux, des goûters et des desserts du quotidien au Népal à cuisiner chez vous.',
+    },
+    detail: {
+      culturalMark: 'ने',
+      culturalEyebrow: 'À la maison au Népal',
+    },
+    profile: {
+      approachTitle: 'Le vrai quotidien népalais',
+      approachDescription: 'Le catalogue traverse la vallée de Katmandou, le Teraï, les collines et l’Himalaya, du thé et des sel roti du matin au dal bhat tarkari, momos, curries, achars, snacks et douceurs.',
+      sourceLabel: 'Découvrir le Népal ↗',
+      sourceUrl: 'https://ntb.gov.np/',
+    },
+    shoppingMark: 'किनमेल',
   },
 }
 
