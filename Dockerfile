@@ -34,7 +34,7 @@ WORKDIR /app
 COPY --chown=node:node package.json ./
 COPY --chown=node:node --from=production-dependencies /app/node_modules ./node_modules
 COPY --chown=node:node --from=build /app/dist ./dist
-COPY --chown=node:node server/index.mjs server/app-server.mjs server/domain.mjs server/repository.mjs server/social-server.mjs ./server/
+COPY --chown=node:node server/index.mjs server/app-server.mjs server/domain.mjs server/repository.mjs server/social-server.mjs server/supabase-auth.mjs ./server/
 COPY --chown=node:node server/migrations ./server/migrations
 
 USER node:node
