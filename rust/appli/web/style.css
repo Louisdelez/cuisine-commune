@@ -307,3 +307,37 @@ ol.etapes .num { flex: 0 0 26px; height: 26px; border-radius: 50%; background: v
   .day { height: 96px; }
   .cell .ti { font-size: 13px; line-height: 16px; }
 }
+
+/* Courses (maquettes 6, 28, 29) */
+.courses { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.prog { padding: 4px 12px 10px; display: flex; align-items: center; gap: 10px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.prog .segs { flex: 1; display: grid; gap: 3px; }
+.prog .segs i { height: 4px; border-radius: 2px; background: var(--surface-3); }
+.courses .add { margin: 0 12px 6px; width: calc(100% - 24px); height: 44px; border-radius: 10px; border: 1px solid var(--surface-3); display: flex; align-items: center; gap: 10px; padding: 0 12px; color: var(--text-2); font-size: 16px; }
+.courses .add .ic { width: 20px; height: 20px; }
+.aisle { display: flex; align-items: center; justify-content: space-between; padding: 12px 12px 4px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); font-weight: 700; }
+.it { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 4px 12px; width: 100%; text-align: left; }
+.it .nm { flex: 1; min-width: 0; font-size: 16px; }
+.it .nm small { display: block; color: var(--text-2); font-size: 12px; line-height: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.it .q { color: var(--text-2); font-variant-numeric: tabular-nums; font-size: 15px; text-align: right; max-width: 40%; }
+.it .ck { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--border-strong); flex: 0 0 auto; display: grid; place-items: center; }
+.it .ck .ic { width: 16px; height: 16px; stroke-width: 3; }
+.it.done .nm { text-decoration: line-through; color: var(--text-2); }
+.it.done .ck { background: var(--success); border-color: var(--success); color: #000; }
+.it-ligne { display: flex; align-items: center; padding-right: 8px; }
+.it-ligne .it { flex: 1; }
+.it-ligne .lien-texte { font-size: 13px; white-space: nowrap; }
+.fold { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 8px 12px 0; padding: 0 12px; min-height: 44px; width: calc(100% - 24px); border-radius: 10px; background: var(--surface); color: var(--text); text-align: left; }
+.fold small { color: var(--text-2); font-weight: 400; }
+.fold .ic { width: 18px; height: 18px; }
+.note-bas { padding: 16px 12px 24px; color: var(--text-2); font-size: 12px; text-align: center; }
+.ajout-article { display: grid; gap: 12px; padding-bottom: 12px; }
+.ajout-article .champ { height: 44px; border-radius: 10px; border: 1px solid var(--surface-3); background: var(--bg); color: var(--text); padding: 0 12px; font-size: 16px; }
+.ligne-reglage { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; border-top: 1px solid var(--border); font-size: 15px; text-align: left; width: 100%; }
+.ligne-reglage small { color: var(--text-2); font-size: 15px; }
+.ligne-reglage input { width: 50%; text-align: right; border: 0; background: transparent; color: var(--text); font-size: 15px; outline: none; }
+@media (min-width: 900px) {
+  .courses .rayons { columns: 2; column-gap: 24px; padding: 0 12px; }
+  .courses .rayon { break-inside: avoid; }
+}
+@media (min-width: 1300px) { .courses .rayons { columns: 3; } }

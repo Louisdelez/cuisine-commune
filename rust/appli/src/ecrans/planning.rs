@@ -84,7 +84,7 @@ pub fn preferences(compte: &Compte) -> Preferences {
     compte.lire("preferences").and_then(|p| serde_json::from_value(p).ok()).unwrap_or_default()
 }
 
-fn plans_types(plans: &Value) -> IndexMap<String, Semaine> {
+pub(crate) fn plans_types(plans: &Value) -> IndexMap<String, Semaine> {
     plans.as_object().map(|o| o.iter().filter_map(|(k, v)| serde_json::from_value(v.clone()).ok().map(|s| (k.clone(), s))).collect()).unwrap_or_default()
 }
 
