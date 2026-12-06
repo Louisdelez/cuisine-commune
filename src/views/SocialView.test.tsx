@@ -1,9 +1,10 @@
-import { cleanup, fireEvent, render, screen } from '@testing-library/react'
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { recipes } from '../data/recipes'
 import { getGuest } from '../lib/guest'
+import type { SocialPost } from '../lib/socialApi'
 import type { SocialStory } from '../lib/socialStories'
-import { SocialView } from './SocialView'
+import { SocialView, type SocialViewProps } from './SocialView'
 
 const recipe = recipes[0]
 const story: SocialStory = {
@@ -19,6 +20,14 @@ const story: SocialStory = {
   createdAt: '2026-09-02T10:00:00.000Z',
   expiresAt: '2099-09-03T10:00:00.000Z',
 }
+const post: SocialPost = {
+  id: 'post-1',
+  authorId: 'community-author-1',
+  authorName: 'Louis',
+  photoUrl: '/uploads/post-1.webp',
+  caption: 'Mon gratin du dimanche',
+  createdAt: '2026-12-06T09:00:00.000Z',
+}
 
 function memoryStorage(): Storage {
   const values = new Map<string, string>()
@@ -32,12 +41,17 @@ function memoryStorage(): Storage {
   }
 }
 
+function renderView(props: Partial<SocialViewProps> = {}) {
+  const handlers = {
+    onCreate: vi.fn(), onDeleteStory: vi.fn(), onDeletePost: vi.fn(), onOpenRecipe: vi.fn(), onFavorite: vi.fn(),
+  }
+  const view = render(<SocialView user={getGuest()} recipes={recipes} stories={[story]} posts={[post]} currentAuthorId="another-author" {...handlers} {...props} />)
+  return { ...view, ...handlers }
+}
+
 describe('SocialView', () => {
   beforeEach(() => {
-    Object.defineProperty(globalThis, 'localStorage', {
-      configurable: true,
-      value: memoryStorage(),
-    })
+    Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: memoryStorage() })
   })
 
   afterEach(() => {
@@ -45,26 +59,66 @@ describe('SocialView', () => {
     vi.restoreAllMocks()
   })
 
-  it('affiche une story verticale, sa note et ouvre la recette liée', () => {
-    const onOpenRecipe = vi.fn()
-    render(<SocialView user={getGuest()} recipes={recipes} stories={[story]} currentAuthorId="community-author-1" onCreateStory={vi.fn()} onDeleteStory={vi.fn()} onOpenRecipe={onOpenRecipe} />)
+  it('affiche votre story, celles de la communauté et une story par pays dans la rangée horizontale', () => {
+    renderView()
+    const rail = screen.getByRole('navigation', { name: 'Stories' })
+    expect(within(rail).getByText('Votre story')).toBeInTheDocument()
+    expect(within(rail).getByRole('button', { name: 'Story de Louis' })).toBeInTheDocument()
+    expect(within(rail).getByRole('button', { name: 'Story de cuisine.japon' })).toBeInTheDocument()
+    expect(within(rail).getByRole('button', { name: 'Story de cuisine.suisse' })).toBeInTheDocument()
+    expect(within(rail).getAllByRole('button', { name: /^Story de cuisine\./ })).toHaveLength(29)
+  })
 
-    const article = screen.getByRole('article', { name: new RegExp(story.authorName) })
-    expect(article).not.toHaveAttribute('tabindex')
-    expect(article).toHaveStyle({ aspectRatio: '9 / 16' })
-    expect(screen.getByText('Ajouter un peu de citron')).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', { name: /Recette liée/ }))
+  it('ouvre une story communautaire en plein écran avec sa note et sa recette', () => {
+    const { onOpenRecipe } = renderView()
+    fireEvent.click(screen.getByRole('button', { name: 'Story de Louis' }))
+    const viewer = screen.getByRole('dialog', { name: 'Stories de Louis' })
+    expect(within(viewer).getByText('Ajouter un peu de citron')).toBeInTheDocument()
+    expect(within(viewer).queryByRole('button', { name: /Supprimer votre story/ })).toBeNull()
+    fireEvent.click(within(viewer).getByRole('button', { name: /Voir la recette/ }))
     expect(onOpenRecipe).toHaveBeenCalledWith(recipe, story)
   })
 
-  it('réserve la suppression à son auteur communautaire', () => {
-    const onDeleteStory = vi.fn()
+  it('réserve la suppression d’une story à son auteur', () => {
     vi.spyOn(window, 'confirm').mockReturnValue(true)
-    const { rerender } = render(<SocialView user={getGuest()} recipes={recipes} stories={[story]} currentAuthorId="another-author" onCreateStory={vi.fn()} onDeleteStory={onDeleteStory} onOpenRecipe={vi.fn()} />)
-    expect(screen.queryByRole('button', { name: /Supprimer votre story/ })).toBeNull()
-
-    rerender(<SocialView user={getGuest()} recipes={recipes} stories={[story]} currentAuthorId="community-author-1" onCreateStory={vi.fn()} onDeleteStory={onDeleteStory} onOpenRecipe={vi.fn()} />)
+    const { onDeleteStory } = renderView({ currentAuthorId: 'community-author-1' })
+    fireEvent.click(screen.getByRole('button', { name: 'Voir votre story' }))
     fireEvent.click(screen.getByRole('button', { name: /Supprimer votre story/ }))
     expect(onDeleteStory).toHaveBeenCalledWith(story)
+  })
+
+  it('ouvre le menu « Créer » depuis le plus et propose story ou publication', () => {
+    const { onCreate } = renderView()
+    fireEvent.click(screen.getByRole('button', { name: /Créer une story ou une publication/ }))
+    const sheet = screen.getByRole('dialog', { name: 'Créer' })
+    expect(within(sheet).getByRole('button', { name: /Story/ })).toBeInTheDocument()
+    fireEvent.click(within(sheet).getByRole('button', { name: /Publication/ }))
+    expect(onCreate).toHaveBeenCalledWith('post')
+  })
+
+  it('montre les publications de la communauté puis les recettes des comptes pays, recette en commentaire', () => {
+    const { onFavorite, onOpenRecipe } = renderView()
+    const articles = screen.getAllByRole('article')
+    expect(articles[0]).toHaveAttribute('data-social-post', 'user')
+    expect(within(articles[0]).getByText('Mon gratin du dimanche')).toBeInTheDocument()
+    const autoPost = articles[1]
+    expect(autoPost).toHaveAttribute('data-social-post', 'auto')
+    fireEvent.click(within(autoPost).getByRole('button', { name: 'Ajouter aux favoris' }))
+    expect(onFavorite).toHaveBeenCalledTimes(1)
+    fireEvent.click(within(autoPost).getByRole('button', { name: 'Voir la recette en commentaire' }))
+    const comments = screen.getByRole('dialog', { name: 'Commentaires' })
+    expect(within(comments).getByText('Ingrédients')).toBeInTheDocument()
+    expect(within(comments).getByText('Préparation')).toBeInTheDocument()
+    fireEvent.click(within(comments).getByRole('button', { name: /Ouvrir la fiche/ }))
+    expect(onOpenRecipe).toHaveBeenCalledTimes(1)
+  })
+
+  it('réserve la suppression d’une publication à son auteur', () => {
+    vi.spyOn(window, 'confirm').mockReturnValue(true)
+    const { onDeletePost, rerender, onCreate, onDeleteStory, onOpenRecipe, onFavorite } = renderView()
+    expect(screen.queryByRole('button', { name: 'Supprimer votre publication' })).toBeNull()
+    rerender(<SocialView user={getGuest()} recipes={recipes} stories={[story]} posts={[post]} currentAuthorId="community-author-1" onCreate={onCreate} onDeleteStory={onDeleteStory} onDeletePost={onDeletePost} onOpenRecipe={onOpenRecipe} onFavorite={onFavorite} />)
+    fireEvent.click(screen.getByRole('button', { name: 'Supprimer votre publication' }))
+    expect(onDeletePost).toHaveBeenCalledWith(post)
   })
 })

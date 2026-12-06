@@ -21,11 +21,12 @@ import {
   validatePassword,
   verifyPassword,
 } from './domain.mjs'
-import { decodePhotoDataUrl, inspectPhotoBuffer } from './social-server.mjs'
+import { decodePhotoDataUrl, inspectPhotoBuffer, POST_PHOTO_RATIO, STORY_PHOTO_RATIO } from './social-server.mjs'
 
 const DEFAULT_JSON_LIMIT = 4 * 1024 * 1024
 const DEFAULT_PHOTO_LIMIT = 2 * 1024 * 1024
 const DEFAULT_DISK_LIMIT_BYTES = 512 * 1024 * 1024
+const DEFAULT_POST_DISK_LIMIT_BYTES = 4 * 1024 * 1024 * 1024
 const DEFAULT_REQUEST_TIMEOUT_MS = 20_000
 const UUID_PATTERN = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/
 const SHA256_PATTERN = /^[a-f0-9]{64}$/
@@ -213,6 +214,18 @@ function requestAddress(request, trustProxy) {
   return request.socket.remoteAddress ?? 'unknown'
 }
 
+function postJson(row) {
+  return {
+    id: row.id,
+    authorId: row.user_id,
+    authorName: row.author_name,
+    photoUrl: `/uploads/${row.photo_file}`,
+    caption: row.caption,
+    ...(row.recipe_id ? { recipeId: row.recipe_id, recipeCountry: row.recipe_country, recipeTitle: row.recipe_title } : {}),
+    createdAt: new Date(row.created_at).toISOString(),
+  }
+}
+
 function storyJson(row) {
   return {
     id: row.id,
@@ -303,6 +316,8 @@ export async function createApplicationServer({
   maxStories = 5_000,
   maxStoriesPerAuthor = 30,
   maxStoriesReturned = 1_000,
+  postDiskLimitBytes = DEFAULT_POST_DISK_LIMIT_BYTES,
+  maxPostsPerAuthor = 500,
   authRateLimit = 60,
   authGlobalRateLimit = 3_000,
   authConcurrency = 4,
@@ -427,15 +442,16 @@ export async function createApplicationServer({
   const serveUpload = async (response, pathname, headOnly) => {
     const fileName = pathname.slice('/uploads/'.length)
     if (!PHOTO_FILE_PATTERN.test(fileName)) throw new HttpError(404, 'Photo introuvable.')
-    const story = await repository.activeStoryForPhoto(fileName, new Date().toISOString())
-    if (!story) throw new HttpError(404, 'Photo introuvable.')
+    const owner = await repository.activeStoryForPhoto(fileName, new Date().toISOString())
+      ?? await repository.postForPhoto(fileName)
+    if (!owner) throw new HttpError(404, 'Photo introuvable.')
     let bytes
     try {
       const details = await stat(join(uploadsDir, fileName))
       if (!details.isFile() || details.size <= 0 || details.size > photoLimitBytes) throw new Error('invalid')
       bytes = await readFile(join(uploadsDir, fileName))
     } catch { throw new HttpError(404, 'Photo introuvable.') }
-    const metadata = inspectPhotoBuffer(fileName, bytes)
+    const metadata = inspectPhotoBuffer(fileName, bytes, [STORY_PHOTO_RATIO, POST_PHOTO_RATIO])
     if (!metadata) throw new HttpError(404, 'Photo introuvable.')
     response.writeHead(200, {
       'Cache-Control': 'no-store', 'Cross-Origin-Resource-Policy': 'cross-origin',
@@ -664,6 +680,59 @@ export async function createApplicationServer({
       }
 
       if (url.pathname === '/api/social/stories') throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'GET, POST, OPTIONS' })
+
+      if (url.pathname === '/api/social/posts' && request.method === 'GET') {
+        storyLimiter.check(requestAddress(request, trustProxy), 'Trop de consultations des publications.')
+        const beforeParam = url.searchParams.get('before')
+        const before = beforeParam && Number.isFinite(Date.parse(beforeParam)) ? new Date(beforeParam).toISOString() : new Date(Date.now() + 60_000).toISOString()
+        const requested = Number.parseInt(url.searchParams.get('limit') ?? '20', 10)
+        const limit = Number.isFinite(requested) ? Math.min(50, Math.max(1, requested)) : 20
+        const listed = await repository.listPosts(before, limit)
+        return sendJson(response, 200, { posts: listed.rows.map(postJson), hasMore: listed.hasMore, serverTime: new Date().toISOString() })
+      }
+
+      if (url.pathname === '/api/social/posts' && request.method === 'POST') {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        publishLimiter.check(session.user.id, 'Limite de publication atteinte.')
+        const body = await readJson(request, jsonLimitBytes)
+        const photo = decodePhotoDataUrl(body.photoDataUrl, photoLimitBytes, POST_PHOTO_RATIO)
+        const caption = cleanText(body.caption, 2_200, 'Légende', { multiline: true })
+        const recipeId = cleanText(body.recipeId, 180, 'Recette')
+        const recipeCountry = recipeId ? cleanText(body.recipeCountry, 2, 'Pays de recette', { required: true }).toUpperCase() : ''
+        const recipeTitle = recipeId ? cleanText(body.recipeTitle, 240, 'Titre de recette', { required: true }) : ''
+        if (recipeId && (!RECIPE_ID.test(recipeId) || !KNOWN_COUNTRIES.has(recipeCountry) || !recipeId.startsWith(`${recipeCountry.toLowerCase()}-`))) throw new HttpError(400, 'Référence de recette invalide.')
+        if (!recipeId && [body.recipeCountry, body.recipeTitle].some((value) => typeof value === 'string' && value.trim())) throw new HttpError(400, 'Référence de recette invalide.')
+        const id = randomUUID()
+        const photoFile = `${id}.${photo.extension}`
+        const post = {
+          id, userId: session.user.id, authorName: session.user.name, photoFile,
+          photoBytes: photo.buffer.length, contentType: `image/${photo.extension === 'jpg' ? 'jpeg' : photo.extension}`,
+          caption, recipeId, recipeCountry, recipeTitle, createdAt: new Date().toISOString(),
+        }
+        let written = false
+        try {
+          await writeFile(join(uploadsDir, photoFile), photo.buffer, { flag: 'wx', mode: 0o600 })
+          written = true
+          const stored = await repository.createPost(post, { perAuthor: maxPostsPerAuthor, diskBytes: postDiskLimitBytes })
+          return sendJson(response, 201, { post: postJson(stored) })
+        } catch (error) {
+          if (written) await removePhoto(photoFile).catch(() => undefined)
+          throw error
+        }
+      }
+
+      const deletePostMatch = /^\/api\/social\/posts\/([a-f0-9-]{36})$/.exec(url.pathname)
+      if (deletePostMatch && request.method === 'DELETE') {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        const post = await repository.deletePost(deletePostMatch[1], session.user.id)
+        if (!post) throw new HttpError(404, 'Publication introuvable ou non autorisée.')
+        await removePhoto(post.photo_file).catch(() => undefined)
+        return sendEmpty(response, 204)
+      }
+
+      if (url.pathname === '/api/social/posts') throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'GET, POST, OPTIONS' })
       if (url.pathname.startsWith('/api/')) throw new HttpError(404, 'Route API introuvable.')
       if (url.pathname.startsWith('/uploads/')) {
         if (!['GET', 'HEAD'].includes(request.method)) throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'GET, HEAD, OPTIONS' })

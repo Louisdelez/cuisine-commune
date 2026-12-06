@@ -15,6 +15,7 @@ import {
 import { MemoryRepository } from './repository.mjs'
 
 const ORIGIN = 'https://cuisine.delez.ovh'
+const POST_PNG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAH0CAIAAACcuOzXAAAGfElEQVR42u3UMQ0AIQDAwOdN4IMd/7awwEaa3Cno1DH3+gAK/tcBALcMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwg4wDFSgRu1NS2kwAAAABJRU5ErkJggg=='
 const STORY_PNG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAKAAQMAAACL1HDkAAAAA1BMVEUXPTIcLJERAAAAM0lEQVR42u3BgQAAAADDoPlTn+AGVQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAN3MAAAFOwNHMAAAAAElFTkSuQmCC'
 
 function cookieFrom(response) {
@@ -340,4 +341,50 @@ test('isole les comptes et conserve TTL, photo et consentement des stories', asy
   })
   assert.equal(ownDelete.response.status, 204)
   assert.equal((await fetch(`${baseUrl}${created.payload.story.photoUrl}`)).status, 404)
+})
+
+test('publie, liste, sert et supprime les publications 4:5 de chaque compte', async (context) => {
+  const { baseUrl } = await fixture(context)
+  const alice = await register(baseUrl, 'post-alice')
+  const bob = await register(baseUrl, 'post-bob')
+
+  const wrongRatio = await api(baseUrl, '/api/social/posts', {
+    method: 'POST', cookie: alice.cookie, csrf: alice.csrf, body: { photoDataUrl: STORY_PNG, caption: 'Mon plat' },
+  })
+  assert.equal(wrongRatio.response.status, 400)
+  assert.match(wrongRatio.payload.error, /4:5/)
+
+  const anonymous = await api(baseUrl, '/api/social/posts', { method: 'POST', body: { photoDataUrl: POST_PNG, caption: 'x' } })
+  assert.equal(anonymous.response.status, 401)
+
+  const created = await api(baseUrl, '/api/social/posts', {
+    method: 'POST', cookie: alice.cookie, csrf: alice.csrf,
+    body: { photoDataUrl: POST_PNG, caption: 'Mon gratin du dimanche', recipeId: 'fr-401-veloutes-potiron', recipeCountry: 'FR', recipeTitle: 'Velouté de potiron' },
+  })
+  assert.equal(created.response.status, 201)
+  assert.equal(created.payload.post.caption, 'Mon gratin du dimanche')
+  assert.equal(created.payload.post.recipeCountry, 'FR')
+
+  const badRecipe = await api(baseUrl, '/api/social/posts', {
+    method: 'POST', cookie: alice.cookie, csrf: alice.csrf,
+    body: { photoDataUrl: POST_PNG, caption: 'x', recipeId: 'fr-401-veloutes-potiron', recipeCountry: 'IT', recipeTitle: 'X' },
+  })
+  assert.equal(badRecipe.response.status, 400)
+
+  const listed = await api(baseUrl, '/api/social/posts?limit=10')
+  assert.equal(listed.payload.posts.length, 1)
+  assert.equal(listed.payload.hasMore, false)
+  const photo = await fetch(`${baseUrl}${created.payload.post.photoUrl}`)
+  assert.equal(photo.status, 200)
+  assert.equal(photo.headers.get('content-type'), 'image/png')
+
+  const older = await api(baseUrl, `/api/social/posts?before=${encodeURIComponent(created.payload.post.createdAt)}`)
+  assert.equal(older.payload.posts.length, 0)
+
+  const otherDelete = await api(baseUrl, `/api/social/posts/${created.payload.post.id}`, { method: 'DELETE', cookie: bob.cookie, csrf: bob.csrf })
+  assert.equal(otherDelete.response.status, 404)
+  const ownDelete = await api(baseUrl, `/api/social/posts/${created.payload.post.id}`, { method: 'DELETE', cookie: alice.cookie, csrf: alice.csrf })
+  assert.equal(ownDelete.response.status, 204)
+  assert.equal((await fetch(`${baseUrl}${created.payload.post.photoUrl}`)).status, 404)
+  assert.equal((await api(baseUrl, '/api/social/posts')).payload.posts.length, 0)
 })

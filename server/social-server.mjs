@@ -5,6 +5,7 @@ import { lstat, mkdir, open, readFile, readdir, realpath, rename, unlink, writeF
 import { isIP } from 'node:net'
 import { extname, join, resolve, sep } from 'node:path'
 import { pipeline } from 'node:stream/promises'
+import { HttpError } from './domain.mjs'
 
 export const SOCIAL_STORY_TTL_MS = 24 * 60 * 60 * 1_000
 
@@ -47,13 +48,8 @@ const STATIC_CONTENT_TYPES = new Map([
   ['.webmanifest', 'application/manifest+json'],
 ])
 
-class HttpError extends Error {
-  constructor(status, message, headers = {}) {
-    super(message)
-    this.status = status
-    this.headers = headers
-  }
-}
+// Même classe que le serveur principal : ses erreurs de validation (photo, format…)
+// doivent y devenir des réponses 4xx et non des erreurs internes 500.
 
 function cleanText(value, maximumLength, field, { required = false, singleLine = false } = {}) {
   if (value === undefined || value === null) {
@@ -203,7 +199,11 @@ function readWebpDimensions(buffer) {
   return offset === buffer.length && sawImagePayload ? dimensions : null
 }
 
-export function inspectPhotoBuffer(fileName, buffer) {
+/** Formats acceptés : stories verticales 9:16, publications 4:5. */
+export const STORY_PHOTO_RATIO = 9 / 16
+export const POST_PHOTO_RATIO = 4 / 5
+
+export function inspectPhotoBuffer(fileName, buffer, ratios = [STORY_PHOTO_RATIO]) {
   const dimensions = fileName.endsWith('.png')
     ? readPngDimensions(buffer)
     : fileName.endsWith('.webp')
@@ -214,14 +214,14 @@ export function inspectPhotoBuffer(fileName, buffer) {
   if (!dimensions || !dimensions.width || !dimensions.height
     || dimensions.width > MAX_IMAGE_DIMENSION || dimensions.height > MAX_IMAGE_DIMENSION
     || dimensions.width * dimensions.height > MAX_IMAGE_PIXELS
-    || Math.abs(dimensions.width / dimensions.height - 9 / 16) > 0.01) return null
+    || !ratios.some((ratio) => Math.abs(dimensions.width / dimensions.height - ratio) <= 0.01)) return null
   return {
     ...dimensions,
     contentType: fileName.endsWith('.png') ? 'image/png' : fileName.endsWith('.webp') ? 'image/webp' : 'image/jpeg',
   }
 }
 
-export function decodePhotoDataUrl(value, maximumBytes) {
+export function decodePhotoDataUrl(value, maximumBytes, ratio = STORY_PHOTO_RATIO) {
   if (typeof value !== 'string') throw new HttpError(400, 'La photo est requise.')
   const match = /^data:(image\/(?:jpeg|png|webp));base64,([a-zA-Z0-9+/=\r\n]+)$/.exec(value)
   if (!match || !PHOTO_TYPES.has(match[1])) throw new HttpError(400, 'Format de photo non pris en charge.')
@@ -245,8 +245,10 @@ export function decodePhotoDataUrl(value, maximumBytes) {
     || dimensions.width * dimensions.height > MAX_IMAGE_PIXELS) {
     throw new HttpError(400, 'Les dimensions de cette image ne sont pas prises en charge.')
   }
-  if (Math.abs(dimensions.width / dimensions.height - 9 / 16) > 0.01) {
-    throw new HttpError(400, 'La photo de story doit être au format vertical 9:16.')
+  if (Math.abs(dimensions.width / dimensions.height - ratio) > 0.01) {
+    throw new HttpError(400, ratio === STORY_PHOTO_RATIO
+      ? 'La photo de story doit être au format vertical 9:16.'
+      : 'La photo de publication doit être au format 4:5.')
   }
   return { buffer, extension: PHOTO_TYPES.get(match[1]), ...dimensions }
 }

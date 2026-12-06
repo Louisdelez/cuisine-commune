@@ -7,12 +7,17 @@ import { CountryFlag } from './CountryFlag'
 import { Modal } from './Modal'
 import { RecipeVisual } from './RecipeVisual'
 
-const MAX_CAPTION_LENGTH = 280
 const MAX_OUTPUT_BYTES = 2_000_000
 const MAX_SOURCE_BYTES = 50 * 1024 * 1024
-const STORY_WIDTH = 1080
-const STORY_HEIGHT = 1920
-const STORY_UNIT = 120
+
+export type SocialComposerKind = 'story' | 'post'
+
+/** Stories verticales 9:16 (24 h) ; publications 4:5 persistantes. */
+const FORMATS = {
+  story: { ratioWidth: 9, ratioHeight: 16, maxWidth: 1080, maxHeight: 1920, unit: 120, captionMax: 280, aspect: '9 / 16', label: '9:16 · 1080 × 1920 max.' },
+  post: { ratioWidth: 4, ratioHeight: 5, maxWidth: 1080, maxHeight: 1350, unit: 270, captionMax: 2_200, aspect: '4 / 5', label: '4:5 · 1080 × 1350 max.' },
+} as const
+type PhotoFormat = (typeof FORMATS)[SocialComposerKind]
 
 const hiddenInputStyle: CSSProperties = {
   position: 'absolute',
@@ -28,7 +33,6 @@ const hiddenInputStyle: CSSProperties = {
 
 const previewStyle: CSSProperties = {
   width: 'min(100%, 300px)',
-  aspectRatio: '9 / 16',
   overflow: 'hidden',
   margin: '0 auto',
   borderRadius: 18,
@@ -68,6 +72,8 @@ export interface PublishSocialStoryInput {
 
 export interface SocialStoryComposerProps {
   open: boolean
+  /** « story » par défaut ; « post » pour une publication du fil. */
+  kind?: SocialComposerKind
   user: PublicUser
   recipes: Recipe[]
   initialRecipe: Recipe | null
@@ -131,7 +137,7 @@ async function decodePhoto(file: File): Promise<DecodedImage> {
   }
 }
 
-async function prepareStoryPhoto(file: File): Promise<PreparedPhoto> {
+async function prepareStoryPhoto(file: File, format: PhotoFormat): Promise<PreparedPhoto> {
   if (file.type && !file.type.startsWith('image/')) throw new Error('Choisissez un fichier image.')
   if (file.size > MAX_SOURCE_BYTES) throw new Error('Cette photo est trop volumineuse. Choisissez une image de moins de 50 Mo.')
 
@@ -139,13 +145,13 @@ async function prepareStoryPhoto(file: File): Promise<PreparedPhoto> {
   try {
     if (!decoded.width || !decoded.height) throw new Error('Les dimensions de cette photo sont invalides.')
 
-    const targetRatio = 9 / 16
+    const targetRatio = format.ratioWidth / format.ratioHeight
     const sourceRatio = decoded.width / decoded.height
     const cropWidth = sourceRatio > targetRatio ? decoded.height * targetRatio : decoded.width
     const cropHeight = sourceRatio > targetRatio ? decoded.height : decoded.width / targetRatio
     const sourceX = (decoded.width - cropWidth) / 2
     const sourceY = (decoded.height - cropHeight) / 2
-    const baseUnit = Math.max(1, Math.min(STORY_UNIT, Math.floor(cropWidth / 9), Math.floor(cropHeight / 16)))
+    const baseUnit = Math.max(1, Math.min(format.unit, Math.floor(cropWidth / format.ratioWidth), Math.floor(cropHeight / format.ratioHeight)))
     const reductionSteps = [1, 0.85, 0.7, 0.55, 0.4, 0.3, 0.2]
     const encodings = [
       { type: 'image/webp', qualities: [0.9, 0.82, 0.72, 0.62, 0.5] },
@@ -158,8 +164,8 @@ async function prepareStoryPhoto(file: File): Promise<PreparedPhoto> {
 
     for (const reduction of reductionSteps) {
       const unit = Math.max(1, Math.floor(baseUnit * reduction))
-      const width = Math.min(STORY_WIDTH, unit * 9)
-      const height = Math.min(STORY_HEIGHT, unit * 16)
+      const width = Math.min(format.maxWidth, unit * format.ratioWidth)
+      const height = Math.min(format.maxHeight, unit * format.ratioHeight)
       const canvas = document.createElement('canvas')
       canvas.width = width
       canvas.height = height
@@ -226,12 +232,15 @@ function publishErrorMessage(error: unknown): string {
 
 export function SocialStoryComposer({
   open,
+  kind = 'story',
   user,
   recipes,
   initialRecipe,
   onClose,
   onPublish,
 }: SocialStoryComposerProps) {
+  const format = FORMATS[kind]
+  const isStory = kind === 'story'
   const [photo, setPhoto] = useState<PreparedPhoto | null>(null)
   const [photoError, setPhotoError] = useState('')
   const [processingPhoto, setProcessingPhoto] = useState(false)
@@ -311,7 +320,7 @@ export function SocialStoryComposer({
     setPublishError('')
     setPublished(false)
     try {
-      const prepared = await prepareStoryPhoto(file)
+      const prepared = await prepareStoryPhoto(file, format)
       if (processingSequence.current !== sequence) return
       setPhoto(prepared)
     } catch (error) {
@@ -341,7 +350,7 @@ export function SocialStoryComposer({
     event.preventDefault()
     if (processingPhoto || publishing || published) return
     if (!photo) {
-      setPhotoError('Ajoutez une photo avant de publier la story.')
+      setPhotoError(isStory ? 'Ajoutez une photo avant de publier la story.' : 'Ajoutez une photo avant de publier.')
       return
     }
 
@@ -356,7 +365,7 @@ export function SocialStoryComposer({
           recipeCountry: selectedRecipe.country,
           recipeTitle: selectedRecipe.title,
         } : {}),
-        ...(sharePersonalNote && personalNote ? { sharedNote: personalNote, shareNoteConsent: true } : {}),
+        ...(isStory && sharePersonalNote && personalNote ? { sharedNote: personalNote, shareNoteConsent: true } : {}),
       }
       await onPublish(input)
       setPublished(true)
@@ -368,12 +377,12 @@ export function SocialStoryComposer({
   }
 
   return (
-    <Modal open={open} onClose={closeComposer} eyebrow="Votre cuisine" title="Partager une story" wide>
+    <Modal open={open} onClose={closeComposer} eyebrow="Votre cuisine" title={isStory ? 'Partager une story' : 'Nouvelle publication'} wide>
       <form className="social-story-composer" data-social-story-composer aria-busy={processingPhoto || publishing} onSubmit={submit}>
         <section className="social-story-composer__photo" aria-labelledby={`${photoHelpId}-title`} aria-invalid={Boolean(photoError)} aria-describedby={`${photoHelpId}${photoError ? ` ${photoErrorId}` : ''}`}>
           <div className="recipe-section__heading">
-            <div><p className="eyebrow">Format vertical</p><h3 id={`${photoHelpId}-title`}>Photo de la story</h3></div>
-            <small>9:16 · 1080 × 1920 max.</small>
+            <div><p className="eyebrow">{isStory ? 'Format vertical' : 'Format portrait'}</p><h3 id={`${photoHelpId}-title`}>{isStory ? 'Photo de la story' : 'Photo de la publication'}</h3></div>
+            <small>{format.label}</small>
           </div>
           <p id={photoHelpId}>La photo est obligatoire. Elle sera centrée, cadrée et compressée sur cet appareil avant publication.</p>
 
@@ -415,8 +424,8 @@ export function SocialStoryComposer({
 
           {photo && (
             <div className="social-story-composer__prepared-photo">
-              <figure style={previewStyle} data-story-photo-preview>
-                <img src={photo.dataUrl} alt="Aperçu de votre story au format vertical" style={previewImageStyle} />
+              <figure style={{ ...previewStyle, aspectRatio: format.aspect }} data-story-photo-preview>
+                <img src={photo.dataUrl} alt={isStory ? 'Aperçu de votre story au format vertical' : 'Aperçu de votre publication au format 4:5'} style={previewImageStyle} />
               </figure>
               <div className="social-story-composer__prepared-meta" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '0.55rem', marginTop: '0.65rem' }}>
                 <small><Check size={14} aria-hidden="true" /> {photo.width} × {photo.height} · {formatPreparedSize(photo.bytes)} · {photo.mimeType === 'image/webp' ? 'WebP' : 'JPEG'}</small>
@@ -475,7 +484,7 @@ export function SocialStoryComposer({
             </>
           )}
 
-          {selectedRecipe && personalNote && (
+          {isStory && selectedRecipe && personalNote && (
             <div className="social-story-composer__note-consent" data-story-note-consent>
               <label className="switch-row">
                 <input
@@ -501,26 +510,26 @@ export function SocialStoryComposer({
             id={captionId}
             value={caption}
             rows={4}
-            maxLength={MAX_CAPTION_LENGTH}
+            maxLength={format.captionMax}
             disabled={publishing}
             aria-describedby={captionHelpId}
             placeholder="Racontez ce que vous avez préparé…"
             onChange={(event) => setCaption(event.target.value)}
             data-story-caption
           />
-          <small id={captionHelpId}>{caption.length}/{MAX_CAPTION_LENGTH} caractères</small>
+          <small id={captionHelpId}>{caption.length}/{format.captionMax} caractères</small>
         </section>
 
         {publishError && <p className="form-error" role="alert">{publishError}</p>}
         {publishing && <p className="social-story-composer__status" role="status" aria-live="polite"><LoaderCircle size={17} aria-hidden="true" /> Publication en cours…</p>}
-        {published && <p className="social-story-composer__success" role="status" aria-live="polite"><Check size={18} aria-hidden="true" /> Story publiée.</p>}
+        {published && <p className="social-story-composer__success" role="status" aria-live="polite"><Check size={18} aria-hidden="true" /> {isStory ? 'Story publiée.' : 'Publication en ligne.'}</p>}
 
         <div className="social-story-composer__footer" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'flex-end', gap: '0.65rem' }}>
           <button className="button button--secondary" type="button" disabled={publishing} onClick={closeComposer}>{published ? 'Fermer' : 'Annuler'}</button>
           {!published && (
             <button className="button button--primary" type="submit" disabled={!photo || processingPhoto || publishing}>
               {publishing ? <LoaderCircle size={18} aria-hidden="true" /> : <Send size={18} aria-hidden="true" />}
-              {publishing ? 'Publication…' : 'Publier la story'}
+              {publishing ? 'Publication…' : isStory ? 'Publier la story' : 'Publier'}
             </button>
           )}
         </div>

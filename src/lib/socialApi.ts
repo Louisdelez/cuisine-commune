@@ -12,6 +12,27 @@ export interface PublishSocialStoryInput {
   shareNoteConsent?: boolean
 }
 
+/** Publication persistante d’un compte (photo 4:5, légende, recette facultative). */
+export interface SocialPost {
+  id: string
+  authorId: string
+  authorName: string
+  photoUrl: string
+  caption: string
+  recipeId?: string
+  recipeCountry?: CountryCode
+  recipeTitle?: string
+  createdAt: string
+}
+
+export interface PublishSocialPostInput {
+  photoDataUrl: string
+  caption: string
+  recipeId?: string
+  recipeCountry?: CountryCode
+  recipeTitle?: string
+}
+
 export interface SocialSession {
   author: { id: string; name: string }
 }
@@ -70,6 +91,31 @@ export async function publishSocialStory(user: Pick<PublicUser, 'id' | 'name'>, 
 export async function removeSocialStory(user: Pick<PublicUser, 'id' | 'name'>, storyId: string): Promise<void> {
   await ensureSocialSession(user)
   const response = await apiFetch(`/api/social/stories/${encodeURIComponent(storyId)}`, {
+    method: 'DELETE', headers: csrfHeader(),
+  })
+  if (response.status === 204) return
+  await readApiResponse<ApiErrorPayload>(response)
+}
+
+export async function fetchSocialPosts(before?: string, limit = 20): Promise<{ posts: SocialPost[]; hasMore: boolean }> {
+  const query = new URLSearchParams({ limit: String(limit), ...(before ? { before } : {}) })
+  const response = await apiFetch(`/api/social/posts?${query}`, { headers: { Accept: 'application/json' } })
+  return readApiResponse<{ posts: SocialPost[]; hasMore: boolean }>(response)
+}
+
+export async function publishSocialPost(user: Pick<PublicUser, 'id' | 'name'>, input: PublishSocialPostInput): Promise<SocialPost> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/social/posts', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...csrfHeader() },
+    body: JSON.stringify(input),
+  })
+  return (await readApiResponse<{ post: SocialPost }>(response)).post
+}
+
+export async function removeSocialPost(user: Pick<PublicUser, 'id' | 'name'>, postId: string): Promise<void> {
+  await ensureSocialSession(user)
+  const response = await apiFetch(`/api/social/posts/${encodeURIComponent(postId)}`, {
     method: 'DELETE', headers: csrfHeader(),
   })
   if (response.status === 204) return

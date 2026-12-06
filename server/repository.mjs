@@ -338,7 +338,10 @@ export class PostgresRepository {
       await client.query('BEGIN')
       if (deletionId) await client.query("SELECT pg_advisory_xact_lock(hashtext('cuisine-delete:' || $1::text))", [deletionId])
       if (emailHash) await client.query("SELECT pg_advisory_xact_lock(hashtext('cuisine-account:' || $1))", [emailHash])
-      const files = await client.query('SELECT photo_file FROM cuisine.stories WHERE user_id = $1', [userId])
+      const files = await client.query(`
+        SELECT photo_file FROM cuisine.stories WHERE user_id = $1
+        UNION ALL SELECT photo_file FROM cuisine.posts WHERE user_id = $1
+      `, [userId])
       if (deletionId && emailHash) {
         await client.query(`
           INSERT INTO cuisine.account_deletions(id, deleted_user_id, email_hash)
@@ -426,6 +429,54 @@ export class PostgresRepository {
     return result.rows[0] ?? null
   }
 
+  async listPosts(before, limit) {
+    const result = await this.pool.query(`
+      SELECT * FROM cuisine.posts WHERE created_at < $1
+      ORDER BY created_at DESC, id DESC LIMIT $2
+    `, [before, limit + 1])
+    return { rows: result.rows.slice(0, limit), hasMore: result.rows.length > limit }
+  }
+
+  async createPost(post, limits) {
+    const client = await this.pool.connect()
+    try {
+      await client.query('BEGIN')
+      await client.query("SELECT pg_advisory_xact_lock(hashtext('cuisine-commune-posts-v1'))")
+      const counts = await client.query(`
+        SELECT count(*) FILTER (WHERE user_id = $1)::integer AS author_total,
+          coalesce(sum(photo_bytes), 0)::bigint AS bytes
+        FROM cuisine.posts
+      `, [post.userId])
+      const count = counts.rows[0]
+      if (count.author_total >= limits.perAuthor) throw new HttpError(429, `Vous pouvez avoir au maximum ${limits.perAuthor} publications.`)
+      if (Number(count.bytes) + post.photoBytes > limits.diskBytes) throw new HttpError(507, 'Le stockage des publications est temporairement plein.')
+      const result = await client.query(`
+        INSERT INTO cuisine.posts(
+          id, user_id, author_name, photo_file, photo_bytes, content_type, caption,
+          recipe_id, recipe_country, recipe_title, created_at
+        ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) RETURNING *
+      `, [post.id, post.userId, post.authorName, post.photoFile, post.photoBytes, post.contentType,
+        post.caption, post.recipeId || null, post.recipeCountry || null, post.recipeTitle || null, post.createdAt])
+      await client.query('COMMIT')
+      return result.rows[0]
+    } catch (error) {
+      await client.query('ROLLBACK').catch(() => undefined)
+      throw error
+    } finally {
+      client.release()
+    }
+  }
+
+  async deletePost(postId, userId) {
+    const result = await this.pool.query('DELETE FROM cuisine.posts WHERE id = $1 AND user_id = $2 RETURNING *', [postId, userId])
+    return result.rows[0] ?? null
+  }
+
+  async postForPhoto(photoFile) {
+    const result = await this.pool.query('SELECT * FROM cuisine.posts WHERE photo_file = $1', [photoFile])
+    return result.rows[0] ?? null
+  }
+
   async pruneExpiredStories(now) {
     const result = await this.pool.query('DELETE FROM cuisine.stories WHERE expires_at <= $1 RETURNING photo_file', [now])
     return result.rows.map((row) => row.photo_file)
@@ -495,6 +546,7 @@ export class MemoryRepository {
     this.mutations = new Map()
     this.imports = new Set()
     this.stories = new Map()
+    this.posts = new Map()
     this.legacyImportSources = new Set()
     this.accountDeletions = new Map()
     this.queue = Promise.resolve()
@@ -632,8 +684,9 @@ export class MemoryRepository {
   }
 
   async deleteUser(userId, { deletionId, emailHash } = {}) {
-    const files = [...this.stories.values()].filter((story) => story.user_id === userId).map((story) => story.photo_file)
+    const files = [...this.stories.values(), ...this.posts.values()].filter((entry) => entry.user_id === userId).map((entry) => entry.photo_file)
     for (const [id, story] of this.stories) if (story.user_id === userId) this.stories.delete(id)
+    for (const [id, post] of this.posts) if (post.user_id === userId) this.posts.delete(id)
     for (const [hash, session] of this.sessions) if (session.userId === userId) this.sessions.delete(hash)
     const user = this.users.get(userId)
     if (!user) return { deleted: false, photoFiles: [] }
@@ -681,6 +734,40 @@ export class MemoryRepository {
   async activeStoryForPhoto(photoFile, now) {
     const story = [...this.stories.values()].find((entry) => entry.photo_file === photoFile && Date.parse(entry.expires_at) > Date.parse(now))
     return story ? structuredClone(story) : null
+  }
+
+  async listPosts(before, limit) {
+    const rows = [...this.posts.values()].filter((post) => Date.parse(post.created_at) < Date.parse(before))
+      .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at) || b.id.localeCompare(a.id))
+    return { rows: structuredClone(rows.slice(0, limit)), hasMore: rows.length > limit }
+  }
+
+  async createPost(post, limits) {
+    return this.serialize(() => {
+      const all = [...this.posts.values()]
+      if (all.filter((entry) => entry.user_id === post.userId).length >= limits.perAuthor) throw new HttpError(429, `Vous pouvez avoir au maximum ${limits.perAuthor} publications.`)
+      if (all.reduce((sum, entry) => sum + entry.photo_bytes, 0) + post.photoBytes > limits.diskBytes) throw new HttpError(507, 'Le stockage des publications est temporairement plein.')
+      const row = {
+        id: post.id, user_id: post.userId, author_name: post.authorName,
+        photo_file: post.photoFile, photo_bytes: post.photoBytes, content_type: post.contentType,
+        caption: post.caption, recipe_id: post.recipeId || null, recipe_country: post.recipeCountry || null,
+        recipe_title: post.recipeTitle || null, created_at: post.createdAt,
+      }
+      this.posts.set(row.id, row)
+      return structuredClone(row)
+    })
+  }
+
+  async deletePost(postId, userId) {
+    const post = this.posts.get(postId)
+    if (!post || post.user_id !== userId) return null
+    this.posts.delete(postId)
+    return structuredClone(post)
+  }
+
+  async postForPhoto(photoFile) {
+    const post = [...this.posts.values()].find((entry) => entry.photo_file === photoFile)
+    return post ? structuredClone(post) : null
   }
 
   async pruneExpiredStories(now) {

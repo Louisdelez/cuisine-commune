@@ -7,7 +7,7 @@ import { isIOSDevice } from './lib/platform'
 import { getRecipeHash, parseRecipeHash } from './lib/recipeLinks'
 import { addRecentlyViewedByCountry } from './lib/recipeHistory'
 import { setRecipeNote } from './lib/recipeNotes'
-import { ensureSocialSession, fetchSocialStories, publishSocialStory, removeSocialStory, resetSocialSessionCache, type PublishSocialStoryInput } from './lib/socialApi'
+import { ensureSocialSession, fetchSocialPosts, fetchSocialStories, publishSocialPost, publishSocialStory, removeSocialPost, removeSocialStory, resetSocialSessionCache, type PublishSocialStoryInput, type SocialPost } from './lib/socialApi'
 import { getActiveSocialStories, pruneExpiredSocialStories, replaceCachedSocialStories, subscribeToSocialStories, type SocialStory } from './lib/socialStories'
 import { recipes } from './data/recipes'
 import { removeFlexibleMealOccurrence } from './lib/countryStorage'
@@ -16,7 +16,7 @@ import type { CountrySelection } from './lib/catalogCountry'
 import { mealLabels, type MealType, type PublicUser, type Recipe, type UserPreferences, type WeeklyPlan } from './types'
 import { AppNav, type AppView } from './components/AppNav'
 import { AuthWelcome } from './components/AuthWelcome'
-import { SocialStoryComposer } from './components/SocialStoryComposer'
+import { SocialStoryComposer, type SocialComposerKind } from './components/SocialStoryComposer'
 import { AutoPlanModal, makePlannedMeal, QuickPlanModal, RecipePickerModal } from './components/PlanModals'
 import { HomeView } from './views/HomeView'
 import { CatalogView } from './views/CatalogView'
@@ -71,6 +71,10 @@ export default function App() {
   const [socialServerAvailable, setSocialServerAvailable] = useState(false)
   const [communityAuthorId, setCommunityAuthorId] = useState<string | null>(null)
   const [storyComposerOpen, setStoryComposerOpen] = useState(false)
+  const [composerKind, setComposerKind] = useState<SocialComposerKind>('story')
+  const [socialPosts, setSocialPosts] = useState<SocialPost[]>([])
+  const [socialPostsHasMore, setSocialPostsHasMore] = useState(false)
+  const loadingMorePosts = useRef(false)
   const [storyComposerRecipe, setStoryComposerRecipe] = useState<Recipe | null>(null)
   const [sharedStoryContext, setSharedStoryContext] = useState<SocialStory | null>(null)
   const [catalogCountry, setCatalogCountry] = useState<CountrySelection>('all')
@@ -253,13 +257,16 @@ export default function App() {
       return
     }
     try {
-      const [remoteStories, session] = await Promise.all([
+      const [remoteStories, session, firstPosts] = await Promise.all([
         fetchSocialStories(),
         user.id === 'guest' ? Promise.resolve(null) : ensureSocialSession({ id: user.id, name: user.name }),
+        fetchSocialPosts(),
       ])
       if (!isCurrentRequest()) return
       setCommunityAuthorId(session?.author.id ?? null)
       setSocialStories(replaceCachedSocialStories(remoteStories))
+      setSocialPosts(firstPosts.posts)
+      setSocialPostsHasMore(firstPosts.hasMore)
       setSocialServerAvailable(true)
     } catch {
       if (!isCurrentRequest()) return
@@ -416,14 +423,45 @@ export default function App() {
     showToast(hasNote ? 'Note personnelle enregistrée' : 'Note personnelle supprimée')
   }, [commitUser, showToast])
 
-  const openStoryComposer = useCallback((recipe: Recipe | null = null) => {
+  const openStoryComposer = useCallback((recipe: Recipe | null = null, kind: SocialComposerKind = 'story') => {
+    if (user?.id === 'guest') {
+      showToast('Connectez-vous pour publier sur le Social')
+      return
+    }
     if (!online || !socialServerAvailable) {
       showToast('Le serveur communautaire est indisponible pour le moment')
       return
     }
+    setComposerKind(kind)
     setStoryComposerRecipe(recipe)
     setStoryComposerOpen(true)
-  }, [online, showToast, socialServerAvailable])
+  }, [online, showToast, socialServerAvailable, user?.id])
+
+  const loadMoreSocialPosts = useCallback(async () => {
+    const last = socialPosts.at(-1)
+    if (!last || loadingMorePosts.current) return
+    loadingMorePosts.current = true
+    try {
+      const page = await fetchSocialPosts(last.createdAt)
+      setSocialPosts((current) => [...current, ...page.posts.filter((post) => !current.some((existing) => existing.id === post.id))])
+      setSocialPostsHasMore(page.hasMore)
+    } catch {
+      setSocialPostsHasMore(false)
+    } finally {
+      loadingMorePosts.current = false
+    }
+  }, [socialPosts])
+
+  const handleDeletePost = useCallback(async (post: SocialPost) => {
+    if (!user) return
+    try {
+      await removeSocialPost({ id: user.id, name: user.name }, post.id)
+      setSocialPosts((current) => current.filter((candidate) => candidate.id !== post.id))
+      showToast('Publication supprimée')
+    } catch (error) {
+      showToast(error instanceof Error ? error.message : 'Impossible de supprimer cette publication')
+    }
+  }, [showToast, user?.id, user?.name])
 
   const closeStoryComposer = useCallback(() => {
     setStoryComposerOpen(false)
@@ -432,6 +470,15 @@ export default function App() {
 
   const handlePublishStory = useCallback(async (input: PublishSocialStoryInput) => {
     if (!user) throw new Error('Connectez-vous avant de publier une story.')
+    if (composerKind === 'post') {
+      const { sharedNote: _note, shareNoteConsent: _consent, ...postInput } = input
+      const post = await publishSocialPost({ id: user.id, name: user.name }, postInput)
+      setCommunityAuthorId(post.authorId)
+      setSocialPosts((current) => [post, ...current])
+      closeStoryComposer()
+      showToast('Publication en ligne')
+      return
+    }
     try {
       const story = await publishSocialStory({ id: user.id, name: user.name }, input)
       setCommunityAuthorId(story.authorId)
@@ -443,7 +490,7 @@ export default function App() {
       setSocialServerAvailable(false)
       throw error
     }
-  }, [closeStoryComposer, showToast, user?.id, user?.name])
+  }, [closeStoryComposer, composerKind, showToast, user?.id, user?.name])
 
   const handleDeleteStory = useCallback(async (story: SocialStory) => {
     if (!user) return
@@ -576,7 +623,7 @@ export default function App() {
           {view === 'home' && <HomeView user={user} recipes={recipes} onNavigate={changeView} onExploreCountry={(country) => { setCatalogCountry(country); changeView('recipes') }} onOpenRecipe={openRecipe} onFavorite={toggleFavorite} onAutoPlan={() => { setAutoPlanDate(new Date()); changeView('planner'); setAutoPlanOpen(true) }} />}
           {view === 'recipes' && <CatalogView recipes={recipes} user={user} initialCountry={catalogCountry} onCountryChange={setCatalogCountry} onOpenRecipe={openRecipe} onFavorite={toggleFavorite} />}
           {view === 'planner' && <PlannerView user={user} recipes={recipes} weekDate={weekDate} onWeekChange={setWeekDate} onSavePlan={savePlan} onPick={(date, meal, occurrence) => setPickerTarget({ date, meal, occurrence })} onExtraMealCount={updateExtraMealCount} onRemoveExtraMeal={removeExtraMealSlot} onOpenRecipe={openRecipe} onAutoPlan={(date = weekDate) => { setAutoPlanDate(date); setAutoPlanOpen(true) }} />}
-          {view === 'social' && <SocialView user={user} recipes={recipes} stories={socialStories} currentAuthorId={communityAuthorId} loading={socialLoading} offline={!online || !socialServerAvailable} onCreateStory={() => openStoryComposer(null)} onDeleteStory={handleDeleteStory} onOpenRecipe={openRecipeFromStory} />}
+          {view === 'social' && <SocialView user={user} recipes={recipes} stories={socialStories} posts={socialPosts} postsHasMore={socialPostsHasMore} currentAuthorId={communityAuthorId} loading={socialLoading} offline={!online || !socialServerAvailable} onCreate={(kind) => openStoryComposer(null, kind)} onDeleteStory={handleDeleteStory} onDeletePost={handleDeletePost} onLoadMorePosts={loadMoreSocialPosts} onOpenRecipe={(recipe, story) => (story ? openRecipeFromStory(recipe, story) : openRecipe(recipe))} onFavorite={toggleFavorite} />}
           {view === 'shopping' && <ShoppingListView user={user} recipes={recipes} initialAnchor={weekDate} onToggleItem={toggleShoppingItem} onClearScope={clearShoppingScope} onOpenPlanner={(date) => { setWeekDate(date); changeView('planner') }} />}
           {view === 'favorites' && <CatalogView recipes={recipes} user={user} onOpenRecipe={openRecipe} onFavorite={toggleFavorite} favoritesOnly />}
           {view === 'profile' && <ProfileView user={user} syncStatus={profileSyncStatus} pendingSyncCount={accountPendingSyncCount} onPreferences={savePreferences} onExit={handleExit} onDelete={handleDeleteAccount} canInstall={Boolean(installPrompt)} onInstall={handleInstall} onToast={showToast} />}
@@ -604,7 +651,7 @@ export default function App() {
       </div>
 
       <QuickPlanModal open={Boolean(quickPlanRecipe)} onClose={() => setQuickPlanRecipe(null)} recipe={quickPlanRecipe} onConfirm={addRecipeToDate} />
-      <SocialStoryComposer open={storyComposerOpen} user={user} recipes={recipes} initialRecipe={storyComposerRecipe} onClose={closeStoryComposer} onPublish={handlePublishStory} />
+      <SocialStoryComposer open={storyComposerOpen} kind={composerKind} user={user} recipes={recipes} initialRecipe={storyComposerRecipe} onClose={closeStoryComposer} onPublish={handlePublishStory} />
       <div className={`toast ${selectedRecipe ? 'toast--recipe' : ''} ${toast ? 'is-visible' : ''}`} aria-live="polite">{toast}</div>
     </>
   )
