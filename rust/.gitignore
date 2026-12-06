@@ -2,3 +2,4 @@
 /prototype/dist/
 # Index exporté depuis l’application actuelle (node scripts/export-catalog-index.mjs).
 /prototype/public/catalogue.json
+/donnees/
