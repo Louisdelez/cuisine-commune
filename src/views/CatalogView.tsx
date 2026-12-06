@@ -1,6 +1,6 @@
 import { useDeferredValue, useEffect, useMemo, useState } from 'react'
 import { ArrowUpDown, Search, SlidersHorizontal, UtensilsCrossed, X } from 'lucide-react'
-import { normalizeText } from '../lib/text'
+import { recipeSearchScore, searchTokens } from '../lib/recipeSearch'
 import type { MealType, PublicUser, Recipe } from '../types'
 import { mealLabels } from '../types'
 import { CountryFilter } from '../components/CountryFilter'
@@ -40,7 +40,6 @@ function diversifyFamilies(items: Recipe[]): Recipe[] {
 
 const numberFormat = new Intl.NumberFormat('fr-FR')
 const countryOrder = new Map(countryCodes.map((country, index) => [country, index]))
-const searchTextCache = new WeakMap<Recipe, string>()
 const sortOptions = [
   { value: 'popular', label: 'Les plus quotidiennes' },
   { value: 'quick', label: 'Les plus rapides' },
@@ -48,18 +47,6 @@ const sortOptions = [
   { value: 'country', label: 'Pays puis ordre A–Z' },
 ] as const
 const dietOptions = ['Tous', 'Végétarien', 'Végétalien', 'Pescétarien'].map((value) => ({ value, label: value }))
-
-function getRecipeSearchText(recipe: Recipe): string {
-  const cached = searchTextCache.get(recipe)
-  if (cached) return cached
-  const searchable = normalizeText([
-    recipe.title, recipe.nativeTitle, recipe.romanizedTitle, recipe.category, recipe.mainIngredient,
-    countries[recipe.country].name, countries[recipe.country].adjective,
-    ...recipe.tags, ...recipe.ingredients.map((ingredient) => ingredient.item),
-  ].join(' '))
-  searchTextCache.set(recipe, searchable)
-  return searchable
-}
 
 export function CatalogView({ recipes, user, onOpenRecipe, onFavorite, favoritesOnly = false, initialCountry = 'all', onCountryChange }: CatalogViewProps) {
   const [query, setQuery] = useState('')
@@ -91,16 +78,24 @@ export function CatalogView({ recipes, user, onOpenRecipe, onFavorite, favorites
   }, [categories, category])
 
   const filtered = useMemo(() => {
-    const normalizedQuery = normalizeText(deferredQuery)
+    const tokens = searchTokens(deferredQuery)
+    const scores = new Map<Recipe, number>()
     const result = countryRecipes.filter((recipe) => {
       if (meal !== 'all' && !recipe.mealTypes.includes(meal)) return false
       if (category !== 'Toutes' && recipe.category !== category) return false
       if (maxTime < 120 && recipe.totalTime > maxTime) return false
       if (diet !== 'Tous' && !recipe.dietary.includes(diet)) return false
-      if (!normalizedQuery) return true
-      return getRecipeSearchText(recipe).includes(normalizedQuery)
+      if (!tokens.length) return true
+      const score = recipeSearchScore(recipe, tokens)
+      if (score) scores.set(recipe, score)
+      return score > 0
     })
     const sorted = result.sort((left, right) => {
+      // Avec une recherche, l’ordre « quotidiennes » devient « les plus pertinentes d’abord ».
+      if (tokens.length && sort === 'popular') {
+        const relevance = (scores.get(right) ?? 0) - (scores.get(left) ?? 0)
+        if (relevance) return relevance
+      }
       if (sort === 'quick') return left.totalTime - right.totalTime
       if (sort === 'alpha') return left.title.localeCompare(right.title, 'fr')
       if (sort === 'country') {
@@ -109,7 +104,7 @@ export function CatalogView({ recipes, user, onOpenRecipe, onFavorite, favorites
       }
       return right.familyScore - left.familyScore || left.totalTime - right.totalTime
     })
-    return sort === 'popular' ? diversifyFamilies(sorted) : sorted
+    return sort === 'popular' && !tokens.length ? diversifyFamilies(sorted) : sorted
   }, [countryRecipes, meal, category, maxTime, diet, deferredQuery, sort])
 
   const activeFilterCount = Number(selectedCountry !== 'all') + Number(meal !== 'all') + Number(category !== 'Toutes') + Number(maxTime < 120) + Number(diet !== 'Tous')

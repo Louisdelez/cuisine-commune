@@ -103,6 +103,24 @@ export async function fetchSocialPosts(before?: string, limit = 20): Promise<{ p
   return readApiResponse<{ posts: SocialPost[]; hasMore: boolean }>(response)
 }
 
+/**
+ * Rafraîchissement du haut du fil : la première page remplace seulement la
+ * même tranche de temps. Les publications plus anciennes déjà chargées par le
+ * défilement sont gardées, pour que le fil ne saute pas pendant la lecture.
+ */
+export function mergeFirstPostsPage(
+  current: readonly SocialPost[],
+  firstPage: readonly SocialPost[],
+  firstPageHasMore: boolean,
+  currentHasMore: boolean,
+): { posts: SocialPost[]; hasMore: boolean } {
+  if (!firstPageHasMore || !firstPage.length) return { posts: [...firstPage], hasMore: firstPageHasMore }
+  const oldest = firstPage[firstPage.length - 1].createdAt
+  const ids = new Set(firstPage.map((post) => post.id))
+  const older = current.filter((post) => !ids.has(post.id) && post.createdAt < oldest)
+  return { posts: [...firstPage, ...older], hasMore: older.length ? currentHasMore : firstPageHasMore }
+}
+
 export async function publishSocialPost(user: Pick<PublicUser, 'id' | 'name'>, input: PublishSocialPostInput): Promise<SocialPost> {
   await ensureSocialSession(user)
   const response = await apiFetch('/api/social/posts', {
@@ -196,6 +214,65 @@ export async function removeSocialComment(user: Pick<PublicUser, 'id' | 'name'>,
   const response = await apiFetch(`/api/social/comments/${encodeURIComponent(commentId)}`, { method: 'DELETE', headers: csrfHeader() })
   if (response.status === 204) return
   await readApiResponse<ApiErrorPayload>(response)
+}
+
+/* ---------- Signalements et modération ---------- */
+
+/** Ce qu’on peut signaler : une publication, un commentaire, une story ou un compte. */
+export type SocialReportTarget = `post:${string}` | `comment:${string}` | `story:${string}` | `user:${string}`
+export type SocialReportReason = 'inapproprie' | 'harcelement' | 'spam' | 'autre'
+
+export const socialReportReasons: { value: SocialReportReason; label: string }[] = [
+  { value: 'inapproprie', label: 'Contenu choquant ou inapproprié' },
+  { value: 'harcelement', label: 'Harcèlement ou propos haineux' },
+  { value: 'spam', label: 'Spam ou arnaque' },
+  { value: 'autre', label: 'Autre chose' },
+]
+
+export interface SocialModerationReport {
+  target: SocialReportTarget
+  kind: 'post' | 'comment' | 'story' | 'user'
+  reports: number
+  reasons: SocialReportReason[]
+  firstAt: string
+  lastAt: string
+  details?: string
+  preview: { authorId: string; authorName: string; text?: string; photoUrl?: string } | null
+}
+
+export async function fetchReportedTargets(user: Pick<PublicUser, 'id' | 'name'>): Promise<SocialReportTarget[]> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/social/reports', { headers: { Accept: 'application/json' } })
+  return (await readApiResponse<{ targets: SocialReportTarget[] }>(response)).targets
+}
+
+export async function reportSocialContent(user: Pick<PublicUser, 'id' | 'name'>, target: SocialReportTarget, reason: SocialReportReason, details?: string): Promise<void> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/social/reports', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', ...csrfHeader() },
+    body: JSON.stringify({ target, reason, ...(details?.trim() ? { details: details.trim() } : {}) }),
+  })
+  await readApiResponse<{ target: string }>(response)
+}
+
+export async function fetchModerationStatus(user: Pick<PublicUser, 'id' | 'name'>): Promise<boolean> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/admin/status', { headers: { Accept: 'application/json' } })
+  return (await readApiResponse<{ admin: boolean }>(response)).admin
+}
+
+export async function fetchModerationReports(user: Pick<PublicUser, 'id' | 'name'>): Promise<SocialModerationReport[]> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/admin/reports', { headers: { Accept: 'application/json' } })
+  return (await readApiResponse<{ reports: SocialModerationReport[] }>(response)).reports
+}
+
+export async function decideModerationReport(user: Pick<PublicUser, 'id' | 'name'>, target: SocialReportTarget, action: 'retirer' | 'garder'): Promise<void> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/admin/reports', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', ...csrfHeader() }, body: JSON.stringify({ target, action }),
+  })
+  await readApiResponse<{ target: string }>(response)
 }
 
 export async function fetchSocialFollowing(user: Pick<PublicUser, 'id' | 'name'>): Promise<SocialFollowTarget[]> {

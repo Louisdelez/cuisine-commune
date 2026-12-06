@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { BadgeCheck, Bookmark, Camera, ChevronLeft, Grid3x3, Heart, Menu, Plus, SquarePlus } from 'lucide-react'
+import { BadgeCheck, Bookmark, Camera, ChevronLeft, Flag, Grid3x3, Heart, Menu, Plus, SquarePlus } from 'lucide-react'
 import { countries } from '../data/countries'
 import { fetchSocialAuthorPosts, fetchSocialProfile, type SocialPost, type SocialProfileStats } from '../lib/socialApi'
 import { countryAccounts, recipeImageUrl } from '../lib/socialCountryFeed'
@@ -140,6 +140,9 @@ export function SocialProfileScreen({ profile, isOwn = false, onBack, onOpenSett
           {isOwn && <button type="button" className="ig-profile__bar-button" aria-label="Créer" onClick={() => onCreate('post')}><SquarePlus size={26} aria-hidden="true" /></button>}
           {isOwn && <button type="button" className="ig-profile__bar-button" aria-label="Notifications" onClick={social.openActivity}><Heart size={26} aria-hidden="true" /></button>}
           {isOwn && onOpenSettings && <button type="button" className="ig-profile__bar-button" aria-label="Paramètres et activité" onClick={onOpenSettings} data-profile-settings><Menu size={28} aria-hidden="true" /></button>}
+          {!isOwn && profile.target.startsWith('user:') && social.interactions.enabled && (
+            <button type="button" className="ig-profile__bar-button" aria-label="Signaler ce compte" onClick={() => social.openReport(profile.target as `user:${string}`, 'ce compte')} data-profile-report><Flag size={22} aria-hidden="true" /></button>
+          )}
         </span>
       </header>
 

@@ -10,6 +10,7 @@ import type { SocialStory } from '../lib/socialStories'
 import { useSocialInteractions, type SocialInteractions } from '../lib/useSocialInteractions'
 import { MeshiSelectField } from '../components/MeshiSelectField'
 import { Modal } from '../components/Modal'
+import { ModerationPanel } from '../components/ModerationPanel'
 
 interface ProfileSettingsProps {
   user: PublicUser
@@ -79,7 +80,7 @@ export function ProfileView(props: ProfileViewProps) {
         {user.id === 'guest' && (
           <section className="ig-profile__guest">
             <strong>Créez votre compte</strong>
-            <p>Publiez vos plats, suivez d’autres comptes et retrouvez votre profil sur tous vos appareils.</p>
+            <p>Publiez vos plats, suivez d’autres comptes et retrouvez votre compte sur tous vos appareils. Les favoris et le planning du mode découverte restent dans ce navigateur.</p>
             <button type="button" className="ig-profile__button ig-profile__button--primary" onClick={props.onExit}>Créer un compte</button>
           </section>
         )}
@@ -208,13 +209,14 @@ function ProfileSettings({ user, syncStatus, pendingSyncCount = 0, onPreferences
 
       {isGuest && (
         <section className="guest-upgrade">
-          <div><span><UserRound size={22} /></span><div><p className="eyebrow">Conserver votre espace</p><h2>Créez votre compte</h2><p>Retrouvez ce profil sur vos appareils et protégez-le avec un mot de passe.</p></div></div>
+          <div><span><UserRound size={22} /></span><div><p className="eyebrow">Mode découverte</p><h2>Créez votre compte</h2><p>Vos choix actuels restent dans ce navigateur : un nouveau compte repart de zéro, puis vous suit sur tous vos appareils.</p></div></div>
           <button className="button button--primary" type="button" onClick={onExit}>Créer un compte</button>
         </section>
       )}
 
       <div className="profile-layout">
         <div>
+          {!isGuest && <ModerationPanel user={user} onToast={onToast} />}
           <section className="profile-section">
             <div className="profile-section__heading"><span><UsersRound size={20} /></span><div><p className="eyebrow">Personnalisation</p><h2>Votre foyer</h2></div></div>
             <div className="settings-grid settings-grid--profile">

@@ -1,7 +1,8 @@
 import puppeteer from 'puppeteer-core'
+import { browserPath } from './browser-path.mjs'
 
 const baseUrl = process.env.CUISINE_COMMUNE_URL ?? process.env.MIATLAS_URL ?? process.env.MESHI_URL ?? 'http://127.0.0.1:4173'
-const chromePath = process.env.CHROME_PATH ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+const chromePath = browserPath()
 const viewports = [
   [320, 568],
   [360, 640],
@@ -468,7 +469,7 @@ try {
       ['Social', '.social-view'],
       ['Courses', '.shopping-view'],
       ['Favoris', '.catalog-view'],
-      ['Profil', '.profile-view'],
+      ['Profil', '.profile-view--ig'],
     ]) {
       await openView(label, selector)
       await assertNoPageOverflow(`${label} ${width}x${height}`)
@@ -488,10 +489,13 @@ try {
       if (label === 'Social') {
         await page.click('[data-social-create]')
         await page.waitForSelector('[data-social-create-story]', { visible: true })
-        await page.click('[data-social-create-story]')
-        const guestToast = await page.waitForSelector('[data-social-story-composer], .toast', { visible: true })
-        const opened = await guestToast.evaluate((element) => element.hasAttribute('data-social-story-composer'))
-        if (opened) {
+        // Le panneau « Créer » monte du bas : attendre la fin de l’animation.
+        await new Promise((resolve) => setTimeout(resolve, 450))
+        await page.$eval('[data-social-create-story]', (element) => element.click())
+        // Le compte du test est connecté : le créateur doit s’ouvrir (un message
+        // d’accueil encore affiché ne doit pas être pris pour un refus).
+        await page.waitForSelector('[data-social-story-composer]', { visible: true })
+        {
           await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))))
           await new Promise((resolve) => setTimeout(resolve, 350))
           await assertNoPageOverflow(`Créateur Social ${width}x${height}`)
@@ -525,6 +529,10 @@ try {
         }
       }
       if (label === 'Profil' && ((width === 320 && height === 568) || (width === 820 && height === 1180) || (width === 1920 && height === 1080))) {
+        // Réglages : page « Paramètres et activité », ouverte par le menu ☰ du profil.
+        await page.click('[data-profile-settings]')
+        await page.waitForSelector('.profile-view')
+        await assertNoPageOverflow(`Paramètres ${width}x${height}`)
         for (const [name, expectedValues] of [
           ['profile-household', ['1', '2', '3', '4', '5', '6', '7', '8']],
           ['profile-max-time', ['20', '30', '45', '60', '90']],
@@ -934,6 +942,8 @@ try {
   assert(errors.length === 0, `Erreurs navigateur : ${errors.join(' | ')}`)
   console.log(JSON.stringify({ status: 'ok', viewports: report }, null, 2))
 } catch (error) {
+  await page.screenshot({ path: '/tmp/meshi-responsive-echec.png' }).catch(() => undefined)
+  error.message = `${error.message} (écran au moment de l’échec : /tmp/meshi-responsive-echec.png, ${page.viewport()?.width}x${page.viewport()?.height})`
   failure = error
 } finally {
   const chromeProcess = browser.process()

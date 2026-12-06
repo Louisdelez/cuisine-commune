@@ -1,13 +1,17 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { PublicUser } from '../types'
 import {
+  fetchReportedTargets,
   fetchSocialEngagement,
   fetchSocialFollowing,
+  reportSocialContent,
   setSocialFollow,
   setSocialLike,
   type SocialContentTarget,
   type SocialEngagement,
   type SocialFollowTarget,
+  type SocialReportReason,
+  type SocialReportTarget,
 } from './socialApi'
 
 export interface SocialInteractions {
@@ -21,6 +25,9 @@ export interface SocialInteractions {
   toggleFollow: (target: SocialFollowTarget) => void
   adjustComments: (target: SocialContentTarget, delta: number) => void
   followerDelta: Record<string, number>
+  /** Contenus et comptes signalés par ce compte : masqués aussitôt pour lui. */
+  reported: ReadonlySet<string>
+  report: (target: SocialReportTarget, reason: SocialReportReason, details?: string) => Promise<boolean>
 }
 
 const EMPTY: SocialEngagement = { likes: 0, comments: 0, liked: false, likedBy: null }
@@ -38,6 +45,7 @@ export function useSocialInteractions(user: PublicUser | null, serverAvailable: 
   const [engagement, setEngagement] = useState<Record<string, SocialEngagement>>({})
   const [following, setFollowing] = useState<Set<string>>(() => new Set())
   const [followerDelta, setFollowerDelta] = useState<Record<string, number>>({})
+  const [reported, setReported] = useState<Set<string>>(() => new Set())
   const requested = useRef(new Set<string>())
   const pending = useRef(new Set<string>())
   const flushTimer = useRef<number | null>(null)
@@ -52,11 +60,15 @@ export function useSocialInteractions(user: PublicUser | null, serverAvailable: 
     setFollowerDelta({})
     if (!user || user.id === 'guest' || !serverAvailable) {
       setFollowing(new Set())
+      setReported(new Set())
       return
     }
     let cancelled = false
     fetchSocialFollowing({ id: user.id, name: user.name })
       .then((targets) => { if (!cancelled) setFollowing(new Set(targets)) })
+      .catch(() => undefined)
+    fetchReportedTargets({ id: user.id, name: user.name })
+      .then((targets) => { if (!cancelled) setReported((current) => new Set([...current, ...targets])) })
       .catch(() => undefined)
     return () => { cancelled = true }
   }, [serverAvailable, user?.id]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -139,7 +151,25 @@ export function useSocialInteractions(user: PublicUser | null, serverAvailable: 
     })
   }, [])
 
+  const report = useCallback(async (target: SocialReportTarget, reason: SocialReportReason, details?: string) => {
+    const current = userRef.current
+    if (!current || current.id === 'guest') { onError('Connectez-vous pour signaler un contenu'); return false }
+    if (!serverAvailable) { onError('Le serveur communautaire est indisponible pour le moment'); return false }
+    setReported((state) => new Set(state).add(target))
+    try {
+      await reportSocialContent({ id: current.id, name: current.name }, target, reason, details)
+      return true
+    } catch (error) {
+      // « Ce contenu n’existe plus » : il reste masqué ; sinon on le réaffiche.
+      if (!(error instanceof Error && /n’existe plus/.test(error.message))) {
+        setReported((state) => { const copy = new Set(state); copy.delete(target); return copy })
+      }
+      onError(error instanceof Error ? error.message : 'Signalement impossible pour le moment')
+      return false
+    }
+  }, [onError, serverAvailable])
+
   return useMemo(() => ({
-    enabled, engagement, following, ensureEngagement, refreshEngagement, toggleLike, toggleFollow, adjustComments, followerDelta,
-  }), [adjustComments, enabled, engagement, ensureEngagement, followerDelta, following, refreshEngagement, toggleFollow, toggleLike])
+    enabled, engagement, following, ensureEngagement, refreshEngagement, toggleLike, toggleFollow, adjustComments, followerDelta, reported, report,
+  }), [adjustComments, enabled, engagement, ensureEngagement, followerDelta, following, refreshEngagement, report, reported, toggleFollow, toggleLike])
 }

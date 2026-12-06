@@ -265,6 +265,34 @@ function parseFollowTarget(value) {
   throw new HttpError(400, 'Compte invalide.')
 }
 
+const REPORT_TARGET = /^(post|comment|story|user):[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
+const REPORT_REASONS = new Set(['inapproprie', 'harcelement', 'spam', 'autre'])
+
+/** Cible d’un signalement : une publication, un commentaire, une story ou un compte. */
+function parseReportTarget(value) {
+  if (typeof value === 'string' && REPORT_TARGET.test(value)) return value
+  throw new HttpError(400, 'Contenu à signaler invalide.')
+}
+
+function reportJson(row) {
+  const preview = row.preview
+  return {
+    target: row.target,
+    kind: row.target.split(':')[0],
+    reports: row.reports,
+    reasons: row.reasons,
+    firstAt: new Date(row.first_at).toISOString(),
+    lastAt: new Date(row.last_at).toISOString(),
+    ...(row.details ? { details: row.details } : {}),
+    preview: preview ? {
+      authorId: preview.user_id,
+      authorName: preview.author_name,
+      ...(preview.text ? { text: preview.text } : {}),
+      ...(preview.photo_file ? { photoUrl: `/uploads/${preview.photo_file}` } : {}),
+    } : null,
+  }
+}
+
 function commentJson(row) {
   return {
     id: row.id,
@@ -380,6 +408,8 @@ export async function createApplicationServer({
   storyReadRateLimit = 10_000,
   cleanupIntervalMs = 60_000,
   requestTimeoutMs = DEFAULT_REQUEST_TIMEOUT_MS,
+  // Adresses e-mail des comptes administrateurs (modération), fournies par la configuration du serveur.
+  adminEmails = [],
   // Comptes Supabase du serveur (createSupabaseAuth) ; null = comptes locaux seulement (tests, dev).
   supabaseAuth = null,
 } = {}) {
@@ -395,6 +425,11 @@ export async function createApplicationServer({
   await importLegacySocialFile(repository, join(resolvedDataDir, 'social-state.json'), uploadsDir, photoLimitBytes)
 
   const authLimiter = createRateLimiter({ maximum: authRateLimit })
+  const administrators = new Set(adminEmails.map((email) => String(email).trim().toLowerCase()).filter(Boolean))
+  const isAdmin = (session) => administrators.has(String(session.user.email ?? '').toLowerCase())
+  const requireAdmin = (session) => {
+    if (!isAdmin(session)) throw new HttpError(403, 'Réservé à l’administrateur.')
+  }
   // Vérifiée avant la limite commune : une seule machine ne peut plus épuiser
   // à elle seule le quota de connexion de tout le monde.
   const authAddressLimiter = createRateLimiter({ maximum: authAddressRateLimit })
@@ -918,6 +953,60 @@ export async function createApplicationServer({
             createdAt: new Date(row.created_at).toISOString(),
           })),
         })
+      }
+
+      /* ---------- Signalements et modération ---------- */
+      if (url.pathname === '/api/social/reports' && request.method === 'GET') {
+        const session = await authenticate(request)
+        return sendJson(response, 200, { targets: await repository.reportedTargets(session.user.id) })
+      }
+
+      if (url.pathname === '/api/social/reports' && request.method === 'POST') {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        interactionLimiter.check(session.user.id, 'Trop d’actions en peu de temps. Réessayez plus tard.')
+        const body = await readJson(request, 4_096)
+        const target = parseReportTarget(body.target)
+        if (target === `user:${session.user.id}`) throw new HttpError(400, 'Vous ne pouvez pas signaler votre propre compte.')
+        if (!REPORT_REASONS.has(body.reason)) throw new HttpError(400, 'Motif de signalement invalide.')
+        const details = body.details === undefined || body.details === null || body.details === ''
+          ? null
+          : cleanText(body.details, 500, 'Précisions', { multiline: true })
+        if (!(await repository.contentExists(target))) throw new HttpError(404, 'Ce contenu n’existe plus.')
+        await repository.addReport({ id: randomUUID(), reporterId: session.user.id, target, reason: body.reason, details })
+        return sendJson(response, 201, { target })
+      }
+
+      if (url.pathname === '/api/admin/status' && request.method === 'GET') {
+        const session = await authenticate(request)
+        return sendJson(response, 200, { admin: isAdmin(session) })
+      }
+
+      if (url.pathname === '/api/admin/reports' && request.method === 'GET') {
+        const session = await authenticate(request)
+        requireAdmin(session)
+        return sendJson(response, 200, { reports: (await repository.openReports(100)).map(reportJson) })
+      }
+
+      if (url.pathname === '/api/admin/reports' && request.method === 'POST') {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        requireAdmin(session)
+        const body = await readJson(request, 4_096)
+        const target = parseReportTarget(body.target)
+        if (!['retirer', 'garder'].includes(body.action)) throw new HttpError(400, 'Décision invalide.')
+        if (body.action === 'retirer') {
+          if (target.startsWith('user:')) throw new HttpError(400, 'Un compte ne se retire pas depuis les signalements.')
+          const removed = await repository.removeContent(target)
+          if (removed?.photoFile) await removePhoto(removed.photoFile).catch(() => undefined)
+        }
+        const resolution = body.action === 'retirer' ? 'retire' : 'conserve'
+        const reports = await repository.resolveReports(target, resolution, session.user.id)
+        return sendJson(response, 200, { target, resolution, reports })
+      }
+
+      if (['/api/social/reports', '/api/admin/status', '/api/admin/reports'].includes(url.pathname)) {
+        throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'GET, POST, OPTIONS' })
       }
 
       if (['/api/social/engagement', '/api/social/likes', '/api/social/comments', '/api/social/follows', '/api/social/profile', '/api/social/activity'].includes(url.pathname)) {

@@ -1,16 +1,18 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { BadgeCheck, BookOpen, Bookmark, ChevronLeft, Ellipsis, Heart, MessageCircle, Repeat2, Send, Trash2, UserRound } from 'lucide-react'
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { BadgeCheck, BookOpen, Bookmark, ChevronLeft, Ellipsis, Flag, Heart, MessageCircle, Repeat2, Send, Trash2, UserRound } from 'lucide-react'
 import { countries } from '../data/countries'
 import {
   addSocialComment,
   fetchSocialActivity,
   fetchSocialComments,
   removeSocialComment,
+  socialReportReasons,
   type SocialActivityItem,
   type SocialComment,
   type SocialContentTarget,
   type SocialFollowTarget,
   type SocialPost,
+  type SocialReportTarget,
 } from '../lib/socialApi'
 import { formatRelativeTime, getAutoStories, type CountryAccount } from '../lib/socialCountryFeed'
 import type { SocialStory } from '../lib/socialStories'
@@ -88,6 +90,10 @@ interface SocialContextValue {
   openComments: (item: FeedItem) => void
   openMenu: (item: FeedItem) => void
   openActivity: () => void
+  /** Ouvre le panneau « Signaler » pour un contenu ou un compte. */
+  openReport: (target: SocialReportTarget, what: string) => void
+  /** Vrai si ce contenu, ou son auteur, a été signalé par ce compte (il lui est alors masqué). */
+  isHidden: (target: string | null, authorId?: string | null) => boolean
   share: (item: FeedItem) => Promise<void>
   onCreate: (kind: SocialCreateKind) => void
   onFavorite: (recipeId: string) => void
@@ -139,6 +145,11 @@ export function SocialHost({
   const [commentsFor, setCommentsFor] = useState<FeedItem | null>(null)
   const [menuFor, setMenuFor] = useState<FeedItem | null>(null)
   const [activityOpen, setActivityOpen] = useState(false)
+  const [reportFor, setReportFor] = useState<{ target: SocialReportTarget; what: string } | null>(null)
+  const reported = interactions.reported
+  const isHidden = useCallback((target: string | null, authorId?: string | null) => (
+    Boolean(target && reported.has(target)) || Boolean(authorId && reported.has(`user:${authorId}`))
+  ), [reported])
   const recipeMap = useMemo(() => new Map(recipes.map((recipe) => [recipe.id, recipe])), [recipes])
   const favorites = useMemo(() => new Set(user.favorites), [user.favorites])
   const own = ownAuthorId ?? user.id
@@ -154,7 +165,7 @@ export function SocialHost({
   }, [])
 
   const storyGroups = useMemo<StoryViewerGroup[]>(() => {
-    const active = stories.filter((story) => Date.parse(story.expiresAt) > now)
+    const active = stories.filter((story) => Date.parse(story.expiresAt) > now && !isHidden(`story:${story.id}`, story.authorId))
       .sort((left, right) => Date.parse(left.createdAt) - Date.parse(right.createdAt))
     const byAuthor = new Map<string, SocialStory[]>()
     for (const story of active) {
@@ -187,7 +198,7 @@ export function SocialHost({
       items: [{ id: auto.id, kind: 'auto' as const, imageUrl: auto.imageUrl, createdAt: auto.createdAt, recipe: auto.recipe }],
     }))
     return [...userGroups, ...autoGroups]
-  }, [now, own, recipeMap, recipes, stories])
+  }, [isHidden, now, own, recipeMap, recipes, stories])
 
   const groupSeen = useCallback((group: StoryViewerGroup) => group.items.every((item) => seen.has(item.id)), [seen])
 
@@ -230,8 +241,10 @@ export function SocialHost({
     openComments: setCommentsFor,
     openMenu: setMenuFor,
     openActivity: () => setActivityOpen(true),
+    openReport: (target, what) => setReportFor({ target, what }),
+    isHidden,
     share, onCreate, onFavorite, onOpenRecipe, onRepost, onToast, renderProfile,
-  }), [favorites, groupSeen, interactions, now, onCreate, onFavorite, onOpenRecipe, onRepost, onToast, openStories, own, recipeMap, recipes, renderProfile, share, storyGroupFor, storyGroups, user])
+  }), [favorites, groupSeen, interactions, isHidden, now, onCreate, onFavorite, onOpenRecipe, onRepost, onToast, openStories, own, recipeMap, recipes, renderProfile, share, storyGroupFor, storyGroups, user])
 
   const menuRecipe = menuFor?.recipe
   const menuOwn = Boolean(menuFor && menuFor.kind === 'user' && menuFor.post.authorId === own)
@@ -262,12 +275,37 @@ export function SocialHost({
             {menuRecipe && <li><button type="button" onClick={() => { setMenuFor(null); onFavorite(menuRecipe.id) }}><Bookmark size={22} aria-hidden="true" /> {favorites.has(menuRecipe.id) ? 'Retirer des favoris' : 'Ajouter aux favoris'}</button></li>}
             <li><button type="button" onClick={() => { setMenuFor(null); setProfiles((stack) => [...stack, authorRef(menuFor)]) }}><UserRound size={22} aria-hidden="true" /> À propos de ce compte</button></li>
             <li><button type="button" onClick={() => { setMenuFor(null); void share(menuFor) }}><Send size={22} aria-hidden="true" /> Partager</button></li>
+            {!menuOwn && menuFor.kind === 'user' && (
+              <li><button type="button" className="is-danger" onClick={() => { setMenuFor(null); setReportFor({ target: `post:${menuFor.post.id}`, what: 'cette publication' }) }} data-social-report-open><Flag size={22} aria-hidden="true" /> Signaler</button></li>
+            )}
             {menuOwn && menuFor.kind === 'user' && onDeletePost && (
               <li><button type="button" className="is-danger" onClick={() => {
                 if (window.confirm('Supprimer cette publication ?')) { onDeletePost(menuFor.post); setMenuFor(null); setPostView(null) }
               }}><Trash2 size={22} aria-hidden="true" /> Supprimer votre publication</button></li>
             )}
           </ul>
+        )}
+      </SocialSheet>
+
+      <SocialSheet open={Boolean(reportFor)} title="Signaler" onClose={() => setReportFor(null)}>
+        {reportFor && (
+          <div className="social-report" data-social-report>
+            <p className="social-report__intro">Pourquoi signalez-vous {reportFor.what} ? Il sera masqué pour vous tout de suite, puis examiné.</p>
+            <ul className="social-create-list social-options">
+              {socialReportReasons.map((reason) => (
+                <li key={reason.value}>
+                  <button type="button" data-social-report-reason={reason.value} onClick={() => {
+                    const current = reportFor
+                    setReportFor(null)
+                    setMenuFor(null)
+                    void interactions.report(current.target, reason.value).then((done) => {
+                      if (done) onToast(current.target.startsWith('user:') ? 'Merci. Ce compte est masqué pour vous et sera examiné.' : 'Merci. Ce contenu est masqué pour vous et sera examiné.')
+                    })
+                  }}>{reason.label}</button>
+                </li>
+              ))}
+            </ul>
+          </div>
         )}
       </SocialSheet>
 
@@ -334,6 +372,8 @@ export function SocialPostCard({ item, index }: { item: FeedItem; index: number 
   const createdAt = isAuto ? item.createdAt : item.post.createdAt
   const following = interactions.following.has(follow)
   const openAuthor = () => social.openProfile(ref)
+
+  if (!isAuto && social.isHidden(target, item.post.authorId)) return null
 
   const likeWithBurst = () => {
     if (!engagement.liked) interactions.toggleLike(target, true)
@@ -467,7 +507,7 @@ function PostCaption({ item, name, open, onExpand, onOpenAuthor }: {
 /* ------------------------------------------------------------------ */
 
 function CommentsPanel({ item, onOpenProfile }: { item: FeedItem; onOpenProfile: (ref: SocialProfileRef) => void }) {
-  const { user, ownAuthorId, interactions, now, onToast } = useSocial()
+  const { user, ownAuthorId, interactions, now, onToast, isHidden, openReport } = useSocial()
   const target = contentTarget(item)
   const [comments, setComments] = useState<SocialComment[]>([])
   const [hasMore, setHasMore] = useState(false)
@@ -544,7 +584,7 @@ function CommentsPanel({ item, onOpenProfile }: { item: FeedItem; onOpenProfile:
             <span>Lancez la conversation.</span>
           </div>
         )}
-        {comments.map((comment) => (
+        {comments.filter((comment) => !isHidden(`comment:${comment.id}`, comment.authorId)).map((comment) => (
           <div className="social-comment" key={comment.id} data-social-comment>
             <button type="button" className="social-comment__avatar" aria-label={`Profil de ${comment.authorName}`} onClick={() => onOpenProfile({ target: `user:${comment.authorId}`, name: comment.authorName })}>
               {comment.authorName.slice(0, 1).toUpperCase()}
@@ -555,6 +595,9 @@ function CommentsPanel({ item, onOpenProfile }: { item: FeedItem; onOpenProfile:
             </div>
             {(comment.authorId === ownAuthorId || postOwner) && (
               <button type="button" className="social-comment__delete" aria-label="Supprimer ce commentaire" onClick={() => void remove(comment)}><Trash2 size={16} aria-hidden="true" /></button>
+            )}
+            {comment.authorId !== ownAuthorId && interactions.enabled && (
+              <button type="button" className="social-comment__delete" aria-label="Signaler ce commentaire" onClick={() => openReport(`comment:${comment.id}`, 'ce commentaire')} data-social-comment-report><Flag size={15} aria-hidden="true" /></button>
             )}
           </div>
         ))}
@@ -583,19 +626,61 @@ function CommentsPanel({ item, onOpenProfile }: { item: FeedItem; onOpenProfile:
 /* Publications ouvertes depuis une grille de profil                    */
 /* ------------------------------------------------------------------ */
 
+/** Nombre de publications ajoutées à chaque fois qu’on approche d’un bord de la liste. */
+const POST_LAYER_PAGE = 10
+
 function PostListLayer({ items, index, title, onBack }: { items: FeedItem[]; index: number; title: string; onBack: () => void }) {
   const { interactions: { ensureEngagement } } = useSocial()
   const listRef = useRef<HTMLDivElement>(null)
+  const topRef = useRef<HTMLDivElement>(null)
+  const bottomRef = useRef<HTMLDivElement>(null)
+  // Seule une fenêtre autour de la photo touchée est affichée (un pays en a 800) ;
+  // elle s’agrandit quand on approche du haut ou du bas.
+  const observable = typeof IntersectionObserver !== 'undefined'
+  const initialRange = useCallback(() => observable
+    ? { start: Math.max(0, index - 2), end: Math.min(items.length, index + POST_LAYER_PAGE) }
+    : { start: 0, end: items.length }, [index, items.length, observable])
+  const [range, setRange] = useState(initialRange)
+  const heightBeforePrepend = useRef<number | null>(null)
 
-  useEffect(() => {
-    ensureEngagement(items.slice(Math.max(0, index - 3), index + 12).map(contentTarget))
-  }, [ensureEngagement, index, items])
+  useEffect(() => { setRange(initialRange()) }, [initialRange])
 
   useEffect(() => {
     const element = listRef.current?.querySelector<HTMLElement>(`[data-post-index="${index}"]`)
     element?.scrollIntoView({ block: 'start' })
   }, [index])
 
+  useEffect(() => {
+    if (!observable) return undefined
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue
+        if (entry.target === bottomRef.current) {
+          setRange((current) => current.end >= items.length ? current : { ...current, end: Math.min(items.length, current.end + POST_LAYER_PAGE) })
+        } else if (entry.target === topRef.current) {
+          setRange((current) => {
+            if (current.start <= 0) return current
+            heightBeforePrepend.current = listRef.current?.scrollHeight ?? null
+            return { ...current, start: Math.max(0, current.start - POST_LAYER_PAGE) }
+          })
+        }
+      }
+    }, { root: listRef.current, rootMargin: '600px 0px' })
+    if (topRef.current) observer.observe(topRef.current)
+    if (bottomRef.current) observer.observe(bottomRef.current)
+    return () => observer.disconnect()
+  }, [items.length, observable])
+
+  // Publications ajoutées au-dessus : garder à l’écran celle qu’on regardait.
+  useLayoutEffect(() => {
+    const before = heightBeforePrepend.current
+    const list = listRef.current
+    if (before === null || !list) return
+    heightBeforePrepend.current = null
+    list.scrollTop += list.scrollHeight - before
+  }, [range.start])
+
+  const visible = items.slice(range.start, range.end)
   return (
     <div className="social-layer" data-social-post-layer>
       <header className="social-layer__bar">
@@ -604,14 +689,19 @@ function PostListLayer({ items, index, title, onBack }: { items: FeedItem[]; ind
         <span aria-hidden="true" />
       </header>
       <div className="social-layer__scroll" ref={listRef}>
+        <div ref={topRef} aria-hidden="true" />
         <div className="social-feed">
-          {items.map((entry, position) => (
-            <div key={entry.id} data-post-index={position}>
-              <EngagementOnView item={entry} />
-              <SocialPostCard item={entry} index={position} />
-            </div>
-          ))}
+          {visible.map((entry, offset) => {
+            const position = range.start + offset
+            return (
+              <div key={entry.id} data-post-index={position}>
+                <EngagementOnView item={entry} />
+                <SocialPostCard item={entry} index={position} />
+              </div>
+            )
+          })}
         </div>
+        <div ref={bottomRef} aria-hidden="true" />
       </div>
     </div>
   )

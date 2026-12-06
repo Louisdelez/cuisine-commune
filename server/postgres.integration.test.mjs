@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { createHash, randomUUID } from 'node:crypto'
+import { readdir } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
@@ -19,9 +20,10 @@ test('migrations et invariants PostgreSQL réels', { skip: !connectionString }, 
   const passwordHash = 'pbkdf2-sha256$600000$AAAAAAAAAAAAAAAAAAAAAA$AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'
   try {
     const migrations = await repository.pool.query('SELECT version FROM cuisine.schema_migrations ORDER BY version')
-    assert.deepEqual(migrations.rows.map((row) => row.version), [
-      '001_initial', '002_story_note_consent', '003_account_deletions', '004_account_deletion_email',
-    ])
+    // Toutes les migrations du dossier, dans l’ordre (la liste grandit avec le projet).
+    const expected = (await readdir(migrationsDir)).filter((file) => /^\d+.*\.sql$/.test(file)).sort().map((file) => file.replace(/\.sql$/, ''))
+    assert.deepEqual(migrations.rows.map((row) => row.version), expected)
+    assert.ok(expected.includes('008_social_reports'))
     const created = await repository.createUser({
       id,
       email,

@@ -2,7 +2,7 @@ import { useCallback, useDeferredValue, useEffect, useId, useMemo, useRef, useSt
 import { createPortal } from 'react-dom'
 import { BookOpen, Camera, ChevronLeft, ChevronRight, Images, LoaderCircle, LockKeyhole, Search, SearchX, SwitchCamera, Trash2, X, Zap, ZapOff } from 'lucide-react'
 import { countries } from '../data/countries'
-import { normalizeText } from '../lib/text'
+import { searchRecipes } from '../lib/recipeSearch'
 import type { CountryCode, PublicUser, Recipe } from '../types'
 import { CountryFlag } from './CountryFlag'
 import { RecipeVisual } from './RecipeVisual'
@@ -407,18 +407,8 @@ export function SocialStoryComposer({
   /* ---------- Recette liée ---------- */
   const recipeCandidates = useMemo(() => {
     if (!open || !pickerOpen) return []
-    const needle = normalizeText(deferredRecipeQuery.trim())
     const favoriteIds = new Set(user.favorites)
-    return recipes
-      .filter((recipe) => !needle || normalizeText([
-        recipe.title,
-        recipe.nativeTitle,
-        recipe.romanizedTitle,
-        recipe.category,
-        recipe.mainIngredient,
-        countries[recipe.country].name,
-      ].join(' ')).includes(needle))
-      .sort((left, right) => Number(favoriteIds.has(right.id)) - Number(favoriteIds.has(left.id)) || right.familyScore - left.familyScore)
+    return searchRecipes(recipes, deferredRecipeQuery, (left, right) => Number(favoriteIds.has(right.id)) - Number(favoriteIds.has(left.id)) || right.familyScore - left.familyScore)
       .slice(0, 30)
   }, [deferredRecipeQuery, open, pickerOpen, recipes, user.favorites])
 
@@ -574,6 +564,7 @@ export function SocialStoryComposer({
           )}
 
           <div className="creator__share-bar">
+            <p className="creator__public" data-creator-public>Visible par tout le monde, même sans compte.</p>
             <button type="submit" className="creator__share" disabled={publishing || processingPhoto}>
               <span className="creator__share-avatar" aria-hidden="true">{initial}</span>
               {publishing ? 'Partage…' : 'Votre story'}
@@ -626,6 +617,7 @@ export function SocialStoryComposer({
             </button>
           </div>
           <div className="creator__share-bar">
+            <p className="creator__public" data-creator-public>Visible par tout le monde, même sans compte.</p>
             <button type="submit" className="creator__publish" disabled={publishing || processingPhoto}>
               {publishing ? <><LoaderCircle size={20} className="creator__spin" aria-hidden="true" /> Partage…</> : 'Partager'}
             </button>

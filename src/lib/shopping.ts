@@ -61,16 +61,45 @@ function normalizeKeyPart(value: string): string {
   return normalizeText(value).replace(/œ/g, 'oe').replace(/\s+/g, ' ')
 }
 
-function canonicalizeUnit(unit?: string): string | undefined {
-  const normalized = normalizeKeyPart(unit ?? '')
-  if (!normalized) return undefined
+/**
+ * Unités ramenées à une seule forme avant d’additionner : masse en grammes,
+ * volume en millilitres, unités de compte au pluriel. « 2 gousses » et
+ * « 1 gousse », ou « 500 g » et « 1 kg », donnent ainsi une seule ligne.
+ */
+const unitConversions: Record<string, { unit: string; factor: number }> = {
+  g: { unit: 'g', factor: 1 }, gramme: { unit: 'g', factor: 1 }, grammes: { unit: 'g', factor: 1 },
+  kg: { unit: 'g', factor: 1000 }, kilo: { unit: 'g', factor: 1000 }, kilos: { unit: 'g', factor: 1000 },
+  kilogramme: { unit: 'g', factor: 1000 }, kilogrammes: { unit: 'g', factor: 1000 },
+  ml: { unit: 'ml', factor: 1 }, millilitre: { unit: 'ml', factor: 1 }, millilitres: { unit: 'ml', factor: 1 },
+  cl: { unit: 'ml', factor: 10 }, centilitre: { unit: 'ml', factor: 10 }, centilitres: { unit: 'ml', factor: 10 },
+  dl: { unit: 'ml', factor: 100 }, decilitre: { unit: 'ml', factor: 100 }, decilitres: { unit: 'ml', factor: 100 },
+  l: { unit: 'ml', factor: 1000 }, litre: { unit: 'ml', factor: 1000 }, litres: { unit: 'ml', factor: 1000 },
+}
 
-  if (['piece', 'pieces'].includes(normalized)) return 'pièces'
-  if (['feuille', 'feuilles'].includes(normalized)) return 'feuilles'
-  if (['gramme', 'grammes'].includes(normalized)) return 'g'
-  if (['millilitre', 'millilitres'].includes(normalized)) return 'ml'
-  if (['litre', 'litres'].includes(normalized)) return 'l'
-  return unit?.trim().toLowerCase() || normalized
+/** Unités de compte : forme du pluriel (clé) et du singulier (affichage d’une seule unité). */
+const countUnits: Record<string, string> = {
+  pièces: 'pièce', feuilles: 'feuille', gousses: 'gousse', pincées: 'pincée', tranches: 'tranche',
+  branches: 'branche', brins: 'brin', sachets: 'sachet', tiges: 'tige', bâtons: 'bâton', pots: 'pot',
+  gouttes: 'goutte', bottes: 'botte', portions: 'portion', rouleaux: 'rouleau', paquets: 'paquet',
+  tours: 'tour', barquettes: 'barquette', doses: 'dose', bouquets: 'bouquet',
+}
+const countUnitByKey = new Map<string, string>(Object.entries(countUnits).flatMap(([plural, singular]) => [
+  [normalizeKeyPart(plural), plural],
+  [normalizeKeyPart(singular), plural],
+]))
+
+function resolveUnit(unit?: string): { unit?: string; factor: number } {
+  const normalized = normalizeKeyPart(unit ?? '')
+  if (!normalized) return { factor: 1 }
+  const conversion = unitConversions[normalized]
+  if (conversion) return conversion
+  const counted = countUnitByKey.get(normalized)
+  if (counted) return { unit: counted, factor: 1 }
+  return { unit: unit?.trim().toLowerCase() || normalized, factor: 1 }
+}
+
+function canonicalizeUnit(unit?: string): string | undefined {
+  return resolveUnit(unit).unit
 }
 
 function canonicalizeItem(item: string): { key: string; label: string } {
@@ -168,7 +197,7 @@ export function aggregateShoppingList(
         if (!item) continue
 
         const canonicalItem = canonicalizeItem(item)
-        const unit = canonicalizeUnit(ingredient.unit)
+        const { unit, factor } = resolveUnit(ingredient.unit)
         const id = getShoppingItemId(canonicalItem.key, unit)
         let target = aggregated.get(id)
         if (!target) {
@@ -186,7 +215,7 @@ export function aggregateShoppingList(
         }
 
         if (ingredient.quantity !== null && Number.isFinite(ingredient.quantity)) {
-          target.quantity = (target.quantity ?? 0) + ingredient.quantity * ratio
+          target.quantity = (target.quantity ?? 0) + ingredient.quantity * factor * ratio
         }
 
         const note = ingredient.note?.trim()
@@ -224,10 +253,8 @@ export function formatShoppingQuantity(quantity: number | null, unit?: string): 
   } else if (canonicalUnit === 'ml' && Math.abs(quantity) >= 1000) {
     displayQuantity = quantity / 1000
     displayUnit = 'l'
-  } else if (canonicalUnit === 'pièces' && Math.abs(quantity) === 1) {
-    displayUnit = 'pièce'
-  } else if (canonicalUnit === 'feuilles' && Math.abs(quantity) === 1) {
-    displayUnit = 'feuille'
+  } else if (canonicalUnit && countUnits[canonicalUnit] && Math.abs(quantity) <= 1) {
+    displayUnit = countUnits[canonicalUnit]
   }
 
   return `${numberFormatter.format(displayQuantity)}${displayUnit ? ` ${displayUnit}` : ''}`

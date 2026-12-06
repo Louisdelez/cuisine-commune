@@ -1,7 +1,8 @@
 import puppeteer from 'puppeteer-core'
+import { browserPath } from './browser-path.mjs'
 
 const baseUrl = process.env.CUISINE_COMMUNE_URL ?? process.env.MIATLAS_URL ?? process.env.MESHI_URL ?? 'http://127.0.0.1:4173'
-const chromePath = process.env.CHROME_PATH ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+const chromePath = browserPath()
 const profilePath = process.env.MESHI_CHROME_PROFILE ?? '/tmp/meshi-pwa-visible'
 
 const browser = await puppeteer.launch({

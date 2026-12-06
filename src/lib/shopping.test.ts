@@ -356,6 +356,30 @@ describe('aggregateShoppingList', () => {
     expect(result.items).toHaveLength(1)
     expect(result.items[0]).toMatchObject({ item: 'carotte', quantity: 3, unit: 'pièces' })
   })
+
+  it('additionne les unités convertibles sur une seule ligne (gousse et gousses, g et kg, dl et l)', () => {
+    const unitRecipes = [
+      recipe('a', 1, [
+        { item: 'ail', quantity: 1, unit: 'gousse' },
+        { item: 'farine', quantity: 500, unit: 'g' },
+        { item: 'lait', quantity: 5, unit: 'dl' },
+        { item: 'sel', quantity: 1, unit: 'pincée' },
+      ]),
+      recipe('b', 1, [
+        { item: 'ail', quantity: 2, unit: 'gousses' },
+        { item: 'farine', quantity: 1, unit: 'kg' },
+        { item: 'lait', quantity: 1, unit: 'l' },
+        { item: 'sel', quantity: 2, unit: 'pincées' },
+      ]),
+    ]
+    const unitPlans: Record<string, WeeklyPlan> = {
+      units: { weekKey: 'units', country: 'JP', slots: { '2026-08-31:lunch': planned('a', 1), '2026-08-31:dinner': planned('b', 1) } },
+    }
+    const { items } = aggregateShoppingList(unitPlans, unitRecipes, getShoppingScope('day', new Date(2026, 7, 31)))
+    expect(items).toHaveLength(4)
+    const byItem = Object.fromEntries(items.map((item) => [item.item, formatShoppingQuantity(item.quantity, item.unit)]))
+    expect(byItem).toEqual({ ail: '3 gousses', farine: '1,5 kg', lait: '1,5 l', sel: '3 pincées' })
+  })
 })
 
 describe('identifiants et formatage', () => {
@@ -371,6 +395,9 @@ describe('identifiants et formatage', () => {
     expect(formatShoppingQuantity(1, 'pièces')).toBe('1 pièce')
     expect(formatShoppingQuantity(2, 'pièce')).toBe('2 pièces')
     expect(formatShoppingQuantity(1, 'feuilles')).toBe('1 feuille')
+    expect(formatShoppingQuantity(1, 'gousses')).toBe('1 gousse')
+    expect(getShoppingItemId('ail', 'gousse')).toBe(getShoppingItemId('ail', 'gousses'))
+    expect(getShoppingItemId('farine', 'kg')).toBe(getShoppingItemId('farine', 'g'))
     expect(formatShoppingQuantity(2.5)).toBe('2,5')
     expect(formatShoppingQuantity(null, 'g')).toBe('')
     expect(formatShoppingQuantity(Number.NaN, 'g')).toBe('')

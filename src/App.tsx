@@ -7,7 +7,7 @@ import { isIOSDevice } from './lib/platform'
 import { getRecipeHash, parseRecipeHash } from './lib/recipeLinks'
 import { addRecentlyViewedByCountry } from './lib/recipeHistory'
 import { setRecipeNote } from './lib/recipeNotes'
-import { ensureSocialSession, fetchSocialPosts, fetchSocialStories, publishSocialPost, publishSocialStory, removeSocialPost, removeSocialStory, resetSocialSessionCache, type PublishSocialStoryInput, type SocialPost } from './lib/socialApi'
+import { ensureSocialSession, fetchSocialPosts, fetchSocialStories, mergeFirstPostsPage, publishSocialPost, publishSocialStory, removeSocialPost, removeSocialStory, resetSocialSessionCache, type PublishSocialStoryInput, type SocialPost } from './lib/socialApi'
 import { getActiveSocialStories, pruneExpiredSocialStories, replaceCachedSocialStories, subscribeToSocialStories, type SocialStory } from './lib/socialStories'
 import { recipes } from './data/recipes'
 import { removeFlexibleMealOccurrence } from './lib/countryStorage'
@@ -75,6 +75,10 @@ export default function App() {
   const [composerKind, setComposerKind] = useState<SocialComposerKind>('story')
   const [socialPosts, setSocialPosts] = useState<SocialPost[]>([])
   const [socialPostsHasMore, setSocialPostsHasMore] = useState(false)
+  const socialPostsRef = useRef(socialPosts)
+  socialPostsRef.current = socialPosts
+  const socialPostsHasMoreRef = useRef(socialPostsHasMore)
+  socialPostsHasMoreRef.current = socialPostsHasMore
   const loadingMorePosts = useRef(false)
   const [storyComposerRecipe, setStoryComposerRecipe] = useState<Recipe | null>(null)
   const [sharedStoryContext, setSharedStoryContext] = useState<SocialStory | null>(null)
@@ -272,8 +276,9 @@ export default function App() {
       if (!isCurrentRequest()) return
       setCommunityAuthorId(session?.author.id ?? null)
       setSocialStories(replaceCachedSocialStories(remoteStories))
-      setSocialPosts(firstPosts.posts)
-      setSocialPostsHasMore(firstPosts.hasMore)
+      const merged = mergeFirstPostsPage(socialPostsRef.current, firstPosts.posts, firstPosts.hasMore, socialPostsHasMoreRef.current)
+      setSocialPosts(merged.posts)
+      setSocialPostsHasMore(merged.hasMore)
       setSocialServerAvailable(true)
     } catch {
       if (!isCurrentRequest()) return

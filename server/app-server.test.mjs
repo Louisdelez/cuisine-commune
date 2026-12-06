@@ -70,6 +70,58 @@ async function register(baseUrl, suffix = 'alice') {
   return { ...result, cookie: cookieFrom(result.response), csrf: result.payload.csrfToken }
 }
 
+test('signaler masque pour soi et laisse l’administrateur retirer ou garder', async (context) => {
+  const { baseUrl } = await fixture(context, { adminEmails: ['Moderation@Example.test'] })
+  const alice = await register(baseUrl, 'report-alice')
+  const bob = await register(baseUrl, 'report-bob')
+  const admin = await register(baseUrl, 'moderation')
+  const aliceId = (await api(baseUrl, '/api/auth/session', { cookie: alice.cookie })).payload.user.id
+  const post = await api(baseUrl, '/api/social/posts', { method: 'POST', cookie: alice.cookie, csrf: alice.csrf, body: { photoDataUrl: POST_PNG, caption: 'À signaler' } })
+  const postTarget = `post:${post.payload.post.id}`
+  const comment = await api(baseUrl, '/api/social/comments', { method: 'POST', cookie: alice.cookie, csrf: alice.csrf, body: { target: postTarget, body: 'Commentaire déplacé' } })
+  const commentTarget = `comment:${comment.payload.comment.id}`
+  const photo = await fetch(`${baseUrl}${post.payload.post.photoUrl}`)
+  assert.equal(photo.status, 200)
+
+  const report = (who, body) => api(baseUrl, '/api/social/reports', { method: 'POST', cookie: who.cookie, csrf: who.csrf, body })
+  assert.equal((await api(baseUrl, '/api/social/reports', { method: 'POST', body: { target: postTarget, reason: 'spam' } })).response.status, 401)
+  assert.equal((await report(bob, { target: postTarget, reason: 'nimporte' })).response.status, 400)
+  assert.equal((await report(bob, { target: 'post:../x', reason: 'spam' })).response.status, 400)
+  assert.equal((await report(alice, { target: `user:${aliceId}`, reason: 'spam' })).response.status, 400)
+  assert.equal((await report(bob, { target: 'post:00000000-0000-4000-8000-000000000000', reason: 'spam' })).response.status, 404)
+  assert.equal((await report(bob, { target: postTarget, reason: 'inapproprie', details: 'Photo choquante' })).response.status, 201)
+  assert.equal((await report(bob, { target: postTarget, reason: 'spam' })).response.status, 201, 'un second signalement du même compte est ignoré sans erreur')
+  assert.equal((await report(admin, { target: postTarget, reason: 'spam' })).response.status, 201)
+  assert.equal((await report(bob, { target: commentTarget, reason: 'harcelement' })).response.status, 201)
+  assert.equal((await report(bob, { target: `user:${aliceId}`, reason: 'autre' })).response.status, 201)
+  assert.deepEqual((await api(baseUrl, '/api/social/reports', { cookie: bob.cookie })).payload.targets.sort(), [commentTarget, postTarget, `user:${aliceId}`].sort())
+
+  // Seul l’administrateur voit et traite les signalements.
+  assert.equal((await api(baseUrl, '/api/admin/status', { cookie: bob.cookie })).payload.admin, false)
+  assert.equal((await api(baseUrl, '/api/admin/status', { cookie: admin.cookie })).payload.admin, true)
+  assert.equal((await api(baseUrl, '/api/admin/reports', { cookie: bob.cookie })).response.status, 403)
+  const open = await api(baseUrl, '/api/admin/reports', { cookie: admin.cookie })
+  assert.equal(open.response.status, 200)
+  assert.equal(open.payload.reports[0].target, postTarget)
+  assert.equal(open.payload.reports[0].reports, 2)
+  assert.deepEqual(open.payload.reports[0].reasons, ['inapproprie', 'spam'])
+  assert.equal(open.payload.reports[0].preview.text, 'À signaler')
+  assert.match(open.payload.reports[0].preview.photoUrl, /^\/uploads\//)
+
+  const decide = (body) => api(baseUrl, '/api/admin/reports', { method: 'POST', cookie: admin.cookie, csrf: admin.csrf, body })
+  assert.equal((await api(baseUrl, '/api/admin/reports', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: postTarget, action: 'retirer' } })).response.status, 403)
+  assert.equal((await decide({ target: `user:${aliceId}`, action: 'retirer' })).response.status, 400)
+  const kept = await decide({ target: commentTarget, action: 'garder' })
+  assert.deepEqual([kept.payload.resolution, kept.payload.reports], ['conserve', 1])
+  const removed = await decide({ target: postTarget, action: 'retirer' })
+  assert.deepEqual([removed.payload.resolution, removed.payload.reports], ['retire', 2])
+  assert.equal((await fetch(`${baseUrl}${post.payload.post.photoUrl}`)).status, 404, 'la photo retirée n’est plus servie')
+  assert.equal((await api(baseUrl, `/api/social/posts?author=${aliceId}`)).payload.posts.length, 0)
+  assert.equal((await api(baseUrl, `/api/social/comments?target=${encodeURIComponent(postTarget)}`)).payload.comments.length, 0)
+  const remaining = (await api(baseUrl, '/api/admin/reports', { cookie: admin.cookie })).payload.reports
+  assert.deepEqual(remaining.map((entry) => entry.target), [`user:${aliceId}`])
+})
+
 test('primitives mot de passe et validation stricte du snapshot', async () => {
   const encoded = await hashPassword('Mot-de-passe-solide-2026')
   assert.match(encoded, new RegExp(`^pbkdf2-sha256\\$${PASSWORD_ITERATIONS}\\$`))

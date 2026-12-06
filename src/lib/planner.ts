@@ -1,6 +1,7 @@
 import { format } from 'date-fns'
 import type { CountryCode, CuisineSelection, MealType, PlanCountry, PlannedMeal, Recipe, UserPreferences, WeeklyPlan } from '../types'
 import { getSlotKey, getWeekKey } from './date'
+import { mentionsIngredient } from './recipeSearch'
 import { getDailyMealSlots, isRecipeRoleEligibleForMeal, parseFlexibleSlotKey } from './mealSlots'
 
 export interface GenerationOptions {
@@ -34,8 +35,9 @@ export function recipeMatchesPreferences(recipe: Recipe, preferences: UserPrefer
   if (preferences.budget !== 'Tous' && recipe.budget !== preferences.budget) return false
   if (preferences.diet !== 'Tous' && !recipe.dietary.includes(preferences.diet)) return false
   if (preferences.excludedAllergens.some((allergen) => recipe.allergens.includes(allergen))) return false
-  const haystack = `${recipe.title} ${recipe.mainIngredient} ${recipe.ingredients.map((ingredient) => ingredient.item).join(' ')}`.toLowerCase()
-  if (preferences.excludedIngredients.some((ingredient) => haystack.includes(ingredient.toLowerCase()))) return false
+  const haystack = `${recipe.title} ${recipe.mainIngredient} ${recipe.ingredients.map((ingredient) => ingredient.item).join(' ')}`
+  // Sans accent ni ligature, par début de mot : « oeuf » écarte « œufs », pas « bœuf ».
+  if (preferences.excludedIngredients.some((ingredient) => mentionsIngredient(haystack, ingredient))) return false
   return true
 }
 

@@ -5,7 +5,7 @@ import { CalendarPlus, Check, Clock3, Globe2, Heart, Lock, Search, SearchX, Spar
 import { getSlotKey, getWeekDays, getWeekKey } from '../lib/date'
 import { getDailyMealSlots, isRecipeRoleEligibleForMeal, mealOrder } from '../lib/mealSlots'
 import { generatePlanRange } from '../lib/planner'
-import { normalizeText } from '../lib/text'
+import { recipeSearchScore, searchTokens } from '../lib/recipeSearch'
 import type { CuisineSelection, MealType, PlannedMeal, PlanningPeriod, PublicUser, Recipe, UserPreferences, WeeklyPlan } from '../types'
 import { mealLabels } from '../types'
 import { Modal } from './Modal'
@@ -71,14 +71,18 @@ export function RecipePickerModal({ open, onClose, date, meal, recipes, user, on
   const favoriteIds = useMemo(() => new Set(user.favorites), [user.favorites])
   const candidates = useMemo(() => {
     if (!open) return []
-    const needle = normalizeText(deferredQuery)
+    const tokens = searchTokens(deferredQuery)
+    const scores = new Map<Recipe, number>()
     return recipes.filter((recipe) => {
       if (country !== 'ALL' && recipe.country !== country) return false
       if (!recipe.mealTypes.includes(meal) || !isRecipeRoleEligibleForMeal(recipe.role, meal)) return false
       if (quickOnly && recipe.totalTime > 25) return false
-      if (!needle) return true
-      return normalizeText(`${recipe.title} ${recipe.romanizedTitle} ${recipe.mainIngredient} ${recipe.tags.join(' ')}`).includes(needle)
-    }).sort((left, right) => Number(favoriteIds.has(right.id)) - Number(favoriteIds.has(left.id)) || right.familyScore - left.familyScore)
+      if (!tokens.length) return true
+      const score = recipeSearchScore(recipe, tokens)
+      if (score) scores.set(recipe, score)
+      return score > 0
+    }).sort((left, right) => (scores.get(right) ?? 0) - (scores.get(left) ?? 0)
+      || Number(favoriteIds.has(right.id)) - Number(favoriteIds.has(left.id)) || right.familyScore - left.familyScore)
   }, [recipes, meal, quickOnly, deferredQuery, favoriteIds, country, open])
 
   useEffect(() => {

@@ -1,7 +1,8 @@
 import puppeteer from 'puppeteer-core'
+import { browserPath } from './browser-path.mjs'
 
 const baseUrl = process.env.CUISINE_COMMUNE_URL ?? process.env.MIATLAS_URL ?? process.env.MESHI_URL ?? 'http://127.0.0.1:4173'
-const chromePath = process.env.CHROME_PATH ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+const chromePath = browserPath()
 
 const browser = await puppeteer.launch({
   executablePath: chromePath,
@@ -830,6 +831,10 @@ try {
   await page.waitForFunction(() => document.querySelectorAll('.recipe-grid .recipe-card').length === 1)
 
   await clickText('Profil')
+  // Depuis le 6 décembre 2026, l’onglet Profil est le profil façon réseau photo ;
+  // les réglages sont dans « Paramètres et activité », ouvert par le menu ☰.
+  await page.waitForSelector('.profile-view--ig')
+  await page.click('[data-profile-settings]')
   await page.waitForSelector('.profile-view')
   await assertNoNativeSelect(page, 'Le profil')
   for (const [name, expectedValues] of [

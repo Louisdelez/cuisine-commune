@@ -589,6 +589,98 @@ export class PostgresRepository {
     return { followers: followers.rows[0].total, following: following.rows[0].total }
   }
 
+  /* ---------- Signalements et modération ---------- */
+  async contentExists(target) {
+    const [kind, id] = target.split(':')
+    const table = { post: 'posts', comment: 'social_comments', story: 'stories', user: 'users' }[kind]
+    if (!table) return false
+    const result = await this.pool.query(`SELECT 1 FROM cuisine.${table} WHERE id = $1`, [id])
+    return result.rowCount > 0
+  }
+
+  async addReport(report) {
+    await this.pool.query(`
+      INSERT INTO cuisine.social_reports(id, reporter_id, target, reason, details)
+      VALUES ($1, $2, $3, $4, $5) ON CONFLICT (reporter_id, target) DO NOTHING
+    `, [report.id, report.reporterId, report.target, report.reason, report.details || null])
+  }
+
+  async reportedTargets(reporterId) {
+    const result = await this.pool.query(
+      'SELECT target FROM cuisine.social_reports WHERE reporter_id = $1 ORDER BY created_at DESC LIMIT 2000',
+      [reporterId],
+    )
+    return result.rows.map((row) => row.target)
+  }
+
+  async openReports(limit) {
+    const result = await this.pool.query(`
+      SELECT target, count(*)::integer AS reports, array_agg(DISTINCT reason ORDER BY reason) AS reasons,
+        min(created_at) AS first_at, max(created_at) AS last_at,
+        (array_agg(details ORDER BY created_at DESC) FILTER (WHERE details IS NOT NULL))[1] AS details
+      FROM cuisine.social_reports WHERE resolved_at IS NULL
+      GROUP BY target ORDER BY count(*) DESC, max(created_at) DESC LIMIT $1
+    `, [limit])
+    const rows = []
+    for (const row of result.rows) rows.push({ ...row, preview: await this.contentPreview(row.target) })
+    return rows
+  }
+
+  async contentPreview(target) {
+    const [kind, id] = target.split(':')
+    const queries = {
+      post: 'SELECT user_id, author_name, caption AS text, photo_file FROM cuisine.posts WHERE id = $1',
+      story: 'SELECT user_id, author_name, caption AS text, photo_file FROM cuisine.stories WHERE id = $1',
+      comment: 'SELECT user_id, author_name, body AS text, NULL::text AS photo_file FROM cuisine.social_comments WHERE id = $1',
+      user: 'SELECT id AS user_id, name AS author_name, NULL::text AS text, NULL::text AS photo_file FROM cuisine.users WHERE id = $1',
+    }
+    const result = await this.pool.query(queries[kind], [id])
+    return result.rows[0] ?? null
+  }
+
+  async resolveReports(target, resolution, moderatorId) {
+    const client = await this.pool.connect()
+    try {
+      await client.query('BEGIN')
+      const resolved = await client.query(`
+        UPDATE cuisine.social_reports SET resolved_at = now(), resolution = $2
+        WHERE target = $1 AND resolved_at IS NULL RETURNING id
+      `, [target, resolution])
+      await client.query(`
+        INSERT INTO cuisine.moderation_log(id, moderator_id, target, action, reports) VALUES ($1, $2, $3, $4, $5)
+      `, [randomUUID(), moderatorId, target, resolution, resolved.rowCount])
+      await client.query('COMMIT')
+      return resolved.rowCount
+    } catch (error) {
+      await client.query('ROLLBACK').catch(() => undefined)
+      throw error
+    } finally {
+      client.release()
+    }
+  }
+
+  /** Retrait par l'administrateur : publication (avec ses J'aime et commentaires), commentaire ou story. */
+  async removeContent(target) {
+    const [kind, id] = target.split(':')
+    if (kind === 'post') {
+      const result = await this.pool.query('DELETE FROM cuisine.posts WHERE id = $1 RETURNING photo_file', [id])
+      if (result.rows[0]) {
+        await this.pool.query('DELETE FROM cuisine.social_likes WHERE target = $1', [target])
+        await this.pool.query('DELETE FROM cuisine.social_comments WHERE target = $1', [target])
+      }
+      return result.rows[0] ? { photoFile: result.rows[0].photo_file } : null
+    }
+    if (kind === 'story') {
+      const result = await this.pool.query('DELETE FROM cuisine.stories WHERE id = $1 RETURNING photo_file', [id])
+      return result.rows[0] ? { photoFile: result.rows[0].photo_file } : null
+    }
+    if (kind === 'comment') {
+      const result = await this.pool.query('DELETE FROM cuisine.social_comments WHERE id = $1 RETURNING id', [id])
+      return result.rows[0] ? { photoFile: null } : null
+    }
+    return null
+  }
+
   async activity(userId, limit) {
     const result = await this.pool.query(`
       SELECT * FROM (
@@ -831,6 +923,7 @@ export class MemoryRepository {
     for (const [key, like] of this.likes) if (like.user_id === userId) this.likes.delete(key)
     for (const [id, comment] of this.comments) if (comment.user_id === userId) this.comments.delete(id)
     for (const [key, follow] of this.follows) if (follow.follower_id === userId || follow.target === `user:${userId}`) this.follows.delete(key)
+    for (const [key, report] of this.reports ?? new Map()) if (report.reporter_id === userId) this.reports.delete(key)
     for (const [hash, session] of this.sessions) if (session.userId === userId) this.sessions.delete(hash)
     const user = this.users.get(userId)
     if (!user) return { deleted: false, photoFiles: [] }
@@ -1007,6 +1100,87 @@ export class MemoryRepository {
       if (follow.target === `user:${userId}`) items.push({ type: 'follow', actor_id: follow.follower_id, actor_name: this.users.get(follow.follower_id)?.name ?? '', post_id: null, photo_file: null, body: null, created_at: follow.created_at })
     }
     return items.sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at)).slice(0, limit)
+  }
+
+  /* ---------- Signalements et modération ---------- */
+  async contentExists(target) {
+    const [kind, id] = target.split(':')
+    const store = { post: this.posts, comment: this.comments, story: this.stories, user: this.users }[kind]
+    return Boolean(store?.has(id))
+  }
+
+  async addReport(report) {
+    this.reports ??= new Map()
+    const key = `${report.reporterId}|${report.target}`
+    if (this.reports.has(key)) return
+    this.reports.set(key, {
+      id: report.id, reporter_id: report.reporterId, target: report.target, reason: report.reason,
+      details: report.details || null, created_at: new Date().toISOString(), resolved_at: null, resolution: null,
+    })
+  }
+
+  async reportedTargets(reporterId) {
+    return [...(this.reports ?? new Map()).values()].filter((report) => report.reporter_id === reporterId).map((report) => report.target)
+  }
+
+  async openReports(limit) {
+    const groups = new Map()
+    for (const report of (this.reports ?? new Map()).values()) {
+      if (report.resolved_at) continue
+      const group = groups.get(report.target) ?? { target: report.target, reports: 0, reasons: new Set(), first_at: report.created_at, last_at: report.created_at, details: null }
+      group.reports += 1
+      group.reasons.add(report.reason)
+      if (report.created_at < group.first_at) group.first_at = report.created_at
+      if (report.created_at >= group.last_at) { group.last_at = report.created_at; group.details = report.details ?? group.details }
+      groups.set(report.target, group)
+    }
+    const rows = [...groups.values()]
+      .sort((a, b) => b.reports - a.reports || b.last_at.localeCompare(a.last_at))
+      .slice(0, limit)
+    return Promise.all(rows.map(async (row) => ({ ...row, reasons: [...row.reasons].sort(), preview: await this.contentPreview(row.target) })))
+  }
+
+  async contentPreview(target) {
+    const [kind, id] = target.split(':')
+    if (kind === 'user') {
+      const user = this.users.get(id)
+      return user ? { user_id: user.id, author_name: user.name, text: null, photo_file: null } : null
+    }
+    const row = { post: this.posts, comment: this.comments, story: this.stories }[kind]?.get(id)
+    if (!row) return null
+    return { user_id: row.user_id, author_name: row.author_name, text: kind === 'comment' ? row.body : row.caption, photo_file: row.photo_file ?? null }
+  }
+
+  async resolveReports(target, resolution, moderatorId) {
+    let count = 0
+    for (const report of (this.reports ?? new Map()).values()) {
+      if (report.target !== target || report.resolved_at) continue
+      report.resolved_at = new Date().toISOString()
+      report.resolution = resolution
+      count += 1
+    }
+    this.moderationLog ??= []
+    this.moderationLog.push({ id: randomUUID(), moderator_id: moderatorId, target, action: resolution, reports: count, created_at: new Date().toISOString() })
+    return count
+  }
+
+  async removeContent(target) {
+    const [kind, id] = target.split(':')
+    if (kind === 'post') {
+      const post = this.posts.get(id)
+      if (!post) return null
+      this.posts.delete(id)
+      this.dropTargetInteractions(target)
+      return { photoFile: post.photo_file }
+    }
+    if (kind === 'story') {
+      const story = this.stories.get(id)
+      if (!story) return null
+      this.stories.delete(id)
+      return { photoFile: story.photo_file }
+    }
+    if (kind === 'comment') return this.comments.delete(id) ? { photoFile: null } : null
+    return null
   }
 
   dropTargetInteractions(target) {
