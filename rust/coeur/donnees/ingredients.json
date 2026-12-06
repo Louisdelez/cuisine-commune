@@ -1,0 +1,2617 @@
+{
+ "version": 1,
+ "rayons": [
+  {
+   "id": "fruits-legumes",
+   "nom": "Fruits et légumes"
+  },
+  {
+   "id": "boucherie",
+   "nom": "Boucherie et volaille"
+  },
+  {
+   "id": "poissonnerie",
+   "nom": "Poissonnerie"
+  },
+  {
+   "id": "cremerie",
+   "nom": "Crèmerie et œufs"
+  },
+  {
+   "id": "fromages",
+   "nom": "Fromages"
+  },
+  {
+   "id": "traiteur",
+   "nom": "Charcuterie et traiteur"
+  },
+  {
+   "id": "boulangerie",
+   "nom": "Boulangerie"
+  },
+  {
+   "id": "epicerie-salee",
+   "nom": "Épicerie salée"
+  },
+  {
+   "id": "epicerie-sucree",
+   "nom": "Épicerie sucrée"
+  },
+  {
+   "id": "epices",
+   "nom": "Épices et condiments"
+  },
+  {
+   "id": "monde",
+   "nom": "Produits du monde"
+  },
+  {
+   "id": "surgeles",
+   "nom": "Surgelés"
+  },
+  {
+   "id": "boissons",
+   "nom": "Boissons"
+  },
+  {
+   "id": "autres",
+   "nom": "Autres"
+  },
+  {
+   "id": "placard",
+   "nom": "Déjà à la maison"
+  }
+ ],
+ "ingredients": {
+  "sel fin": {
+   "nom": "Sel fin",
+   "rayon": "epices",
+   "achat": "paquet"
+  },
+  "farine de ble": {
+   "nom": "Farine de blé",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "beurre doux": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "ail": {
+   "nom": "Ail",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "oeufs": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "lait entier": {
+   "nom": "Lait entier",
+   "rayon": "cremerie",
+   "achat": "l"
+  },
+  "poivre noir": {
+   "nom": "Poivre noir moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "eau": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "sucre": {
+   "nom": "Sucre en poudre",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "huile d’olive": {
+   "nom": "Huile d’olive",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "sucre en poudre": {
+   "nom": "Sucre en poudre",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "oignon": {
+   "nom": "Oignons",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "oignons": {
+   "nom": "Oignons",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "huile de tournesol": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "tomates": {
+   "nom": "Tomates",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "pommes de terre": {
+   "nom": "Pommes de terre",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "persil plat": {
+   "nom": "Persil plat",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "carottes": {
+   "nom": "Carottes",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "coriandre fraiche": {
+   "nom": "Coriandre fraîche",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "huile neutre": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "levure chimique": {
+   "nom": "Levure chimique",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "bouillon de legumes": {
+   "nom": "Bouillon de légumes (cubes)",
+   "rayon": "epices",
+   "achat": "boîte"
+  },
+  "cumin moulu": {
+   "nom": "Cumin moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "jus de citron": {
+   "nom": "Citrons",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "oignon jaune": {
+   "nom": "Oignons",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "cannelle moulue": {
+   "nom": "Cannelle moulue",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "eau tiede": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "gingembre frais": {
+   "nom": "Gingembre frais",
+   "rayon": "fruits-legumes",
+   "achat": "g"
+  },
+  "feuilles de laurier": {
+   "nom": "Laurier",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "beurre": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "huile de colza": {
+   "nom": "Huile de colza",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "cebettes": {
+   "nom": "Oignons nouveaux (cébettes)",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "sucre glace": {
+   "nom": "Sucre glace",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "concombre": {
+   "nom": "Concombres",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "paprika doux": {
+   "nom": "Paprika doux",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "citron": {
+   "nom": "Citrons",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "sauce soja": {
+   "nom": "Sauce soja",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "oeuf": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "miel": {
+   "nom": "Miel",
+   "rayon": "epicerie-sucree",
+   "achat": "pot"
+  },
+  "fecule de mais": {
+   "nom": "Fécule de maïs",
+   "rayon": "epicerie-sucree",
+   "achat": "boîte"
+  },
+  "concentre de tomate": {
+   "nom": "Concentré de tomate",
+   "rayon": "epicerie-salee",
+   "achat": "tube"
+  },
+  "graines de sesame": {
+   "nom": "Graines de sésame",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "carotte": {
+   "nom": "Carottes",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "poivre blanc": {
+   "nom": "Poivre blanc",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "origan seche": {
+   "nom": "Origan séché",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "huile de tournesol pour la friture": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "sucre vanille": {
+   "nom": "Sucre vanillé",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "sel": {
+   "nom": "Sel fin",
+   "rayon": "epices",
+   "achat": "paquet"
+  },
+  "noix de muscade rapee": {
+   "nom": "Noix de muscade",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "tomates concassees": {
+   "nom": "Tomates concassées en conserve",
+   "rayon": "epicerie-salee",
+   "achat": "boîte"
+  },
+  "curcuma moulu": {
+   "nom": "Curcuma moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "bouillon de boeuf": {
+   "nom": "Bouillon de bœuf (cubes)",
+   "rayon": "epices",
+   "achat": "boîte"
+  },
+  "huile de sesame": {
+   "nom": "Huile de sésame",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "lait de coco": {
+   "nom": "Lait de coco",
+   "rayon": "monde",
+   "achat": "boîte"
+  },
+  "pommes de terre farineuses": {
+   "nom": "Pommes de terre farineuses",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "extrait de vanille": {
+   "nom": "Extrait de vanille",
+   "rayon": "epicerie-sucree",
+   "achat": "flacon"
+  },
+  "oignons jaunes": {
+   "nom": "Oignons",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "oignon blanc": {
+   "nom": "Oignons blancs",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "echalotes": {
+   "nom": "Échalotes",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "chapelure": {
+   "nom": "Chapelure",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "huile de friture": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "flocons d’avoine": {
+   "nom": "Flocons d’avoine",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "creme entiere": {
+   "nom": "Crème liquide entière",
+   "rayon": "cremerie",
+   "achat": "l"
+  },
+  "tomates mures": {
+   "nom": "Tomates",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "oignon rouge": {
+   "nom": "Oignons rouges",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "huile de moutarde": {
+   "nom": "Huile de moutarde",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "laurier": {
+   "nom": "Laurier",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "riz jasmin": {
+   "nom": "Riz jasmin",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "yaourt nature": {
+   "nom": "Yaourt nature",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "sauce de poisson": {
+   "nom": "Sauce de poisson (nuoc-mâm)",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "citron vert": {
+   "nom": "Citrons verts",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "jaunes d’oeufs": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "levure boulangere": {
+   "nom": "Levure de boulanger sèche",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "laitue": {
+   "nom": "Laitue",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "creme aigre": {
+   "nom": "Crème aigre (smetana)",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "cassonade": {
+   "nom": "Sucre roux (cassonade)",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "zeste de citron": {
+   "nom": "Citrons",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "poivron rouge": {
+   "nom": "Poivrons rouges",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "celeri-branche": {
+   "nom": "Céleri-branche",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "poivre noir moulu": {
+   "nom": "Poivre noir moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "eau froide": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "vin blanc sec": {
+   "nom": "Vin blanc sec",
+   "rayon": "boissons",
+   "achat": "bouteille"
+  },
+  "chou blanc": {
+   "nom": "Chou blanc",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "graines de cumin": {
+   "nom": "Cumin en graines",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "riz japonais cuit": {
+   "nom": "Riz japonais (grain rond)",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "pommes de terre a chair ferme": {
+   "nom": "Pommes de terre à chair ferme",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "ciboule": {
+   "nom": "Oignons nouveaux (cébettes)",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "creme liquide entiere": {
+   "nom": "Crème liquide entière",
+   "rayon": "cremerie",
+   "achat": "l"
+  },
+  "champignons de paris": {
+   "nom": "Champignons de Paris",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "aneth frais": {
+   "nom": "Aneth",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "riz long": {
+   "nom": "Riz long",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "fecule de pomme de terre": {
+   "nom": "Fécule de pomme de terre",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "bouillon de volaille": {
+   "nom": "Bouillon de volaille (cubes)",
+   "rayon": "epices",
+   "achat": "boîte"
+  },
+  "mayonnaise": {
+   "nom": "Mayonnaise",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "raisins secs": {
+   "nom": "Raisins secs",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "ciboulette": {
+   "nom": "Ciboulette",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "riz rond": {
+   "nom": "Riz rond",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "levure boulangere seche": {
+   "nom": "Levure de boulanger sèche",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "pain de campagne": {
+   "nom": "Pain de campagne",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "pois chiches cuits": {
+   "nom": "Pois chiches en conserve",
+   "rayon": "epicerie-salee",
+   "achat": "boîte"
+  },
+  "clous de girofle": {
+   "nom": "Clous de girofle",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "sauce soja claire": {
+   "nom": "Sauce soja",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "piments verts": {
+   "nom": "Piments verts",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "bicarbonate de soude": {
+   "nom": "Bicarbonate alimentaire",
+   "rayon": "epicerie-sucree",
+   "achat": "boîte"
+  },
+  "boeuf hache": {
+   "nom": "Bœuf haché",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "farine de riz": {
+   "nom": "Farine de riz",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "chocolat noir": {
+   "nom": "Chocolat noir pâtissier",
+   "rayon": "epicerie-sucree",
+   "achat": "tablette"
+  },
+  "eau de fleur d’oranger": {
+   "nom": "Eau de fleur d’oranger",
+   "rayon": "epicerie-sucree",
+   "achat": "flacon"
+  },
+  "courgettes": {
+   "nom": "Courgettes",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "gingembre": {
+   "nom": "Gingembre frais",
+   "rayon": "fruits-legumes",
+   "achat": "g"
+  },
+  "menthe fraiche": {
+   "nom": "Menthe fraîche",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "dashi de kombu": {
+   "nom": "Dashi (bouillon japonais)",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "aneth": {
+   "nom": "Aneth",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "riz basmati": {
+   "nom": "Riz basmati",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "levure de boulanger fraiche": {
+   "nom": "Levure de boulanger fraîche",
+   "rayon": "cremerie",
+   "achat": "paquet"
+  },
+  "farine de ble t55": {
+   "nom": "Farine de blé",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "noix de coco rapee": {
+   "nom": "Noix de coco râpée",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "citrons verts": {
+   "nom": "Citrons verts",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "jus de citron vert": {
+   "nom": "Citrons verts",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "poivron vert": {
+   "nom": "Poivrons verts",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "tofu ferme": {
+   "nom": "Tofu ferme",
+   "rayon": "traiteur",
+   "achat": "paquet"
+  },
+  "sauce poisson": {
+   "nom": "Sauce de poisson (nuoc-mâm)",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "huile d’olive vierge extra": {
+   "nom": "Huile d’olive",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "pain de mie": {
+   "nom": "Pain de mie",
+   "rayon": "boulangerie",
+   "achat": "paquet"
+  },
+  "sucre de canne": {
+   "nom": "Sucre roux (cassonade)",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "cuisses de poulet": {
+   "nom": "Cuisses de poulet",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "blancs de poulet": {
+   "nom": "Blancs de poulet",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "mirin": {
+   "nom": "Mirin",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "lait concentre sucre": {
+   "nom": "Lait concentré sucré",
+   "rayon": "epicerie-sucree",
+   "achat": "tube"
+  },
+  "petits pois": {
+   "nom": "Petits pois surgelés",
+   "rayon": "surgeles",
+   "achat": "sachet"
+  },
+  "haricots verts": {
+   "nom": "Haricots verts",
+   "rayon": "fruits-legumes",
+   "achat": "g"
+  },
+  "beurre doux pour graisser": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "smetana": {
+   "nom": "Crème aigre (smetana)",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "ghee": {
+   "nom": "Beurre clarifié (ghee)",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "cacahuetes grillees": {
+   "nom": "Cacahuètes grillées",
+   "rayon": "epicerie-salee",
+   "achat": "sachet"
+  },
+  "eau chaude": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "epinards frais": {
+   "nom": "Épinards frais",
+   "rayon": "fruits-legumes",
+   "achat": "g"
+  },
+  "vinaigre de riz": {
+   "nom": "Vinaigre de riz",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "vinaigre de cidre": {
+   "nom": "Vinaigre de cidre",
+   "rayon": "epices",
+   "achat": "bouteille"
+  },
+  "sucre roux": {
+   "nom": "Sucre roux (cassonade)",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "creme liquide": {
+   "nom": "Crème liquide entière",
+   "rayon": "cremerie",
+   "achat": "l"
+  },
+  "cardamome verte": {
+   "nom": "Cardamome verte",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "gingembre moulu": {
+   "nom": "Gingembre moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "celeri-rave": {
+   "nom": "Céleri-rave",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "cannelle": {
+   "nom": "Cannelle moulue",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "tomate": {
+   "nom": "Tomates",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "pommes": {
+   "nom": "Pommes",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "piment rouge": {
+   "nom": "Piments rouges frais",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "sucre de palme": {
+   "nom": "Sucre de palme",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "cannelle en baton": {
+   "nom": "Cannelle en bâtons",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "aubergines": {
+   "nom": "Aubergines",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "baton de cannelle": {
+   "nom": "Cannelle en bâtons",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "poivre noir du moulin": {
+   "nom": "Poivre noir moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "feuilles de curry": {
+   "nom": "Feuilles de curry",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "thym": {
+   "nom": "Thym frais",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "fromage frais": {
+   "nom": "Fromage frais à tartiner",
+   "rayon": "fromages",
+   "achat": "pot"
+  },
+  "bouillon clair": {
+   "nom": "Bouillon de volaille (cubes)",
+   "rayon": "epices",
+   "achat": "boîte"
+  },
+  "citrons": {
+   "nom": "Citrons",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "chou chinois": {
+   "nom": "Chou chinois",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "porc hache": {
+   "nom": "Porc haché",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "piment rouge en poudre": {
+   "nom": "Piment rouge en poudre",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "jaune d’oeuf": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "paleron de boeuf": {
+   "nom": "Paleron de bœuf",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "gros sel": {
+   "nom": "Gros sel",
+   "rayon": "epices",
+   "achat": "paquet"
+  },
+  "poivre noir en grains": {
+   "nom": "Poivre noir en grains",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "cerneaux de noix": {
+   "nom": "Cerneaux de noix",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "oeuf pour la dorure": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "ghee (beurre clarifie)": {
+   "nom": "Beurre clarifié (ghee)",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "fraises": {
+   "nom": "Fraises",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "beurre doux froid": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "persil frais": {
+   "nom": "Persil plat",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "beurre doux fondu": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "paprika": {
+   "nom": "Paprika doux",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "sirop d’erable": {
+   "nom": "Sirop d’érable",
+   "rayon": "epicerie-sucree",
+   "achat": "bouteille"
+  },
+  "piment vert": {
+   "nom": "Piments verts",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "cacao en poudre non sucre": {
+   "nom": "Cacao en poudre non sucré",
+   "rayon": "epicerie-sucree",
+   "achat": "boîte"
+  },
+  "ketchup": {
+   "nom": "Ketchup",
+   "rayon": "epices",
+   "achat": "bouteille"
+  },
+  "sucre fin": {
+   "nom": "Sucre en poudre",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "poivrons rouges": {
+   "nom": "Poivrons rouges",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "huile de canola": {
+   "nom": "Huile de colza",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "curcuma": {
+   "nom": "Curcuma moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "tomates cerises": {
+   "nom": "Tomates cerises",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "coriandre moulue": {
+   "nom": "Coriandre moulue",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "creme fraiche epaisse": {
+   "nom": "Crème fraîche épaisse",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "vinaigre de vin blanc": {
+   "nom": "Vinaigre de vin blanc",
+   "rayon": "epices",
+   "achat": "bouteille"
+  },
+  "oignons verts": {
+   "nom": "Oignons nouveaux (cébettes)",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "thym seche": {
+   "nom": "Thym séché",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "jambon cuit": {
+   "nom": "Jambon blanc",
+   "rayon": "traiteur",
+   "achat": "paquet"
+  },
+  "oignons nouveaux": {
+   "nom": "Oignons nouveaux (cébettes)",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "gousse de vanille": {
+   "nom": "Gousses de vanille",
+   "rayon": "epicerie-sucree",
+   "achat": "tube"
+  },
+  "fecule de tapioca": {
+   "nom": "Fécule de tapioca",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "bananes": {
+   "nom": "Bananes",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "zeste d’orange": {
+   "nom": "Oranges",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "curcuma en poudre": {
+   "nom": "Curcuma moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "vinaigre blanc": {
+   "nom": "Vinaigre blanc",
+   "rayon": "epices",
+   "achat": "bouteille"
+  },
+  "poireau": {
+   "nom": "Poireaux",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "riz long grain": {
+   "nom": "Riz long",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "lait": {
+   "nom": "Lait entier",
+   "rayon": "cremerie",
+   "achat": "l"
+  },
+  "riz gluant": {
+   "nom": "Riz gluant",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "saindoux": {
+   "nom": "Saindoux",
+   "rayon": "cremerie",
+   "achat": "barquette"
+  },
+  "levure boulangere fraiche": {
+   "nom": "Levure de boulanger fraîche",
+   "rayon": "cremerie",
+   "achat": "paquet"
+  },
+  "graines de moutarde noire": {
+   "nom": "Graines de moutarde noire",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "cheddar rape": {
+   "nom": "Cheddar râpé",
+   "rayon": "fromages",
+   "achat": "sachet"
+  },
+  "poireaux": {
+   "nom": "Poireaux",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "amandes effilees": {
+   "nom": "Amandes effilées",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "oignons rouges": {
+   "nom": "Oignons rouges",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "graines de tournesol": {
+   "nom": "Graines de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "sachet"
+  },
+  "safran": {
+   "nom": "Safran",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "glacons": {
+   "nom": "Glaçons",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "bacon": {
+   "nom": "Bacon",
+   "rayon": "traiteur",
+   "achat": "paquet"
+  },
+  "petits pois surgeles": {
+   "nom": "Petits pois surgelés",
+   "rayon": "surgeles",
+   "achat": "sachet"
+  },
+  "courgette": {
+   "nom": "Courgettes",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "riz blanc": {
+   "nom": "Riz long",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "riz rond coreen": {
+   "nom": "Riz japonais (grain rond)",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "thym frais": {
+   "nom": "Thym frais",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "levure seche de boulanger": {
+   "nom": "Levure de boulanger sèche",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "citronnelle": {
+   "nom": "Citronnelle",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "radis blanc": {
+   "nom": "Radis blanc (daikon)",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "huile de coco": {
+   "nom": "Huile de coco",
+   "rayon": "epicerie-salee",
+   "achat": "pot"
+  },
+  "piments rouges seches": {
+   "nom": "Piments rouges séchés",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "semoule fine de ble": {
+   "nom": "Semoule fine de blé dur",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "jus d’orange": {
+   "nom": "Jus d’orange",
+   "rayon": "boissons",
+   "achat": "bouteille"
+  },
+  "gochugaru": {
+   "nom": "Gochugaru",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "tahini": {
+   "nom": "Tahini",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "garam masala": {
+   "nom": "Garam masala",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "graines de fenugrec": {
+   "nom": "Fenugrec",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "feta": {
+   "nom": "Feta",
+   "rayon": "fromages",
+   "achat": "paquet"
+  },
+  "beurre doux mou": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "feuilles de combava": {
+   "nom": "Feuilles de combava",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "piments oiseaux": {
+   "nom": "Piments oiseaux",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "vinaigre de vin": {
+   "nom": "Vinaigre de vin rouge",
+   "rayon": "epices",
+   "achat": "bouteille"
+  },
+  "pain de seigle": {
+   "nom": "Pain de seigle",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "eau bouillante": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "pousses de soja": {
+   "nom": "Pousses de soja (haricot mungo)",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "coriandre": {
+   "nom": "Coriandre fraîche",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "feuilles de laitue": {
+   "nom": "Laitue",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "noix de muscade": {
+   "nom": "Noix de muscade",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "pain marocain (khobz)": {
+   "nom": "Pain marocain (khobz)",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "noix de cajou": {
+   "nom": "Noix de cajou",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "noix de coco fraiche rapee": {
+   "nom": "Noix de coco fraîche",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "huile d’arachide": {
+   "nom": "Huile d’arachide",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "huile de riz": {
+   "nom": "Huile de riz",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "beurre doux pour la poele": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "laitue iceberg": {
+   "nom": "Laitue iceberg",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "crevettes decortiquees": {
+   "nom": "Crevettes crues décortiquées",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "framboises": {
+   "nom": "Framboises",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "eau glacee": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "epinards": {
+   "nom": "Épinards frais",
+   "rayon": "fruits-legumes",
+   "achat": "g"
+  },
+  "galettes de mais nixtamalise": {
+   "nom": "Tortillas de maïs",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "creme fraiche": {
+   "nom": "Crème fraîche épaisse",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "capres": {
+   "nom": "Câpres",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "viande hachee de boeuf": {
+   "nom": "Bœuf haché",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "piment rouge moulu": {
+   "nom": "Piment rouge en poudre",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "chou-fleur": {
+   "nom": "Chou-fleur",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "cafe moulu": {
+   "nom": "Café moulu",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "feuille de laurier": {
+   "nom": "Laurier",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "pois chiches trempes": {
+   "nom": "Pois chiches secs",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "piments serrano": {
+   "nom": "Piments serrano",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "blancs d’oeufs": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "sirop de riz": {
+   "nom": "Sirop de riz",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "vinaigre de vin rouge": {
+   "nom": "Vinaigre de vin rouge",
+   "rayon": "epices",
+   "achat": "bouteille"
+  },
+  "myrtilles": {
+   "nom": "Myrtilles",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "poitrine de porc": {
+   "nom": "Poitrine de porc",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "epaule de porc": {
+   "nom": "Épaule de porc",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "celeri branche": {
+   "nom": "Céleri-branche",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "huile vegetale": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "pain complet": {
+   "nom": "Pain complet",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "moutarde": {
+   "nom": "Moutarde de Dijon",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "echine de porc": {
+   "nom": "Échine de porc",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "echalote": {
+   "nom": "Échalotes",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "emmental rape": {
+   "nom": "Emmental râpé",
+   "rayon": "fromages",
+   "achat": "sachet"
+  },
+  "moutarde mi-forte": {
+   "nom": "Moutarde mi-forte",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "poivrons verts": {
+   "nom": "Poivrons verts",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "pois chiches secs": {
+   "nom": "Pois chiches secs",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "pain rassis": {
+   "nom": "Pain blanc",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "pommes de terre nouvelles": {
+   "nom": "Pommes de terre nouvelles",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "basilic frais": {
+   "nom": "Basilic frais",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "ciboule fraiche": {
+   "nom": "Oignons nouveaux (cébettes)",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "graines de fenouil": {
+   "nom": "Graines de fenouil",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "tomates concassees en conserve": {
+   "nom": "Tomates concassées en conserve",
+   "rayon": "epicerie-salee",
+   "achat": "boîte"
+  },
+  "pommes acidulees": {
+   "nom": "Pommes acidulées",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "concombres": {
+   "nom": "Concombres",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "farine de seigle": {
+   "nom": "Farine de seigle",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "orge perle": {
+   "nom": "Orge perlé",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "champignons bruns": {
+   "nom": "Champignons bruns",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "fumet de poisson": {
+   "nom": "Fumet de poisson",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "bicarbonate alimentaire": {
+   "nom": "Bicarbonate alimentaire",
+   "rayon": "epicerie-sucree",
+   "achat": "boîte"
+  },
+  "gochujang": {
+   "nom": "Gochujang",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "citron non traite": {
+   "nom": "Citrons",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "vinaigre noir": {
+   "nom": "Vinaigre noir chinois",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "parmesan": {
+   "nom": "Parmesan",
+   "rayon": "fromages",
+   "achat": "g"
+  },
+  "semoule de ble fine": {
+   "nom": "Semoule fine de blé dur",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "vanille": {
+   "nom": "Gousses de vanille",
+   "rayon": "epicerie-sucree",
+   "achat": "tube"
+  },
+  "cardamome moulue": {
+   "nom": "Cardamome moulue",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "crevettes crues decortiquees": {
+   "nom": "Crevettes crues décortiquées",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "farine de mais": {
+   "nom": "Farine de maïs",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "cacao en poudre": {
+   "nom": "Cacao en poudre non sucré",
+   "rayon": "epicerie-sucree",
+   "achat": "boîte"
+  },
+  "avocats": {
+   "nom": "Avocats",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "vermicelles de riz": {
+   "nom": "Vermicelles de riz",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "lardons fumes": {
+   "nom": "Lardons fumés",
+   "rayon": "traiteur",
+   "achat": "barquette"
+  },
+  "olives vertes": {
+   "nom": "Olives vertes dénoyautées",
+   "rayon": "epicerie-salee",
+   "achat": "pot"
+  },
+  "confiture d’airelles": {
+   "nom": "Confiture d’airelles",
+   "rayon": "epicerie-sucree",
+   "achat": "pot"
+  },
+  "crevettes sechees": {
+   "nom": "Crevettes séchées",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "semoule fine": {
+   "nom": "Semoule fine de blé dur",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "feuilles de pandan": {
+   "nom": "Feuilles de pandan",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "levure de boulanger seche": {
+   "nom": "Levure de boulanger sèche",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "beurre pour la poele": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "beurre clarifie": {
+   "nom": "Beurre clarifié (ghee)",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "tomates pelees": {
+   "nom": "Tomates pelées en conserve",
+   "rayon": "epicerie-salee",
+   "achat": "boîte"
+  },
+  "tamarin": {
+   "nom": "Pulpe de tamarin",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "parmesan rape": {
+   "nom": "Parmesan",
+   "rayon": "fromages",
+   "achat": "g"
+  },
+  "pommes de terre fermes": {
+   "nom": "Pommes de terre à chair ferme",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "bouillon de legumes non sale": {
+   "nom": "Bouillon de légumes (cubes)",
+   "rayon": "epices",
+   "achat": "boîte"
+  },
+  "riz sona masuri": {
+   "nom": "Riz sona masuri",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "haricots longs": {
+   "nom": "Haricots kilomètre",
+   "rayon": "fruits-legumes",
+   "achat": "g"
+  },
+  "galettes de mais": {
+   "nom": "Tortillas de maïs",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "riz jasmin cuit": {
+   "nom": "Riz jasmin",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "paprika fume": {
+   "nom": "Paprika fumé",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "eau pour le sirop": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "jaune d’oeuf pour la dorure": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "ciboules": {
+   "nom": "Oignons nouveaux (cébettes)",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "piment de la jamaique moulu": {
+   "nom": "Piment de la Jamaïque moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "sucre blanc": {
+   "nom": "Sucre en poudre",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "brocoli": {
+   "nom": "Brocoli",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "rutabaga": {
+   "nom": "Rutabaga",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "navets": {
+   "nom": "Navets",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "pulpe de tamarin": {
+   "nom": "Pulpe de tamarin",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "romarin frais": {
+   "nom": "Romarin frais",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "sucre pour le caramel": {
+   "nom": "Sucre en poudre",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "farine de ble complete": {
+   "nom": "Farine de blé complète",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "yaourt grec": {
+   "nom": "Yaourt grec",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "sauce tomate": {
+   "nom": "Sauce tomate",
+   "rayon": "epicerie-salee",
+   "achat": "pot"
+  },
+  "farine de pois chiches": {
+   "nom": "Farine de pois chiches",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "yaourt entier": {
+   "nom": "Yaourt nature",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "beurre doux pour servir": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "confiture de fraises": {
+   "nom": "Confiture de fraises",
+   "rayon": "epicerie-sucree",
+   "achat": "pot"
+  },
+  "anis etoile": {
+   "nom": "Anis étoilé (badiane)",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "moutarde de dijon": {
+   "nom": "Moutarde de Dijon",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "haricots noirs cuits": {
+   "nom": "Haricots noirs en conserve",
+   "rayon": "epicerie-salee",
+   "achat": "boîte"
+  },
+  "oeuf pour dorer": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "dattes denoyautees": {
+   "nom": "Dattes dénoyautées",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "levure fraiche": {
+   "nom": "Levure de boulanger fraîche",
+   "rayon": "cremerie",
+   "achat": "paquet"
+  },
+  "riz cuit": {
+   "nom": "Riz rond",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "sucre candi": {
+   "nom": "Sucre candi",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "oeufs durs": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "huile de dende": {
+   "nom": "Huile de palme rouge (dendê)",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "poivre du sichuan": {
+   "nom": "Poivre du Sichuan",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "smen": {
+   "nom": "Smen (beurre fermenté)",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "celeri": {
+   "nom": "Céleri-branche",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "bouquet garni": {
+   "nom": "Bouquet garni",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "pita de ble": {
+   "nom": "Pains pita",
+   "rayon": "boulangerie",
+   "achat": "paquet"
+  },
+  "nori": {
+   "nom": "Feuilles de nori",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "ganjang": {
+   "nom": "Sauce soja",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "pignons de pin": {
+   "nom": "Pignons de pin",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "graines de carvi": {
+   "nom": "Carvi",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "sauce de poisson (nuoc mam)": {
+   "nom": "Sauce de poisson (nuoc-mâm)",
+   "rayon": "monde",
+   "achat": "bouteille"
+  },
+  "poulet hache": {
+   "nom": "Poulet haché",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "cornichons": {
+   "nom": "Cornichons",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "pain gris": {
+   "nom": "Pain gris",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "filets de cabillaud": {
+   "nom": "Filets de cabillaud",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "macaronis": {
+   "nom": "Macaronis",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "chourico de porc": {
+   "nom": "Chouriço",
+   "rayon": "traiteur",
+   "achat": "pièce"
+  },
+  "jaune d’oeuf pour dorer": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "cassonade brune": {
+   "nom": "Sucre roux (cassonade)",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "marjolaine sechee": {
+   "nom": "Marjolaine séchée",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "fromage rape": {
+   "nom": "Emmental râpé",
+   "rayon": "fromages",
+   "achat": "sachet"
+  },
+  "radis daikon": {
+   "nom": "Radis blanc (daikon)",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "cuisses de poulet desossees": {
+   "nom": "Hauts de cuisse de poulet désossés",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "farine de sarrasin": {
+   "nom": "Farine de sarrasin",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "orange non traitee": {
+   "nom": "Oranges",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "potiron": {
+   "nom": "Potiron",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "huile de tournesol pour la poele": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "graines de coriandre": {
+   "nom": "Graines de coriandre",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "babeurre": {
+   "nom": "Babeurre",
+   "rayon": "cremerie",
+   "achat": "l"
+  },
+  "jambon blanc": {
+   "nom": "Jambon blanc",
+   "rayon": "traiteur",
+   "achat": "paquet"
+  },
+  "abricots secs": {
+   "nom": "Abricots secs",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "graines de moutarde": {
+   "nom": "Graines de moutarde",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "amandes mondees": {
+   "nom": "Amandes émondées",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "farine de riz gluant": {
+   "nom": "Farine de riz gluant",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "os de porc": {
+   "nom": "Os de porc",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "poudre de curcuma": {
+   "nom": "Curcuma moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "lard sale": {
+   "nom": "Lard salé",
+   "rayon": "traiteur",
+   "achat": "g"
+  },
+  "huile pimentee": {
+   "nom": "Huile pimentée",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "epaule d’agneau": {
+   "nom": "Épaule d’agneau",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "semoule fine de ble dur": {
+   "nom": "Semoule fine de blé dur",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "chapelure de pain": {
+   "nom": "Chapelure",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "courgette coreenne": {
+   "nom": "Courgette coréenne",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "gruyere rape": {
+   "nom": "Gruyère râpé",
+   "rayon": "fromages",
+   "achat": "sachet"
+  },
+  "beurre demi-sel": {
+   "nom": "Beurre demi-sel",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "chou": {
+   "nom": "Chou blanc",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "doenjang": {
+   "nom": "Doenjang",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "poires": {
+   "nom": "Poires",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "chou vert": {
+   "nom": "Chou vert",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "morue dessalee": {
+   "nom": "Morue salée",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "gousses d’ail": {
+   "nom": "Ail",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "miel de thym": {
+   "nom": "Miel de thym",
+   "rayon": "epicerie-sucree",
+   "achat": "pot"
+  },
+  "tvorog egoutte": {
+   "nom": "Tvorog (fromage blanc égoutté)",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "saucisses de porc": {
+   "nom": "Saucisses de porc",
+   "rayon": "boucherie",
+   "achat": "barquette"
+  },
+  "poudre d’amandes": {
+   "nom": "Poudre d’amandes",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "pain blanc rassis": {
+   "nom": "Pain blanc",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "farine de ble t45": {
+   "nom": "Farine de blé",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "fromage frais emiette (queso fresco)": {
+   "nom": "Queso fresco",
+   "rayon": "fromages",
+   "achat": "g"
+  },
+  "salsa roja de tomates et piments": {
+   "nom": "Salsa roja",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "poulet entier": {
+   "nom": "Poulet entier",
+   "rayon": "boucherie",
+   "achat": "pièce"
+  },
+  "nouilles aux oeufs": {
+   "nom": "Nouilles aux œufs",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "amandes": {
+   "nom": "Amandes",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "crevettes": {
+   "nom": "Crevettes crues décortiquées",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "riz rond cuit": {
+   "nom": "Riz rond",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "patates douces": {
+   "nom": "Patates douces",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "biere blonde": {
+   "nom": "Bière blonde",
+   "rayon": "boissons",
+   "achat": "bouteille"
+  },
+  "olives vertes denoyautees": {
+   "nom": "Olives vertes dénoyautées",
+   "rayon": "epicerie-salee",
+   "achat": "pot"
+  },
+  "cacao non sucre": {
+   "nom": "Cacao en poudre non sucré",
+   "rayon": "epicerie-sucree",
+   "achat": "boîte"
+  },
+  "gruyere aop rape": {
+   "nom": "Gruyère râpé",
+   "rayon": "fromages",
+   "achat": "sachet"
+  },
+  "amandes emondees": {
+   "nom": "Amandes émondées",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "spaghetti": {
+   "nom": "Spaghetti",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "sucre pour le sirop": {
+   "nom": "Sucre en poudre",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "fromage kefalotyri rape": {
+   "nom": "Kefalotyri",
+   "rayon": "fromages",
+   "achat": "g"
+  },
+  "moutarde jaune": {
+   "nom": "Moutarde jaune douce",
+   "rayon": "epices",
+   "achat": "flacon"
+  },
+  "graines de nigelle": {
+   "nom": "Graines de nigelle",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "rumsteck de boeuf": {
+   "nom": "Rumsteck de bœuf",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "coulis de tomate": {
+   "nom": "Coulis de tomate",
+   "rayon": "epicerie-salee",
+   "achat": "pot"
+  },
+  "fromage blanc": {
+   "nom": "Fromage blanc",
+   "rayon": "cremerie",
+   "achat": "pot"
+  },
+  "thon au naturel egoutte": {
+   "nom": "Thon au naturel",
+   "rayon": "epicerie-salee",
+   "achat": "boîte"
+  },
+  "graines de rocou": {
+   "nom": "Graines de rocou (achiote)",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "farine de pois chiches besan": {
+   "nom": "Farine de pois chiches",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "papaye verte": {
+   "nom": "Papaye verte",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "tortillas de ble": {
+   "nom": "Tortillas de blé",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "vin rouge": {
+   "nom": "Vin rouge",
+   "rayon": "boissons",
+   "achat": "bouteille"
+  },
+  "bananes mures": {
+   "nom": "Bananes",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "saumon fume": {
+   "nom": "Saumon fumé",
+   "rayon": "traiteur",
+   "achat": "paquet"
+  },
+  "rhubarbe": {
+   "nom": "Rhubarbe",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "lentilles corail": {
+   "nom": "Lentilles corail",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "chocolat noir patissier": {
+   "nom": "Chocolat noir pâtissier",
+   "rayon": "epicerie-sucree",
+   "achat": "tablette"
+  },
+  "beurre a rotir": {
+   "nom": "Beurre clarifié (ghee)",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "chou napa": {
+   "nom": "Chou chinois",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "oeuf pour la pate": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "huile de tournesol pour friture": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "blancs d’oeuf": {
+   "nom": "Œufs",
+   "rayon": "cremerie",
+   "achat": "douzaine"
+  },
+  "pate de gingembre et ail": {
+   "nom": "Pâte de gingembre et ail",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "eau pour la pate": {
+   "nom": "Eau",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "bouillon d’anchois et dasima": {
+   "nom": "Bouillon d’anchois coréen (sachets)",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "pepites de chocolat noir": {
+   "nom": "Pépites de chocolat noir",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "pate feuilletee": {
+   "nom": "Pâte feuilletée",
+   "rayon": "cremerie",
+   "achat": "paquet"
+  },
+  "pate feuilletee pur beurre": {
+   "nom": "Pâte feuilletée",
+   "rayon": "cremerie",
+   "achat": "paquet"
+  },
+  "pommes de terre a chair farineuse": {
+   "nom": "Pommes de terre farineuses",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "piments guajillo seches": {
+   "nom": "Piments guajillo séchés",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "curry en poudre": {
+   "nom": "Curry en poudre",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "graines d’anis vert": {
+   "nom": "Anis vert",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "huile d’olive douce": {
+   "nom": "Huile d’olive",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "romarin": {
+   "nom": "Romarin frais",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "filets de poisson blanc": {
+   "nom": "Filets de poisson blanc",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "jarret de boeuf": {
+   "nom": "Jarret de bœuf",
+   "rayon": "boucherie",
+   "achat": "g"
+  },
+  "sucre brun": {
+   "nom": "Sucre roux (cassonade)",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "champignons noirs seches": {
+   "nom": "Champignons noirs séchés",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "ananas frais": {
+   "nom": "Ananas",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "basilic thai": {
+   "nom": "Basilic thaï",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "oranges": {
+   "nom": "Oranges",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "pomme de terre": {
+   "nom": "Pommes de terre",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "glace pilee": {
+   "nom": "Glaçons",
+   "rayon": "placard",
+   "achat": "rien"
+  },
+  "palourdes": {
+   "nom": "Palourdes",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "laitue romaine": {
+   "nom": "Laitue romaine",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "kirsch": {
+   "nom": "Kirsch",
+   "rayon": "boissons",
+   "achat": "bouteille"
+  },
+  "cumin en poudre": {
+   "nom": "Cumin moulu",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "fromage chihuahua rape": {
+   "nom": "Fromage chihuahua râpé",
+   "rayon": "fromages",
+   "achat": "g"
+  },
+  "pousses de haricot mungo": {
+   "nom": "Pousses de soja (haricot mungo)",
+   "rayon": "fruits-legumes",
+   "achat": "barquette"
+  },
+  "citron confit": {
+   "nom": "Citrons confits",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "poireau japonais": {
+   "nom": "Poireau japonais (negi)",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "feuilles de perilla": {
+   "nom": "Feuilles de périlla",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "graines de lin moulues": {
+   "nom": "Graines de lin moulues",
+   "rayon": "epicerie-salee",
+   "achat": "sachet"
+  },
+  "confiture d’abricots": {
+   "nom": "Confiture d’abricots",
+   "rayon": "epicerie-sucree",
+   "achat": "pot"
+  },
+  "miel de fleurs": {
+   "nom": "Miel",
+   "rayon": "epicerie-sucree",
+   "achat": "pot"
+  },
+  "mozzarella": {
+   "nom": "Mozzarella",
+   "rayon": "fromages",
+   "achat": "g"
+  },
+  "haricots blancs secs": {
+   "nom": "Haricots blancs secs",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "huile pour la poele": {
+   "nom": "Huile de tournesol",
+   "rayon": "epicerie-salee",
+   "achat": "bouteille"
+  },
+  "aburaage": {
+   "nom": "Aburaage",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "haricots noirs refrits": {
+   "nom": "Haricots noirs refrits",
+   "rayon": "monde",
+   "achat": "boîte"
+  },
+  "betteraves marinees": {
+   "nom": "Betteraves marinées",
+   "rayon": "epicerie-salee",
+   "achat": "pot"
+  },
+  "galettes de riz": {
+   "nom": "Galettes de riz",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "sucre perle": {
+   "nom": "Sucre perlé",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "filets de lieu noir": {
+   "nom": "Filets de lieu noir",
+   "rayon": "poissonnerie",
+   "achat": "g"
+  },
+  "pommes de terre grenaille": {
+   "nom": "Pommes de terre grenaille",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "mais doux egoutte": {
+   "nom": "Maïs doux en conserve",
+   "rayon": "epicerie-salee",
+   "achat": "boîte"
+  },
+  "beurre fondu": {
+   "nom": "Beurre doux",
+   "rayon": "cremerie",
+   "achat": "g"
+  },
+  "amandes moulues": {
+   "nom": "Poudre d’amandes",
+   "rayon": "epicerie-sucree",
+   "achat": "sachet"
+  },
+  "pain de campagne rassis": {
+   "nom": "Pain de campagne",
+   "rayon": "boulangerie",
+   "achat": "pièce"
+  },
+  "pate de curry rouge": {
+   "nom": "Pâte de curry rouge",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "fromage frais a tartiner": {
+   "nom": "Fromage frais à tartiner",
+   "rayon": "fromages",
+   "achat": "pot"
+  },
+  "pain de mie blanc": {
+   "nom": "Pain de mie",
+   "rayon": "boulangerie",
+   "achat": "paquet"
+  },
+  "concentre de tomates": {
+   "nom": "Concentré de tomate",
+   "rayon": "epicerie-salee",
+   "achat": "tube"
+  },
+  "piment locoto": {
+   "nom": "Piment locoto",
+   "rayon": "fruits-legumes",
+   "achat": "pièce"
+  },
+  "lait concentre non sucre": {
+   "nom": "Lait concentré non sucré",
+   "rayon": "epicerie-sucree",
+   "achat": "boîte"
+  },
+  "ciboulette chinoise": {
+   "nom": "Ciboulette chinoise",
+   "rayon": "fruits-legumes",
+   "achat": "botte"
+  },
+  "cornichons aigres-doux": {
+   "nom": "Cornichons aigres-doux",
+   "rayon": "epices",
+   "achat": "pot"
+  },
+  "semoule de ble": {
+   "nom": "Semoule fine de blé dur",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "olives noires": {
+   "nom": "Olives noires",
+   "rayon": "epicerie-salee",
+   "achat": "pot"
+  },
+  "pommes de terre grelots": {
+   "nom": "Pommes de terre grenaille",
+   "rayon": "fruits-legumes",
+   "achat": "kg"
+  },
+  "confiture de framboises": {
+   "nom": "Confiture de framboises",
+   "rayon": "epicerie-sucree",
+   "achat": "pot"
+  },
+  "vermicelles de patate douce": {
+   "nom": "Vermicelles de patate douce",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "pate de sesame": {
+   "nom": "Pâte de sésame chinoise",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "racine de lotus": {
+   "nom": "Racine de lotus",
+   "rayon": "fruits-legumes",
+   "achat": "g"
+  },
+  "piments seches": {
+   "nom": "Piments rouges séchés",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "levure fraiche de boulanger": {
+   "nom": "Levure de boulanger fraîche",
+   "rayon": "cremerie",
+   "achat": "paquet"
+  },
+  "graines de pavot": {
+   "nom": "Graines de pavot",
+   "rayon": "epices",
+   "achat": "sachet"
+  },
+  "semoule extra-fine": {
+   "nom": "Semoule fine de blé dur",
+   "rayon": "epicerie-salee",
+   "achat": "paquet"
+  },
+  "farine": {
+   "nom": "Farine de blé",
+   "rayon": "epicerie-sucree",
+   "achat": "paquet"
+  },
+  "farine de ble atta": {
+   "nom": "Farine atta",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "bouillon d’anchois": {
+   "nom": "Bouillon d’anchois coréen (sachets)",
+   "rayon": "monde",
+   "achat": "sachet"
+  },
+  "kimchi": {
+   "nom": "Kimchi",
+   "rayon": "monde",
+   "achat": "pot"
+  },
+  "feuilles de brick": {
+   "nom": "Feuilles de brick",
+   "rayon": "monde",
+   "achat": "paquet"
+  },
+  "pate brisee": {
+   "nom": "Pâte brisée",
+   "rayon": "cremerie",
+   "achat": "paquet"
+  }
+ }
+}

@@ -8,10 +8,10 @@ description = "Cuisine Commune — cœur partagé (serveur et navigateur) : rece
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
 indexmap = { version = "2", features = ["serde"] }
 unicode-normalization = "0.1"
 unicode-general-category = "1"
 
 [dev-dependencies]
-serde_json = { version = "1", features = ["preserve_order"] }
 sha2 = "0.10"

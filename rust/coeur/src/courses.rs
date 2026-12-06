@@ -37,7 +37,7 @@ pub struct Liste {
 }
 
 /// `normalizeKeyPart`.
-fn partie_de_cle(valeur: &str) -> String {
+pub(crate) fn partie_de_cle(valeur: &str) -> String {
     let n = normaliser(valeur).replace('œ', "oe");
     let mut sortie = String::with_capacity(n.len());
     let mut blanc = false;

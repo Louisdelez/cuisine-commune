@@ -159,3 +159,18 @@ fn memes_listes_de_courses() {
         }
     }
 }
+
+#[test]
+fn rayons_couvrent_80_pour_cent_des_lignes() {
+    let reference = cuisine_coeur::rayons::Reference::integree();
+    let (mut toutes, mut rangees) = (0usize, 0usize);
+    for r in recettes() {
+        for i in &r.ingredients {
+            toutes += 1;
+            rangees += usize::from(reference.trouver(&i.item).is_some());
+        }
+    }
+    let part = rangees as f64 / toutes as f64;
+    eprintln!("rayons : {rangees} lignes rangées sur {toutes} ({:.1} %)", part * 100.0);
+    assert!(part >= 0.80, "{:.1} % seulement", part * 100.0);
+}
