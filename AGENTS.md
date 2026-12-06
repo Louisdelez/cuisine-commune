@@ -156,7 +156,7 @@ Les 800 illustrations Imagegen chinoises (générées dans une autre session, m�
 - Données migrées depuis le dump officiel du NAS (10 tables, comptages identiques, migrations 001–004). Coupure : environ une minute (11 h 26 → 11 h 27).
 - Réseau : conteneur publié sur `10.0.0.4:30884`, ouvert seulement à edge-01 (`10.0.0.1`, règle firewalld) ; edge-01 : Traefik SNI `cuisine.dowze.ch` → nginx `127.0.0.1:8558` (certificat `cuisine-dowze`, renouvellement automatique) → WireGuard.
 - Configuration et scripts : dépôt `prod-control`, `apps/epic-01/cuisine/` et `ops/cuisine-epic/` (préparation, restauration, démarrage, bascule et retour arrière edge-01).
-- NAS : conteneur `cuisine-app` arrêté (non supprimé), base `cuisine` du `pwa-postgres` conservée pour un retour arrière.
+- NAS : plus rien de la production n’y est (précision de Louis, 6 décembre 2026) ; tout est sur epic-01, sauvegardes comprises. Ne jamais prendre le NAS pour cible.
 - Note : depuis epic-01 lui-même, `curl 10.0.0.4:<port publié>` échoue (comportement préexistant) ; tester depuis edge-01 ou l’IP du conteneur.
 
 ## Illustrations Thaïlande, Corée du Sud et Algérie — 6 décembre 2026 (local)

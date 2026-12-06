@@ -3,7 +3,7 @@ import { createReadStream } from 'node:fs'
 import { createServer } from 'node:http'
 import { lstat, mkdir, readFile, realpath, stat, unlink, writeFile } from 'node:fs/promises'
 import { isIP } from 'node:net'
-import { extname, join, resolve, sep } from 'node:path'
+import { extname, join, posix, resolve, sep } from 'node:path'
 import { pipeline } from 'node:stream/promises'
 import {
   HttpError,
@@ -384,6 +384,9 @@ export async function createApplicationServer({
   repository,
   dataDir = resolve('server/data'),
   distDir = resolve('dist'),
+  // Dossier des images de recettes (recipe-images/, recipe-illustrations/), séparé du paquet
+  // d’installation ; null = elles sont servies depuis distDir comme avant.
+  imagesDir = null,
   allowedOrigins = ['http://127.0.0.1:4173', 'http://localhost:4173', 'http://127.0.0.1:5173', 'http://localhost:5173'],
   trustProxy = false,
   sessionTtlMs = SESSION_TTL_MS,
@@ -417,6 +420,7 @@ export async function createApplicationServer({
   const origins = normalizedOrigins(allowedOrigins)
   const resolvedDataDir = resolve(dataDir)
   const resolvedDistDir = resolve(distDir)
+  const resolvedImagesDir = imagesDir ? resolve(imagesDir) : null
   if (resolvedDataDir === resolvedDistDir || resolvedDataDir.startsWith(`${resolvedDistDir}${sep}`)) throw new TypeError('dataDir doit être hors de distDir.')
   const uploadsDir = join(resolvedDataDir, 'uploads')
   await mkdir(uploadsDir, { recursive: true, mode: 0o700 })
@@ -582,13 +586,18 @@ export async function createApplicationServer({
     let requested
     try { requested = pathname === '/' ? 'index.html' : decodeURIComponent(pathname).replace(/^\/+/, '') } catch { throw new HttpError(400, 'Chemin invalide.') }
     if (!requested || requested.includes('\0')) throw new HttpError(400, 'Chemin invalide.')
+    // Images de recettes : dans leur propre dossier quand il est configuré.
+    // Le chemin est normalisé avant de choisir le dossier : « recipe-images/../x » n’y entre pas.
+    if (resolvedImagesDir) requested = posix.normalize(requested)
+    if (requested.startsWith('../') || requested === '..') throw new HttpError(404, 'Fichier introuvable.')
+    const baseDir = resolvedImagesDir && /^recipe-(?:images|illustrations)\//.test(requested) ? resolvedImagesDir : resolvedDistDir
     const inspectFile = async (candidate) => {
-      const [details, root, canonical] = await Promise.all([lstat(candidate), realpath(resolvedDistDir), realpath(candidate)])
+      const [details, root, canonical] = await Promise.all([lstat(candidate), realpath(baseDir), realpath(candidate)])
       if (!details.isFile() || details.isSymbolicLink() || (canonical !== root && !canonical.startsWith(`${root}${sep}`))) throw new Error('unsafe')
       return { details, canonical }
     }
-    let filePath = resolve(resolvedDistDir, requested)
-    if (filePath !== resolvedDistDir && !filePath.startsWith(`${resolvedDistDir}${sep}`)) throw new HttpError(404, 'Fichier introuvable.')
+    let filePath = resolve(baseDir, requested)
+    if (filePath !== baseDir && !filePath.startsWith(`${baseDir}${sep}`)) throw new HttpError(404, 'Fichier introuvable.')
     let inspected
     try { inspected = await inspectFile(filePath) } catch {
       const acceptsHtml = String(request.headers.accept ?? '').split(',').some((part) => part.trim().split(';')[0].toLowerCase() === 'text/html')

@@ -122,6 +122,24 @@ test('signaler masque pour soi et laisse l’administrateur retirer ou garder', 
   assert.deepEqual(remaining.map((entry) => entry.target), [`user:${aliceId}`])
 })
 
+test('sert les images de recettes depuis leur propre dossier, sans en sortir', async (context) => {
+  const images = await mkdtemp(join(tmpdir(), 'cuisine-images-test-'))
+  context.after(() => rm(images, { recursive: true, force: true }))
+  await mkdir(join(images, 'recipe-illustrations', 'jp', '480'), { recursive: true })
+  await writeFile(join(images, 'recipe-illustrations', 'jp', '480', 'essai.webp'), Buffer.from('RIFF0000WEBPVP8 '))
+  await writeFile(join(images, 'secret.txt'), 'ne doit pas sortir')
+  const { baseUrl } = await fixture(context, { imagesDir: images })
+  const image = await fetch(`${baseUrl}/recipe-illustrations/jp/480/essai.webp`)
+  assert.equal(image.status, 200)
+  assert.equal(image.headers.get('content-type'), 'image/webp')
+  assert.equal((await fetch(`${baseUrl}/recipe-illustrations/jp/480/absente.webp`)).status, 404)
+  assert.equal((await fetch(`${baseUrl}/recipe-images/..%2Fsecret.txt`)).status, 404)
+  assert.equal((await fetch(`${baseUrl}/recipe-images/..%2F..%2Fsecret.txt`)).status, 404)
+  assert.equal((await fetch(`${baseUrl}/secret.txt`)).status, 404, 'le reste du dossier d’images n’est pas servi')
+  const page = await fetch(`${baseUrl}/`, { headers: { Accept: 'text/html' } })
+  assert.equal(page.status, 200, 'l’application reste servie depuis dist')
+})
+
 test('primitives mot de passe et validation stricte du snapshot', async () => {
   const encoded = await hashPassword('Mot-de-passe-solide-2026')
   assert.match(encoded, new RegExp(`^pbkdf2-sha256\\$${PASSWORD_ITERATIONS}\\$`))

@@ -50,6 +50,7 @@ const application = await createApplicationServer({
   repository,
   dataDir: process.env.CUISINE_COMMUNE_DATA_DIR ?? resolve(serverDirectory, 'data'),
   distDir: resolve(projectDirectory, 'dist'),
+  imagesDir: process.env.CUISINE_COMMUNE_IMAGES_DIR ? resolve(process.env.CUISINE_COMMUNE_IMAGES_DIR) : null,
   allowedOrigins,
   trustProxy: ['true', '1'].includes(trustProxyValue),
   authRateLimit: positiveInteger('CUISINE_COMMUNE_AUTH_RATE_LIMIT', 60),
