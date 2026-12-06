@@ -12,6 +12,15 @@ serde_json = { version = "1", features = ["preserve_order"] }
 indexmap = { version = "2", features = ["serde"] }
 unicode-normalization = "0.1"
 unicode-general-category = "1"
+sha2 = { version = "0.10", optional = true }
+
+[features]
+# Outils de fabrication (catalogue), hors de l’application web.
+outils = ["dep:sha2"]
+
+[[bin]]
+name = "fabriquer-catalogue"
+required-features = ["outils"]
 
 [dev-dependencies]
 sha2 = "0.10"
