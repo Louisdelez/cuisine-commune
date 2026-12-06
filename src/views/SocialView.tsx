@@ -248,9 +248,11 @@ export function SocialView({
           >
             <span className="social-avatar social-avatar--initial">{user.name.trim().slice(0, 1).toUpperCase() || '?'}</span>
           </button>
-          <button className="social-stories-rail__add" type="button" aria-label="Ajouter à votre story" onClick={() => onCreate('story')}>
-            <Plus size={14} aria-hidden="true" />
-          </button>
+          {ownGroupIndex < 0 && (
+            <button className="social-stories-rail__add" type="button" aria-label="Ajouter à votre story" onClick={() => onCreate('story')}>
+              <Plus size={14} strokeWidth={3} aria-hidden="true" />
+            </button>
+          )}
           <span className="social-stories-rail__label">Votre story</span>
         </div>
         {otherGroups.map((group) => (
@@ -421,7 +423,7 @@ function PostCaption({ item, name, open, onExpand, onOpenRecipe }: {
     return (
       <div className="social-post__caption" data-social-caption="collapsed">
         <p className="social-post__caption-text"><strong>{name}</strong>{flag && <span className="social-post__caption-flag">{flag}</span>} {lead || recipe?.title}</p>
-        <button type="button" className="social-post__more" onClick={onExpand}>… plus</button>
+        {(recipe || (lead?.length ?? 0) > 90 || lead?.includes('\n')) && <button type="button" className="social-post__more" onClick={onExpand}>… plus</button>}
       </div>
     )
   }

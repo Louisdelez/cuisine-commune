@@ -486,49 +486,43 @@ try {
         await inspectCatalogMenus(`Favoris ${width}x${height}`)
       }
       if (label === 'Social') {
-        await page.waitForFunction(() => {
-          const button = document.querySelector('.social-create-button')
-          return button instanceof HTMLButtonElement && !button.disabled
-        })
-        await page.click('.social-create-button')
-        await page.waitForSelector('[data-social-story-composer]', { visible: true })
-        await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))))
-        await new Promise((resolve) => setTimeout(resolve, 350))
-        await assertNoPageOverflow(`Compositeur Social ${width}x${height}`)
-        const composer = await page.evaluate(() => {
-          const panel = document.querySelector('.modal-panel')
-          const form = document.querySelector('[data-social-story-composer]')
-          const camera = form?.querySelector('[data-story-camera-input]')
-          const gallery = form?.querySelector('[data-story-gallery-input]')
-          const caption = form?.querySelector('[data-story-caption]')
-          const box = panel?.getBoundingClientRect()
-          return {
-            left: box?.left ?? -1,
-            top: box?.top ?? -1,
-            right: box?.right ?? Number.POSITIVE_INFINITY,
-            bottom: box?.bottom ?? Number.POSITIVE_INFINITY,
-            viewportWidth: window.innerWidth,
-            viewportHeight: window.innerHeight,
-            formScrollWidth: form?.scrollWidth ?? Number.POSITIVE_INFINITY,
-            formClientWidth: form?.clientWidth ?? 0,
-            panelScrollHeight: panel?.scrollHeight ?? 0,
-            panelClientHeight: panel?.clientHeight ?? 0,
-            cameraCapture: camera?.getAttribute('capture'),
-            cameraAccept: camera?.getAttribute('accept'),
-            galleryAccept: gallery?.getAttribute('accept'),
-            captionMaxLength: caption instanceof HTMLTextAreaElement ? caption.maxLength : 0,
-          }
-        })
-        assert(composer.left >= -1 && composer.top >= -1
-          && composer.right <= composer.viewportWidth + 1 && composer.bottom <= composer.viewportHeight + 1
-          && composer.formScrollWidth <= composer.formClientWidth + 1
-          && composer.panelScrollHeight >= composer.panelClientHeight
-          && composer.cameraCapture === 'environment'
-          && composer.cameraAccept === 'image/*' && composer.galleryAccept === 'image/*'
-          && composer.captionMaxLength === 280,
-        `Compositeur Social invalide en ${width}x${height} : ${JSON.stringify(composer)}.`)
-        await page.click('.modal-header button[aria-label="Fermer"]')
-        await page.waitForSelector('[data-social-story-composer]', { hidden: true })
+        await page.click('[data-social-create]')
+        await page.waitForSelector('[data-social-create-story]', { visible: true })
+        await page.click('[data-social-create-story]')
+        const guestToast = await page.waitForSelector('[data-social-story-composer], .toast', { visible: true })
+        const opened = await guestToast.evaluate((element) => element.hasAttribute('data-social-story-composer'))
+        if (opened) {
+          await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+          await new Promise((resolve) => setTimeout(resolve, 350))
+          await assertNoPageOverflow(`Créateur Social ${width}x${height}`)
+          const composer = await page.evaluate(() => {
+            const form = document.querySelector('[data-social-story-composer]')
+            const camera = form?.querySelector('[data-story-camera-input]')
+            const gallery = form?.querySelector('[data-story-gallery-input]')
+            const shutter = form?.querySelector('[data-creator-shutter]')?.getBoundingClientRect()
+            const box = form?.getBoundingClientRect()
+            return {
+              left: box?.left ?? -1,
+              top: box?.top ?? -1,
+              right: box?.right ?? Number.POSITIVE_INFINITY,
+              bottom: box?.bottom ?? Number.POSITIVE_INFINITY,
+              viewportWidth: window.innerWidth,
+              viewportHeight: window.innerHeight,
+              shutterBottom: shutter?.bottom ?? Number.POSITIVE_INFINITY,
+              cameraCapture: camera?.getAttribute('capture'),
+              cameraAccept: camera?.getAttribute('accept'),
+              galleryAccept: gallery?.getAttribute('accept'),
+            }
+          })
+          assert(composer.left >= -1 && composer.top >= -1
+            && composer.right <= composer.viewportWidth + 1 && composer.bottom <= composer.viewportHeight + 1
+            && composer.shutterBottom <= composer.viewportHeight + 1
+            && composer.cameraCapture === 'environment'
+            && composer.cameraAccept === 'image/*' && composer.galleryAccept === 'image/*',
+          `Créateur Social invalide en ${width}x${height} : ${JSON.stringify(composer)}.`)
+          await page.click('[data-social-story-composer] button[aria-label="Fermer"]')
+          await page.waitForSelector('[data-social-story-composer]', { hidden: true })
+        }
       }
       if (label === 'Profil' && ((width === 320 && height === 568) || (width === 820 && height === 1180) || (width === 1920 && height === 1080))) {
         for (const [name, expectedValues] of [

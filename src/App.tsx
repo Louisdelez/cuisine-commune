@@ -468,9 +468,9 @@ export default function App() {
     setStoryComposerRecipe(null)
   }, [])
 
-  const handlePublishStory = useCallback(async (input: PublishSocialStoryInput) => {
+  const handlePublishStory = useCallback(async (input: PublishSocialStoryInput, kind: SocialComposerKind = 'story') => {
     if (!user) throw new Error('Connectez-vous avant de publier une story.')
-    if (composerKind === 'post') {
+    if (kind === 'post') {
       const { sharedNote: _note, shareNoteConsent: _consent, ...postInput } = input
       const post = await publishSocialPost({ id: user.id, name: user.name }, postInput)
       setCommunityAuthorId(post.authorId)
@@ -490,7 +490,7 @@ export default function App() {
       setSocialServerAvailable(false)
       throw error
     }
-  }, [closeStoryComposer, composerKind, showToast, user?.id, user?.name])
+  }, [closeStoryComposer, showToast, user?.id, user?.name])
 
   const handleDeleteStory = useCallback(async (story: SocialStory) => {
     if (!user) return
