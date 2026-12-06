@@ -7691,29 +7691,48 @@ h3 {
 
 .social-feed {
   display: grid;
-  gap: 0.35rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
   padding-bottom: calc(var(--bottom-nav-height) + var(--bottom-nav-offset) + 1.5rem);
 }
 
 .social-post {
   display: grid;
-  gap: 0.35rem;
-  padding: 0.6rem 0 0.9rem;
-  border-bottom: 1px solid var(--line);
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  padding: 0 0 1.1rem;
 }
 
 .social-post__header {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  padding: 0 0.6rem;
+  min-height: 58px;
+  padding: 0.45rem 0.35rem 0.45rem 0.75rem;
 }
+
+.social-post__avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  padding: 2px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.social-post__avatar.is-unseen { background: conic-gradient(from 210deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5, #feda75); }
+.social-post__avatar.is-seen { background: var(--line-strong); }
+.social-post__avatar .social-avatar--small { width: 100%; height: 100%; border: 2px solid var(--ivory); }
 
 .social-post__author {
   display: grid;
   flex: 1;
   min-width: 0;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .social-post__author strong,
@@ -7721,29 +7740,46 @@ h3 {
 .social-comment__body > strong {
   display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
-  font-size: 0.9rem;
+  gap: 0.3rem;
+  font-size: 0.95rem;
+  font-weight: 650;
 }
 
 .social-post__author strong svg,
 .story-viewer__author strong svg,
-.social-comment__body > strong svg { color: #3897f0; }
+.social-comment__body > strong svg { flex: 0 0 auto; color: #0095f6; }
 
 .social-post__author small {
   overflow: hidden;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.social-post__media {
-  overflow: hidden;
-  aspect-ratio: 4 / 5;
-  background: #d4d4d4;
+.social-post__follow {
+  flex: 0 0 auto;
+  min-height: 34px;
+  padding: 0 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
 }
 
-.social-post__media--recipe { aspect-ratio: 4 / 3; }
+.social-post__follow.is-following { color: var(--muted); }
+
+.social-post__media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: #262626;
+  user-select: none;
+}
 
 .social-post__media img {
   display: block;
@@ -7752,65 +7788,149 @@ h3 {
   object-fit: cover;
 }
 
+.social-post__burst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: #fff;
+  filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.35));
+  transform: translate(-50%, -50%);
+  animation: social-burst 0.9s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes social-burst {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.3); }
+  20% { opacity: 1; transform: translate(-50%, -50%) scale(1.15); }
+  35% { transform: translate(-50%, -50%) scale(0.95); }
+  70% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1); }
+}
+
 .social-post__actions {
   display: flex;
   align-items: center;
-  gap: 0.15rem;
-  padding: 0 0.3rem;
+  gap: 0.35rem;
+  padding: 0.35rem 0.4rem 0.2rem;
 }
 
-.social-post__icon {
-  display: grid;
-  place-items: center;
-  width: 42px;
+.social-post__icon,
+.social-post__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 42px;
   height: 42px;
+  padding: 0 0.3rem;
   border: 0;
-  border-radius: 50%;
+  border-radius: 999px;
   background: transparent;
   color: var(--ink);
+  font: inherit;
   cursor: pointer;
 }
 
-.social-post__icon:hover { background: var(--ivory-deep); }
-.social-post__icon.is-active { color: var(--vermillion); }
+.social-post__action.is-liked { color: #ff3040; }
+.social-post__action:active svg { transform: scale(0.88); }
+.social-post__count { color: var(--ink); font-size: 0.95rem; font-weight: 600; }
 .social-post__save { margin-left: auto; }
-.social-post__save.is-active { color: var(--ink); }
 
 .social-post__caption {
-  display: -webkit-box;
-  margin: 0;
-  padding: 0 0.85rem;
-  overflow: hidden;
-  font-size: 0.9rem;
-  line-height: 1.45;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
+  position: relative;
+  padding: 0.1rem 0.85rem 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
 }
 
-.social-post__caption.is-open { display: block; }
+.social-post__caption-text {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow-wrap: anywhere;
+}
 
-.social-post__more,
-.social-post__comments-link {
-  padding: 0;
+.social-post__caption strong { font-weight: 650; }
+
+.social-post__caption-flag {
+  display: inline-flex;
+  margin-left: 0.35rem;
+  vertical-align: -0.12em;
+}
+
+.social-post__caption-flag img,
+.social-post__caption-flag svg { width: 16px; height: auto; border-radius: 2px; }
+
+.social-post__more {
+  position: absolute;
+  right: 0.85rem;
+  bottom: 0;
+  padding: 0 0 0 1.6rem;
   border: 0;
-  background: none;
+  background: linear-gradient(90deg, transparent, var(--ivory) 1.4rem);
   color: var(--muted);
   font: inherit;
   cursor: pointer;
 }
 
-.social-post__more { margin-left: 0.3rem; }
+.social-post__caption.is-open .social-post__caption-text { display: block; }
 
-.social-post__comments-link {
-  justify-self: start;
-  padding: 0 0.85rem;
-  font-size: 0.85rem;
+.social-post__recipe { margin-top: 0.75rem; }
+.social-post__recipe p { margin: 0 0 0.6rem; }
+.social-post__recipe-title { margin-top: 0.9rem !important; font-weight: 650; }
+.social-post__recipe ul,
+.social-post__recipe ol { margin: 0 0 0.6rem; padding-left: 1.25rem; }
+.social-post__recipe li { margin-bottom: 0.25rem; }
+
+.social-post__recipe-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.2rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #0095f6;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .social-post__time {
-  padding: 0 0.85rem;
+  padding: 0.45rem 0.85rem 0;
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
+}
+
+.social-options .is-danger { color: #ed4956; }
+
+/* Thème sombre du Social, comme les réseaux photo */
+body.social-dark {
+  --ivory: #000;
+  --ivory-deep: #1a1a1a;
+  --paper: #121212;
+  --ink: #f5f5f5;
+  --ink-soft: #e0e0e0;
+  --muted: #a8a8a8;
+  --line: #262626;
+  --line-strong: #3d3d3d;
+  background: #000;
+  color: #f5f5f5;
+}
+
+.social-view--feed > .social-status { margin-inline: 0.75rem; }
+body.social-dark .social-avatar--initial { background: #363636; color: #fff; }
+body.social-dark .social-topbar__title { font-family: var(--font-display); }
+
+/* Sur téléphone, le fil va d’un bord à l’autre de l’écran. */
+@media (max-width: 719px) {
+  .social-view--feed {
+    width: calc(100% + 2rem);
+    max-width: none;
+    margin-inline: -1rem;
+  }
 }
 
 .social-feed__sentinel { height: 1px; }

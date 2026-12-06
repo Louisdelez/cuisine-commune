@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { BadgeCheck, BookOpen, Bookmark, CirclePlus, Heart, LayoutGrid, MessageCircle, Plus, Send, Trash2, WifiOff } from 'lucide-react'
+import { BadgeCheck, BookOpen, Bookmark, CirclePlus, Ellipsis, Grid3x3, Heart, Plus, Repeat2, Send, Trash2, WifiOff } from 'lucide-react'
 import { CountryFlag } from '../components/CountryFlag'
 import { SocialSheet } from '../components/SocialSheet'
 import { SocialStoryViewer, type StoryViewerGroup } from '../components/SocialStoryViewer'
@@ -32,10 +32,13 @@ export interface SocialViewProps {
   onLoadMorePosts?: () => void
   onOpenRecipe: (recipe: Recipe, story?: SocialStory) => void
   onFavorite: (recipeId: string) => void
+  /** Republier une recette du fil dans sa story. */
+  onRepost?: (recipe: Recipe) => void
 }
 
 const SEEN_KEY = 'cuisine.social.seen.v1'
 const LIKES_KEY = 'cuisine.social.likes.v1'
+const FOLLOW_KEY = 'cuisine.social.following.v1'
 const PAGE_SIZE = 12
 
 function readSet(key: string): Set<string> {
@@ -70,11 +73,14 @@ export function SocialView({
   onLoadMorePosts,
   onOpenRecipe,
   onFavorite,
+  onRepost,
 }: SocialViewProps) {
   const [now, setNow] = useState(() => Date.now())
   const [createOpen, setCreateOpen] = useState(false)
   const [viewer, setViewer] = useState<{ groups: StoryViewerGroup[]; start: number } | null>(null)
-  const [commentsFor, setCommentsFor] = useState<FeedItem | null>(null)
+  const [menuFor, setMenuFor] = useState<FeedItem | null>(null)
+  const [following, setFollowing] = useState(() => readSet(FOLLOW_KEY))
+  const [burst, setBurst] = useState<string | null>(null)
   const [autoCount, setAutoCount] = useState(PAGE_SIZE)
   const [seen, setSeen] = useState(() => readSet(SEEN_KEY))
   const [likes, setLikes] = useState(() => readSet(LIKES_KEY))
@@ -83,6 +89,12 @@ export function SocialView({
   const recipeMap = useMemo(() => new Map(recipes.map((recipe) => [recipe.id, recipe])), [recipes])
   const favorites = useMemo(() => new Set(user.favorites), [user.favorites])
   const ownAuthorId = currentAuthorId ?? user.id
+
+  // Le Social s’affiche en thème sombre, comme les réseaux photo.
+  useEffect(() => {
+    document.body.classList.add('social-dark')
+    return () => document.body.classList.remove('social-dark')
+  }, [])
 
   useEffect(() => {
     const timer = window.setInterval(() => setNow(Date.now()), 60_000)
@@ -189,11 +201,31 @@ export function SocialView({
     onCreate(kind)
   }
 
+  const toggleFollow = (id: string) => {
+    setFollowing((current) => {
+      const nextFollowing = new Set(current)
+      if (nextFollowing.has(id)) nextFollowing.delete(id)
+      else nextFollowing.add(id)
+      writeSet(FOLLOW_KEY, nextFollowing)
+      return nextFollowing
+    })
+  }
+
+  const likeWithBurst = (id: string) => {
+    if (!likes.has(id)) toggleLike(id)
+    setBurst(id)
+    window.setTimeout(() => setBurst((current) => (current === id ? null : current)), 900)
+  }
+
+  const menuItem = menuFor
+  const menuRecipe = menuItem?.recipe
+  const menuOwn = Boolean(menuItem && menuItem.kind === 'user' && menuItem.post.authorId === ownAuthorId)
+
   return (
     <div className="view social-view social-view--feed">
       <header className="social-topbar">
-        <button className="social-topbar__create" type="button" aria-label="Créer une story ou une publication" onClick={() => setCreateOpen(true)} disabled={offline} data-social-create>
-          <Plus size={26} aria-hidden="true" />
+        <button className="social-topbar__create" type="button" aria-label="Créer une story ou une publication" onClick={() => setCreateOpen(true)} data-social-create>
+          <Plus size={28} strokeWidth={2.2} aria-hidden="true" />
         </button>
         <h1 className="social-topbar__title">Social</h1>
         <span className="social-topbar__spacer" aria-hidden="true" />
@@ -216,7 +248,7 @@ export function SocialView({
           >
             <span className="social-avatar social-avatar--initial">{user.name.trim().slice(0, 1).toUpperCase() || '?'}</span>
           </button>
-          <button className="social-stories-rail__add" type="button" aria-label="Ajouter à votre story" onClick={() => onCreate('story')} disabled={offline}>
+          <button className="social-stories-rail__add" type="button" aria-label="Ajouter à votre story" onClick={() => onCreate('story')}>
             <Plus size={14} aria-hidden="true" />
           </button>
           <span className="social-stories-rail__label">Votre story</span>
@@ -246,70 +278,74 @@ export function SocialView({
           const isAuto = item.kind === 'auto'
           const recipe = item.recipe
           const name = isAuto ? item.account.handle : item.post.authorName
-          const own = !isAuto && item.post.authorId === ownAuthorId
           const liked = likes.has(item.id)
           const saved = Boolean(recipe && favorites.has(recipe.id))
           const createdAt = isAuto ? item.createdAt : item.post.createdAt
-          const caption = isAuto ? `${item.recipe.title} — ${item.recipe.description}` : item.post.caption
           const open = expanded.has(item.id)
+          const storyGroup = isAuto ? storyGroups.find((group) => group.id === item.account.id) : storyGroups.find((group) => group.id === `user-${item.post.authorId}`)
+          const followId = isAuto ? item.account.id : `user-${item.post.authorId}`
+          const own = !isAuto && item.post.authorId === ownAuthorId
           return (
             <article className="social-post" key={item.id} aria-posinset={index + 1} aria-setsize={-1} aria-label={`Publication de ${name}${recipe ? ` : ${recipe.title}` : ''}`} data-social-post={isAuto ? 'auto' : 'user'}>
               <header className="social-post__header">
-                <span className="social-avatar social-avatar--small" aria-hidden="true">
-                  {isAuto ? <CountryFlag country={item.account.country} decorative width={34} /> : name.trim().slice(0, 1).toUpperCase()}
-                </span>
+                <button
+                  className={`social-post__avatar${storyGroup ? (groupSeen(storyGroup) ? ' is-seen' : ' is-unseen') : ''}`}
+                  type="button"
+                  aria-label={storyGroup ? `Voir la story de ${name}` : name}
+                  onClick={() => storyGroup && openStories(storyGroup.id)}
+                  tabIndex={storyGroup ? 0 : -1}
+                >
+                  <span className="social-avatar social-avatar--small">
+                    {isAuto ? <CountryFlag country={item.account.country} decorative width={40} /> : name.trim().slice(0, 1).toUpperCase()}
+                  </span>
+                </button>
                 <span className="social-post__author">
-                  <strong>{name}{isAuto && <BadgeCheck size={14} aria-label="Compte officiel" />}</strong>
-                  <small>{recipe ? `${countries[recipe.country].name} · ${recipe.region}` : formatRelativeTime(createdAt, now)}</small>
+                  <strong>{name}{isAuto && <BadgeCheck size={15} aria-label="Compte officiel" />}</strong>
+                  <small>{recipe ? `${countries[recipe.country].name} · ${recipe.region}` : 'Communauté'}</small>
                 </span>
-                {own && onDeletePost && (
-                  <button className="social-post__icon" type="button" aria-label="Supprimer votre publication" onClick={() => {
-                    if (window.confirm('Supprimer cette publication ?')) onDeletePost(item.post)
-                  }}><Trash2 size={18} aria-hidden="true" /></button>
+                {!own && (
+                  <button className={`social-post__follow${following.has(followId) ? ' is-following' : ''}`} type="button" aria-pressed={following.has(followId)} onClick={() => toggleFollow(followId)}>
+                    {following.has(followId) ? 'Abonné' : 'Suivre'}
+                  </button>
                 )}
+                <button className="social-post__icon social-post__menu" type="button" aria-label="Plus d’options" onClick={() => setMenuFor(item)}>
+                  <Ellipsis size={22} aria-hidden="true" />
+                </button>
               </header>
 
-              <div className={`social-post__media${isAuto ? ' social-post__media--recipe' : ''}`}>
+              <div className="social-post__media" onDoubleClick={() => likeWithBurst(item.id)}>
                 <img
                   src={isAuto ? item.imageUrl : item.post.photoUrl}
                   alt={recipe ? `Photo de ${recipe.title}` : `Publication de ${name}`}
                   loading={index < 2 ? 'eager' : 'lazy'}
                   decoding="async"
-                  onDoubleClick={() => { if (!liked) toggleLike(item.id) }}
+                  draggable={false}
                 />
+                {burst === item.id && <Heart className="social-post__burst" size={96} fill="currentColor" aria-hidden="true" />}
               </div>
 
               <div className="social-post__actions">
-                <button type="button" className={`social-post__icon${liked ? ' is-active' : ''}`} aria-pressed={liked} aria-label={liked ? 'Je n’aime plus' : 'J’aime'} onClick={() => toggleLike(item.id)}>
-                  <Heart size={24} aria-hidden="true" fill={liked ? 'currentColor' : 'none'} />
-                </button>
-                <button type="button" className="social-post__icon" aria-label="Ouvrir les commentaires" onClick={() => setCommentsFor(item)}>
-                  <MessageCircle size={24} aria-hidden="true" />
-                </button>
-                <button type="button" className="social-post__icon" aria-label="Partager" onClick={() => void share(item)}>
-                  <Send size={23} aria-hidden="true" />
+                <button type="button" className={`social-post__action${liked ? ' is-liked' : ''}`} aria-pressed={liked} aria-label={liked ? 'Je n’aime plus' : 'J’aime'} onClick={() => toggleLike(item.id)}>
+                  <Heart size={26} aria-hidden="true" fill={liked ? 'currentColor' : 'none'} />
+                  {liked && <span className="social-post__count">1</span>}
                 </button>
                 {recipe && (
-                  <button type="button" className={`social-post__icon social-post__save${saved ? ' is-active' : ''}`} aria-pressed={saved} aria-label={saved ? 'Retirer des favoris' : 'Ajouter aux favoris'} onClick={() => onFavorite(recipe.id)}>
-                    <Bookmark size={23} aria-hidden="true" fill={saved ? 'currentColor' : 'none'} />
+                  <button type="button" className="social-post__action" aria-label="Republier en story" onClick={() => onRepost?.(recipe)}>
+                    <Repeat2 size={26} aria-hidden="true" />
+                  </button>
+                )}
+                <button type="button" className="social-post__action" aria-label="Partager" onClick={() => void share(item)}>
+                  <Send size={25} aria-hidden="true" />
+                </button>
+                {recipe && (
+                  <button type="button" className={`social-post__action social-post__save${saved ? ' is-saved' : ''}`} aria-pressed={saved} aria-label={saved ? 'Retirer des favoris' : 'Ajouter aux favoris'} onClick={() => onFavorite(recipe.id)}>
+                    <Bookmark size={26} aria-hidden="true" fill={saved ? 'currentColor' : 'none'} />
                   </button>
                 )}
               </div>
 
-              {caption && (
-                <p className={`social-post__caption${open ? ' is-open' : ''}`}>
-                  <strong>{name}</strong> {caption}
-                  {!open && caption.length > 90 && (
-                    <button type="button" className="social-post__more" onClick={() => setExpanded((current) => new Set(current).add(item.id))}>plus</button>
-                  )}
-                </p>
-              )}
-              {recipe && (
-                <button type="button" className="social-post__comments-link" onClick={() => setCommentsFor(item)}>
-                  {isAuto ? 'Voir la recette en commentaire' : `Recette liée : ${recipe.title}`}
-                </button>
-              )}
-              <time className="social-post__time" dateTime={createdAt}>{formatRelativeTime(createdAt, now)}</time>
+              <PostCaption item={item} name={name} open={open} onExpand={() => setExpanded((current) => new Set(current).add(item.id))} onOpenRecipe={onOpenRecipe} />
+              <time className="social-post__time" dateTime={createdAt}>{capitalize(formatRelativeTime(createdAt, now))}</time>
             </article>
           )
         })}
@@ -323,13 +359,24 @@ export function SocialView({
 
       <SocialSheet open={createOpen} title="Créer" onClose={() => setCreateOpen(false)}>
         <ul className="social-create-list">
-          <li><button type="button" onClick={() => choose('post')} data-social-create-post><LayoutGrid size={22} aria-hidden="true" /> Publication</button></li>
-          <li><button type="button" onClick={() => choose('story')} data-social-create-story><CirclePlus size={22} aria-hidden="true" /> Story</button></li>
+          <li><button type="button" onClick={() => choose('post')} data-social-create-post><Grid3x3 size={24} aria-hidden="true" /> Publication</button></li>
+          <li><button type="button" onClick={() => choose('story')} data-social-create-story><CirclePlus size={24} aria-hidden="true" /> Story</button></li>
         </ul>
       </SocialSheet>
 
-      <SocialSheet open={Boolean(commentsFor)} title="Commentaires" tall onClose={() => setCommentsFor(null)}>
-        {commentsFor && <PostComments item={commentsFor} onOpenRecipe={(recipe) => { setCommentsFor(null); onOpenRecipe(recipe) }} />}
+      <SocialSheet open={Boolean(menuItem)} title="Options" onClose={() => setMenuFor(null)}>
+        {menuItem && (
+          <ul className="social-create-list social-options">
+            {menuRecipe && <li><button type="button" onClick={() => { setMenuFor(null); onOpenRecipe(menuRecipe) }}><BookOpen size={22} aria-hidden="true" /> Ouvrir la fiche recette</button></li>}
+            {menuRecipe && <li><button type="button" onClick={() => { setMenuFor(null); onFavorite(menuRecipe.id) }}><Bookmark size={22} aria-hidden="true" /> {favorites.has(menuRecipe.id) ? 'Retirer des favoris' : 'Ajouter aux favoris'}</button></li>}
+            <li><button type="button" onClick={() => { setMenuFor(null); void share(menuItem) }}><Send size={22} aria-hidden="true" /> Partager</button></li>
+            {menuOwn && menuItem.kind === 'user' && onDeletePost && (
+              <li><button type="button" className="is-danger" onClick={() => {
+                if (window.confirm('Supprimer cette publication ?')) { onDeletePost(menuItem.post); setMenuFor(null) }
+              }}><Trash2 size={22} aria-hidden="true" /> Supprimer votre publication</button></li>
+            )}
+          </ul>
+        )}
       </SocialSheet>
 
       {viewer && (
@@ -346,42 +393,55 @@ export function SocialView({
   )
 }
 
-/** Commentaire du compte pays : la recette complète (ingrédients et étapes). */
-function PostComments({ item, onOpenRecipe }: { item: FeedItem; onOpenRecipe: (recipe: Recipe) => void }) {
+function capitalize(value: string) {
+  return value.slice(0, 1).toUpperCase() + value.slice(1)
+}
+
+function formatIngredient(ingredient: Recipe['ingredients'][number]) {
+  const amount = ingredient.quantity !== null ? `${ingredient.quantity}${ingredient.unit ? ` ${ingredient.unit}` : ''} ` : ''
+  return `${amount}${ingredient.item}${ingredient.note ? ` (${ingredient.note})` : ''}`
+}
+
+/**
+ * Légende façon réseau photo : « pseudo + texte » coupé à deux lignes avec « … plus »,
+ * qui déroule sur place toute la description (pour un compte pays : la recette complète).
+ */
+function PostCaption({ item, name, open, onExpand, onOpenRecipe }: {
+  item: FeedItem
+  name: string
+  open: boolean
+  onExpand: () => void
+  onOpenRecipe: (recipe: Recipe) => void
+}) {
   const recipe = item.recipe
-  const author = item.kind === 'auto' ? item.account.handle : item.post.authorName
+  const flag = item.kind === 'auto' ? <CountryFlag country={item.account.country} decorative width={18} /> : null
+  const lead = item.kind === 'auto' ? `${item.recipe.title} — ${item.recipe.description}` : item.post.caption
+  if (!lead && !recipe) return null
+  if (!open) {
+    return (
+      <div className="social-post__caption" data-social-caption="collapsed">
+        <p className="social-post__caption-text"><strong>{name}</strong>{flag && <span className="social-post__caption-flag">{flag}</span>} {lead || recipe?.title}</p>
+        <button type="button" className="social-post__more" onClick={onExpand}>… plus</button>
+      </div>
+    )
+  }
   return (
-    <div className="social-comments">
-      <article className="social-comment">
-        <span className="social-avatar social-avatar--small" aria-hidden="true">
-          {item.kind === 'auto' ? <CountryFlag country={item.account.country} decorative width={34} /> : author.slice(0, 1).toUpperCase()}
-        </span>
-        <div className="social-comment__body">
-          <strong>{author}{item.kind === 'auto' && <BadgeCheck size={13} aria-label="Compte officiel" />}</strong>
-          {item.kind === 'user' && item.post.caption && <p>{item.post.caption}</p>}
-          {recipe ? (
-            <>
-              <p className="social-comment__title">{recipe.title}</p>
-              <p>{recipe.description}</p>
-              <p className="social-comment__meta">{recipe.totalTime} min · {recipe.difficulty} · {recipe.servings} portions</p>
-              <h3>Ingrédients</h3>
-              <ul>
-                {recipe.ingredients.map((ingredient) => (
-                  <li key={`${ingredient.item}-${ingredient.unit ?? ''}`}>
-                    {ingredient.quantity !== null ? `${ingredient.quantity}${ingredient.unit ? ` ${ingredient.unit}` : ''} ` : ''}{ingredient.item}{ingredient.note ? ` (${ingredient.note})` : ''}
-                  </li>
-                ))}
-              </ul>
-              <h3>Préparation</h3>
-              <ol>{recipe.steps.map((step, index) => <li key={index}>{step}</li>)}</ol>
-              <p className="social-comment__tip">{recipe.tip}</p>
-              <button className="button button--primary" type="button" onClick={() => onOpenRecipe(recipe)}>
-                <BookOpen size={18} aria-hidden="true" /> Ouvrir la fiche
-              </button>
-            </>
-          ) : item.kind === 'user' && !item.post.caption ? <p>Aucun commentaire pour le moment.</p> : null}
+    <div className="social-post__caption is-open" data-social-caption="open">
+      <p className="social-post__caption-text"><strong>{name}</strong>{flag && <span className="social-post__caption-flag">{flag}</span>} {lead}</p>
+      {recipe && (
+        <div className="social-post__recipe">
+          {item.kind === 'user' && <p><strong>{recipe.title}</strong></p>}
+          <p>{recipe.totalTime} min · {recipe.difficulty} · {recipe.servings} portions</p>
+          <p className="social-post__recipe-title">Ingrédients</p>
+          <ul>{recipe.ingredients.map((ingredient, index) => <li key={index}>{formatIngredient(ingredient)}</li>)}</ul>
+          <p className="social-post__recipe-title">Préparation</p>
+          <ol>{recipe.steps.map((step, index) => <li key={index}>{step}</li>)}</ol>
+          {recipe.tip && <p>{recipe.tip}</p>}
+          <button type="button" className="social-post__recipe-link" onClick={() => onOpenRecipe(recipe)}>
+            <BookOpen size={15} aria-hidden="true" /> Ouvrir la fiche recette
+          </button>
         </div>
-      </article>
+      )}
     </div>
   )
 }
