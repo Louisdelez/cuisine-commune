@@ -1,0 +1,47 @@
+/* Compte : arrivée, connexion, inscription, session expirée (maquettes 34, 35, 39),
+   état de synchronisation (38, 41). Variables et boutons : style.css. */
+.app.seule.compte-ecran { flex-direction: column; justify-content: flex-start; overflow-y: auto; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+.compte-colonne { width: 100%; max-width: 460px; margin: 0 auto; padding: 0 16px 24px; display: flex; flex-direction: column; gap: 12px; }
+.compte-haut { display: grid; grid-template-columns: 40px 1fr 40px; align-items: center; height: 44px; margin: 0 -8px; }
+.compte-haut h1 { text-align: center; font: 700 16px/1.2 system-ui, sans-serif; }
+.compte-cadenas { margin: 18vh auto 4px; width: 72px; height: 72px; border-radius: 50%; border: 2px solid var(--text); display: grid; place-items: center; }
+.compte-cadenas .ic { width: 28px; height: 28px; }
+.compte-titre { text-align: center; font: 700 20px/26px system-ui, sans-serif; }
+.compte-texte { text-align: center; color: var(--text-2); font-size: 15px; line-height: 21px; }
+.compte-formulaire { display: grid; gap: 10px; }
+.champ { display: grid; gap: 2px; padding: 8px 12px; border: 1px solid var(--surface-3); border-radius: 12px; background: var(--surface); }
+.champ:focus-within { border-color: var(--border-strong); }
+.champ > span:first-child { color: var(--text-2); font-size: 12px; line-height: 16px; }
+.champ input { width: 100%; min-width: 0; border: 0; background: transparent; color: var(--text); font: 400 16px/22px system-ui, sans-serif; line-height: 22px; outline: none; padding: 0; }
+.champ input::placeholder { color: var(--text-2); }
+.champ-ligne { display: flex; align-items: center; gap: 8px; }
+.champ-ligne .lien-texte { min-height: 28px; font-size: 13px; color: var(--text-2); }
+.compte-formulaire .btn.big { width: 100%; margin-top: 6px; }
+.compte-erreur { color: var(--like); font-size: 14px; line-height: 19px; }
+.compte-bascule { text-align: center; color: var(--text-2); font-size: 14px; }
+.compte-bascule .lien-texte { min-height: 32px; }
+
+/* Arrivée (34) */
+.compte-colonne.arrivee { flex: 1; min-height: 100%; }
+.arrivee .haut { margin: 0 -8px; }
+.arrivee-corps { flex: 1; display: grid; align-content: end; justify-items: center; gap: 8px; text-align: center; padding-top: 18vh; }
+.arrivee-marque { font-size: 34px; }
+.arrivee-promesse { margin-top: 8px; font-size: 17px; line-height: 24px; max-width: 340px; }
+.arrivee-choix { display: grid; gap: 10px; margin-top: 16px; }
+.arrivee-choix .btn.big { width: 100%; min-height: 46px; }
+.lien-texte.discret { color: var(--text-2); font-weight: 500; }
+
+/* Profil et paramètres */
+.bloc-compte { display: grid; gap: 8px; justify-items: center; width: 100%; max-width: 360px; }
+.bloc-compte .btn.big { width: 100%; }
+.bloc-nom { font: 700 18px/24px system-ui, sans-serif; color: var(--text); }
+.compte-alerte { color: var(--warning); font-size: 14px; line-height: 19px; }
+.compte-bandeau { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); font-size: 14px; line-height: 19px; }
+.compte-bandeau .ic { width: 20px; height: 20px; color: var(--success); }
+.compte-bandeau.alerte { background: color-mix(in srgb, var(--warning) 22%, var(--surface)); }
+.compte-bandeau.alerte .ic { color: var(--warning); }
+.groupe > .btn { justify-self: start; }
+.lien-texte.danger { color: var(--like); justify-self: start; padding: 0; }
+.btn.danger { background: var(--like); border-color: var(--like); color: #fff; }
+.compte-actions { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+.message-plein .bloc-nom { color: var(--text); }

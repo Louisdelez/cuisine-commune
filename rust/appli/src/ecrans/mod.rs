@@ -3,6 +3,7 @@ pub mod courses;
 pub mod divers;
 pub mod explorer;
 pub mod fiche;
+pub mod planifier;
 pub mod planning;
 
 pub use courses::Courses;

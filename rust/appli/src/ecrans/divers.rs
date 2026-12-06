@@ -32,6 +32,7 @@ pub fn Profil() -> Element {
             Link { to: Route::Parametres {}, class: "bouton-icone", "aria-label": "Paramètres", {icone("menu")} }
         }
         div { class: "message-plein",
+            crate::connexion::BlocProfil {}
             p { "Le profil (photo, publications, enregistrements, abonnés) arrive au lot 5." }
             Link { to: Route::Parametres {}, class: "btn g", "Paramètres" }
         }
@@ -47,6 +48,7 @@ pub fn Parametres() -> Element {
         div { class: "parametres",
             Haut { titre: "Paramètres", retour: true }
             div { class: "defile",
+                crate::connexion::SectionCompte {}
                 section { class: "groupe",
                     h3 { "Apparence" }
                     div { class: "segments", role: "radiogroup", "aria-label": "Thème",

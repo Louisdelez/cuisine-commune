@@ -46,11 +46,21 @@ impl Methode {
 
 /// Requête JSON vers `/api/…`. `csrf` est exigé par le serveur sur toute écriture authentifiée.
 pub async fn appeler(methode: Methode, chemin: &str, corps: Option<&Value>, csrf: Option<&str>) -> Result<Value, ErreurApi> {
+    appeler_avec(methode, chemin, corps, csrf, false).await
+}
+
+/// Comme `appeler` ; `garder` (`keepalive`) laisse la requête finir même si la page se ferme
+/// (déconnexion).
+pub async fn appeler_avec(methode: Methode, chemin: &str, corps: Option<&Value>, csrf: Option<&str>, garder: bool) -> Result<Value, ErreurApi> {
     let hors_ligne = || ErreurApi { message: "Serveur indisponible. Vos changements restent enregistrés sur cet appareil.".into(), statut: 0, corps: Value::Null };
     let fenetre = web_sys::window().ok_or_else(hors_ligne)?;
     let init = web_sys::RequestInit::new();
     init.set_method(methode.texte());
     init.set_credentials(web_sys::RequestCredentials::SameOrigin);
+    if garder {
+        // `keepalive` n’a pas d’accesseur stable dans web-sys.
+        let _ = js_sys::Reflect::set(&init, &"keepalive".into(), &true.into());
+    }
     let entetes = web_sys::Headers::new().map_err(|_| hors_ligne())?;
     if let Some(c) = corps {
         let _ = entetes.set("Content-Type", "application/json");

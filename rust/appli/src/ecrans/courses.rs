@@ -143,9 +143,18 @@ pub fn Courses() -> Element {
     let liste = use_resource(move || async move {
         let plans_valeur = compte.lire("plans").unwrap_or(json!({}));
         let p = periode(nature().code(), ancre());
-        let plans = plans_types(&plans_valeur);
+        let mut plans = plans_types(&plans_valeur);
         let (debut, fin) = (p.debut.to_string(), p.fin.to_string());
         let mut pays: Vec<String> = Vec::new();
+        // Recettes ajoutées aux courses depuis leur fiche, sans être au planning.
+        let ajoutees: Vec<_> = crate::ecrans::planifier::recettes_en_courses().into_iter().filter(|r| r.periode == p.cle).collect();
+        if !ajoutees.is_empty() {
+            let mut s = cuisine_coeur::planning::Semaine { week_key: "courses".into(), country: "MIXED".into(), slots: Default::default() };
+            for (i, r) in ajoutees.iter().enumerate() {
+                s.slots.insert(format!("{debut}:courses:{i}"), cuisine_coeur::planning::RepasPrevu { recipe_id: r.id.clone(), servings: r.portions, locked: false, country: r.pays.clone() });
+            }
+            plans.insert("courses".into(), s);
+        }
         for s in plans.values() {
             for (k, r) in &s.slots {
                 let d = &k[..k.len().min(10)];
