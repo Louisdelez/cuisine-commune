@@ -14,6 +14,7 @@ import {
   type SocialPost,
   type SocialReportTarget,
 } from '../lib/socialApi'
+import { getRecipePhotoCredit } from '../lib/recipePhotos'
 import { formatRelativeTime, getAutoStories, type CountryAccount } from '../lib/socialCountryFeed'
 import type { SocialStory } from '../lib/socialStories'
 import { emptyEngagement, type SocialInteractions } from '../lib/useSocialInteractions'
@@ -374,6 +375,9 @@ export function SocialPostCard({ item, index }: { item: FeedItem; index: number 
   const openAuthor = () => social.openProfile(ref)
 
   if (!isAuto && social.isHidden(target, item.post.authorId)) return null
+  // Photos sous licence (Wikimedia Commons…) : le crédit reste accessible en un geste dans le fil.
+  const rawCredit = isAuto && recipe ? getRecipePhotoCredit(recipe.id) : undefined
+  const photoCredit = rawCredit && rawCredit.kind !== 'illustration' ? rawCredit : undefined
 
   const likeWithBurst = () => {
     if (!engagement.liked) interactions.toggleLike(target, true)
@@ -406,6 +410,15 @@ export function SocialPostCard({ item, index }: { item: FeedItem; index: number 
           draggable={false}
         />
         {burst && <Heart className="social-post__burst" size={96} fill="currentColor" aria-hidden="true" />}
+        {photoCredit && (
+          <details className="social-post__credit" onDoubleClick={(event) => event.stopPropagation()}>
+            <summary aria-label="Crédit de la photo">Photo · {photoCredit.license}</summary>
+            <span>
+              « <a href={photoCredit.sourceUrl} target="_blank" rel="noreferrer">{photoCredit.title}</a> » — {photoCredit.author},{' '}
+              <a href={photoCredit.licenseUrl || photoCredit.sourceUrl} target="_blank" rel="noreferrer">{photoCredit.license}</a>
+            </span>
+          </details>
+        )}
       </div>
 
       <div className="social-post__actions">

@@ -9292,3 +9292,32 @@ body.social-dark .ig-profile__button--primary { background: #0095f6; color: #fff
 .moderation__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
 .moderation__actions .button { min-height: 44px; }
 .button--danger { background: #b3261e; border-color: #b3261e; color: #fff; }
+
+/* Étape 0b : crédit des photos sous licence dans le fil */
+.social-post__credit {
+  position: absolute;
+  left: 0.5rem;
+  bottom: 0.5rem;
+  max-width: calc(100% - 1rem);
+  color: #fff;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+.social-post__credit summary {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  list-style: none;
+}
+.social-post__credit summary::-webkit-details-marker { display: none; }
+.social-post__credit[open] span {
+  display: block;
+  margin-top: 0.35rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  overflow-wrap: anywhere;
+}
+.social-post__credit a { color: inherit; text-decoration: underline; }

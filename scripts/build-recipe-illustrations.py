@@ -9,7 +9,7 @@ Usage :
   python3 scripts/build-recipe-illustrations.py cn <dossier des états JSON> <collection> <description>
 
 Chaque état JSON doit contenir : recipeId, title, master (PNG source), sha256, generator,
-prompt, generatedAt. Le script refuse toute source absente, altérée ou partagée.
+prompt, generatedAt (le prompt va dans output/imagegen/prompts/<code>.json, privé). Le script refuse toute source absente, altérée ou partagée.
 """
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -63,6 +63,7 @@ def main():
 
     compact = {'version': 1, 'expectedCount': 800, 'count': 800, 'generator': 'Imagegen', 'collection': collection, 'illustrations': {}}
     full_items = {}
+    prompts = {}
     for recipe_id, item in items.items():
         row, asset = item['row'], item['asset']
         files = {}
@@ -71,10 +72,15 @@ def main():
             files[str(size)] = {'path': str(path.relative_to(PROJECT)), 'bytes': path.stat().st_size, 'sha256': sha256(path)}
         compact['illustrations'][recipe_id] = {'assetId': asset, 'title': row['title'], 'sha256': row['sha256'], 'generatedAt': row['generatedAt']}
         full_items[recipe_id] = {'recipeId': recipe_id, 'title': row['title'], 'assetId': asset, 'sha256': row['sha256'],
-                                 'generatedAt': row['generatedAt'], 'generator': row['generator'], 'prompt': row['prompt'], 'files': files}
+                                 'generatedAt': row['generatedAt'], 'generator': row['generator'], 'files': files}
+        prompts[recipe_id] = row['prompt']
     full = {**compact, 'generatedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'description': description, 'items': full_items}
     (PROJECT / f'src/data/{INDEX_NAMES[code]}-illustrations.json').write_text(json.dumps(compact, ensure_ascii=False, separators=(',', ':')) + '\n')
     (public / 'manifest.json').write_text(json.dumps(full, ensure_ascii=False, indent=2) + '\n')
+    # Textes de génération : fichier privé (output/ est ignoré par Git), jamais dans le manifeste public.
+    private = PROJECT / 'output' / 'imagegen' / 'prompts'
+    private.mkdir(parents=True, exist_ok=True)
+    (private / f'{code}.json').write_text(json.dumps({'collection': collection, 'count': len(prompts), 'prompts': prompts}, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({'collection': collection, 'illustrations': len(items), 'webp': len(jobs)}))
 
 

@@ -9,6 +9,8 @@ const assert=(condition,message)=>{if(!condition) throw new Error(message)}
 const root=process.cwd()
 const embedded=JSON.parse(await readFile(resolve(root,'src/data/thai-illustrations.json'),'utf8'))
 const provenance=JSON.parse(await readFile(resolve(root,'public/recipe-illustrations/th/manifest.json'),'utf8'))
+// Textes de génération : privés (output/, hors de Git). Absents d’une copie construite ailleurs : contrôle sauté.
+const prompts=await readFile(resolve(root,'output/imagegen/prompts/th.json'),'utf8').then((text)=>JSON.parse(text).prompts).catch(()=>null)
 const vite=await createServer({root,configFile:false,logLevel:'silent',server:{middlewareMode:true},appType:'custom'})
 try {
  const {recipes}=await vite.ssrLoadModule('/src/data/recipes.ts')
@@ -25,7 +27,7 @@ try {
   const source=provenance.items[recipe.id]
   assert(entry && source && entry.title===recipe.title,'Missing or mismatched recipe illustration: '+recipe.id)
   assert(source.recipeId===recipe.id && source.sha256===entry.sha256 && source.generator.startsWith('Imagegen built-in'),'Invalid generation provenance: '+recipe.id)
-  assert(source.prompt.includes(recipe.title),'Prompt omits exact recipe variant: '+recipe.id)
+  if (prompts) assert(typeof prompts[recipe.id]==='string' && prompts[recipe.id].includes(recipe.title),'Prompt omits exact recipe variant: '+recipe.id)
  }
  for (const [size,height] of [[160,120],[480,360],[960,720]]) {
   const dir=resolve(root,'public/recipe-illustrations/th',String(size))

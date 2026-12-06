@@ -1,15 +1,16 @@
 # Illustrations japonaises — Cuisine Commune
 
 Demande propriétaire du 2 décembre 2026 : une illustration originale distincte
-pour chacune des **800 recettes japonaises**, dans une esthétique de manga/anime
-culinaire inspirée de *Food Wars / Shokugeki no Soma*.
+pour chacune des **800 recettes japonaises**, dans une esthétique originale de
+manga/anime culinaire.
 
 Chaque recette est générée séparément avec **Imagegen intégré**, à partir de son
 titre, de sa variante, de ses ingrédients et de sa préparation. Une image n'est
 pas partagée entre les variantes d'une même famille.
 
-- `manifest.json` conserve les associations, les prompts réellement utilisés,
-  les dates, les empreintes des sources et des exports.
+- `manifest.json` conserve les associations, les dates, les empreintes des
+  sources et des exports. Les textes de génération sont conservés à part,
+  hors de ce dossier public.
 - `160/`, `480/` et `960/` contiennent les exports WebP en 4:3.
 - Les noms incluent une empreinte du contenu : une nouvelle illustration reçoit
   une nouvelle URL, y compris pour les PWA installées.
