@@ -101,6 +101,7 @@ pub fn FicheRecette(id: String) -> Element {
             rsx! {
                 Visuel { ligne: ligne.clone(), titre: f.title.clone() }
                 div { class: "acts",
+                    crate::social::ActionsRecette { id: f.id.clone() }
                     button { class: "bouton-icone", "aria-label": "Partager la recette", onclick: move |_| partager(&f2), {icone("envoyer")} }
                     span { class: "sp" }
                     if compte.utilisateur.read().is_some() {
@@ -129,7 +130,8 @@ pub fn FicheRecette(id: String) -> Element {
                         p { class: "allergenes", "Allergènes : {f.allergens.join(\", \").to_lowercase()}" }
                     }
                     div { class: "row-actions",
-                        Link { to: Route::ModeCuisine { id: f.id.clone() }, class: "btn p", {icone("lecture")} "Cuisiner" }
+                        crate::ecrans::planifier::ActionsFiche { fiche: (*f).clone() }
+                        Link { to: Route::ModeCuisine { id: f.id.clone() }, class: "btn g", {icone("lecture")} "Cuisiner" }
                     }
                     div { class: "links",
                         a { href: "{tiktok}", target: "_blank", rel: "noopener noreferrer", "TikTok" }

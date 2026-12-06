@@ -1,78 +1,92 @@
-//! Social (étape 5, lot 1) : accueil (fil, stories), publication, commentaires, notifications,
-//! signaler. Maquettes 1, 9, 10, 11 et 12.
-use crate::catalogue::Ligne;
-use crate::ecrans::explorer::aujourdhui;
-use crate::{Etat, Haut, Route};
-use dioxus::prelude::*;
+//! Social (étape 5, lot 1) : accueil (fil, stories), publication seule, commentaires,
+//! notifications, signaler. Maquettes 1, 8, 9, 10, 11, 12, 42 et 49.
+//!
+//! Comportement repris de l’application actuelle (`SocialView`, `SocialHost`, `SocialStoryViewer`,
+//! `socialCountryFeed`, `useSocialInteractions`). Le fil des comptes vient du serveur
+//! (`GET /api/v2/fil` : comptes suivis d’abord) ; les comptes pays sont calculés ici, à partir du
+//! catalogue.
+mod couches;
+mod etat;
+mod fil;
+mod icones;
+mod notifications;
+mod pays;
+mod publication;
+mod stories;
+
+pub use fil::Accueil;
+pub use notifications::Notifications;
+pub use publication::{ActionsRecette, Publication};
+pub use stories::Stories;
+
+use crate::catalogue::{Ligne, Meta};
+use etat::Post;
 use std::rc::Rc;
 
-const PAR_PAGE: usize = 12;
+/// Une publication du fil : celle d’un compte, ou une recette d’un compte pays.
+#[derive(Clone, PartialEq)]
+pub enum Item {
+    Pays(pays::PublicationPays),
+    Membre { post: Rc<Post>, ligne: Option<Rc<Ligne>> },
+}
 
-#[component]
-pub fn Accueil() -> Element {
-    let etat = use_context::<Etat>();
-    let mut affiches = use_signal(|| PAR_PAGE);
-    // Comptes pays : seuls les pays qui ont toutes leurs images publient (décision 6).
-    let fil = use_memo(move || {
-        let index = etat.index.read();
-        let meta = etat.meta.read();
-        let publient: Vec<String> = meta.as_ref().map(|m| m.publient.clone()).unwrap_or_default();
-        let mut liste: Vec<Rc<Ligne>> = index.lignes().filter(|l| publient.contains(&l.pays) && !l.image.is_empty()).cloned().collect();
-        crate::catalogue::melange_du_jour(&mut liste, &aujourdhui());
-        Rc::new(liste)
-    });
-    let meta = etat.meta.read().clone();
-    let liste = fil.read().clone();
-    let n = affiches().min(liste.len());
-    rsx! {
-        div { class: "accueil",
-            Haut { titre: "cuisine commune", marque: true }
-            div { class: "defile", id: "fil",
-                onscroll: move |_| {
-                    if let Some(e) = crate::element("fil") {
-                        if e.scroll_top() + e.client_height() * 2 > e.scroll_height() { affiches.set(affiches() + PAR_PAGE); }
-                    }
-                },
-                div { class: "stories", role: "list", "aria-label": "Comptes pays",
-                    if let Some(m) = meta.as_ref() {
-                        for code in m.publient.iter() {
-                            div { key: "{code}", class: "st", role: "listitem",
-                                span { class: "ringx", i { style: "background-image:url(/flags/{code.to_lowercase()}.svg)" } }
-                                span { class: "n", "cuisine.{m.nom(code).to_lowercase()}" }
-                            }
-                        }
-                    }
-                }
-                if liste.is_empty() { p { class: "attente", "Chargement du fil…" } }
-                for l in liste.iter().take(n) {
-                    article { key: "{l.id}", class: "post",
-                        header { class: "ph",
-                            span { class: "mini", i { style: "background-image:url(/flags/{l.pays.to_lowercase()}.svg)" } }
-                            span { class: "who", b { "cuisine.{meta.as_ref().map(|m| m.nom(&l.pays).to_lowercase()).unwrap_or_default()}" } }
-                        }
-                        Link { to: Route::FicheRecette { id: l.id.clone() },
-                            img { class: "photo", src: "{l.image(480).unwrap_or_default()}", alt: "{l.titre}", loading: "lazy", decoding: "async" }
-                        }
-                        p { class: "cap", b { "{l.titre}" } " · {l.minutes} min" }
-                    }
-                }
-            }
+impl Item {
+    /// Cible des J’aime et commentaires.
+    pub fn cible(&self) -> String {
+        match self {
+            Item::Pays(p) => format!("recipe:{}", p.ligne.id),
+            Item::Membre { post, .. } => format!("post:{}", post.id),
         }
     }
-}
-
-
-#[component]
-pub fn Notifications() -> Element {
-    rsx! { Haut { titre: "Notifications", retour: true } p { class: "attente", "Bientôt." } }
-}
-
-#[component]
-pub fn Publication(id: String) -> Element {
-    rsx! { Haut { titre: "Publication", retour: true } p { class: "attente", "Bientôt." } }
-}
-
-#[component]
-pub fn Stories(compte: String) -> Element {
-    rsx! { Haut { titre: "Story", retour: true } p { class: "attente", "Bientôt." } }
+    /// Cible d’abonnement de l’auteur.
+    pub fn auteur(&self) -> String {
+        match self {
+            Item::Pays(p) => format!("country:{}", p.pays),
+            Item::Membre { post, .. } => format!("user:{}", post.author_id),
+        }
+    }
+    /// Groupe de stories de l’auteur (anneau autour de l’avatar).
+    pub fn groupe(&self) -> String {
+        match self {
+            Item::Pays(p) => format!("country-{}", p.pays.to_lowercase()),
+            Item::Membre { post, .. } => format!("user-{}", post.author_id),
+        }
+    }
+    pub fn nom(&self, meta: Option<&Meta>) -> String {
+        match self {
+            Item::Pays(p) => meta.map_or_else(|| format!("cuisine.{}", p.pays.to_lowercase()), |m| pays::pseudo_pays(m, &p.pays)),
+            Item::Membre { post, .. } => post.author_name.clone(),
+        }
+    }
+    pub fn ligne(&self) -> Option<Rc<Ligne>> {
+        match self {
+            Item::Pays(p) => Some(p.ligne.clone()),
+            Item::Membre { ligne, .. } => ligne.clone(),
+        }
+    }
+    /// Identifiant de l’adresse `/p/<id>` (publication d’un compte, ou recette d’un compte pays).
+    pub fn lien(&self) -> String {
+        match self {
+            Item::Pays(p) => p.ligne.id.clone(),
+            Item::Membre { post, .. } => post.id.clone(),
+        }
+    }
+    pub fn cree(&self) -> f64 {
+        match self {
+            Item::Pays(p) => p.cree,
+            Item::Membre { post, .. } => etat::date_ms(&post.created_at),
+        }
+    }
+    pub fn cle(&self) -> String {
+        match self {
+            Item::Pays(p) => p.id.clone(),
+            Item::Membre { post, .. } => post.id.clone(),
+        }
+    }
+    pub fn auteur_id(&self) -> Option<&str> {
+        match self {
+            Item::Pays(_) => None,
+            Item::Membre { post, .. } => Some(post.author_id.as_str()),
+        }
+    }
 }

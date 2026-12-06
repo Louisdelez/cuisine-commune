@@ -19,6 +19,8 @@ use std::sync::LazyLock;
 use std::time::{Duration, Instant};
 use uuid::Uuid;
 
+mod fil;
+
 pub const DEFAULT_JSON_LIMIT: usize = 4 * 1024 * 1024;
 pub const DEFAULT_PHOTO_LIMIT: usize = 2 * 1024 * 1024;
 
@@ -1238,6 +1240,10 @@ impl App {
             return Err(HttpError::method_not_allowed("GET, POST, DELETE, OPTIONS").into());
         }
 
+        // Étape 4 de la refonte : routes nouvelles de la nouvelle application (le fil).
+        if let Some(response) = self.route_v2(ctx, p, &method).await? {
+            return Ok(response);
+        }
         if p.starts_with("/api/") {
             return Err(HttpError::new(404, "Route API introuvable.").into());
         }

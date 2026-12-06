@@ -171,7 +171,7 @@ pub struct PostRow {
     pub created_at: i64,
 }
 
-fn row_post(row: &PgRow) -> Result<PostRow, sqlx::Error> {
+pub(crate) fn row_post(row: &PgRow) -> Result<PostRow, sqlx::Error> {
     Ok(PostRow {
         id: get_uuid(row, "id")?,
         user_id: get_uuid(row, "user_id")?,

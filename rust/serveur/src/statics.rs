@@ -18,13 +18,14 @@ fn content_type(extension: &str) -> &'static str {
     match extension {
         ".css" => "text/css; charset=utf-8",
         ".html" => "text/html; charset=utf-8",
-        ".js" => "text/javascript; charset=utf-8",
+        ".js" | ".mjs" => "text/javascript; charset=utf-8",
         ".json" => "application/json; charset=utf-8",
         ".png" => "image/png",
         ".svg" => "image/svg+xml",
         ".webp" => "image/webp",
         ".woff2" => "font/woff2",
         ".webmanifest" => "application/manifest+json",
+        ".wasm" => "application/wasm",
         _ => "application/octet-stream",
     }
 }
