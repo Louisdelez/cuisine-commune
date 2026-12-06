@@ -9,8 +9,10 @@ mod api;
 mod catalogue;
 mod compte;
 mod connexion;
+mod creation;
 mod ecrans;
 mod icones;
+mod profil;
 mod social;
 mod theme;
 
@@ -21,6 +23,8 @@ use std::rc::Rc;
 use wasm_bindgen::prelude::*;
 
 pub use connexion::Connexion;
+pub use creation::Creer;
+pub use profil::{Abonnes, Moderation, ModifierProfil, ProfilCompte};
 pub use ecrans::*;
 pub use social::{Accueil, Notifications, Publication, Stories};
 
@@ -87,7 +91,17 @@ pub enum Route {
         Notifications {},
         #[route("/p/:id")]
         Publication { id: String },
+        #[route("/u/:compte")]
+        ProfilCompte { compte: String },
+        #[route("/u/:compte/:liste")]
+        Abonnes { compte: String, liste: String },
+        #[route("/profil/modifier")]
+        ModifierProfil {},
+        #[route("/moderation")]
+        Moderation {},
     #[end_layout]
+    #[route("/creer/:genre")]
+    Creer { genre: String },
     #[route("/connexion")]
     Connexion {},
     #[route("/stories/:compte")]
@@ -264,7 +278,17 @@ fn route_onglet(i: usize) -> Route {
 #[component]
 fn Cadre() -> Element {
     let route = use_route::<Route>();
+    let compte = compte::use_compte();
+    let navigateur = use_navigator();
     use_effect(|| marquer("cuisine-interface-utilisable"));
+    // Un visiteur (ni compte ni mode découverte) arrive sur l’écran d’accueil du compte (maquette 34) ;
+    // Explorer et les recettes ouvertes par un lien restent lisibles sans compte.
+    let sur_accueil = matches!(route, Route::Accueil {});
+    use_effect(move || {
+        if sur_accueil && (compte.pret)() && compte.utilisateur.read().is_none() {
+            navigateur.replace(Route::Connexion {});
+        }
+    });
     let actif = match route {
         Route::Accueil {} => 0,
         Route::Explorer {} | Route::FicheRecette { .. } | Route::AncienLien { .. } => 1,
@@ -285,6 +309,8 @@ fn Cadre() -> Element {
                         span { "{nom}" }
                     }
                 }
+                Link { to: Route::Notifications {}, class: if matches!(route, Route::Notifications {}) { "lien actif" } else { "lien" }, {icone("coeur")} span { "Notifications" } }
+                Link { to: Route::Creer { genre: "publication".into() }, class: "lien", {icone("ajouter")} span { "Créer" } }
                 span { class: "vide" }
                 Link { to: Route::Parametres {}, class: "lien", {icone("menu")} span { "Plus" } }
             }
