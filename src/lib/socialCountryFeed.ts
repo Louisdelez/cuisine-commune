@@ -1,6 +1,6 @@
 import { countries, countryCodes } from '../data/countries'
 import type { CountryCode, Recipe } from '../types'
-import { getRecipePhotoPath, RECIPE_IMAGE_PLACEHOLDER } from './recipePhotos'
+import { getRecipePhotoPath, isRecipeImagePending, RECIPE_IMAGE_PLACEHOLDER } from './recipePhotos'
 
 /**
  * Comptes officiels par pays et contenus automatiques du Social.
@@ -9,6 +9,10 @@ import { getRecipePhotoPath, RECIPE_IMAGE_PLACEHOLDER } from './recipePhotos'
  * locale : aucune tâche planifiée ni ligne en base. Chaque compte publie
  * chaque matin à 6 h 30 une story (le petit-déjeuner du jour) et l’ensemble
  * des recettes du pays forme ses publications, tournantes d’un jour à l’autre.
+ *
+ * Seuls les pays dont toutes les recettes ont leur image (photo ou illustration)
+ * publient dans le fil et les stories : un pays encore gris n’y entre qu’une fois
+ * complet (décision du 6 décembre 2026). Ses recettes restent partout ailleurs.
  */
 
 /** Heure locale de publication des stories automatiques, un peu avant le petit-déjeuner. */
@@ -88,7 +92,12 @@ function indexRecipes(recipes: readonly Recipe[]): CountryIndex {
   if (cached) return cached
   const all = new Map<CountryCode, Recipe[]>()
   const breakfast = new Map<CountryCode, Recipe[]>()
+  const incomplete = new Set<CountryCode>()
   for (const recipe of recipes) {
+    if (isRecipeImagePending(recipe.id)) incomplete.add(recipe.country)
+  }
+  for (const recipe of recipes) {
+    if (incomplete.has(recipe.country)) continue
     if (!all.has(recipe.country)) all.set(recipe.country, [])
     all.get(recipe.country)!.push(recipe)
     if (recipe.mealTypes.includes('breakfast')) {
@@ -125,7 +134,13 @@ export function getAutoStories(recipes: readonly Recipe[], now = Date.now()): Au
   })
 }
 
-/** Nombre total de publications automatiques (toutes les recettes de tous les pays). */
+/** Pays qui publient dans le fil et les stories : ceux dont toutes les recettes ont leur image. */
+export function getPublishingCountries(recipes: readonly Recipe[]): CountryCode[] {
+  const { all } = indexRecipes(recipes)
+  return countryCodes.filter((code) => all.get(code)?.length)
+}
+
+/** Nombre total de publications automatiques (toutes les recettes des pays qui publient). */
 export function getAutoPostCount(recipes: readonly Recipe[]): number {
   return [...indexRecipes(recipes).all.values()].reduce((total, list) => total + list.length, 0)
 }

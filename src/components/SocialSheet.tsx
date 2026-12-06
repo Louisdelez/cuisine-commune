@@ -15,13 +15,19 @@ export function SocialSheet({ open, title, onClose, children, tall = false }: So
   const titleId = useId()
   const panelRef = useRef<HTMLDivElement>(null)
   const previousFocus = useRef<Element | null>(null)
+  // Lu par référence : le parent recrée souvent `onClose`, et l’effet ne doit
+  // pas se rejouer (il redonnerait le focus au panneau à chaque lettre tapée).
+  const onCloseRef = useRef(onClose)
+  useEffect(() => {
+    onCloseRef.current = onClose
+  }, [onClose])
 
   useEffect(() => {
     if (!open) return undefined
     previousFocus.current = document.activeElement
     panelRef.current?.focus()
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose()
+      if (event.key === 'Escape') onCloseRef.current()
     }
     document.addEventListener('keydown', onKey)
     const overflow = document.body.style.overflow
@@ -31,7 +37,7 @@ export function SocialSheet({ open, title, onClose, children, tall = false }: So
       document.body.style.overflow = overflow
       if (previousFocus.current instanceof HTMLElement) previousFocus.current.focus()
     }
-  }, [open, onClose])
+  }, [open])
 
   if (!open) return null
   return createPortal(

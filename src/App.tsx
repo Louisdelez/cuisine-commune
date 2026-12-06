@@ -85,6 +85,7 @@ export default function App() {
   const [accountSyncState, setAccountSyncState] = useState<'syncing' | 'synced' | 'error'>('syncing')
   const selectedRecipeRef = useRef(selectedRecipe)
   const activeUserIdRef = useRef(user?.id)
+  const userRef = useRef(user)
   const activeViewRef = useRef(view)
   const socialRequestSequence = useRef(0)
   const backgroundScrollPosition = useRef(0)
@@ -211,12 +212,15 @@ export default function App() {
     return () => window.clearTimeout(timer)
   }, [toast])
 
+  // Chaque changement s'applique une seule fois à l'état enregistré (et non à
+  // l'état affiché, qui peut être en retard d'une synchronisation) : sinon un
+  // changement tout juste fait pouvait être annulé en silence par le suivant.
   const commitUser = useCallback((updater: (current: PublicUser) => PublicUser) => {
-    setUser((current) => {
-      if (!current) return current
-      const next = updater(current)
-      return next.id === 'guest' ? saveGuest(next) : updateUser(next.id, () => next)
-    })
+    const current = userRef.current
+    if (!current) return
+    const next = current.id === 'guest' ? saveGuest(updater(getGuest())) : updateUser(current.id, updater)
+    userRef.current = next
+    setUser(next)
   }, [])
 
   const showToast = useCallback((message: string) => setToast(message), [])
@@ -233,6 +237,7 @@ export default function App() {
         ? 'pending' as const
         : accountSyncState
   activeViewRef.current = view
+  userRef.current = user
 
   useEffect(() => {
     activeUserIdRef.current = user?.id
@@ -535,26 +540,32 @@ export default function App() {
   const addRecipeToDate = (date: Date, meal: MealType, recipe: Recipe, requestedOccurrence?: number) => {
     if (!user) return
     const weekKey = getWeekKey(date)
-    const existing = user.plans[weekKey] ?? { weekKey, country: recipe.country, slots: {} }
-    let occurrence = requestedOccurrence ?? 0
-    if ((meal === 'snack' || meal === 'dessert') && requestedOccurrence === undefined) {
-      const configuredCount = meal === 'snack' ? user.preferences.snacksPerDay : user.preferences.dessertsPerDay
+    const pickOccurrence = (profile: PublicUser) => {
+      if ((meal !== 'snack' && meal !== 'dessert') || requestedOccurrence !== undefined) return requestedOccurrence ?? 0
+      const existing = profile.plans[weekKey]
+      const configuredCount = meal === 'snack' ? profile.preferences.snacksPerDay : profile.preferences.dessertsPerDay
       const availableCount = Math.max(1, clampExtraMealCount(configuredCount))
-      occurrence = Array.from({ length: availableCount }, (_, index) => index)
-        .find((index) => !existing.slots[getSlotKey(date, meal, index)]) ?? 0
-      if (configuredCount < 1) {
-        const preferences = {
-          ...user.preferences,
-          ...(meal === 'snack' ? { snacksPerDay: 1 } : { dessertsPerDay: 1 }),
-        }
-        commitUser((current) => ({
-          ...current,
-          preferences,
-        }))
-      }
+      return Array.from({ length: availableCount }, (_, index) => index)
+        .find((index) => !existing?.slots[getSlotKey(date, meal, index)]) ?? 0
     }
-    const slotKey = getSlotKey(date, meal, occurrence)
-    savePlan({ ...existing, slots: { ...existing.slots, [slotKey]: makePlannedMeal(recipe, user.preferences.householdSize) } })
+    // Message calculé sur l'état affiché ; l'écriture, elle, relit l'état enregistré.
+    const occurrence = pickOccurrence(user)
+    commitUser((current) => {
+      const existing = current.plans[weekKey] ?? { weekKey, country: recipe.country, slots: {} }
+      const slotKey = getSlotKey(date, meal, pickOccurrence(current))
+      const configuredCount = meal === 'snack' ? current.preferences.snacksPerDay : current.preferences.dessertsPerDay
+      const preferences = (meal === 'snack' || meal === 'dessert') && requestedOccurrence === undefined && configuredCount < 1
+        ? { ...current.preferences, ...(meal === 'snack' ? { snacksPerDay: 1 } : { dessertsPerDay: 1 }) }
+        : current.preferences
+      const slots = { ...existing.slots, [slotKey]: makePlannedMeal(recipe, preferences.householdSize) }
+      const countries = new Set(Object.values(slots).map((slot) => slot.country))
+      const plan: WeeklyPlan = {
+        ...existing,
+        slots,
+        country: countries.size > 1 ? 'MIXED' : countries.values().next().value ?? existing.country,
+      }
+      return { ...current, preferences, plans: { ...current.plans, [weekKey]: plan } }
+    })
     setQuickPlanRecipe(null)
     setPickerTarget(null)
     const suffix = (meal === 'snack' || meal === 'dessert') && occurrence > 0 ? ` ${occurrence + 1}` : ''

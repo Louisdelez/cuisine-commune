@@ -3,7 +3,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
-import { createApplicationServer } from './app-server.mjs'
+import { addressBucket, createApplicationServer } from './app-server.mjs'
 import {
   HttpError,
   PASSWORD_ITERATIONS,
@@ -181,6 +181,36 @@ test('rate-limit auth isole les e-mails derrière une même IP proxy', async (co
   assert.equal(otherEmail.response.status, 201)
   assert.equal(repeatedIdentity.response.status, 429)
   assert.match(repeatedIdentity.response.headers.get('retry-after') ?? '', /^\d+$/)
+})
+
+test('une seule machine ne peut pas épuiser la limite commune de connexion', async (context) => {
+  const { baseUrl } = await fixture(context, { authAddressRateLimit: 3, authRateLimit: 100, authGlobalRateLimit: 5, trustProxy: true })
+  const login = (address, body = { email: 'personne@example.test', password: 'Mot-de-passe-solide-2026' }) => api(baseUrl, '/api/auth/login', {
+    method: 'POST', headers: { 'X-Real-IP': address }, body,
+  })
+  // Des demandes vides depuis une machine : refusées sans toucher à la limite commune.
+  const empty = []
+  for (let index = 0; index < 3; index += 1) empty.push(await login('203.0.113.7', {}))
+  assert.deepEqual(empty.map(({ response }) => response.status), [400, 400, 400])
+  const blocked = await login('203.0.113.7')
+  assert.equal(blocked.response.status, 429)
+  assert.match(blocked.payload.error, /cette adresse/)
+  // Une machine IPv6 qui change d'adresse dans son /64 reste la même machine.
+  for (let index = 1; index <= 3; index += 1) await login(`2001:db8:1:2::${index}`)
+  const rotated = await login('2001:db8:1:2:ffff::9')
+  assert.equal(rotated.response.status, 429)
+  // Les autres machines se connectent toujours : la limite commune n'a presque pas servi.
+  const other = await login('198.51.100.20')
+  assert.equal(other.response.status, 401)
+})
+
+test('regroupe les adresses IPv6 par /64 et garde les IPv4 telles quelles', () => {
+  assert.equal(addressBucket('203.0.113.7'), '203.0.113.7')
+  assert.equal(addressBucket('::ffff:203.0.113.7'), '203.0.113.7')
+  assert.equal(addressBucket('2001:db8:1:2::1'), '2001:db8:1:2::/64')
+  assert.equal(addressBucket('2001:0db8:0001:0002:aaaa:bbbb:cccc:dddd'), '2001:db8:1:2::/64')
+  assert.equal(addressBucket('2001:db8::1'), '2001:db8:0:0::/64')
+  assert.equal(addressBucket('unknown'), 'unknown')
 })
 
 test('refuse un ancien client sans intent explicite et plafonne les PBKDF2 en vol', async (context) => {

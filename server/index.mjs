@@ -53,6 +53,7 @@ const application = await createApplicationServer({
   allowedOrigins,
   trustProxy: ['true', '1'].includes(trustProxyValue),
   authRateLimit: positiveInteger('CUISINE_COMMUNE_AUTH_RATE_LIMIT', 60),
+  authAddressRateLimit: positiveInteger('CUISINE_COMMUNE_AUTH_ADDRESS_RATE_LIMIT', 120),
   authGlobalRateLimit: positiveInteger('CUISINE_COMMUNE_AUTH_GLOBAL_RATE_LIMIT', 3_000),
   authConcurrency: positiveInteger('CUISINE_COMMUNE_AUTH_CONCURRENCY', 4),
   maxSessionsPerUser: positiveInteger('CUISINE_COMMUNE_MAX_SESSIONS_PER_USER', 10),

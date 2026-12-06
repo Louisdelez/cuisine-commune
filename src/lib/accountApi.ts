@@ -779,6 +779,9 @@ export async function pullRemoteSync(): Promise<PublicUser> {
   if (generation !== accountGeneration || hasPendingAccountExit() || getContext()?.userId !== context.userId) {
     throw new Error('La session a été fermée pendant la synchronisation.')
   }
+  // Un changement fait pendant la requête n'est pas dans cette réponse : ne pas
+  // l'afficher sans lui (il disparaîtrait de l'écran), laisser l'envoi en cours conclure.
+  if (readOutbox(context.userId).length) return flushRemoteSync(context.userId)
   const user = storeResponse(payload, context.csrfToken)
   emitSynced(user)
   return user

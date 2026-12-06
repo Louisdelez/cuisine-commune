@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useState } from 'react'
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { addDays, eachDayOfInterval, endOfMonth, format, startOfMonth } from 'date-fns'
 import { fr } from 'date-fns/locale'
 import { CalendarPlus, Check, Clock3, Globe2, Heart, Lock, Search, SearchX, Sparkles } from 'lucide-react'
@@ -192,13 +192,17 @@ export function AutoPlanModal({ open, onClose, weekDate, recipes, user, existing
       ? format(weekDate, 'MMMM yyyy', { locale: fr })
       : `${format(targetDays[0], 'd MMM', { locale: fr })} – ${format(targetDays[targetDays.length - 1], 'd MMM yyyy', { locale: fr })}`
 
+  // Les réglages sont repris une seule fois, à l'ouverture : la synchronisation
+  // du compte (toutes les 30 s) ne doit pas effacer ce qu'on est en train de régler.
+  const latestPreferences = useRef(user.preferences)
+  latestPreferences.current = user.preferences
   useEffect(() => {
     if (open) {
-      setPreferences(user.preferences)
+      setPreferences(latestPreferences.current)
       setPreview(null)
       setCountryByDate({})
     }
-  }, [open, user.preferences])
+  }, [open])
 
   const toggleMeal = (meal: MealType) => setMeals((values) => values.includes(meal) ? values.filter((value) => value !== meal) : [...values, meal])
   const createPreview = () => {

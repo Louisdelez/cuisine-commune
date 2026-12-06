@@ -2,6 +2,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { recipes } from '../data/recipes'
 import { getGuest } from '../lib/guest'
+import { getPublishingCountries } from '../lib/socialCountryFeed'
 import type { SocialPost } from '../lib/socialApi'
 import type { SocialStory } from '../lib/socialStories'
 import { SocialView, type SocialViewProps } from './SocialView'
@@ -59,14 +60,15 @@ describe('SocialView', () => {
     vi.restoreAllMocks()
   })
 
-  it('affiche votre story, celles de la communauté et une story par pays dans la rangée horizontale', () => {
+  it('affiche votre story, celles de la communauté et une story par pays qui a ses images', () => {
     renderView()
     const rail = screen.getByRole('navigation', { name: 'Stories' })
     expect(within(rail).getByText('Votre story')).toBeInTheDocument()
     expect(within(rail).getByRole('button', { name: 'Story de Louis' })).toBeInTheDocument()
     expect(within(rail).getByRole('button', { name: 'Story de cuisine.japon' })).toBeInTheDocument()
-    expect(within(rail).getByRole('button', { name: 'Story de cuisine.suisse' })).toBeInTheDocument()
-    expect(within(rail).getAllByRole('button', { name: /^Story de cuisine\./ })).toHaveLength(29)
+    // Les pays encore sans images (ici la Suisse) ne publient pas.
+    expect(within(rail).queryByRole('button', { name: 'Story de cuisine.suisse' })).not.toBeInTheDocument()
+    expect(within(rail).getAllByRole('button', { name: /^Story de cuisine\./ })).toHaveLength(getPublishingCountries(recipes).length)
   })
 
   it('ouvre une story communautaire en plein écran avec sa note et sa recette', () => {

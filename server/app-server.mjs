@@ -214,6 +214,23 @@ function requestAddress(request, trustProxy) {
   return request.socket.remoteAddress ?? 'unknown'
 }
 
+/**
+ * Clé de limitation par machine : l'adresse IPv4, ou le préfixe /64 en IPv6
+ * (une machine dispose souvent d'un /64 entier et change d'adresse à volonté).
+ */
+export function addressBucket(address) {
+  const mapped = /^::ffff:(\d+\.\d+\.\d+\.\d+)$/i.exec(address)
+  if (mapped) return mapped[1]
+  if (isIP(address) !== 6) return address
+  const [head, tail = ''] = address.toLowerCase().split('::')
+  const left = head ? head.split(':') : []
+  const right = tail ? tail.split(':') : []
+  const groups = address.includes('::')
+    ? [...left, ...Array(Math.max(0, 8 - left.length - right.length)).fill('0'), ...right]
+    : left
+  return `${groups.slice(0, 4).map((group) => group.replace(/^0+(?=.)/, '')).join(':')}::/64`
+}
+
 function postJson(row) {
   return {
     id: row.id,
@@ -355,6 +372,7 @@ export async function createApplicationServer({
   maxFollowing = 5_000,
   interactionRateLimit = 1_200,
   authRateLimit = 60,
+  authAddressRateLimit = 120,
   authGlobalRateLimit = 3_000,
   authConcurrency = 4,
   maxSessionsPerUser = 10,
@@ -377,6 +395,13 @@ export async function createApplicationServer({
   await importLegacySocialFile(repository, join(resolvedDataDir, 'social-state.json'), uploadsDir, photoLimitBytes)
 
   const authLimiter = createRateLimiter({ maximum: authRateLimit })
+  // Vérifiée avant la limite commune : une seule machine ne peut plus épuiser
+  // à elle seule le quota de connexion de tout le monde.
+  const authAddressLimiter = createRateLimiter({ maximum: authAddressRateLimit })
+  const checkAuthAddress = (request) => authAddressLimiter.check(
+    addressBucket(requestAddress(request, trustProxy)),
+    'Trop de tentatives depuis cette adresse. Réessayez plus tard.',
+  )
   const authGlobalLimiter = createRateLimiter({ maximum: authGlobalRateLimit, maxKeys: 1 })
   const authGate = createConcurrencyGate(authConcurrency)
 
@@ -491,6 +516,7 @@ export async function createApplicationServer({
     await Promise.allSettled(files.map(removePhoto))
     await repository.deleteExpiredSessions()
     authLimiter.prune()
+    authAddressLimiter.prune()
     authGlobalLimiter.prune()
     publishLimiter.prune()
     storyLimiter.prune()
@@ -569,14 +595,16 @@ export async function createApplicationServer({
       if (url.pathname === '/api/auth/register') {
         if (request.method !== 'POST') throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'POST, OPTIONS' })
         const body = await readJson(request, 16 * 1024)
-        authGlobalLimiter.check('all', 'Le service de connexion reçoit trop de demandes. Réessayez plus tard.')
+        checkAuthAddress(request)
         const email = normalizeEmail(body.email)
-        authLimiter.check(`${requestAddress(request, trustProxy)}\0${email}`, 'Trop de tentatives pour ce compte. Réessayez plus tard.')
         if (!['create', 'legacy-migration'].includes(body.intent)) {
           throw new HttpError(400, 'Le motif de création du compte est invalide.', {}, 'invalid_registration_intent')
         }
         const name = cleanText(body.name, 60, 'Nom du profil', { required: true })
         const password = validatePassword(body.password)
+        // Une demande mal formée est refusée avant de compter dans la limite commune.
+        authGlobalLimiter.check('all', 'Le service de connexion reçoit trop de demandes. Réessayez plus tard.')
+        authLimiter.check(`${requestAddress(request, trustProxy)}\0${email}`, 'Trop de tentatives pour ce compte. Réessayez plus tard.')
         let created
         if (supabaseAuth) {
           // Profil local déjà présent : jamais de second compte (ni de liaison sans son mot de passe).
@@ -602,10 +630,11 @@ export async function createApplicationServer({
       if (url.pathname === '/api/auth/login') {
         if (request.method !== 'POST') throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'POST, OPTIONS' })
         const body = await readJson(request, 16 * 1024)
-        authGlobalLimiter.check('all', 'Le service de connexion reçoit trop de demandes. Réessayez plus tard.')
+        checkAuthAddress(request)
         const email = normalizeEmail(body.email)
-        authLimiter.check(`${requestAddress(request, trustProxy)}\0${email}`, 'Trop de tentatives pour ce compte. Réessayez plus tard.')
         const password = validatePassword(body.password)
+        authGlobalLimiter.check('all', 'Le service de connexion reçoit trop de demandes. Réessayez plus tard.')
+        authLimiter.check(`${requestAddress(request, trustProxy)}\0${email}`, 'Trop de tentatives pour ce compte. Réessayez plus tard.')
         const user = supabaseAuth
           ? await supabaseLogin(email, password)
           : await localLogin(email, password)
@@ -642,6 +671,7 @@ export async function createApplicationServer({
         requireCsrf(request, session)
         const body = await readJson(request, 16 * 1024)
         if (!UUID_PATTERN.test(body.deletionId)) throw new HttpError(400, 'Identifiant de suppression invalide.')
+        checkAuthAddress(request)
         authGlobalLimiter.check('all', 'Le service de connexion reçoit trop de demandes. Réessayez plus tard.')
         authLimiter.check(`${requestAddress(request, trustProxy)}\0${session.user.email}\0delete`, 'Trop de tentatives de suppression. Réessayez plus tard.')
         const password = validatePassword(body.password)
