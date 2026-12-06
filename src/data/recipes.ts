@@ -1,3 +1,4 @@
+import { completeAllergens } from '../lib/allergenRules'
 import type {
   Budget,
   CountryCode,
@@ -1219,6 +1220,9 @@ export const recipesByCountry: Record<CountryCode, Recipe[]> = {
 }
 
 export const recipes: Recipe[] = [...japaneseRecipes, ...thaiRecipes, ...chineseRecipes, ...koreanRecipes, ...algerianRecipes, ...italianRecipes, ...indianRecipes, ...brazilianRecipes, ...russianRecipes, ...israeliRecipes, ...frenchRecipes, ...swissRecipes, ...Object.values(worldRecipesByCountry).flat()]
+
+// Allergènes oubliés par certains générateurs (audit du 6 décembre 2026) : ajoutés, jamais retirés.
+completeAllergens(recipes)
 
 /** Requêtes explicites utilisées par le pipeline de photographies locales. */
 export const recipePhotoQueries: Record<string, readonly string[]> = {
