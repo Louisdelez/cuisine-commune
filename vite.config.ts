@@ -105,6 +105,18 @@ export default defineConfig(({ mode }) => {
             }
           },
           {
+            urlPattern: ({ sameOrigin, url }) => sameOrigin && /^\/recipe-illustrations\/(?:th|kr|dz)\/(?:160|480|960)\/[^/]+\.webp$/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'cuisine-recipe-illustrations-v1',
+              expiration: {
+                maxEntries: 7_200,
+                maxAgeSeconds: 60 * 60 * 24 * 30
+              },
+              cacheableResponse: { statuses: [200] }
+            }
+          },
+          {
             urlPattern: ({ sameOrigin, url }) => sameOrigin && /^\/recipe-images\/(?:160|480|960)\/[^/]+\.webp$/.test(url.pathname),
             handler: 'CacheFirst',
             options: {

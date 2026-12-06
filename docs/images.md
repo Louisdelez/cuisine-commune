@@ -7,6 +7,7 @@ Chaque fiche affiche une image au format **4:3**, déclinée en WebP 160, 480 et
 | Photographies Wikimedia Commons (CC0, domaine public, CC BY, CC BY-SA) | tous sauf exceptions ci-dessous | `public/recipe-images/{160,480,960}/` (non versionné, régénérable) | `src/data/photo-credits.json` (compact) et `public/recipe-images/credits.json` (complet) |
 | Illustrations originales générées par IA | Japon | `public/recipe-illustrations/jp/{160,480,960}/` | `src/data/japanese-illustrations.json` et `public/recipe-illustrations/jp/manifest.json` |
 | Illustrations originales générées par IA | Chine | `public/recipe-illustrations/cn/{160,480,960}/` | `src/data/chinese-illustrations.json` et `public/recipe-illustrations/cn/manifest.json` |
+| Illustrations originales générées par IA | Thaïlande, Corée du Sud, Algérie | `public/recipe-illustrations/{th,kr,dz}/{160,480,960}/` | `src/data/{thai,korean,algerian}-illustrations.json` et `public/recipe-illustrations/{th,kr,dz}/manifest.json` |
 
 `src/lib/recipePhotos.ts` choisit l’image d’une recette : illustration si elle existe, sinon photographie. Les crédits (auteur, licence, page source) s’affichent discrètement sous l’image de la fiche.
 

@@ -21,7 +21,7 @@ import sys
 
 PROJECT = Path(__file__).resolve().parent.parent
 SIZES = [(160, 120, 82), (480, 360, 86), (960, 720, 89)]
-INDEX_NAMES = {'jp': 'japanese', 'cn': 'chinese'}
+INDEX_NAMES = {'jp': 'japanese', 'cn': 'chinese', 'th': 'thai', 'kr': 'korean', 'dz': 'algerian'}
 
 
 def sha256(path: Path) -> str:

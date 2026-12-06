@@ -1,6 +1,9 @@
 import photoCredits from '../data/photo-credits.json'
 import japaneseIllustrations from '../data/japanese-illustrations.json'
 import chineseIllustrations from '../data/chinese-illustrations.json'
+import thaiIllustrations from '../data/thai-illustrations.json'
+import koreanIllustrations from '../data/korean-illustrations.json'
+import algerianIllustrations from '../data/algerian-illustrations.json'
 
 export type RecipePhotoSize = 160 | 480 | 960
 
@@ -36,6 +39,9 @@ interface IllustrationEntry {
 const illustrationCollections = [
   { code: 'jp', entries: japaneseIllustrations.illustrations as Record<string, IllustrationEntry> },
   { code: 'cn', entries: chineseIllustrations.illustrations as Record<string, IllustrationEntry> },
+  { code: 'th', entries: thaiIllustrations.illustrations as Record<string, IllustrationEntry> },
+  { code: 'kr', entries: koreanIllustrations.illustrations as Record<string, IllustrationEntry> },
+  { code: 'dz', entries: algerianIllustrations.illustrations as Record<string, IllustrationEntry> },
 ] as const
 
 const illustrations = new Map<string, IllustrationEntry & { collection: string }>(

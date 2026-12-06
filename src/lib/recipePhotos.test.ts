@@ -67,9 +67,18 @@ describe('index compact des photos de recettes', () => {
     })
   })
 
-  it('conserve les chemins et crédits photographiques des 6 400 autres recettes', () => {
-    const others = recipes.filter(recipe => ['TH', 'KR', 'DZ', 'IT', 'IN', 'BR', 'RU', 'IL'].includes(recipe.country))
-    expect(others).toHaveLength(6_400)
+  it.each([['TH', 'th'], ['KR', 'kr'], ['DZ', 'dz']] as const)('illustre les 800 recettes %s avec 800 images originales différentes', (country, code) => {
+    const countryRecipes = recipes.filter(recipe => recipe.country === country)
+    expect(countryRecipes).toHaveLength(800)
+    const paths = countryRecipes.map(recipe => getRecipePhotoPath(recipe.id, 480))
+    expect(paths.every(path => path?.startsWith(`/recipe-illustrations/${code}/480/`))).toBe(true)
+    expect(new Set(paths).size).toBe(800)
+    expect(getRecipePhotoCredit(countryRecipes[0].id)).toMatchObject({ kind: 'illustration', author: 'Imagegen', licenseUrl: `/recipe-illustrations/${code}/manifest.json` })
+  })
+
+  it('conserve les chemins et crédits photographiques des 4 000 autres recettes', () => {
+    const others = recipes.filter(recipe => ['IT', 'IN', 'BR', 'RU', 'IL'].includes(recipe.country))
+    expect(others).toHaveLength(4_000)
     const index = compactCredits as unknown as { recipePhotos: Record<string, string> }
     for (const recipe of others) {
       expect(getRecipePhotoPath(recipe.id, 480)).toBe(`/recipe-images/480/${index.recipePhotos[recipe.id]}-c4x3-v1.webp`)

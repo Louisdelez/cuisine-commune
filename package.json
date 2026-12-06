@@ -23,7 +23,7 @@
     "chrome:open": "node scripts/open-visible-chrome.mjs",
     "photos:fetch": "node scripts/fetch-recipe-photos.mjs",
     "photos:verify": "node scripts/verify-recipe-photos.mjs",
-    "illustrations:verify": "node scripts/verify-japanese-illustrations.mjs && node scripts/verify-chinese-illustrations.mjs"
+    "illustrations:verify": "node scripts/verify-japanese-illustrations.mjs && node scripts/verify-chinese-illustrations.mjs && node scripts/verify-thai-illustrations.mjs && node scripts/verify-korean-illustrations.mjs && node scripts/verify-algerian-illustrations.mjs"
   },
   "dependencies": {
     "date-fns": "latest",
