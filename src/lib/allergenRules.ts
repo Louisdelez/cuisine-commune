@@ -11,8 +11,8 @@ import { searchKey } from './recipeSearch'
  * « spaghettis », « calmars », « fruits de mer », céleri, karashi et autres moutardes,
  * sésame, sauce Worcestershire (anchois).
  *
- * Volontairement absents tant que Louis n’a pas tranché (plan de refonte, point 6.4) :
- * les feuilles et légumes de moutarde (feuilles de moutarde, zhacai, moutarde marinée).
+ * Feuilles et légumes de moutarde (feuilles de moutarde, zhacai, suancai, meigan cai,
+ * légumes moutarde marinés) : comptés comme moutarde, décision de Louis du 6 décembre 2026.
  */
 interface AllergenRule {
   allergen: string
@@ -20,16 +20,18 @@ interface AllergenRule {
   words: readonly string[]
   /** Libellés qui ne déclenchent pas la règle (ex. « sans gluten »). */
   unless?: RegExp
+  /** Autres libellés qui la déclenchent (après `searchKey`). */
+  also?: RegExp
 }
 
-const MUSTARD_GREENS = /feuilles? de moutarde|moutarde (de chine|chinoise|brune|verte|en feuilles|marinee|salee|saumuree|conservee|sechee|meigan)|chou moutarde|legumes? (de )?moutarde|zha ?cai|suan ?cai|pak ?kad|phak ?kat|sayur asin|gai choy|dong ?cai|xue ?cai|mei ?(gan ?)?cai/
+const MUSTARD_GREENS = /feuilles? de moutarde|moutarde (de chine|chinoise|brune|verte|en feuilles|marinee|salee|saumuree|conservee|sechee|meigan)|chou moutarde|legumes? (de )?moutardes?|suancai|zha ?cai|suan ?cai|pak ?kad|phak ?kat|sayur asin|gai choy|dong ?cai|xue ?cai|mei ?(gan ?)?cai/
 
 const RULES: readonly AllergenRule[] = [
   { allergen: 'Gluten', words: ['sauce soja', 'sauces soja', 'sauce hoisin', 'spaghetti', 'spaghettis'], unless: /sans gluten|tamari/ },
   { allergen: 'Mollusques', words: ['calmar', 'calmars', 'fruits de mer'] },
   { allergen: 'Crustacés', words: ['fruits de mer'] },
   { allergen: 'Céleri', words: ['celeri'] },
-  { allergen: 'Moutarde', words: ['karashi', 'moutarde', 'moutardes'], unless: MUSTARD_GREENS },
+  { allergen: 'Moutarde', words: ['karashi', 'moutarde', 'moutardes'], also: MUSTARD_GREENS },
   { allergen: 'Sésame', words: ['sesame'] },
   // La sauce Worcestershire anglaise contient des anchois ; la version japonaise (type Bull-Dog), non.
   { allergen: 'Poisson', words: ['sauce worcestershire', 'worcestershire'], unless: /japonaise|vegetarienne|vegane|sans anchois/ },
@@ -55,7 +57,7 @@ export function missingAllergens(recipe: Pick<Recipe, 'allergens' | 'ingredients
     for (const rule of RULES) {
       if (declared.has(rule.allergen) || missing.has(rule.allergen)) continue
       if (rule.unless?.test(item)) continue
-      if (rule.words.some((word) => startsAWord(item, word))) missing.add(rule.allergen)
+      if (rule.words.some((word) => startsAWord(item, word)) || rule.also?.test(item)) missing.add(rule.allergen)
     }
   }
   return [...missing]

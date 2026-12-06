@@ -16,6 +16,12 @@ describe('allergènes oubliés', () => {
     expect(missingAllergens(fiche([], 'moutarde karashi'))).toEqual(['Moutarde'])
     expect(missingAllergens(fiche([], 'graines de sésame'))).toEqual(['Sésame'])
     expect(missingAllergens(fiche([], 'sauce Worcestershire'))).toEqual(['Poisson'])
+    // Feuilles et légumes de moutarde : comptés comme moutarde (décision de Louis, 6 décembre 2026).
+    expect(missingAllergens(fiche([], 'feuilles de moutarde conservées'))).toEqual(['Moutarde'])
+    expect(missingAllergens(fiche([], 'zhacai émincé'))).toEqual(['Moutarde'])
+    expect(missingAllergens(fiche([], 'légumes marinés suancai'))).toEqual(['Moutarde'])
+    expect(missingAllergens(fiche([], 'porc et meigan cai'))).toEqual(['Moutarde'])
+    expect(missingAllergens(fiche([], 'légumes moutardes marinés'))).toEqual(['Moutarde'])
   })
 
   it('n’ajoute rien à tort', () => {
@@ -23,10 +29,6 @@ describe('allergènes oubliés', () => {
     expect(missingAllergens(fiche([], 'sauce soja sans gluten'))).toEqual([])
     expect(missingAllergens(fiche([], 'tamari'))).toEqual([])
     expect(missingAllergens(fiche([], 'sauce Worcestershire japonaise'))).toEqual([])
-    // Feuilles de moutarde : en attente de la décision de Louis (plan, point 6.4).
-    expect(missingAllergens(fiche([], 'feuilles de moutarde marinées'))).toEqual([])
-    expect(missingAllergens(fiche([], 'zhacai'))).toEqual([])
-    expect(missingAllergens(fiche([], 'moutarde meigan cai'))).toEqual([])
   })
 
   it('aucune fiche du catalogue n’oublie un de ces allergènes', () => {
