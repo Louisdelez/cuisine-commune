@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cuisine Commune</title>
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark light">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/style.css?v=__VERSION__">
+<link rel="modulepreload" href="/pkg/cuisine_prototype.js?v=__VERSION__">
+<link rel="preload" href="/pkg/cuisine_prototype_bg.wasm?v=__VERSION__" as="fetch" type="application/wasm" crossorigin>
+</head>
+<body>
+<div id="main"></div>
+<div id="boot" role="status" aria-live="polite"><span class="marque">cuisine commune</span><span>Chargement…</span></div>
+<button id="nouvelle-version" class="pastille" type="button" hidden>Nouvelle version · Recharger</button>
+<noscript>Cuisine Commune a besoin de JavaScript et de WebAssembly.</noscript>
+<script type="module" src="/boot.mjs?v=__VERSION__"></script>
+</body>
+</html>
