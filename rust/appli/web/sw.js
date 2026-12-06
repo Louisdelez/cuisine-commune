@@ -13,10 +13,32 @@ const IMAGES = [
 // Catalogue : chaque fichier porte son empreinte (?v=) ; on garde la dernière version de chacun.
 const CATALOGUE = 'cuisine-catalogue-v1'
 
+// Tout le catalogue (index, planning, fiches) est téléchargé AVANT que la nouvelle version prenne
+// la main : planning, courses et recettes restent lisibles sans réseau dès la bascule. Si le
+// téléchargement échoue (hors ligne), l’installation échoue et l’ancienne version reste en place.
+async function precacherCatalogue() {
+  const cache = await caches.open(CATALOGUE)
+  const reponse = await fetch('/catalogue/pays.json', { cache: 'no-store' })
+  if (!reponse.ok) throw new Error('catalogue indisponible')
+  const pays = await reponse.clone().json()
+  const voulues = new Set()
+  for (const [fichier, empreinte] of Object.entries(pays.fichiers ?? {})) {
+    const adresse = `/catalogue/${fichier}?v=${empreinte}`
+    voulues.add(adresse)
+    if (await cache.match(adresse)) continue
+    const r = await fetch(adresse)
+    if (!r.ok) throw new Error(`catalogue : ${fichier}`)
+    await cache.put(adresse, r)
+  }
+  await cache.put('/catalogue/pays.json', reponse)
+  return voulues
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(COQUILLE)
     await cache.addAll(FICHIERS)
+    await precacherCatalogue()
     // Ancienne application (Workbox) : on prend la main tout de suite, une seule fois.
     // Sinon, la nouvelle version attend que la personne touche « Recharger ».
     const anciens = await caches.keys()
@@ -32,6 +54,17 @@ self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     for (const nom of await caches.keys()) {
       if (nom.startsWith('workbox-precache') || (nom.startsWith('cuisine-coquille-') && nom !== COQUILLE)) await caches.delete(nom)
+    }
+    // Anciennes versions des fichiers du catalogue : seules celles de pays.json restent.
+    const catalogue = await caches.open(CATALOGUE)
+    const pays = await (await catalogue.match('/catalogue/pays.json'))?.json().catch(() => null)
+    if (pays?.fichiers) {
+      for (const requete of await catalogue.keys()) {
+        const url = new URL(requete.url)
+        if (url.pathname === '/catalogue/pays.json') continue
+        const fichier = url.pathname.replace('/catalogue/', '')
+        if (pays.fichiers[fichier] !== url.searchParams.get('v')) await catalogue.delete(requete)
+      }
     }
     await self.clients.claim()
   })())

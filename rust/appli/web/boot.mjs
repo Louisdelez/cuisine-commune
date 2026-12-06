@@ -11,6 +11,9 @@ try {
   if (boot) boot.lastElementChild.textContent = 'Impossible de démarrer : ' + error
 }
 
+// Demande au téléphone de ne pas effacer les données de l’application quand la place manque.
+navigator.storage?.persist?.().catch(() => {})
+
 if ('serviceWorker' in navigator) {
   const pastille = document.getElementById('nouvelle-version')
   const proposer = (registration) => {

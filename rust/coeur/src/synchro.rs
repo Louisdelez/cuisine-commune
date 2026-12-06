@@ -252,6 +252,29 @@ pub fn appliquer_delta(base: &Value, delta: &Delta) -> Value {
     fusion
 }
 
+/// Comme `appliquer_delta`, avec la règle de la bascule (étape 6) : quand le changement est plus
+/// ancien que la dernière modification connue du serveur (`anterieur`), une valeur que le serveur
+/// a changée depuis (elle ne vaut plus `before`) n’est pas écrasée. Les ensembles se fusionnent
+/// toujours (un ajout ou un retrait ne perd rien).
+pub fn appliquer_delta_prudent(base: &Value, delta: &Delta, anterieur: bool) -> Value {
+    if !anterieur {
+        return appliquer_delta(base, delta);
+    }
+    let gardes: Vec<Changement> = delta
+        .changes
+        .iter()
+        .filter(|c| match c {
+            Changement::Value { path, before_present, before, .. } => {
+                let distant = lire_chemin(base, path);
+                distant.is_some() == *before_present && distant.is_none_or(|v| meme_valeur(v, before))
+            }
+            Changement::Set { .. } => true,
+        })
+        .cloned()
+        .collect();
+    appliquer_delta(base, &Delta { changes: gardes })
+}
+
 /// `compactOutbox` : fusionne les entrées en attente en une seule (nouvel identifiant fourni
 /// par `nouvel_id`), sauf l’entrée en cours d’envoi qui reste telle quelle en tête.
 pub fn compacter(entrees: &[Entree], protegee: Option<&str>, nouvel_id: impl FnOnce() -> String) -> Vec<Entree> {
@@ -300,4 +323,30 @@ pub fn compacter(entrees: &[Entree], protegee: Option<&str>, nouvel_id: impl FnO
     }
     let recente = compactables.last().unwrap();
     avec_protegee(vec![Entree { mutation_id: nouvel_id(), created_at: recente.created_at.clone(), delta: Delta { changes } }])
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    #[test]
+    fn un_vieux_changement_n_ecrase_pas_une_valeur_modifiee_depuis() {
+        let avant = json!({"id": "u", "activeCountry": "JP", "favorites": ["a"], "recipeNotes": {"r": "ancienne"}});
+        let apres = json!({"id": "u", "activeCountry": "IT", "favorites": ["a", "b"], "recipeNotes": {"r": "locale"}});
+        let delta = calculer_delta(&avant, &apres);
+        // Le serveur a changé la note et le pays entre-temps.
+        let serveur = json!({"id": "u", "activeCountry": "KR", "favorites": ["a", "c"], "recipeNotes": {"r": "plus récente"}});
+        let prudent = appliquer_delta_prudent(&serveur, &delta, true);
+        assert_eq!(prudent["activeCountry"], "KR");
+        assert_eq!(prudent["recipeNotes"]["r"], "plus récente");
+        assert_eq!(prudent["favorites"], json!(["a", "c", "b"]));
+        // Changement plus récent que le serveur : il l’emporte, comme aujourd’hui.
+        let recent = appliquer_delta_prudent(&serveur, &delta, false);
+        assert_eq!(recent["activeCountry"], "IT");
+        assert_eq!(recent["recipeNotes"]["r"], "locale");
+        // Valeur inchangée côté serveur : le vieux changement s’applique.
+        let inchange = json!({"id": "u", "activeCountry": "JP", "favorites": ["a"], "recipeNotes": {"r": "ancienne"}});
+        assert_eq!(appliquer_delta_prudent(&inchange, &delta, true)["activeCountry"], "IT");
+    }
 }

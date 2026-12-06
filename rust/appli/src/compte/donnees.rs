@@ -325,6 +325,9 @@ pub struct Contexte {
     pub csrf: String,
     /// Dernier état confirmé par le serveur (forme `PublicUser`, normalisée).
     pub instantane: Value,
+    /// Date de la dernière modification sur le serveur (`updatedAt`), quand on la connaît :
+    /// champ ajouté au contexte, ignoré par l’application actuelle.
+    pub maj: Option<String>,
 }
 
 /// `Number.isSafeInteger(v) && v >= 0`.
@@ -345,11 +348,16 @@ impl Contexte {
         if user_id != instantane["id"].as_str()? {
             return None;
         }
-        Some(Contexte { user_id: user_id.to_owned(), revision: revision(v.get("revision"))?, csrf: jeton(v.get("csrfToken"))?.to_owned(), instantane })
+        let maj = v.get("updatedAt").and_then(Value::as_str).map(str::to_owned);
+        Some(Contexte { user_id: user_id.to_owned(), revision: revision(v.get("revision"))?, csrf: jeton(v.get("csrfToken"))?.to_owned(), instantane, maj })
     }
 
     pub fn json(&self) -> Value {
-        json!({ "userId": self.user_id, "revision": self.revision, "csrfToken": self.csrf, "serverSnapshot": self.instantane })
+        let mut v = json!({ "userId": self.user_id, "revision": self.revision, "csrfToken": self.csrf, "serverSnapshot": self.instantane });
+        if let Some(m) = &self.maj {
+            v["updatedAt"] = Value::String(m.clone());
+        }
+        v
     }
 
     /// `storeResponse` (sans l’écriture) : `None` → « Réponse de compte invalide. », jeton absent
@@ -362,7 +370,8 @@ impl Contexte {
             Some(v) => v.as_str(),
         };
         let csrf = csrf.filter(|s| longueur_js(s) >= 32).ok_or("Session de compte invalide.")?;
-        Ok(Contexte { user_id: user["id"].as_str().unwrap_or_default().to_owned(), revision, csrf: csrf.to_owned(), instantane: user })
+        let maj = reponse.get("updatedAt").and_then(Value::as_str).map(str::to_owned);
+        Ok(Contexte { user_id: user["id"].as_str().unwrap_or_default().to_owned(), revision, csrf: csrf.to_owned(), instantane: user, maj })
     }
 }
 

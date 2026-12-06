@@ -227,6 +227,19 @@ fn actualiser(compte: Compte) {
     ecrire(compte.en_attente, n);
 }
 
+/// Un changement refusé par le serveur est gardé de côté et signalé, jamais supprimé en silence.
+fn signaler_ecartes(compte: Compte) {
+    let n = session::prendre_ecartes();
+    if n > 0 {
+        let mut message = compte.message;
+        message.set(Some(if n == 1 {
+            "Un changement a été refusé par le serveur : il est gardé de côté sur cet appareil (Paramètres).".to_owned()
+        } else {
+            format!("{n} changements ont été refusés par le serveur : ils sont gardés de côté sur cet appareil (Paramètres).")
+        }));
+    }
+}
+
 /// Envoi du journal en arrière-plan (un seul à la fois).
 fn lancer_envoi(compte: Compte, id: String) {
     wasm_bindgen_futures::spawn_local(async move {
@@ -234,6 +247,7 @@ fn lancer_envoi(compte: Compte, id: String) {
             Ok(Some(_)) => {
                 actualiser(compte);
                 effacer_message(compte);
+                signaler_ecartes(compte);
             }
             Ok(None) => {}
             Err(e) if e.message() == session::SESSION_FERMEE => {}

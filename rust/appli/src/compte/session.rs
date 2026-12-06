@@ -58,6 +58,23 @@ thread_local! {
     static EN_VOL: RefCell<Option<(String, String)>> = const { RefCell::new(None) };
     /// `flushes` : un seul envoi à la fois (le compte concerné).
     static ENVOI: RefCell<Option<String>> = const { RefCell::new(None) };
+    /// Changements refusés pendant le dernier envoi (mis de côté), à signaler.
+    static ECARTES: RefCell<usize> = const { RefCell::new(0) };
+}
+
+/// Clé des changements refusés par le serveur, gardés de côté (jamais supprimés en silence).
+pub fn cle_ecartes(id: &str) -> String {
+    format!("cuisine.v2.sync.ecartes:{}", crate::api::encoder(id))
+}
+
+/// Nombre de changements mis de côté depuis le dernier appel (et remise à zéro).
+pub fn prendre_ecartes() -> usize {
+    ECARTES.with(|e| std::mem::take(&mut *e.borrow_mut()))
+}
+
+/// Codes qui disent que le changement lui-même est refusé (et non la session ou le réseau).
+fn changement_refuse(statut: u16) -> bool {
+    matches!(statut, 400 | 413 | 422)
 }
 
 fn en_vol(id: &str) -> Option<String> {
@@ -387,7 +404,10 @@ async fn envoyer_journal(id: &str, pas: &dyn Fn()) -> Result<Value, Erreur> {
     let mut entrees = s::journal(id);
     while let Some(entree) = entrees.first().cloned() {
         actif()?;
-        let instantane = synchro::appliquer_delta(&c.instantane, &entree.delta);
+        // Un changement plus ancien que la dernière modification du serveur n’écrase pas une
+        // valeur modifiée depuis (règle de la bascule, étape 6).
+        let anterieur = c.maj.as_deref().is_some_and(|m| entree.created_at.as_str() < m);
+        let instantane = synchro::appliquer_delta_prudent(&c.instantane, &entree.delta, anterieur);
         EN_VOL.with(|e| *e.borrow_mut() = Some((id.to_owned(), entree.mutation_id.clone())));
         let corps = json!({ "baseRevision": c.revision, "mutationId": entree.mutation_id, "snapshot": instantane });
         let reponse = appeler(Methode::Put, "/api/sync", Some(&corps), Some(&c.csrf)).await;
@@ -409,6 +429,22 @@ async fn envoyer_journal(id: &str, pas: &dyn Fn()) -> Result<Value, Erreur> {
                     actif()?;
                     s::enregistrer_reponse(&e.corps, Some(&c.csrf))?;
                     c = s::contexte().ok_or(SESSION_FERMEE)?;
+                    Ok(())
+                }
+                // Changement refusé : mis de côté avec la raison, retiré de la file, signalé ;
+                // les suivants continuent de partir.
+                Err(e) if changement_refuse(e.statut) => {
+                    actif()?;
+                    let cle = cle_ecartes(id);
+                    let mut ecartes = s::lire(&cle).and_then(|v| v.as_array().cloned()).unwrap_or_default();
+                    ecartes.push(json!({ "entree": serde_json::to_value(&entree).unwrap_or(Value::Null), "raison": e.message, "statut": e.statut, "date": s::maintenant() }));
+                    s::ecrire(&cle, &Value::Array(ecartes)).map_err(|_| STOCKAGE_PLEIN)?;
+                    entrees = s::journal(id);
+                    if entrees.first().is_some_and(|x| x.mutation_id == entree.mutation_id) {
+                        entrees.remove(0);
+                    }
+                    s::ecrire_journal(id, &entrees).map_err(|_| STOCKAGE_PLEIN)?;
+                    ECARTES.with(|x| *x.borrow_mut() += 1);
                     Ok(())
                 }
                 Err(e) => Err(e.into()),
