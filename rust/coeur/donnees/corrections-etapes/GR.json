@@ -1,0 +1,945 @@
+{
+  "pays": "GR",
+  "corrections": [
+    {
+      "id": "gr-009-koulouri-meli-thymari",
+      "etape": 3,
+      "avant": "Diviser la pâte en 8 pâtons, les rouler en boudins de 40 cm, les fermer en anneaux, les tremper dans 3 dl d’eau tiède additionnée du sucre roux puis les rouler dans le sésame; laisser gonfler 30 minutes sur la plaque.",
+      "apres": "Diviser la pâte en 8 pâtons, les rouler en boudins de 40 cm, les fermer en anneaux, les tremper dans 3 dl d’eau tiède additionnée du miel de thym puis les rouler dans le sésame; laisser gonfler 30 minutes sur la plaque.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "gr-022-bougatsa-feta",
+      "etape": 6,
+      "avant": "Servir la bougatsa à la feta tiède; les versions sucrées se saupoudrent de sucre glace et de cannelle au moment de servir, les salées s’accompagnent d’un café ou d’un ayran.",
+      "apres": "Servir la bougatsa à la feta tiède, avec un café ou un ayran.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "gr-023-bougatsa-kima",
+      "etape": 6,
+      "avant": "Servir la bougatsa à la viande hachée tiède; les versions sucrées se saupoudrent de sucre glace et de cannelle au moment de servir, les salées s’accompagnent d’un café ou d’un ayran.",
+      "apres": "Servir la bougatsa à la viande hachée tiède, avec un café ou un ayran.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "gr-024-bougatsa-spanaki",
+      "etape": 6,
+      "avant": "Servir la bougatsa aux épinards tiède; les versions sucrées se saupoudrent de sucre glace et de cannelle au moment de servir, les salées s’accompagnent d’un café ou d’un ayran.",
+      "apres": "Servir la bougatsa aux épinards tiède, avec un café ou un ayran.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "gr-025-bougatsa-kasseri",
+      "etape": 6,
+      "avant": "Servir la bougatsa au kasseri tiède; les versions sucrées se saupoudrent de sucre glace et de cannelle au moment de servir, les salées s’accompagnent d’un café ou d’un ayran.",
+      "apres": "Servir la bougatsa au kasseri tiède, avec un café ou un ayran.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "gr-028-bougatsa-kima-tyri",
+      "etape": 6,
+      "avant": "Servir la bougatsa à la viande hachée et au fromage tiède; les versions sucrées se saupoudrent de sucre glace et de cannelle au moment de servir, les salées s’accompagnent d’un café ou d’un ayran.",
+      "apres": "Servir la bougatsa à la viande hachée et au fromage tiède, avec un café ou un ayran.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "gr-031-tyropita-mono-feta",
+      "etape": 1,
+      "avant": "Écraser la feta à la fourchette, la mélanger au fromage frais, aux œufs battus et au lait, puis poivrer sans saler. Préparer à part feta.",
+      "apres": "Écraser la feta à la fourchette, la mélanger aux œufs battus et au lait, puis poivrer sans saler. Préparer à part feta.",
+      "raison": "fromage frais retiré"
+    },
+    {
+      "id": "gr-035-tyropita-giaourti",
+      "etape": 1,
+      "avant": "Écraser la feta à la fourchette, la mélanger au fromage frais, aux œufs battus et au lait, puis poivrer sans saler. Préparer à part yaourt grec.",
+      "apres": "Écraser la feta à la fourchette, la mélanger au fromage frais, aux œufs battus et au yaourt grec, puis poivrer sans saler. Préparer à part yaourt grec.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-035-tyropita-giaourti",
+      "etape": 6,
+      "avant": "Servir la tyropita au yaourt chaude ou tiède, avec un verre de lait, un café ou un ayran, comme à la sortie de la boulangerie.",
+      "apres": "Servir la tyropita au yaourt chaude ou tiède, avec un café ou un ayran, comme à la sortie de la boulangerie.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-036-tyropita-trigonakia",
+      "etape": 3,
+      "avant": "Huiler un plat de 25 × 35 cm, y superposer la moitié des feuilles en badigeonnant chacune d’huile d’olive, étaler la garniture, couvrir avec les feuilles restantes huilées, entailler en parts et arroser d’un peu d’eau.",
+      "apres": "Beurrer un plat de 25 × 35 cm, y superposer la moitié des feuilles en badigeonnant chacune de beurre fondu, étaler la garniture, couvrir avec les feuilles restantes beurrées, entailler en parts et arroser d’un peu d’eau.",
+      "raison": "huile d’olive retirée"
+    },
+    {
+      "id": "gr-039-tyropita-sfoliata",
+      "etape": 3,
+      "avant": "Huiler un plat de 25 × 35 cm, y superposer la moitié des feuilles en badigeonnant chacune d’huile d’olive, étaler la garniture, couvrir avec les feuilles restantes huilées, entailler en parts et arroser d’un peu d’eau.",
+      "apres": "Avant la cuisson, entailler le dessus de la tourte en parts avec un couteau pointu, sans percer la pâte du fond.",
+      "raison": "pâte filo et huile d’olive retirées"
+    },
+    {
+      "id": "gr-043-tiganites-petimezi",
+      "etape": 3,
+      "avant": "Empiler les tiganites encore chaudes et les arroser aussitôt de miel de thym pour qu’il pénètre légèrement.",
+      "apres": "Empiler les tiganites encore chaudes et les arroser aussitôt de petimezi pour qu’il pénètre légèrement.",
+      "raison": "miel de thym retiré"
+    },
+    {
+      "id": "gr-046-tiganites-giaourti",
+      "etape": 1,
+      "avant": "Fouetter la farine, la levure, le sucre et le sel avec le lait et les œufs jusqu’à obtenir une pâte épaisse et lisse, puis la laisser reposer 15 minutes. Préparer à part yaourt grec, eau.",
+      "apres": "Fouetter la farine, la levure, le sucre et le sel avec le yaourt grec détendu à l’eau et les œufs jusqu’à obtenir une pâte épaisse et lisse, puis la laisser reposer 15 minutes. Préparer à part yaourt grec, eau.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-046-tiganites-giaourti",
+      "etape": 6,
+      "avant": "Servir les tiganites au yaourt bien chaudes avec un café grec ou un verre de lait.",
+      "apres": "Servir les tiganites au yaourt bien chaudes avec un café grec.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-050-tiganites-nistisimes",
+      "etape": 1,
+      "avant": "Fouetter la farine, la levure, le sucre et le sel avec le lait et les œufs jusqu’à obtenir une pâte épaisse et lisse, puis la laisser reposer 15 minutes. Préparer à part eau gazeuse, jus de citron.",
+      "apres": "Fouetter la farine, la levure, le sucre et le sel avec l’eau gazeuse et le jus de citron jusqu’à obtenir une pâte épaisse et lisse, puis la laisser reposer 15 minutes. Préparer à part eau gazeuse, jus de citron.",
+      "raison": "lait et œufs retirés"
+    },
+    {
+      "id": "gr-050-tiganites-nistisimes",
+      "etape": 6,
+      "avant": "Servir les tiganites de carême sans œuf bien chaudes avec un café grec ou un verre de lait.",
+      "apres": "Servir les tiganites de carême sans œuf bien chaudes avec un café grec.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-070-trahanas-nistisimos",
+      "etape": 4,
+      "avant": "Incorporer le beurre hors du feu et dorer les dés de pain 3 minutes à l’huile d’olive dans une poêle.",
+      "apres": "Incorporer un filet d’huile d’olive hors du feu et dorer les dés de pain 3 minutes à l’huile d’olive dans une poêle.",
+      "raison": "beurre retiré (végétalien)"
+    },
+    {
+      "id": "gr-106-paximadia-stafides",
+      "etape": 6,
+      "avant": "Au petit-déjeuner, humecter les paximadia aux raisins secs d’un filet d’eau, les arroser d’un peu d’huile d’olive et les garnir des produits frais de la liste (tomate râpée et feta émiettée, ou yaourt et miel pour les versions sucrées).",
+      "apres": "Au petit-déjeuner, humecter les paximadia aux raisins secs d’un filet d’eau, les arroser d’un peu d’huile d’olive et les garnir des produits frais de la liste (yaourt grec et miel).",
+      "raison": "tomates et feta retirées"
+    },
+    {
+      "id": "gr-107-paximadia-haroupi",
+      "etape": 6,
+      "avant": "Au petit-déjeuner, humecter les paximadia à la caroube d’un filet d’eau, les arroser d’un peu d’huile d’olive et les garnir des produits frais de la liste (tomate râpée et feta émiettée, ou yaourt et miel pour les versions sucrées).",
+      "apres": "Au petit-déjeuner, humecter les paximadia à la caroube d’un filet d’eau, les arroser d’un peu d’huile d’olive et les garnir des produits frais de la liste (yaourt grec et miel).",
+      "raison": "tomates et feta retirées"
+    },
+    {
+      "id": "gr-110-paximadia-meli",
+      "etape": 6,
+      "avant": "Au petit-déjeuner, humecter les paximadia sucrés au miel d’un filet d’eau, les arroser d’un peu d’huile d’olive et les garnir des produits frais de la liste (tomate râpée et feta émiettée, ou yaourt et miel pour les versions sucrées).",
+      "apres": "Au petit-déjeuner, humecter les paximadia sucrés au miel d’un filet d’eau, les arroser d’un peu d’huile d’olive et les garnir des produits frais de la liste (yaourt grec et miel).",
+      "raison": "tomates et feta retirées"
+    },
+    {
+      "id": "gr-126-tiganopita-giaourti",
+      "etape": 1,
+      "avant": "Mélanger la farine et le sel, creuser un puits, verser l’eau tiède, deux cuillerées d’huile d’olive et le vinaigre, travailler 5 minutes en pâte souple et la laisser reposer 20 minutes sous un torchon. Préparer pendant ce temps yaourt grec, bicarbonate de soude, feta.",
+      "apres": "Mélanger la farine et le sel, creuser un puits, verser le yaourt grec mélangé au bicarbonate, deux cuillerées d’huile d’olive et le vinaigre, travailler 5 minutes en pâte souple et la laisser reposer 20 minutes sous un torchon. Préparer pendant ce temps yaourt grec, bicarbonate de soude, feta.",
+      "raison": "eau tiède retirée"
+    },
+    {
+      "id": "gr-157-tost-pralina",
+      "etape": 1,
+      "avant": "Préchauffer l’appareil à croque ou une poêle-gril, beurrer finement une face de chaque tranche de pain, couper les tomates en fines rondelles et le concombre en bâtonnets, et préparer pâte à tartiner aux noisettes, bananes, fraises.",
+      "apres": "Préchauffer l’appareil à croque ou une poêle-gril, beurrer finement une face de chaque tranche de pain, couper les bananes en fines rondelles et équeuter les fraises, et préparer pâte à tartiner aux noisettes, bananes, fraises.",
+      "raison": "tomates et concombre retirés"
+    },
+    {
+      "id": "gr-157-tost-pralina",
+      "etape": 3,
+      "avant": "Poser 4 tranches côté beurré vers l’extérieur, les garnir du fromage, des légumes et de la garniture prévus dans la liste, puis refermer avec les autres tranches, beurre à l’extérieur.",
+      "apres": "Poser 4 tranches côté beurré vers l’extérieur, les garnir de pâte à tartiner et de rondelles de banane, puis refermer avec les autres tranches, beurre à l’extérieur.",
+      "raison": "fromage, tomates et concombre retirés"
+    },
+    {
+      "id": "gr-157-tost-pralina",
+      "etape": 6,
+      "avant": "Couper le toast au praliné en deux triangles et le servir aussitôt avec les crudités ou les fruits prévus et un verre de jus d’orange pressé.",
+      "apres": "Couper le toast au praliné en deux triangles et le servir aussitôt avec les fraises et un verre de jus d’orange pressé.",
+      "raison": "crudités retirées"
+    },
+    {
+      "id": "gr-164-psomi-horiatiko-prozymi",
+      "etape": 1,
+      "avant": "Délayer la levure et le sucre dans l’eau tiède, verser sur la farine mélangée au sel, ajouter l’huile d’olive et préparer levain liquide de blé.",
+      "apres": "Délayer le levain liquide de blé et le sucre dans l’eau tiède, verser sur la farine mélangée au sel et ajouter l’huile d’olive.",
+      "raison": "levure retirée"
+    },
+    {
+      "id": "gr-185-avgofetes-tsoureki",
+      "etape": 3,
+      "avant": "Tremper chaque tranche de pain 10 secondes par face dans le mélange, juste assez pour l’imbiber sans la détremper.",
+      "apres": "Tremper chaque tranche de tsoureki 5 secondes par face dans le mélange, juste assez pour l’imbiber sans la détremper.",
+      "raison": "pain de campagne retiré"
+    },
+    {
+      "id": "gr-194-lalaggia-portokali",
+      "etape": 1,
+      "avant": "Délayer la levure dans l’eau tiède, ajouter la farine, le sel et l’huile d’olive, et préparer jus d’orange, zeste d’orange.",
+      "apres": "Délayer la levure dans le jus d’orange tiédi allongé d’eau, ajouter la farine, le sel et l’huile d’olive, et préparer jus d’orange, zeste d’orange.",
+      "raison": "eau tiède retirée"
+    },
+    {
+      "id": "gr-204-moussaka-fakes",
+      "etape": 3,
+      "avant": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter la viande hachée, la faire revenir 8 minutes en l’égrenant, puis ajouter les tomates et la cannelle et laisser mijoter 25 minutes jusqu’à ce que la sauce soit épaisse.",
+      "apres": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter les lentilles cuites, les tomates et la cannelle et laisser mijoter 15 minutes jusqu’à ce que la sauce soit épaisse.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "gr-206-moussaka-kotopoulo",
+      "etape": 3,
+      "avant": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter la viande hachée, la faire revenir 8 minutes en l’égrenant, puis ajouter les tomates et la cannelle et laisser mijoter 25 minutes jusqu’à ce que la sauce soit épaisse.",
+      "apres": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter le poulet haché, le faire revenir 5 minutes en l’égrenant, déglacer au vin blanc, puis ajouter les tomates et la cannelle et laisser mijoter 25 minutes jusqu’à ce que la sauce soit épaisse.",
+      "raison": "viande de bœuf retirée"
+    },
+    {
+      "id": "gr-208-moussaka-nistisimos",
+      "etape": 3,
+      "avant": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter la viande hachée, la faire revenir 8 minutes en l’égrenant, puis ajouter les tomates et la cannelle et laisser mijoter 25 minutes jusqu’à ce que la sauce soit épaisse.",
+      "apres": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter les pois chiches écrasés et les poivrons en dés, les faire revenir 8 minutes, puis ajouter les tomates et la cannelle et laisser mijoter 25 minutes jusqu’à ce que la sauce soit épaisse.",
+      "raison": "viande hachée retirée (végétalien)"
+    },
+    {
+      "id": "gr-208-moussaka-nistisimos",
+      "etape": 4,
+      "avant": "Pour la béchamel, faire fondre le beurre, ajouter la farine et cuire 2 minutes, verser le lait peu à peu en fouettant et laisser épaissir; hors du feu, incorporer les œufs battus et la moitié du fromage. Monter dans un plat huilé une couche d’aubergines, la sauce, une seconde couche d’aubergines, napper de béchamel, parsemer du reste de fromage et cuire 45 minutes au four à 180 °C.",
+      "apres": "Pour la sauce blanche, chauffer l’huile d’olive prévue, ajouter la farine et cuire 2 minutes, verser le lait de soja peu à peu en fouettant et laisser épaissir. Monter dans un plat huilé une couche d’aubergines, la sauce, une seconde couche d’aubergines, napper de sauce blanche et cuire 45 minutes au four à 180 °C.",
+      "raison": "beurre, lait, œufs et fromage retirés (végétalien)"
+    },
+    {
+      "id": "gr-209-moussaka-manitaria",
+      "etape": 3,
+      "avant": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter la viande hachée, la faire revenir 8 minutes en l’égrenant, puis ajouter les tomates et la cannelle et laisser mijoter 25 minutes jusqu’à ce que la sauce soit épaisse.",
+      "apres": "Faire dorer les tranches d’aubergines à la poêle dans la moitié de l’huile d’olive, puis les égoutter sur du papier absorbant. Dans une sauteuse, faire fondre oignons et ail dans le reste de l’huile, ajouter les champignons sautés et le thym, puis les tomates et la cannelle et laisser mijoter 25 minutes jusqu’à ce que la sauce soit épaisse.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "gr-213-pastitsio-kotopoulo",
+      "etape": 3,
+      "avant": "Faire revenir oignons et ail dans l’huile d’olive, ajouter la viande hachée et la dorer 8 minutes en l’égrenant, puis les tomates, la cannelle et les clous de girofle; laisser mijoter 25 minutes à couvert. Cuire les macaronis 2 minutes de moins que le temps indiqué, les égoutter et les mélanger avec un œuf battu et un tiers du fromage.",
+      "apres": "Faire revenir oignons et ail dans l’huile d’olive, ajouter le poulet haché et le cuire 5 minutes en l’égrenant, puis les tomates, la cannelle et les clous de girofle; laisser mijoter 15 minutes à couvert. Cuire les macaronis 2 minutes de moins que le temps indiqué, les égoutter et les mélanger avec un œuf battu et un tiers du fromage.",
+      "raison": "viande de bœuf et de porc retirée"
+    },
+    {
+      "id": "gr-214-pastitsio-manitaria",
+      "etape": 3,
+      "avant": "Faire revenir oignons et ail dans l’huile d’olive, ajouter la viande hachée et la dorer 8 minutes en l’égrenant, puis les tomates, la cannelle et les clous de girofle; laisser mijoter 25 minutes à couvert. Cuire les macaronis 2 minutes de moins que le temps indiqué, les égoutter et les mélanger avec un œuf battu et un tiers du fromage.",
+      "apres": "Faire revenir oignons et ail dans l’huile d’olive, ajouter les champignons sautés, puis le bouillon de légumes, les tomates, la cannelle et les clous de girofle; laisser mijoter 25 minutes à couvert. Cuire les macaronis 2 minutes de moins que le temps indiqué, les égoutter et les mélanger avec un œuf battu et un tiers du fromage.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "gr-214-pastitsio-manitaria",
+      "etape": 4,
+      "avant": "Préparer une béchamel épaisse avec le beurre, la farine et le lait, puis incorporer hors du feu les deux œufs restants et un tiers du fromage. Étaler la moitié des pâtes dans un plat beurré, couvrir de la sauce de viande sans les clous de girofle, ajouter le reste des pâtes, napper de béchamel, parsemer du fromage restant et cuire 45 minutes à 180 °C.",
+      "apres": "Préparer une béchamel épaisse avec le beurre, la farine et le lait, puis incorporer hors du feu les deux œufs restants et un tiers du fromage. Étaler la moitié des pâtes dans un plat beurré, couvrir de la sauce aux champignons sans les clous de girofle, ajouter le reste des pâtes, napper de béchamel, parsemer du fromage restant et cuire 45 minutes à 180 °C.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "gr-215-pastitsio-fakes",
+      "etape": 3,
+      "avant": "Faire revenir oignons et ail dans l’huile d’olive, ajouter la viande hachée et la dorer 8 minutes en l’égrenant, puis les tomates, la cannelle et les clous de girofle; laisser mijoter 25 minutes à couvert. Cuire les macaronis 2 minutes de moins que le temps indiqué, les égoutter et les mélanger avec un œuf battu et un tiers du fromage.",
+      "apres": "Faire revenir oignons et ail dans l’huile d’olive, ajouter les lentilles cuites et les carottes râpées, puis les tomates, la cannelle et les clous de girofle; laisser mijoter 25 minutes à couvert. Cuire les macaronis 2 minutes de moins que le temps indiqué, les égoutter et les mélanger avec un œuf battu et un tiers du fromage.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "gr-215-pastitsio-fakes",
+      "etape": 4,
+      "avant": "Préparer une béchamel épaisse avec le beurre, la farine et le lait, puis incorporer hors du feu les deux œufs restants et un tiers du fromage. Étaler la moitié des pâtes dans un plat beurré, couvrir de la sauce de viande sans les clous de girofle, ajouter le reste des pâtes, napper de béchamel, parsemer du fromage restant et cuire 45 minutes à 180 °C.",
+      "apres": "Préparer une béchamel épaisse avec le beurre, la farine et le lait, puis incorporer hors du feu les deux œufs restants et un tiers du fromage. Étaler la moitié des pâtes dans un plat beurré, couvrir de la sauce aux lentilles sans les clous de girofle, ajouter le reste des pâtes, napper de béchamel, parsemer du fromage restant et cuire 45 minutes à 180 °C.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "gr-229-gemista-pligouri",
+      "etape": 3,
+      "avant": "Faire revenir les oignons dans 3 cuillerées d’huile, ajouter le riz, la moitié de la pulpe de tomate, les herbes et le sel, cuire 5 minutes puis laisser tiédir. Saupoudrer l’intérieur des tomates d’une pincée de sucre et remplir tomates et poivrons aux trois quarts seulement, car le riz gonfle.",
+      "apres": "Faire revenir les oignons dans 3 cuillerées d’huile, ajouter le boulgour, la moitié de la pulpe de tomate, les herbes et le sel, cuire 5 minutes puis laisser tiédir. Saupoudrer l’intérieur des tomates d’une pincée de sucre et remplir tomates et poivrons presque à ras bord, car le boulgour gonfle peu.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "gr-229-gemista-pligouri",
+      "etape": 6,
+      "avant": "Laisser tiédir les gemista au boulgour une vingtaine de minutes dans leur jus et les servir avec les pommes de terre confites, du pain de campagne et une tranche de feta à part.",
+      "apres": "Laisser tiédir les gemista au boulgour une vingtaine de minutes dans leur jus et les servir avec les pommes de terre confites et du pain de campagne.",
+      "raison": "fiche végétalienne : feta à exclure"
+    },
+    {
+      "id": "gr-232-fasolada-lefki",
+      "etape": 4,
+      "avant": "Ajouter les tomates, le concentré, l’huile d’olive et le sel, puis poursuivre la cuisson 30 à 40 minutes jusqu’à ce que les haricots soient fondants et le bouillon légèrement épaissi.",
+      "apres": "Ajouter l’huile d’olive et le sel, puis poursuivre la cuisson 30 à 40 minutes jusqu’à ce que les haricots soient fondants et le bouillon légèrement épaissi.",
+      "raison": "tomates et concentré retirés"
+    },
+    {
+      "id": "gr-243-fakes-choris-ntomata",
+      "etape": 4,
+      "avant": "Ajouter les tomates, l’huile d’olive et le sel et poursuivre 20 minutes à petit feu, jusqu’à ce que les lentilles soient tendres et la soupe épaisse; retirer le laurier.",
+      "apres": "Ajouter l’huile d’olive et le sel et poursuivre 20 minutes à petit feu, jusqu’à ce que les lentilles soient tendres et la soupe épaisse; retirer le laurier.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "gr-280-briam-choris-patates",
+      "etape": 1,
+      "avant": "Couper pommes de terre, courgettes et aubergine en morceaux de 3 cm, les oignons en quartiers; râper deux tomates et couper les autres en tranches. Préparer à part courgettes, carottes.",
+      "apres": "Couper courgettes et aubergine en morceaux de 3 cm, les carottes en rondelles épaisses, les oignons en quartiers; râper deux tomates et couper les autres en tranches. Préparer à part courgettes, carottes.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gr-280-briam-choris-patates",
+      "etape": 6,
+      "avant": "Parsemer le briam sans pommes de terre de persil ciselé, le laisser tiédir 15 minutes et le servir avec du pain de campagne et de la feta.",
+      "apres": "Parsemer le briam sans pommes de terre de persil ciselé, le laisser tiédir 15 minutes et le servir avec du pain de campagne.",
+      "raison": "fiche végétalienne : feta à exclure"
+    },
+    {
+      "id": "gr-284-kotopoulo-lemonato-ryzi",
+      "etape": 1,
+      "avant": "Presser les citrons et mélanger leur jus avec l’huile, l’ail écrasé, l’origan, la moutarde et le sel; y laisser mariner le poulet 30 minutes. Peler les pommes de terre et les couper en quartiers. Préparer à part riz long, bouillon de volaille.",
+      "apres": "Presser les citrons et mélanger leur jus avec l’huile, l’ail écrasé, l’origan, la moutarde et le sel; y laisser mariner le poulet 30 minutes. Préparer à part riz long, bouillon de volaille.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gr-284-kotopoulo-lemonato-ryzi",
+      "etape": 2,
+      "avant": "Ranger les morceaux de poulet et les pommes de terre dans un grand plat, verser la marinade et l’eau par-dessus et retourner le tout pour bien l’enrober.",
+      "apres": "Ranger les morceaux de poulet dans un grand plat, verser la marinade et l’eau par-dessus et retourner le tout pour bien l’enrober.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gr-284-kotopoulo-lemonato-ryzi",
+      "etape": 4,
+      "avant": "Cuire 1 heure 10 à 200 °C, en retournant poulet et pommes de terre à mi-cuisson et en ajoutant un peu d’eau si le fond attache, jusqu’à ce que la peau soit dorée et le jus de cuisson clair.",
+      "apres": "Cuire 1 heure 10 à 200 °C, en retournant le poulet à mi-cuisson et en ajoutant un peu d’eau si le fond attache, jusqu’à ce que la peau soit dorée et le jus de cuisson clair.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gr-289-kotopoulo-lemonato-chylopites",
+      "etape": 1,
+      "avant": "Presser les citrons et mélanger leur jus avec l’huile, l’ail écrasé, l’origan, la moutarde et le sel; y laisser mariner le poulet 30 minutes. Peler les pommes de terre et les couper en quartiers. Préparer à part pâtes hilopites, bouillon de volaille.",
+      "apres": "Presser les citrons et mélanger leur jus avec l’huile, l’ail écrasé, l’origan, la moutarde et le sel; y laisser mariner le poulet 30 minutes. Préparer à part pâtes hilopites, bouillon de volaille.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gr-289-kotopoulo-lemonato-chylopites",
+      "etape": 2,
+      "avant": "Ranger les morceaux de poulet et les pommes de terre dans un grand plat, verser la marinade et l’eau par-dessus et retourner le tout pour bien l’enrober.",
+      "apres": "Ranger les morceaux de poulet dans un grand plat, verser la marinade et l’eau par-dessus et retourner le tout pour bien l’enrober.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gr-289-kotopoulo-lemonato-chylopites",
+      "etape": 4,
+      "avant": "Cuire 1 heure 10 à 200 °C, en retournant poulet et pommes de terre à mi-cuisson et en ajoutant un peu d’eau si le fond attache, jusqu’à ce que la peau soit dorée et le jus de cuisson clair.",
+      "apres": "Cuire 1 heure 10 à 200 °C, en retournant le poulet à mi-cuisson et en ajoutant un peu d’eau si le fond attache, jusqu’à ce que la peau soit dorée et le jus de cuisson clair.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gr-315-spanakopita-nistisimi",
+      "etape": 1,
+      "avant": "Laver les épinards, les hacher grossièrement, les saler et les presser fortement à la main pour retirer leur eau; émincer les oignons nouveaux, ciseler l’aneth, émietter la feta et battre les œufs. Préparer à part riz rond, oignon jaune, menthe séchée.",
+      "apres": "Laver les épinards, les hacher grossièrement, les saler et les presser fortement à la main pour retirer leur eau; émincer les oignons nouveaux et ciseler l’aneth. Préparer à part riz rond, oignon jaune, menthe séchée.",
+      "raison": "feta et œufs retirés"
+    },
+    {
+      "id": "gr-315-spanakopita-nistisimi",
+      "etape": 3,
+      "avant": "Mélanger épinards, oignons, aneth, feta, œufs et poivre; huiler un plat de 30 × 40 cm, y étaler la moitié des feuilles de filo en huilant chacune au pinceau, répartir la farce puis couvrir du reste des feuilles huilées.",
+      "apres": "Mélanger épinards, oignons, aneth, riz, menthe séchée et poivre; huiler un plat de 30 × 40 cm, y étaler la moitié des feuilles de filo en huilant chacune au pinceau, répartir la farce puis couvrir du reste des feuilles huilées.",
+      "raison": "feta et œufs retirés"
+    },
+    {
+      "id": "gr-315-spanakopita-nistisimi",
+      "etape": 6,
+      "avant": "Laisser tiédir la spanakopita de carême sans fromage 15 minutes avant de la découper, puis la servir tiède avec du yaourt ou une salade de tomates.",
+      "apres": "Laisser tiédir la spanakopita de carême sans fromage 15 minutes avant de la découper, puis la servir tiède avec une salade de tomates.",
+      "raison": "fiche végétalienne : yaourt à exclure"
+    },
+    {
+      "id": "gr-316-spanakopita-spitiko-fyllo",
+      "etape": 3,
+      "avant": "Mélanger épinards, oignons, aneth, feta, œufs et poivre; huiler un plat de 30 × 40 cm, y étaler la moitié des feuilles de filo en huilant chacune au pinceau, répartir la farce puis couvrir du reste des feuilles huilées.",
+      "apres": "Mélanger épinards, oignons, aneth, feta, œufs et poivre; huiler un plat de 30 × 40 cm, y étaler la moitié des feuilles de pâte maison en huilant chacune au pinceau, répartir la farce puis couvrir du reste des feuilles huilées.",
+      "raison": "pâte filo retirée"
+    },
+    {
+      "id": "gr-368-makaronia-me-kima-myzithra",
+      "etape": 1,
+      "avant": "Hacher finement l’oignon et l’ail, râper le kefalotyri. Préparer à part fromage myzithra sèche râpée, beurre doux.",
+      "apres": "Hacher finement l’oignon et l’ail. Préparer à part fromage myzithra sèche râpée, beurre doux.",
+      "raison": "kefalotyri retiré"
+    },
+    {
+      "id": "gr-368-makaronia-me-kima-myzithra",
+      "etape": 6,
+      "avant": "Dresser les spaghettis à la viande hachée et myzithra dans des assiettes chaudes, couvrir de sauce et de kefalotyri râpé, et servir aussitôt.",
+      "apres": "Dresser les spaghettis à la viande hachée et myzithra dans des assiettes chaudes, couvrir de sauce et de myzithra râpée, et servir aussitôt.",
+      "raison": "kefalotyri retiré"
+    },
+    {
+      "id": "gr-387-bakaliaros-skordalia-lemoni",
+      "etape": 3,
+      "avant": "Préparer la skordalia : piler ou écraser la base de la purée avec l’ail, puis monter peu à peu avec l’huile d’olive et le vinaigre en alternant, jusqu’à une purée lisse, ferme et très parfumée.",
+      "apres": "Préparer la skordalia : piler ou écraser la base de la purée avec l’ail, puis monter peu à peu avec l’huile d’olive et le jus de citron en alternant, jusqu’à une purée lisse, ferme et très parfumée.",
+      "raison": "vinaigre retiré"
+    },
+    {
+      "id": "gr-388-bakaliaros-skordalia-mpira",
+      "etape": 4,
+      "avant": "Fouetter la farine avec l’eau gazeuse en pâte épaisse, y tremper les morceaux de morue et les frire 5 minutes dans l’huile à 175 °C jusqu’à ce qu’ils soient bien dorés; égoutter sur du papier absorbant.",
+      "apres": "Fouetter la farine avec la bière blonde froide en pâte épaisse, y tremper les morceaux de morue et les frire 5 minutes dans l’huile à 175 °C jusqu’à ce qu’ils soient bien dorés; égoutter sur du papier absorbant.",
+      "raison": "eau gazeuse retirée"
+    },
+    {
+      "id": "gr-398-ntolmades-pligouri",
+      "etape": 1,
+      "avant": "Râper finement les oignons, ciseler l’aneth, rincer le riz et presser les citrons. Préparer à part feuilles de vigne en saumure, boulgour fin.",
+      "apres": "Râper finement les oignons, ciseler l’aneth, rincer rapidement le boulgour et presser les citrons. Préparer à part feuilles de vigne en saumure, boulgour fin.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "gr-398-ntolmades-pligouri",
+      "etape": 3,
+      "avant": "Mélanger riz, oignons, aneth, la moitié de l’huile, sel et poivre avec la garniture prévue; déposer une cuillerée sur chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous en couches serrées dans une casserole tapissée de feuilles.",
+      "apres": "Mélanger boulgour, oignons, aneth, la moitié de l’huile, sel et poivre avec la garniture prévue; déposer une cuillerée sur chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous en couches serrées dans une casserole tapissée de feuilles.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "gr-425-horiatiki-xoris-kremmydi",
+      "etape": 1,
+      "avant": "Couper les tomates en quartiers irréguliers, le concombre en demi-rondelles épaisses, l’oignon rouge et le poivron vert en anneaux fins. Préparer persil plat, ciboulette.",
+      "apres": "Couper les tomates en quartiers irréguliers, le concombre en demi-rondelles épaisses, le poivron vert en anneaux fins. Préparer persil plat, ciboulette.",
+      "raison": "oignon rouge retiré"
+    },
+    {
+      "id": "gr-425-horiatiki-xoris-kremmydi",
+      "etape": 3,
+      "avant": "Réunir tomates, concombre, oignon et poivron dans un grand plat creux, saler légèrement et mélanger délicatement à la main pour ne pas écraser les tomates, puis ajouter les olives.",
+      "apres": "Réunir tomates, concombre, poivron, persil et ciboulette dans un grand plat creux, saler légèrement et mélanger délicatement à la main pour ne pas écraser les tomates, puis ajouter les olives.",
+      "raison": "oignon rouge retiré"
+    },
+    {
+      "id": "gr-427-horiatiki-paximadi",
+      "etape": 6,
+      "avant": "Servir la salade grecque au paximadi aussitôt, avec le pain de campagne pour saucer le jus des tomates au fond du plat.",
+      "apres": "Servir la salade grecque au paximadi aussitôt, avec les paximadi du fond imbibés du jus des tomates.",
+      "raison": "pain de campagne retiré"
+    },
+    {
+      "id": "gr-444-garides-saganaki-makaronia",
+      "etape": 6,
+      "avant": "Servir les crevettes saganaki aux pâtes dans leur poêle au centre de la table, avec le pain pour saucer.",
+      "apres": "Servir les crevettes saganaki aux pâtes dans leur poêle au centre de la table.",
+      "raison": "pain de campagne retiré"
+    },
+    {
+      "id": "gr-445-garides-saganaki-ryzi",
+      "etape": 6,
+      "avant": "Servir les crevettes saganaki au riz dans leur poêle au centre de la table, avec le pain pour saucer.",
+      "apres": "Servir les crevettes saganaki au riz dans leur poêle au centre de la table, avec le riz à côté.",
+      "raison": "pain de campagne retiré"
+    },
+    {
+      "id": "gr-448-garides-saganaki-fresko-ntomata",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon 5 minutes dans l’huile d’olive à feu moyen, ajouter l’ail 1 minute puis les tomates concassées, saler et laisser réduire 10 minutes en sauce épaisse; y poser les crevettes et les cuire 3 minutes en les retournant.",
+      "apres": "Faire fondre l’oignon 5 minutes dans l’huile d’olive à feu moyen, ajouter l’ail 1 minute puis la pulpe de tomates râpées, saler et laisser réduire 10 minutes en sauce épaisse; y poser les crevettes et les cuire 3 minutes en les retournant.",
+      "raison": "tomates concassées retirées"
+    },
+    {
+      "id": "gr-494-kotosoupa-kota",
+      "etape": 1,
+      "avant": "Mettre le poulet dans une grande casserole avec l’eau froide, l’oignon entier et le laurier, porter à frémissement en écumant soigneusement. Préparer poule, riz rond.",
+      "apres": "Mettre la poule découpée dans une grande casserole avec l’eau froide, l’oignon entier et le laurier, porter à frémissement en écumant soigneusement. Préparer poule, riz rond.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "gr-494-kotosoupa-kota",
+      "etape": 3,
+      "avant": "Cuire le poulet 1 heure à petit frémissement, le sortir, filtrer le bouillon et le saler; y cuire la garniture jusqu’à ce qu’elle soit tendre pendant que l’on retire la peau et les os et que l’on effiloche la viande.",
+      "apres": "Cuire la poule 2 heures à petit frémissement, la sortir, filtrer le bouillon et le saler; y cuire la garniture jusqu’à ce qu’elle soit tendre pendant que l’on retire la peau et les os et que l’on effiloche la viande.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "gr-502-psarosoupa-kakavia",
+      "etape": 1,
+      "avant": "Rincer le poisson, le couper en deux ou trois tronçons, éplucher les pommes de terre et les carottes et les couper en gros morceaux, peler l’oignon entier et couper le céleri en tronçons. Préparer à part petits poissons de roche, oignons blancs, tomates mûres.",
+      "apres": "Rincer les petits poissons de roche en les laissant entiers, éplucher les pommes de terre et les carottes et les couper en gros morceaux, peler l’oignon entier et couper le céleri en tronçons. Préparer à part petits poissons de roche, oignons blancs, tomates mûres.",
+      "raison": "poisson blanc entier retiré"
+    },
+    {
+      "id": "gr-502-psarosoupa-kakavia",
+      "etape": 3,
+      "avant": "Mettre les légumes dans une grande marmite avec 2 litres d’eau froide, l’huile d’olive et le sel, porter à frémissement et cuire 20 minutes; poser le poisson sur les légumes et pocher 15 à 20 minutes à tout petits bouillons pour la soupe de poisson façon kakavia des pêcheurs.",
+      "apres": "Mettre les légumes dans une grande marmite avec 2 litres d’eau froide, l’huile d’olive et le sel, porter à frémissement et cuire 20 minutes; poser les petits poissons en couches sur les légumes et pocher 15 à 20 minutes à tout petits bouillons pour la soupe de poisson façon kakavia des pêcheurs.",
+      "raison": "poisson blanc entier retiré"
+    },
+    {
+      "id": "gr-506-psarosoupa-merlu",
+      "etape": 1,
+      "avant": "Rincer le poisson, le couper en deux ou trois tronçons, éplucher les pommes de terre et les carottes et les couper en gros morceaux, peler l’oignon entier et couper le céleri en tronçons. Préparer à part merlu en tranches.",
+      "apres": "Rincer les tranches de merlu, éplucher les pommes de terre et les carottes et les couper en gros morceaux, peler l’oignon entier et couper le céleri en tronçons. Préparer à part merlu en tranches.",
+      "raison": "poisson blanc entier retiré"
+    },
+    {
+      "id": "gr-506-psarosoupa-merlu",
+      "etape": 3,
+      "avant": "Mettre les légumes dans une grande marmite avec 2 litres d’eau froide, l’huile d’olive et le sel, porter à frémissement et cuire 20 minutes; poser le poisson sur les légumes et pocher 15 à 20 minutes à tout petits bouillons pour la soupe de poisson au merlu.",
+      "apres": "Mettre les légumes dans une grande marmite avec 2 litres d’eau froide, l’huile d’olive et le sel, porter à frémissement et cuire 20 minutes; poser les tranches de merlu sur les légumes et pocher 10 à 12 minutes à tout petits bouillons pour la soupe de poisson au merlu.",
+      "raison": "poisson blanc entier retiré"
+    },
+    {
+      "id": "gr-553-papoutsakia-courgettes",
+      "etape": 1,
+      "avant": "Couper les aubergines en deux dans la longueur, inciser la chair en croisillons, saler et laisser dégorger 20 minutes, puis rincer et sécher; ciseler l’oignon et l’ail. Préparer à part courgettes rondes, bœuf haché.",
+      "apres": "Couper les courgettes rondes en deux, les rincer et les sécher; ciseler l’oignon et l’ail. Préparer à part courgettes rondes, bœuf haché.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "gr-553-papoutsakia-courgettes",
+      "etape": 3,
+      "avant": "Dorer les demi-aubergines 4 minutes par face dans l’huile d’olive, les creuser légèrement à la cuillère et hacher la chair retirée; faire revenir l’oignon et l’ail, ajouter la farce choisie, la chair d’aubergine et les tomates et mijoter 20 minutes pour les papoutsakia de courgettes.",
+      "apres": "Évider à la cuillère les demi-courgettes blanchies et hacher la chair retirée; faire revenir l’oignon et l’ail, ajouter la farce choisie, la chair de courgette et les tomates et mijoter 20 minutes pour les papoutsakia de courgettes.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "gr-553-papoutsakia-courgettes",
+      "etape": 4,
+      "avant": "Préparer la béchamel en cuisant la farine dans le beurre fondu 1 minute, verser le lait en fouettant et épaissir 5 minutes, puis ajouter hors du feu la muscade, le jaune d’œuf et la moitié du fromage; garnir les aubergines, napper de béchamel, parsemer du reste de fromage et cuire 30 minutes au four à 180 °C.",
+      "apres": "Préparer la béchamel en cuisant la farine dans le beurre fondu 1 minute, verser le lait en fouettant et épaissir 5 minutes, puis ajouter hors du feu la muscade, le jaune d’œuf et la moitié du fromage; garnir les courgettes, napper de béchamel, parsemer du reste de fromage et cuire 30 minutes au four à 180 °C.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "gr-558-papoutsakia-sans-bechamel",
+      "etape": 4,
+      "avant": "Préparer la béchamel en cuisant la farine dans le beurre fondu 1 minute, verser le lait en fouettant et épaissir 5 minutes, puis ajouter hors du feu la muscade, le jaune d’œuf et la moitié du fromage; garnir les aubergines, napper de béchamel, parsemer du reste de fromage et cuire 30 minutes au four à 180 °C.",
+      "apres": "Surveiller la fin de cuisson : le fromage doit être fondu et doré et les aubergines tendres à la pointe du couteau; prolonger de 5 minutes si nécessaire.",
+      "raison": "béchamel retirée (lait, farine, beurre, jaune d’œuf)"
+    },
+    {
+      "id": "gr-559-papoutsakia-poivrons",
+      "etape": 1,
+      "avant": "Couper les aubergines en deux dans la longueur, inciser la chair en croisillons, saler et laisser dégorger 20 minutes, puis rincer et sécher; ciseler l’oignon et l’ail. Préparer à part poivrons verts longs, porc haché.",
+      "apres": "Fendre les poivrons verts longs dans la longueur et les épépiner; ciseler l’oignon et l’ail. Préparer à part poivrons verts longs, porc haché.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "gr-559-papoutsakia-poivrons",
+      "etape": 3,
+      "avant": "Dorer les demi-aubergines 4 minutes par face dans l’huile d’olive, les creuser légèrement à la cuillère et hacher la chair retirée; faire revenir l’oignon et l’ail, ajouter la farce choisie, la chair d’aubergine et les tomates et mijoter 20 minutes pour les papoutsakia de poivrons.",
+      "apres": "Faire suer les poivrons 4 minutes dans l’huile d’olive et les réserver; faire revenir l’oignon et l’ail, ajouter le porc haché et les tomates et mijoter 20 minutes pour les papoutsakia de poivrons.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "gr-559-papoutsakia-poivrons",
+      "etape": 4,
+      "avant": "Préparer la béchamel en cuisant la farine dans le beurre fondu 1 minute, verser le lait en fouettant et épaissir 5 minutes, puis ajouter hors du feu la muscade, le jaune d’œuf et la moitié du fromage; garnir les aubergines, napper de béchamel, parsemer du reste de fromage et cuire 30 minutes au four à 180 °C.",
+      "apres": "Préparer la béchamel en cuisant la farine dans le beurre fondu 1 minute, verser le lait en fouettant et épaissir 5 minutes, puis ajouter hors du feu la muscade, le jaune d’œuf et la moitié du fromage; garnir les poivrons, napper de béchamel, parsemer du reste de fromage et cuire 30 minutes au four à 180 °C.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "gr-560-papoutsakia-imam",
+      "etape": 4,
+      "avant": "Préparer la béchamel en cuisant la farine dans le beurre fondu 1 minute, verser le lait en fouettant et épaissir 5 minutes, puis ajouter hors du feu la muscade, le jaune d’œuf et la moitié du fromage; garnir les aubergines, napper de béchamel, parsemer du reste de fromage et cuire 30 minutes au four à 180 °C.",
+      "apres": "Pendant la cuisson, arroser deux fois les aubergines de leur jus pour qu’elles restent fondantes, puis vérifier qu’elles sont tendres à la pointe du couteau.",
+      "raison": "béchamel et fromage retirés (végétalien)"
+    },
+    {
+      "id": "gr-576-spetzofai-poulet",
+      "etape": 1,
+      "avant": "Couper la saucisse en rondelles de 1,5 cm, épépiner les poivrons et les couper en lanières, émincer l’oignon et l’ail. Préparer à part hauts de cuisses de poulet désossés.",
+      "apres": "Couper les hauts de cuisses de poulet en gros morceaux, épépiner les poivrons et les couper en lanières, émincer l’oignon et l’ail. Préparer à part hauts de cuisses de poulet désossés.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "gr-576-spetzofai-poulet",
+      "etape": 3,
+      "avant": "Dorer les rondelles de saucisse 6 minutes dans l’huile d’olive, les réserver, puis faire revenir dans la même cocotte l’oignon, l’ail et les poivrons 8 minutes avant d’ajouter les tomates et l’origan pour le spetzofai au poulet.",
+      "apres": "Dorer les morceaux de poulet 8 minutes dans l’huile d’olive, les réserver, puis faire revenir dans la même cocotte l’oignon, l’ail et les poivrons 8 minutes avant d’ajouter les tomates et l’origan pour le spetzofai au poulet.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "gr-576-spetzofai-poulet",
+      "etape": 4,
+      "avant": "Remettre la saucisse dans la sauce, couvrir et mijoter 25 minutes à feu doux jusqu’à ce que les poivrons soient fondants et la sauce épaisse; poivrer et saler peu, la saucisse l’étant déjà.",
+      "apres": "Remettre le poulet dans la sauce, couvrir et mijoter 30 minutes à feu doux jusqu’à ce que les poivrons soient fondants et la sauce épaisse; saler et poivrer.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "gr-601-koulourakia-paschalina",
+      "etape": 1,
+      "avant": "Tamiser la farine avec la levure et le sel. Fouetter le beurre ramolli et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter les œufs un à un et le lait. Préparer à part beurre doux, ammoniaque alimentaire.",
+      "apres": "Tamiser la farine avec le sel. Fouetter le beurre ramolli et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter les œufs un à un et le lait. Préparer à part beurre doux, ammoniaque alimentaire.",
+      "raison": "levure chimique retirée"
+    },
+    {
+      "id": "gr-602-koulourakia-portokali",
+      "etape": 1,
+      "avant": "Tamiser la farine avec la levure et le sel. Fouetter le beurre ramolli et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter les œufs un à un et le lait. Préparer à part jus d’orange, zeste d’orange.",
+      "apres": "Tamiser la farine avec la levure et le sel. Fouetter le beurre ramolli et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter les œufs un à un et le jus d’orange. Préparer à part jus d’orange, zeste d’orange.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-602-koulourakia-portokali",
+      "etape": 6,
+      "avant": "Servir les koulourakia à l’orange au goûter avec un café grec, un thé ou un verre de lait, pour les tremper.",
+      "apres": "Servir les koulourakia à l’orange au goûter avec un café grec ou un thé, pour les tremper.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-604-koulourakia-ladiou",
+      "etape": 1,
+      "avant": "Tamiser la farine avec la levure et le sel. Fouetter le beurre ramolli et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter les œufs un à un et le lait. Préparer à part huile d’olive douce, jus d’orange, bicarbonate de soude.",
+      "apres": "Tamiser la farine avec la levure et le sel. Fouetter l’huile d’olive douce et le sucre 5 minutes, puis ajouter le jus d’orange où l’on a dissous le bicarbonate. Préparer à part huile d’olive douce, jus d’orange, bicarbonate de soude.",
+      "raison": "beurre, œufs et lait retirés (végétalien)"
+    },
+    {
+      "id": "gr-604-koulourakia-ladiou",
+      "etape": 4,
+      "avant": "Badigeonner les biscuits de jaune d’œuf délayé d’une cuillerée d’eau et les cuire 18 à 20 minutes à 180 °C, jusqu’à ce qu’ils soient bien dorés; les laisser refroidir sur une grille.",
+      "apres": "Badigeonner les biscuits d’un peu de jus d’orange et les cuire 18 à 20 minutes à 180 °C, jusqu’à ce qu’ils soient bien dorés; les laisser refroidir sur une grille.",
+      "raison": "jaune d’œuf retiré (végétalien)"
+    },
+    {
+      "id": "gr-604-koulourakia-ladiou",
+      "etape": 6,
+      "avant": "Servir les koulourakia à l’huile d’olive au goûter avec un café grec, un thé ou un verre de lait, pour les tremper.",
+      "apres": "Servir les koulourakia à l’huile d’olive au goûter avec un café grec ou un thé, pour les tremper.",
+      "raison": "lait retiré (végétalien)"
+    },
+    {
+      "id": "gr-605-koulourakia-krasiou",
+      "etape": 1,
+      "avant": "Tamiser la farine avec la levure et le sel. Fouetter le beurre ramolli et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter les œufs un à un et le lait. Préparer à part vin rouge doux, clous de girofle moulus.",
+      "apres": "Tamiser la farine avec la levure et le sel. Fouetter le beurre ramolli et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter les œufs un à un et le vin rouge doux. Préparer à part vin rouge doux, clous de girofle moulus.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-605-koulourakia-krasiou",
+      "etape": 6,
+      "avant": "Servir les koulourakia au vin au goûter avec un café grec, un thé ou un verre de lait, pour les tremper.",
+      "apres": "Servir les koulourakia au vin au goûter avec un café grec ou un thé, pour les tremper.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-614-loukoumades-praline",
+      "etape": 3,
+      "avant": "Frire les loukoumades par fournées 3 à 4 minutes en les retournant à l’écumoire jusqu’à ce qu’ils soient dorés de tous côtés; les égoutter sur du papier absorbant puis les napper aussitôt de miel tiédi.",
+      "apres": "Frire les loukoumades par fournées 3 à 4 minutes en les retournant à l’écumoire jusqu’à ce qu’ils soient dorés de tous côtés; les égoutter sur du papier absorbant puis les napper aussitôt de pâte à tartiner au praliné tiédie.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "gr-615-loukoumades-siropi",
+      "etape": 4,
+      "avant": "Frire les loukoumades par fournées 3 à 4 minutes en les retournant à l’écumoire jusqu’à ce qu’ils soient dorés de tous côtés; les égoutter sur du papier absorbant puis les napper aussitôt de miel tiédi.",
+      "apres": "Frire les loukoumades par fournées 3 à 4 minutes en les retournant à l’écumoire jusqu’à ce qu’ils soient dorés de tous côtés; les égoutter sur du papier absorbant puis les plonger aussitôt dans le sirop tiède.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "gr-619-loukoumades-achni",
+      "etape": 3,
+      "avant": "Frire les loukoumades par fournées 3 à 4 minutes en les retournant à l’écumoire jusqu’à ce qu’ils soient dorés de tous côtés; les égoutter sur du papier absorbant puis les napper aussitôt de miel tiédi.",
+      "apres": "Frire les loukoumades par fournées 3 à 4 minutes en les retournant à l’écumoire jusqu’à ce qu’ils soient dorés de tous côtés; les égoutter sur du papier absorbant puis les rouler aussitôt dans le sucre glace mêlé de cannelle.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "gr-625-moustalevria-petimezi",
+      "etape": 1,
+      "avant": "Porter le moût filtré à ébullition dans une grande casserole, écumer 10 minutes et le laisser reposer 1 heure pour que le dépôt tombe au fond; le transvaser délicatement. Délayer la farine dans l’eau froide jusqu’à ce qu’il n’y ait plus de grumeaux. Préparer à part petimezi (sirop de raisin), eau pour diluer.",
+      "apres": "Diluer le petimezi dans l’eau et le porter à frémissement dans une grande casserole. Délayer la farine dans l’eau froide jusqu’à ce qu’il n’y ait plus de grumeaux. Préparer à part petimezi (sirop de raisin), eau pour diluer.",
+      "raison": "moût de raisin retiré"
+    },
+    {
+      "id": "gr-625-moustalevria-petimezi",
+      "etape": 3,
+      "avant": "Remettre le moût clarifié sur feu moyen avec le sel et le sucre si le raisin est peu sucré, verser la farine délayée en filet en fouettant sans cesse et cuire 15 à 20 minutes en remuant, jusqu’à ce que la crème nappe épaissement la cuillère et forme des bulles lourdes.",
+      "apres": "Remettre le petimezi dilué sur feu moyen avec le sel et le sucre si besoin, verser la farine délayée en filet en fouettant sans cesse et cuire 15 à 20 minutes en remuant, jusqu’à ce que la crème nappe épaissement la cuillère et forme des bulles lourdes.",
+      "raison": "moût de raisin retiré"
+    },
+    {
+      "id": "gr-627-moustalevria-simigdali",
+      "etape": 1,
+      "avant": "Porter le moût filtré à ébullition dans une grande casserole, écumer 10 minutes et le laisser reposer 1 heure pour que le dépôt tombe au fond; le transvaser délicatement. Délayer la farine dans l’eau froide jusqu’à ce qu’il n’y ait plus de grumeaux. Préparer à part semoule fine de blé, cannelle moulue.",
+      "apres": "Porter le moût filtré à ébullition dans une grande casserole, écumer 10 minutes et le laisser reposer 1 heure pour que le dépôt tombe au fond; le transvaser délicatement. Préparer à part semoule fine de blé, cannelle moulue.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "gr-627-moustalevria-simigdali",
+      "etape": 3,
+      "avant": "Remettre le moût clarifié sur feu moyen avec le sel et le sucre si le raisin est peu sucré, verser la farine délayée en filet en fouettant sans cesse et cuire 15 à 20 minutes en remuant, jusqu’à ce que la crème nappe épaissement la cuillère et forme des bulles lourdes.",
+      "apres": "Remettre le moût clarifié sur feu moyen avec le sel et le sucre si le raisin est peu sucré, verser la semoule en pluie en fouettant sans cesse et cuire 20 à 25 minutes en remuant, jusqu’à ce que la crème nappe épaissement la cuillère et forme des bulles lourdes.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "gr-643-keik-portokali",
+      "etape": 3,
+      "avant": "Fouetter le beurre et le sucre 8 minutes jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un en fouettant bien entre chaque, puis incorporer la farine en trois fois en alternant avec le lait, sans trop travailler la pâte.",
+      "apres": "Fouetter le beurre et le sucre 8 minutes jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un en fouettant bien entre chaque, puis incorporer la farine en trois fois en alternant avec le jus d’orange, sans trop travailler la pâte.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-643-keik-portokali",
+      "etape": 6,
+      "avant": "Servir le gâteau à l’orange en tranches épaisses au goûter, avec un verre de lait ou un café.",
+      "apres": "Servir le gâteau à l’orange en tranches épaisses au goûter, avec un café.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-644-keik-giaourti",
+      "etape": 3,
+      "avant": "Fouetter le beurre et le sucre 8 minutes jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un en fouettant bien entre chaque, puis incorporer la farine en trois fois en alternant avec le lait, sans trop travailler la pâte.",
+      "apres": "Fouetter le beurre et le sucre 8 minutes jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un en fouettant bien entre chaque, puis incorporer la farine en trois fois en alternant avec le yaourt grec, sans trop travailler la pâte.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-644-keik-giaourti",
+      "etape": 6,
+      "avant": "Servir le gâteau au yaourt en tranches épaisses au goûter, avec un verre de lait ou un café.",
+      "apres": "Servir le gâteau au yaourt en tranches épaisses au goûter, avec un café.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-648-keik-banana",
+      "etape": 3,
+      "avant": "Fouetter le beurre et le sucre 8 minutes jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un en fouettant bien entre chaque, puis incorporer la farine en trois fois en alternant avec le lait, sans trop travailler la pâte.",
+      "apres": "Fouetter le beurre et le sucre 8 minutes jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un en fouettant bien entre chaque, puis incorporer la farine en trois fois en alternant avec les bananes écrasées, sans trop travailler la pâte.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-648-keik-banana",
+      "etape": 6,
+      "avant": "Servir le gâteau à la banane en tranches épaisses au goûter, avec un verre de lait ou un café.",
+      "apres": "Servir le gâteau à la banane en tranches épaisses au goûter, avec un café.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-652-tahinopita-keik",
+      "etape": 1,
+      "avant": "Délayer la levure dans l’eau tiède avec le sucre en poudre, ajouter la farine, le sel et l’huile d’olive et pétrir 10 minutes jusqu’à obtenir une pâte souple; la laisser lever 1 heure couverte. Mélanger le tahini et le sucre roux en une pâte tartinable et préparer jus d’orange, levure chimique, bicarbonate de soude.",
+      "apres": "Tamiser la farine avec la levure chimique et le sel, et dissoudre le bicarbonate dans le jus d’orange. Mélanger le tahini et le sucre roux en une pâte tartinable et préparer jus d’orange, levure chimique, bicarbonate de soude.",
+      "raison": "levure boulangère et eau tiède retirées"
+    },
+    {
+      "id": "gr-652-tahinopita-keik",
+      "etape": 3,
+      "avant": "Diviser la pâte en deux, étaler chaque morceau en un grand rectangle mince, le tartiner de garniture au tahini et l’enrouler en long boudin serré; enrouler ce boudin sur lui-même en spirale dans un plat à tarte huilé et laisser lever 30 minutes.",
+      "apres": "Diviser la pâte en deux, étaler chaque morceau en un grand rectangle mince, le tartiner de garniture au tahini et l’enrouler en long boudin serré; enrouler ce boudin sur lui-même en spirale dans un plat à tarte huilé.",
+      "raison": "levure boulangère retirée"
+    },
+    {
+      "id": "gr-660-tahinopita-petimezi",
+      "etape": 1,
+      "avant": "Délayer la levure dans l’eau tiède avec le sucre en poudre, ajouter la farine, le sel et l’huile d’olive et pétrir 10 minutes jusqu’à obtenir une pâte souple; la laisser lever 1 heure couverte. Mélanger le tahini et le sucre roux en une pâte tartinable et préparer petimezi (sirop de raisin).",
+      "apres": "Délayer la levure dans l’eau tiède avec le sucre en poudre, ajouter la farine, le sel et l’huile d’olive et pétrir 10 minutes jusqu’à obtenir une pâte souple; la laisser lever 1 heure couverte. Mélanger le tahini et le petimezi en une pâte tartinable et préparer petimezi (sirop de raisin).",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "gr-667-pasteli-haroupi",
+      "etape": 3,
+      "avant": "Chauffer le miel et le sucre dans une casserole à fond épais jusqu’à 140 °C, ou jusqu’à ce qu’une goutte tombée dans l’eau froide durcisse; ajouter le jus de citron, puis verser le sésame chaud d’un coup et mélanger vite hors du feu.",
+      "apres": "Chauffer le sirop de caroube et le sucre dans une casserole à fond épais jusqu’à 140 °C, ou jusqu’à ce qu’une goutte tombée dans l’eau froide durcisse; ajouter le jus de citron, puis verser le sésame chaud d’un coup et mélanger vite hors du feu.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "gr-675-halvas-simigdalenios-portokali",
+      "etape": 1,
+      "avant": "Porter à ébullition l’eau, le sucre, le bâton de cannelle et l’écorce de citron, laisser bouillir 5 minutes puis garder le sirop au chaud. Préparer jus d’orange, eau pour le sirop, zeste d’orange.",
+      "apres": "Porter à ébullition le jus d’orange, l’eau pour le sirop, le sucre, le bâton de cannelle et le zeste d’orange, laisser bouillir 5 minutes puis garder le sirop au chaud. Préparer jus d’orange, eau pour le sirop, zeste d’orange.",
+      "raison": "eau et écorce de citron retirées"
+    },
+    {
+      "id": "gr-675-halvas-simigdalenios-portokali",
+      "etape": 4,
+      "avant": "Retirer cannelle et citron du sirop, le verser très doucement sur la semoule en reculant, car il éclabousse, puis remuer à feu doux 3 à 4 minutes jusqu’à ce que le halva se décolle des parois; le tasser dans un moule à kouglof rincé à l’eau et laisser tiédir avant de démouler.",
+      "apres": "Retirer cannelle et zeste d’orange du sirop, le verser très doucement sur la semoule en reculant, car il éclabousse, puis remuer à feu doux 3 à 4 minutes jusqu’à ce que le halva se décolle des parois; le tasser dans un moule à kouglof rincé à l’eau et laisser tiédir avant de démouler.",
+      "raison": "écorce de citron retirée"
+    },
+    {
+      "id": "gr-687-kourabiedes-ladiou",
+      "etape": 1,
+      "avant": "Fouetter le beurre très mou avec le sucre glace pendant 10 minutes jusqu’à ce qu’il soit blanc et très aérien, puis ajouter le jaune d’œuf. Tamiser la farine avec la levure. Préparer huile d’olive douce, jus d’orange.",
+      "apres": "Fouetter l’huile d’olive douce avec le sucre glace pendant 10 minutes, puis ajouter le jus d’orange. Tamiser la farine avec la levure. Préparer huile d’olive douce, jus d’orange.",
+      "raison": "beurre et jaune d’œuf retirés (végétalien)"
+    },
+    {
+      "id": "gr-703-galaktoboureko-portokali",
+      "etape": 1,
+      "avant": "Préparer d’abord le sirop : faire bouillir 5 minutes le sucre pour le sirop, l’eau et le ruban de zeste de citron, puis le laisser refroidir complètement. Faire fondre le beurre et sortir la pâte filo de son emballage sous un torchon humide. Préparer à part zeste d’orange, zeste d’orange râpé, jus d’orange.",
+      "apres": "Préparer d’abord le sirop : faire bouillir 5 minutes le sucre pour le sirop, l’eau et le ruban de zeste d’orange avec le jus d’orange, puis le laisser refroidir complètement. Faire fondre le beurre et sortir la pâte filo de son emballage sous un torchon humide. Préparer à part zeste d’orange, zeste d’orange râpé, jus d’orange.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "gr-705-galaktoboureko-thessalonikis",
+      "etape": 1,
+      "avant": "Préparer d’abord le sirop : faire bouillir 5 minutes le sucre pour le sirop, l’eau et le ruban de zeste de citron, puis le laisser refroidir complètement. Faire fondre le beurre et sortir la pâte filo de son emballage sous un torchon humide. Préparer à part sucre glace, cannelle moulue.",
+      "apres": "Faire fondre le beurre et sortir la pâte filo de son emballage sous un torchon humide. Préparer à part sucre glace, cannelle moulue.",
+      "raison": "sirop retiré"
+    },
+    {
+      "id": "gr-705-galaktoboureko-thessalonikis",
+      "etape": 3,
+      "avant": "Cuire 45 à 50 minutes au four à 180 °C jusqu’à ce que la pâte soit bien dorée et la crème prise, puis verser aussitôt le sirop froid sur le gâteau brûlant, louche par louche, pour qu’il soit absorbé.",
+      "apres": "Cuire 45 à 50 minutes au four à 180 °C jusqu’à ce que la pâte soit bien dorée et la crème prise.",
+      "raison": "sirop retiré"
+    },
+    {
+      "id": "gr-719-baklavas-kataifi",
+      "etape": 3,
+      "avant": "Beurrer un plat de 30 × 35 cm, y poser huit feuilles de filo en les badigeonnant une à une de beurre, puis alterner une fine couche de garniture et deux feuilles beurrées jusqu’à épuisement; finir par six feuilles beurrées. Découper au couteau bien aiguisé en losanges jusqu’au fond et arroser du reste de beurre.",
+      "apres": "Beurrer un plat de 30 × 35 cm, y monter les couches de kataïfi et de garniture en les tassant légèrement, puis arroser du reste de beurre sans découper avant la cuisson.",
+      "raison": "pâte filo retirée"
+    },
+    {
+      "id": "gr-726-ryzogalo-portokali",
+      "etape": 1,
+      "avant": "Rincer le riz, prélever le zeste de citron en ruban sans la peau blanche et préparer six coupelles. Préparer à part zeste d’orange, zeste d’orange râpé.",
+      "apres": "Rincer le riz, prélever le zeste d’orange en ruban sans la peau blanche et préparer six coupelles. Préparer à part zeste d’orange, zeste d’orange râpé.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "gr-732-portokalopita-lemoni",
+      "etape": 1,
+      "avant": "Froisser les feuilles de filo une à une sur une plaque et les laisser sécher une nuit à l’air ou 20 minutes au four à 120 °C. Faire bouillir 5 minutes le jus d’orange, le sucre pour le sirop et l’eau, puis laisser refroidir. Préparer à part zeste de citron, jus de citron pour le sirop, eau pour le sirop.",
+      "apres": "Froisser les feuilles de filo une à une sur une plaque et les laisser sécher une nuit à l’air ou 20 minutes au four à 120 °C. Faire bouillir 5 minutes le jus de citron, le sucre pour le sirop et l’eau, puis laisser refroidir. Préparer à part zeste de citron, jus de citron pour le sirop, eau pour le sirop.",
+      "raison": "jus d’orange retiré"
+    },
+    {
+      "id": "gr-732-portokalopita-lemoni",
+      "etape": 3,
+      "avant": "Fouetter les œufs avec le sucre en poudre, ajouter l’huile, le yaourt, le zeste d’orange et la levure, puis incorporer la pâte filo séchée émiettée à la main et laisser 5 minutes pour qu’elle s’imbibe.",
+      "apres": "Fouetter les œufs avec le sucre en poudre, ajouter l’huile, le yaourt, le zeste de citron et la levure, puis incorporer la pâte filo séchée émiettée à la main et laisser 5 minutes pour qu’elle s’imbibe.",
+      "raison": "zeste d’orange retiré"
+    },
+    {
+      "id": "gr-734-portokalopita-mantarini",
+      "etape": 1,
+      "avant": "Froisser les feuilles de filo une à une sur une plaque et les laisser sécher une nuit à l’air ou 20 minutes au four à 120 °C. Faire bouillir 5 minutes le jus d’orange, le sucre pour le sirop et l’eau, puis laisser refroidir. Préparer à part zeste de mandarine, jus de mandarine pour le sirop.",
+      "apres": "Froisser les feuilles de filo une à une sur une plaque et les laisser sécher une nuit à l’air ou 20 minutes au four à 120 °C. Faire bouillir 5 minutes le jus de mandarine, le sucre pour le sirop et l’eau, puis laisser refroidir. Préparer à part zeste de mandarine, jus de mandarine pour le sirop.",
+      "raison": "jus d’orange retiré"
+    },
+    {
+      "id": "gr-734-portokalopita-mantarini",
+      "etape": 3,
+      "avant": "Fouetter les œufs avec le sucre en poudre, ajouter l’huile, le yaourt, le zeste d’orange et la levure, puis incorporer la pâte filo séchée émiettée à la main et laisser 5 minutes pour qu’elle s’imbibe.",
+      "apres": "Fouetter les œufs avec le sucre en poudre, ajouter l’huile, le yaourt, le zeste de mandarine et la levure, puis incorporer la pâte filo séchée émiettée à la main et laisser 5 minutes pour qu’elle s’imbibe.",
+      "raison": "zeste d’orange retiré"
+    },
+    {
+      "id": "gr-737-portokalopita-xoris-siropi",
+      "etape": 1,
+      "avant": "Froisser les feuilles de filo une à une sur une plaque et les laisser sécher une nuit à l’air ou 20 minutes au four à 120 °C. Faire bouillir 5 minutes le jus d’orange, le sucre pour le sirop et l’eau, puis laisser refroidir. Préparer à part jus d’orange, sucre glace.",
+      "apres": "Froisser les feuilles de filo une à une sur une plaque et les laisser sécher une nuit à l’air ou 20 minutes au four à 120 °C. Préparer à part jus d’orange, sucre glace.",
+      "raison": "sirop retiré"
+    },
+    {
+      "id": "gr-737-portokalopita-xoris-siropi",
+      "etape": 4,
+      "avant": "Verser dans un plat huilé de 25 × 35 cm et cuire 40 à 45 minutes au four à 180 °C jusqu’à ce que le gâteau soit doré et ferme; verser aussitôt le sirop froid sur le gâteau chaud.",
+      "apres": "Verser dans un plat huilé de 25 × 35 cm et cuire 45 à 50 minutes au four à 180 °C jusqu’à ce que le gâteau soit doré et ferme; le poudrer de sucre glace une fois tiède.",
+      "raison": "sirop retiré"
+    },
+    {
+      "id": "gr-737-portokalopita-xoris-siropi",
+      "etape": 6,
+      "avant": "Laisser la portokalopita sans sirop absorber le sirop au moins 1 heure, puis la couper en carrés et la servir à température ambiante, éventuellement avec une boule de glace à la vanille.",
+      "apres": "Laisser la portokalopita sans sirop reposer au moins 1 heure, puis la couper en carrés et la servir à température ambiante, éventuellement avec une boule de glace à la vanille.",
+      "raison": "sirop retiré"
+    },
+    {
+      "id": "gr-743-revani-karyda",
+      "etape": 1,
+      "avant": "Faire bouillir 5 minutes le sucre pour le sirop, l’eau et le zeste de citron, puis laisser refroidir. Mélanger la semoule, la farine et la levure. Préparer à part noix de coco râpée.",
+      "apres": "Faire bouillir 5 minutes le sucre pour le sirop, l’eau et le zeste de citron, puis laisser refroidir. Mélanger la semoule, la noix de coco râpée et la levure. Préparer à part noix de coco râpée.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "gr-751-milopita-me-fyllo",
+      "etape": 3,
+      "avant": "Battre le beurre mou avec le reste du sucre, ajouter les œufs un à un puis la farine mélangée à la levure; étaler la moitié de la pâte dans un moule à manqué beurré de 26 cm, couvrir des pommes égouttées puis du reste de pâte en cuillerées.",
+      "apres": "Beurrer un moule à manqué de 26 cm, y superposer la moitié des feuilles de filo en les beurrant une à une, couvrir des pommes égouttées mêlées aux biscottes écrasées et au reste du sucre, puis du reste des feuilles beurrées.",
+      "raison": "farine, levure et œufs retirés"
+    },
+    {
+      "id": "gr-753-milopita-paspalisti",
+      "etape": 3,
+      "avant": "Battre le beurre mou avec le reste du sucre, ajouter les œufs un à un puis la farine mélangée à la levure; étaler la moitié de la pâte dans un moule à manqué beurré de 26 cm, couvrir des pommes égouttées puis du reste de pâte en cuillerées.",
+      "apres": "Mélanger le reste du sucre avec la farine, la semoule et la levure; dans un moule à manqué beurré de 26 cm, alterner trois couches de ce mélange et deux couches de pommes, puis parsemer le dessus du beurre en copeaux.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "gr-756-milopita-ladi",
+      "etape": 3,
+      "avant": "Battre le beurre mou avec le reste du sucre, ajouter les œufs un à un puis la farine mélangée à la levure; étaler la moitié de la pâte dans un moule à manqué beurré de 26 cm, couvrir des pommes égouttées puis du reste de pâte en cuillerées.",
+      "apres": "Fouetter l’huile d’olive douce avec le reste du sucre et le jus d’orange, puis ajouter la farine mélangée à la levure; étaler la moitié de la pâte dans un moule à manqué huilé de 26 cm, couvrir des pommes égouttées puis du reste de pâte en cuillerées.",
+      "raison": "beurre et œufs retirés (végétalien)"
+    },
+    {
+      "id": "gr-756-milopita-ladi",
+      "etape": 6,
+      "avant": "Laisser tiédir le gâteau aux pommes grec à l’huile, de carême 30 minutes avant de le couper; le servir tiède, poudré de cannelle, avec un yaourt ou une boule de glace.",
+      "apres": "Laisser tiédir le gâteau aux pommes grec à l’huile, de carême 30 minutes avant de le couper; le servir tiède, poudré de cannelle.",
+      "raison": "fiche végétalienne : yaourt et glace à exclure"
+    },
+    {
+      "id": "gr-760-milopita-rolo",
+      "etape": 3,
+      "avant": "Battre le beurre mou avec le reste du sucre, ajouter les œufs un à un puis la farine mélangée à la levure; étaler la moitié de la pâte dans un moule à manqué beurré de 26 cm, couvrir des pommes égouttées puis du reste de pâte en cuillerées.",
+      "apres": "Beurrer un moule à manqué de 26 cm et y ranger les rouleaux de filo aux pommes serrés les uns contre les autres, en les badigeonnant de beurre et en les saupoudrant du reste du sucre.",
+      "raison": "farine, levure et œufs retirés"
+    },
+    {
+      "id": "gr-768-galatopita-portokali",
+      "etape": 3,
+      "avant": "Chauffer le lait avec le zeste de citron, le sel et le sucre, retirer le zeste, verser la semoule en pluie et cuire 5 minutes en fouettant jusqu’à épaississement; hors du feu, ajouter le beurre puis les œufs battus en fouettant vivement.",
+      "apres": "Chauffer le lait avec le ruban de zeste d’orange, le sel et le sucre, retirer le zeste, verser la semoule en pluie et cuire 5 minutes en fouettant jusqu’à épaississement; hors du feu, ajouter le beurre puis les œufs battus en fouettant vivement.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "gr-788-melomakarona-amygdala",
+      "etape": 4,
+      "avant": "Plonger les biscuits encore chauds, quelques-uns à la fois, 30 secondes dans le sirop tiède, les égoutter sur une grille et les parsemer aussitôt de noix concassées.",
+      "apres": "Plonger les biscuits encore chauds, quelques-uns à la fois, 30 secondes dans le sirop tiède, les égoutter sur une grille et les parsemer aussitôt d’amandes concassées grillées.",
+      "raison": "noix retirées"
+    },
+    {
+      "id": "gr-791-mosaiko-klasiko",
+      "etape": 3,
+      "avant": "Faire fondre à feu très doux le beurre, le chocolat et le lait, hors du feu ajouter le cacao et les sucres tamisés, mélanger jusqu’à une crème lisse puis y enrober les biscuits.",
+      "apres": "Faire fondre à feu très doux le beurre, le chocolat et la crème liquide, hors du feu ajouter le cacao et les sucres tamisés, mélanger jusqu’à une crème lisse puis y enrober les biscuits.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gr-796-mosaiko-kafes",
+      "etape": 3,
+      "avant": "Faire fondre à feu très doux le beurre, le chocolat et le lait, hors du feu ajouter le cacao et les sucres tamisés, mélanger jusqu’à une crème lisse puis y enrober les biscuits.",
+      "apres": "Faire fondre à feu très doux le beurre, le chocolat et le café espresso, hors du feu ajouter le cacao et les sucres tamisés, mélanger jusqu’à une crème lisse puis y enrober les biscuits.",
+      "raison": "lait retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "gr-153-tost-feta",
+      "raison": "« le fromage » désigne la feta ajoutée ; aucune étape n’utilise le kasseri hors de l’étape de remplacement"
+    },
+    {
+      "id": "gr-156-tost-gouda",
+      "raison": "« le fromage » désigne le gouda ajouté ; le kasseri n’apparaît que dans l’étape de remplacement"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "Relecture complète des 89 fiches (toutes étapes, y compris non signalées). Corrections jugées exactes et minimales ; seule la reformulation de gr-427 étape 6 a été rendue plus naturelle (« avec les paximadi du fond… »). Les deux fiches inchangées (gr-153, gr-156) le sont à raison : « le fromage » y désigne la feta ou le gouda ajoutés. Les adaptations de durée (gr-185, gr-204, gr-213, gr-494, gr-506, gr-627, gr-737) suivent l’étape propre à la variante."
+  }
+}

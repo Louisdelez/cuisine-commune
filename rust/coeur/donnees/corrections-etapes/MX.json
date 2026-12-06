@@ -1,0 +1,1049 @@
+{
+  "pays": "MX",
+  "corrections": [
+    {
+      "id": "mx-003-chilaquiles-mole",
+      "etape": 3,
+      "avant": "Cuire 10 minutes à l’eau frémissante les légumes et piments de la salsa avec le reste de l’oignon et l’ail, les mixer avec le sel et un peu d’eau de cuisson, puis frire la salsa 5 minutes dans une cuillerée d’huile. Frire les triangles de tortilla par petites fournées dans l’huile bien chaude jusqu’à ce qu’ils soient dorés et croustillants, puis les égoutter sur du papier absorbant.",
+      "apres": "Faire revenir le reste de l’oignon et l’ail 5 minutes dans une cuillerée d’huile, les mixer avec le sel et un peu de bouillon, puis les incorporer à la sauce au mole. Frire les triangles de tortilla par petites fournées dans l’huile bien chaude jusqu’à ce qu’ils soient dorés et croustillants, puis les égoutter sur du papier absorbant.",
+      "raison": "tomates et piments serrano retirés"
+    },
+    {
+      "id": "mx-003-chilaquiles-mole",
+      "etape": 4,
+      "avant": "Verser les triangles frits dans la salsa bouillante et mélanger 1 à 2 minutes seulement, pour qu’ils s’enrobent tout en gardant un peu de croquant.",
+      "apres": "Verser les triangles frits dans la sauce au mole bouillante et mélanger 1 à 2 minutes seulement, pour qu’ils s’enrobent tout en gardant un peu de croquant.",
+      "raison": "la salsa de tomates et de serranos retirés est remplacée par la sauce au mole"
+    },
+    {
+      "id": "mx-040-machaca-con-huevo-taquitos",
+      "etape": 3,
+      "avant": "Verser les œufs battus sur la viande et remuer à la spatule à feu moyen jusqu’à ce qu’ils soient pris mais encore moelleux, puis poivrer. Chauffer les tortillas de blé 20 secondes par face sur un comal.",
+      "apres": "Verser les œufs battus sur la viande et remuer à la spatule à feu moyen jusqu’à ce qu’ils soient pris mais encore moelleux, puis poivrer. Chauffer les galettes de maïs 20 secondes par face sur un comal pour les ramollir.",
+      "raison": "tortillas de blé retirées"
+    },
+    {
+      "id": "mx-040-machaca-con-huevo-taquitos",
+      "etape": 6,
+      "avant": "Servir la machaca aux œufs en tacos dorés bien chaude avec les tortillas de blé pliées dans un torchon, chacun garnissant les siennes.",
+      "apres": "Servir la machaca aux œufs en tacos dorés bien chaude, dès la sortie de l’huile, sur le chou émincé.",
+      "raison": "tortillas de blé retirées"
+    },
+    {
+      "id": "mx-097-tlacoyos-maiz-blanco",
+      "etape": 1,
+      "avant": "Pétrir la farine de maïs bleu avec le sel et l’eau tiède jusqu’à obtenir une pâte souple, puis la couvrir. Cuire et mixer la salsa avec les piments et un quart de l’oignon; hacher le reste de l’oignon et la coriandre pour la garniture. Préparer farine de maïs nixtamalisé (masa harina), haricots pintos cuits.",
+      "apres": "Pétrir la farine de maïs nixtamalisé avec le sel et l’eau tiède jusqu’à obtenir une pâte souple, puis la couvrir. Cuire et mixer la salsa avec les piments et un quart de l’oignon; hacher le reste de l’oignon et la coriandre pour la garniture. Préparer farine de maïs nixtamalisé (masa harina), haricots pintos cuits.",
+      "raison": "farine de maïs bleu retirée"
+    },
+    {
+      "id": "mx-109-tamales-elote",
+      "etape": 1,
+      "avant": "Faire tremper les feuilles de maïs 30 minutes dans de l’eau chaude puis les égoutter debout. Préparer à part grains de maïs frais, beurre doux, sucre, lait concentré sucré, feuilles de maïs fraîches.",
+      "apres": "Rincer les feuilles de maïs fraîches à l’eau chaude puis les égoutter debout. Préparer à part grains de maïs frais, beurre doux, sucre, lait concentré sucré, feuilles de maïs fraîches.",
+      "raison": "feuilles de maïs séchées retirées"
+    },
+    {
+      "id": "mx-109-tamales-elote",
+      "etape": 3,
+      "avant": "Battre la matière grasse 5 minutes au batteur jusqu’à ce qu’elle blanchisse, ajouter la farine de maïs, la levure et le sel, puis verser le liquide peu à peu en battant encore 10 minutes : une petite boule de pâte posée dans un verre d’eau froide doit flotter.",
+      "apres": "Battre la pâte de maïs frais 5 minutes au batteur jusqu’à ce qu’elle blanchisse, ajouter la levure et le sel, puis battre encore 10 minutes : une petite boule de pâte posée dans un verre d’eau froide doit flotter.",
+      "raison": "farine de maïs, saindoux et bouillon retirés"
+    },
+    {
+      "id": "mx-115-atole-arroz",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans l’eau froide au fouet jusqu’à ce qu’il ne reste aucun grumeau, puis la passer au tamis. Préparer à part riz blanc, eau de trempage du riz, bâton de cannelle.",
+      "apres": "Rincer le riz plusieurs fois jusqu’à ce que l’eau soit claire, puis l’égoutter dans une passoire fine. Préparer à part riz blanc, eau de trempage du riz, bâton de cannelle.",
+      "raison": "farine de maïs et eau froide retirées"
+    },
+    {
+      "id": "mx-115-atole-arroz",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement avec le sucre et le sel dans une casserole à fond épais, puis verser le maïs délayé en filet en fouettant sans arrêt.",
+      "apres": "Porter le lait à frémissement avec le sucre et le sel dans une casserole à fond épais, puis verser le lait de riz en filet en fouettant sans arrêt.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "mx-116-atole-elote",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans l’eau froide au fouet jusqu’à ce qu’il ne reste aucun grumeau, puis la passer au tamis. Préparer à part grains de maïs frais, eau pour mixer, bâton de cannelle.",
+      "apres": "Rincer les grains de maïs frais à l’eau, puis les égoutter dans une passoire fine. Préparer à part grains de maïs frais, eau pour mixer, bâton de cannelle.",
+      "raison": "farine de maïs et eau froide retirées"
+    },
+    {
+      "id": "mx-116-atole-elote",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement avec le sucre et le sel dans une casserole à fond épais, puis verser le maïs délayé en filet en fouettant sans arrêt.",
+      "apres": "Porter le lait à frémissement avec le sucre et le sel dans une casserole à fond épais, puis verser le jus de maïs en filet en fouettant sans arrêt.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "mx-119-atole-avena",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans l’eau froide au fouet jusqu’à ce qu’il ne reste aucun grumeau, puis la passer au tamis. Préparer à part flocons d’avoine, bâton de cannelle.",
+      "apres": "Peser les flocons d’avoine et mesurer l’eau froide dans un bol, en gardant un tamis à portée de main. Préparer à part flocons d’avoine, bâton de cannelle.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "mx-119-atole-avena",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement avec le sucre et le sel dans une casserole à fond épais, puis verser le maïs délayé en filet en fouettant sans arrêt.",
+      "apres": "Porter le lait à frémissement avec le sucre et le sel dans une casserole à fond épais, puis verser la crème d’avoine en filet en fouettant sans arrêt.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "mx-140-licuados-verde",
+      "etape": 3,
+      "avant": "Mettre les fruits dans le bol du mixeur avec la moitié du lait, le sucre et la vanille, et mixer 1 minute à pleine vitesse jusqu’à une purée parfaitement lisse.",
+      "apres": "Mettre les fruits dans le bol du mixeur avec la moitié du jus d’orange et la vanille, et mixer 1 minute à pleine vitesse jusqu’à une purée parfaitement lisse.",
+      "raison": "lait et sucre retirés (végétalien)"
+    },
+    {
+      "id": "mx-140-licuados-verde",
+      "etape": 4,
+      "avant": "Ajouter le reste du lait et les glaçons et mixer encore 30 secondes jusqu’à ce que la boisson soit mousseuse; goûter et ajuster le sucre.",
+      "apres": "Ajouter le reste du jus d’orange et les glaçons et mixer encore 30 secondes jusqu’à ce que la boisson soit mousseuse; goûter et ajuster avec un peu d’ananas.",
+      "raison": "lait et sucre retirés (végétalien)"
+    },
+    {
+      "id": "mx-145-hot-cakes-cajeta",
+      "etape": 6,
+      "avant": "Empiler les pancakes mexicains à la cajeta par trois et les servir aussitôt, nappés de sirop.",
+      "apres": "Empiler les pancakes mexicains à la cajeta par trois et les servir aussitôt, nappés de cajeta.",
+      "raison": "sirop d’érable retiré"
+    },
+    {
+      "id": "mx-150-hot-cakes-lechera",
+      "etape": 6,
+      "avant": "Empiler les pancakes mexicains au lait concentré par trois et les servir aussitôt, nappés de sirop.",
+      "apres": "Empiler les pancakes mexicains au lait concentré par trois et les servir aussitôt, nappés de lait concentré sucré.",
+      "raison": "sirop d’érable retiré"
+    },
+    {
+      "id": "mx-165-bisquets-crema",
+      "etape": 3,
+      "avant": "Battre un œuf avec le lait, le verser sur le mélange sableux et rassembler rapidement la pâte sans la pétrir; l’abaisser sur 3 cm d’épaisseur, la plier en deux, l’abaisser de nouveau et découper des disques de 6 cm à l’emporte-pièce sans tourner.",
+      "apres": "Battre un œuf avec la crème mexicaine, le verser sur le mélange sableux et rassembler rapidement la pâte sans la pétrir; l’abaisser sur 3 cm d’épaisseur, la plier en deux, l’abaisser de nouveau et découper des disques de 6 cm à l’emporte-pièce sans tourner.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "mx-165-bisquets-crema",
+      "etape": 6,
+      "avant": "Servir les bísquets à la crème tièdes, ouverts en deux avec une noix de beurre, accompagnés d’un café au lait.",
+      "apres": "Servir les bísquets à la crème tièdes, ouverts en deux avec une noix de beurre, accompagnés d’un café chaud.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "mx-189-coctel-de-frutas-naranja",
+      "etape": 3,
+      "avant": "Couper les bananes en rondelles au dernier moment, les réunir avec les autres fruits dans un grand saladier et arroser aussitôt de jus de citron vert pour éviter qu’elles noircissent.",
+      "apres": "Couper les bananes en rondelles au dernier moment, les réunir avec les autres fruits dans un grand saladier et arroser aussitôt de jus d’orange frais pour éviter qu’elles noircissent.",
+      "raison": "jus de citron vert retiré"
+    },
+    {
+      "id": "mx-212-arroz-a-la-mexicana-blanco",
+      "etape": 1,
+      "avant": "Rincer le riz à l’eau froide jusqu’à ce qu’elle soit claire, l’égoutter 10 minutes, puis mixer les tomates avec l’oignon, l’ail et une louche de bouillon et passer au tamis. Préparer à part carotte, citron vert, persil plat.",
+      "apres": "Rincer le riz à l’eau froide jusqu’à ce qu’elle soit claire, puis l’égoutter 10 minutes. Préparer à part carotte, citron vert, persil plat.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-213-arroz-a-la-mexicana-verde",
+      "etape": 1,
+      "avant": "Rincer le riz à l’eau froide jusqu’à ce qu’elle soit claire, l’égoutter 10 minutes, puis mixer les tomates avec l’oignon, l’ail et une louche de bouillon et passer au tamis. Préparer à part piments poblanos, coriandre fraîche, épinards frais.",
+      "apres": "Rincer le riz à l’eau froide jusqu’à ce qu’elle soit claire, puis l’égoutter 10 minutes. Préparer à part piments poblanos, coriandre fraîche, épinards frais.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-220-arroz-a-la-mexicana-rajas",
+      "etape": 1,
+      "avant": "Rincer le riz à l’eau froide jusqu’à ce qu’elle soit claire, l’égoutter 10 minutes, puis mixer les tomates avec l’oignon, l’ail et une louche de bouillon et passer au tamis. Préparer à part piments poblanos, crème aigre, fromage Chihuahua râpé.",
+      "apres": "Rincer le riz à l’eau froide jusqu’à ce qu’elle soit claire, l’égoutter 10 minutes, puis mixer l’oignon et l’ail avec une louche de bouillon et passer au tamis. Préparer à part piments poblanos, crème aigre, fromage Chihuahua râpé.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-273-mole-verde",
+      "etape": 1,
+      "avant": "Pocher le poulet 35 minutes dans le bouillon frémissant avec la moitié de l’oignon et le garder au chaud; épépiner les piments, les griller 30 secondes par face à sec puis les tremper 15 minutes dans l’eau chaude. Préparer à part tomatillos, graines de courge décortiquées, piments serrano, coriandre fraîche, épazote frais.",
+      "apres": "Pocher le poulet 35 minutes dans le bouillon frémissant avec la moitié de l’oignon et le garder au chaud; épépiner les piments serrano et les hacher grossièrement. Préparer à part tomatillos, graines de courge décortiquées, piments serrano, coriandre fraîche, épazote frais.",
+      "raison": "piments ancho et guajillo séchés retirés"
+    },
+    {
+      "id": "mx-273-mole-verde",
+      "etape": 3,
+      "avant": "Griller à sec les graines de sésame en en gardant une cuillerée pour le décor, puis mixer les piments égouttés avec les tomates, le reste d’oignon, l’ail, le sésame, la cannelle et 25 cl de bouillon jusqu’à une pâte très lisse.",
+      "apres": "Griller à sec les graines de sésame en en gardant une cuillerée pour le décor, puis mixer les tomatillos cuits avec les serranos, le reste d’oignon, l’ail, le sésame et 25 cl de bouillon jusqu’à une pâte très lisse.",
+      "raison": "piments séchés, tomates et cannelle retirés"
+    },
+    {
+      "id": "mx-273-mole-verde",
+      "etape": 4,
+      "avant": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le chocolat et le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le poulet.",
+      "apres": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le poulet.",
+      "raison": "chocolat retiré"
+    },
+    {
+      "id": "mx-275-mole-amarillo",
+      "etape": 3,
+      "avant": "Griller à sec les graines de sésame en en gardant une cuillerée pour le décor, puis mixer les piments égouttés avec les tomates, le reste d’oignon, l’ail, le sésame, la cannelle et 25 cl de bouillon jusqu’à une pâte très lisse.",
+      "apres": "Griller à sec le cumin quelques secondes, puis mixer les piments égouttés avec les tomates, les tomatillos, le reste d’oignon, l’ail, le cumin et 25 cl de bouillon jusqu’à une pâte très lisse.",
+      "raison": "sésame et cannelle retirés"
+    },
+    {
+      "id": "mx-275-mole-amarillo",
+      "etape": 4,
+      "avant": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le chocolat et le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le poulet.",
+      "apres": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le poulet.",
+      "raison": "chocolat retiré"
+    },
+    {
+      "id": "mx-275-mole-amarillo",
+      "etape": 6,
+      "avant": "Servir le mole jaune bien nappé de sauce, parsemé de sésame grillé, avec du riz à la mexicaine et des tortillas de maïs chaudes.",
+      "apres": "Servir le mole jaune bien nappé de sauce, avec du riz à la mexicaine et des tortillas de maïs chaudes.",
+      "raison": "graines de sésame retirées"
+    },
+    {
+      "id": "mx-277-mole-pipian",
+      "etape": 3,
+      "avant": "Griller à sec les graines de sésame en en gardant une cuillerée pour le décor, puis mixer les piments égouttés avec les tomates, le reste d’oignon, l’ail, le sésame, la cannelle et 25 cl de bouillon jusqu’à une pâte très lisse.",
+      "apres": "Griller à sec les graines de sésame en en gardant une cuillerée pour le décor, puis mixer les piments égouttés avec les tomates, le reste d’oignon, l’ail, le sésame et 25 cl de bouillon jusqu’à une pâte très lisse.",
+      "raison": "cannelle retirée"
+    },
+    {
+      "id": "mx-277-mole-pipian",
+      "etape": 4,
+      "avant": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le chocolat et le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le poulet.",
+      "apres": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le poulet.",
+      "raison": "chocolat retiré"
+    },
+    {
+      "id": "mx-278-mole-cerdo",
+      "etape": 1,
+      "avant": "Pocher le poulet 35 minutes dans le bouillon frémissant avec la moitié de l’oignon et le garder au chaud; épépiner les piments, les griller 30 secondes par face à sec puis les tremper 15 minutes dans l’eau chaude. Préparer à part échine de porc.",
+      "apres": "Pocher l’échine de porc 1 heure dans le bouillon frémissant avec la moitié de l’oignon et le garder au chaud; épépiner les piments, les griller 30 secondes par face à sec puis les tremper 15 minutes dans l’eau chaude. Préparer à part échine de porc.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "mx-278-mole-cerdo",
+      "etape": 4,
+      "avant": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le chocolat et le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le poulet.",
+      "apres": "Chauffer l’huile dans une cocotte, y verser la pâte et la frire 10 minutes à feu moyen en remuant, ajouter le chocolat et le reste du bouillon petit à petit, puis mijoter 25 minutes à feu doux jusqu’à ce que la sauce nappe la cuillère; saler et y réchauffer le porc.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "mx-280-mole-pasta",
+      "etape": 1,
+      "avant": "Pocher le poulet 35 minutes dans le bouillon frémissant avec la moitié de l’oignon et le garder au chaud; épépiner les piments, les griller 30 secondes par face à sec puis les tremper 15 minutes dans l’eau chaude. Préparer à part pâte de mole prête.",
+      "apres": "Pocher le poulet 35 minutes dans le bouillon frémissant avec la moitié de l’oignon et le garder au chaud. Préparer à part pâte de mole prête.",
+      "raison": "piments séchés retirés"
+    },
+    {
+      "id": "mx-280-mole-pasta",
+      "etape": 3,
+      "avant": "Griller à sec les graines de sésame en en gardant une cuillerée pour le décor, puis mixer les piments égouttés avec les tomates, le reste d’oignon, l’ail, le sésame, la cannelle et 25 cl de bouillon jusqu’à une pâte très lisse.",
+      "apres": "Griller à sec les graines de sésame en en gardant une cuillerée pour le décor, puis mixer le reste d’oignon et l’ail avec le sésame et 25 cl de bouillon, et les ajouter à la pâte de mole délayée.",
+      "raison": "piments, tomates et cannelle retirés"
+    },
+    {
+      "id": "mx-292-chiles-rellenos-picadillo",
+      "etape": 1,
+      "avant": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines; couper le fromage en bâtonnets. Préparer à part bœuf haché, porc haché, pommes de terre, carotte, raisins secs.",
+      "apres": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines. Préparer à part bœuf haché, porc haché, pommes de terre, carotte, raisins secs.",
+      "raison": "fromage Oaxaca retiré"
+    },
+    {
+      "id": "mx-293-chiles-rellenos-atun",
+      "etape": 1,
+      "avant": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines; couper le fromage en bâtonnets. Préparer à part thon au naturel en conserve, olives vertes, piments jalapeños au vinaigre.",
+      "apres": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines. Préparer à part thon au naturel en conserve, olives vertes, piments jalapeños au vinaigre.",
+      "raison": "fromage Oaxaca retiré"
+    },
+    {
+      "id": "mx-295-chiles-rellenos-camarones",
+      "etape": 1,
+      "avant": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines; couper le fromage en bâtonnets. Préparer à part crevettes décortiquées, beurre doux, persil plat.",
+      "apres": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines. Préparer à part crevettes décortiquées, beurre doux, persil plat.",
+      "raison": "fromage Oaxaca retiré"
+    },
+    {
+      "id": "mx-298-chiles-rellenos-salsa-verde",
+      "etape": 3,
+      "avant": "Pour le caldillo, mixer les tomates avec l’oignon et l’ail, frire cette sauce 5 minutes dans une cuillerée d’huile, mouiller avec le bouillon, saler et laisser frémir 15 minutes; pendant ce temps, farcir les piments et les fermer avec un cure-dent.",
+      "apres": "Pour le caldillo, frire la sauce de tomatillos 5 minutes dans une cuillerée d’huile, mouiller avec le bouillon, saler et laisser frémir 15 minutes; pendant ce temps, farcir les piments et les fermer avec un cure-dent.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-300-chiles-rellenos-pollo",
+      "etape": 1,
+      "avant": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines; couper le fromage en bâtonnets. Préparer à part blancs de poulet, crème aigre.",
+      "apres": "Griller les poblanos directement sur la flamme en les retournant jusqu’à ce que la peau noircisse, les enfermer 10 minutes dans un sac, les peler, les inciser sur le côté et retirer les graines. Préparer à part blancs de poulet, crème aigre.",
+      "raison": "fromage Oaxaca retiré"
+    },
+    {
+      "id": "mx-301-enchiladas-verdes",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part tomatillos, coriandre fraîche.",
+      "apres": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomatillos et les serranos 8 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part tomatillos, coriandre fraîche.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-303-enchiladas-suizas",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part tomatillos, crème fraîche, fromage filant râpé.",
+      "apres": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomatillos et les serranos 8 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part tomatillos, crème fraîche, fromage filant râpé.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-304-enchiladas-potosinas",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part farine de maïs nixtamalisé, piments anchos séchés, fromage affiné râpé.",
+      "apres": "Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec l’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part farine de maïs nixtamalisé, piments anchos séchés, fromage affiné râpé.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-304-enchiladas-potosinas",
+      "etape": 3,
+      "avant": "Faire revenir la salsa mixée 5 minutes dans 1 cuillerée d’huile chaude en remuant. Passer chaque tortilla 5 secondes dans le reste d’huile chaude pour l’assouplir, la tremper dans la salsa, la garnir de farce et la rouler serrée; ranger les enchiladas côte à côte dans un plat.",
+      "apres": "Faire revenir la salsa mixée 5 minutes dans 1 cuillerée d’huile chaude en remuant. Tremper chaque chausson doré dans la salsa et ranger les enchiladas côte à côte dans un plat.",
+      "raison": "galettes de maïs et poulet retirés"
+    },
+    {
+      "id": "mx-306-enchiladas-queso",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part fromage frais émietté, oignon blanc.",
+      "apres": "Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec l’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part fromage frais émietté, oignon blanc.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-307-enchiladas-mole",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part pâte de mole poblano, bouillon de volaille, graines de sésame.",
+      "apres": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Émincer finement le reste d’oignon. Préparer à part pâte de mole poblano, bouillon de volaille, graines de sésame.",
+      "raison": "tomates et serranos retirés"
+    },
+    {
+      "id": "mx-307-enchiladas-mole",
+      "etape": 3,
+      "avant": "Faire revenir la salsa mixée 5 minutes dans 1 cuillerée d’huile chaude en remuant. Passer chaque tortilla 5 secondes dans le reste d’huile chaude pour l’assouplir, la tremper dans la salsa, la garnir de farce et la rouler serrée; ranger les enchiladas côte à côte dans un plat.",
+      "apres": "Faire revenir la sauce au mole 5 minutes dans 1 cuillerée d’huile chaude en remuant. Passer chaque tortilla 5 secondes dans le reste d’huile chaude pour l’assouplir, la tremper dans le mole, la garnir de farce et la rouler serrée; ranger les enchiladas côte à côte dans un plat.",
+      "raison": "salsa de tomates et serranos retirée"
+    },
+    {
+      "id": "mx-307-enchiladas-mole",
+      "etape": 4,
+      "avant": "Napper les enchiladas du reste de salsa bien chaude, puis les couvrir de crème, de fromage frais émietté et d’oignon émincé.",
+      "apres": "Napper les enchiladas du reste de mole bien chaud, puis les couvrir de crème, de fromage frais émietté et d’oignon émincé.",
+      "raison": "la salsa de tomates et de serranos retirés est remplacée par le mole"
+    },
+    {
+      "id": "mx-308-enchiladas-huevo",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part œufs, beurre doux.",
+      "apres": "Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec l’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part œufs, beurre doux.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-309-enchiladas-sonorenses",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part farine de maïs nixtamalisé, piments colorados séchés, laitue iceberg, fromage affiné râpé.",
+      "apres": "Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec l’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part farine de maïs nixtamalisé, piments colorados séchés, laitue iceberg, fromage affiné râpé.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-309-enchiladas-sonorenses",
+      "etape": 3,
+      "avant": "Faire revenir la salsa mixée 5 minutes dans 1 cuillerée d’huile chaude en remuant. Passer chaque tortilla 5 secondes dans le reste d’huile chaude pour l’assouplir, la tremper dans la salsa, la garnir de farce et la rouler serrée; ranger les enchiladas côte à côte dans un plat.",
+      "apres": "Faire revenir la salsa mixée 5 minutes dans 1 cuillerée d’huile chaude en remuant. Tremper chaque galette frite dans la salsa et empiler les enchiladas dans un plat, sans les rouler.",
+      "raison": "galettes de maïs et poulet retirés"
+    },
+    {
+      "id": "mx-310-enchiladas-placeras",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 20 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les effilocher à la fourchette. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part cuisses de poulet, piments guajillo séchés, pommes de terre, carottes.",
+      "apres": "Pocher les cuisses de poulet 30 minutes dans de l’eau salée frémissante avec un quart d’oignon et une gousse d’ail, puis les égoutter. Cuire les tomates et les serranos 10 minutes dans l’eau, les mixer avec le reste d’ail, un quart d’oignon et 1 dl d’eau de cuisson, et saler. Émincer finement le reste d’oignon. Préparer à part cuisses de poulet, piments guajillo séchés, pommes de terre, carottes.",
+      "raison": "blancs de poulet retirés"
+    },
+    {
+      "id": "mx-313-albondigas-salsa-verde",
+      "etape": 1,
+      "avant": "Rincer le riz et le laisser gonfler 10 minutes dans de l’eau chaude, puis l’égoutter. Mélanger les viandes hachées avec le riz, l’œuf, la menthe ciselée, une demi-cuillerée de sel et un peu d’oignon haché, puis former 20 boulettes de la taille d’une noix de golf. Mixer les tomates avec le reste d’oignon et l’ail. Couper carottes et courgettes en rondelles. Préparer à part tomatillos, piments serranos, coriandre fraîche.",
+      "apres": "Rincer le riz et le laisser gonfler 10 minutes dans de l’eau chaude, puis l’égoutter. Mélanger les viandes hachées avec le riz, l’œuf, la menthe ciselée, une demi-cuillerée de sel et un peu d’oignon haché, puis former 20 boulettes de la taille d’une noix de golf. Couper carottes et courgettes en rondelles. Préparer à part tomatillos, piments serranos, coriandre fraîche.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-313-albondigas-salsa-verde",
+      "etape": 3,
+      "avant": "Faire revenir la purée de tomates 5 minutes dans l’huile chaude d’une grande casserole, mouiller avec le bouillon et porter à frémissement; y glisser les boulettes une à une sans remuer et cuire 15 minutes à petits frémissements.",
+      "apres": "Faire revenir la salsa verte 5 minutes dans l’huile chaude d’une grande casserole, mouiller avec le bouillon et porter à frémissement; y glisser les boulettes une à une sans remuer et cuire 15 minutes à petits frémissements.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-323-picadillo-calabacitas",
+      "etape": 1,
+      "avant": "Couper pommes de terre et carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part courgettes.",
+      "apres": "Couper les carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part courgettes.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "mx-326-picadillo-chipotle",
+      "etape": 1,
+      "avant": "Couper pommes de terre et carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part piments chipotles en adobo.",
+      "apres": "Couper pommes de terre et carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part piments chipotles en adobo.",
+      "raison": "piment serrano retiré"
+    },
+    {
+      "id": "mx-326-picadillo-chipotle",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon haché et le serrano 3 minutes dans l’huile chaude, ajouter la viande hachée et la saisir 6 minutes à feu vif en l’émiettant jusqu’à ce qu’elle soit bien dorée; ajouter les dés de légumes et la purée de tomates, saler.",
+      "apres": "Faire revenir l’oignon haché 3 minutes dans l’huile chaude, ajouter la viande hachée et la saisir 6 minutes à feu vif en l’émiettant jusqu’à ce qu’elle soit bien dorée; ajouter les dés de légumes et la purée de tomates, saler.",
+      "raison": "piment serrano retiré"
+    },
+    {
+      "id": "mx-327-picadillo-salsa-verde",
+      "etape": 1,
+      "avant": "Couper pommes de terre et carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part tomatillos, coriandre fraîche.",
+      "apres": "Couper pommes de terre et carottes en petits dés de 1 cm. Réserver la moitié de l’oignon et l’ail pour la sauce; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part tomatillos, coriandre fraîche.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-327-picadillo-salsa-verde",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon haché et le serrano 3 minutes dans l’huile chaude, ajouter la viande hachée et la saisir 6 minutes à feu vif en l’émiettant jusqu’à ce qu’elle soit bien dorée; ajouter les dés de légumes et la purée de tomates, saler.",
+      "apres": "Faire revenir l’oignon haché et le serrano 3 minutes dans l’huile chaude, ajouter la viande hachée et la saisir 6 minutes à feu vif en l’émiettant jusqu’à ce qu’elle soit bien dorée; ajouter les dés de légumes et la sauce de tomatillos, saler.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-328-picadillo-tostadas",
+      "etape": 1,
+      "avant": "Couper pommes de terre et carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part tostadas de maïs, laitue iceberg, crème fraîche, fromage frais émietté.",
+      "apres": "Couper pommes de terre et carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Préparer à part tostadas de maïs, laitue iceberg, crème fraîche, fromage frais émietté.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "mx-328-picadillo-tostadas",
+      "etape": 6,
+      "avant": "Servir le picadillo en tostadas avec le riz blanc et des tortillas de maïs chaudes, pour en faire des tacos à table.",
+      "apres": "Servir le picadillo en tostadas aussitôt garnies, avant que la galette ne ramollisse, à manger avec les doigts.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "mx-330-picadillo-ejotes",
+      "etape": 1,
+      "avant": "Couper pommes de terre et carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part haricots verts.",
+      "apres": "Couper les carottes en petits dés de 1 cm. Mixer les tomates avec la moitié de l’oignon et l’ail; hacher le reste d’oignon et le serrano. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part haricots verts.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "mx-331-bistec-en-salsa-verde",
+      "etape": 1,
+      "avant": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates, ail et serranos 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part tomatillos, coriandre fraîche.",
+      "apres": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomatillos, ail et serranos 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part tomatillos, coriandre fraîche.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-332-bistec-en-salsa-guajillo",
+      "etape": 1,
+      "avant": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates, ail et serranos 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments guajillo séchés, cumin moulu.",
+      "apres": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates et ail 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments guajillo séchés, cumin moulu.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-333-bistec-en-salsa-chipotle",
+      "etape": 1,
+      "avant": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates, ail et serranos 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments chipotles en adobo.",
+      "apres": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates et ail 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments chipotles en adobo.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-338-bistec-en-salsa-pasilla",
+      "etape": 1,
+      "avant": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates, ail et serranos 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments pasilla séchés.",
+      "apres": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates et ail 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments pasilla séchés.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-340-bistec-en-salsa-chile-de-arbol",
+      "etape": 1,
+      "avant": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates, ail et serranos 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments de árbol séchés, tomatillos.",
+      "apres": "Saler et poivrer les tranches de bœuf, puis les couper en lanières de 3 cm. Rôtir tomates, tomatillos et ail 8 minutes sur une poêle sèche en les retournant, puis les mixer avec la moitié de l’oignon et 1 dl d’eau; émincer le reste d’oignon. Préparer à part piments de árbol séchés, tomatillos.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-348-cochinita-pibil-lima",
+      "etape": 1,
+      "avant": "Délayer le rocou dans le jus d’orange amère avec l’ail écrasé, l’origan, le cumin et le sel. Couper le porc en gros cubes, l’enrober de cette marinade et laisser mariner au moins 4 heures au réfrigérateur. Émincer les oignons rouges, les mêler au habanero haché, à du sel et à un trait de jus d’orange amère prélevé avant la marinade. Préparer à part jus d’orange douce, jus de citron vert, zeste de lime.",
+      "apres": "Délayer le rocou dans le jus d’orange douce et de citron vert avec l’ail écrasé, l’origan, le cumin et le sel. Couper le porc en gros cubes, l’enrober de cette marinade et laisser mariner au moins 4 heures au réfrigérateur. Émincer les oignons rouges, les mêler au habanero haché, à du sel et à un trait de jus de citron vert prélevé avant la marinade. Préparer à part jus d’orange douce, jus de citron vert, zeste de lime.",
+      "raison": "jus d’orange amère retiré"
+    },
+    {
+      "id": "mx-351-chicharron-en-salsa-verde",
+      "etape": 1,
+      "avant": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates et les serranos 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part tomatillos, coriandre fraîche.",
+      "apres": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomatillos et les serranos 8 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part tomatillos, coriandre fraîche.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-352-chicharron-en-salsa-guajillo",
+      "etape": 1,
+      "avant": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates et les serranos 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments guajillo séchés, cumin moulu.",
+      "apres": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments guajillo séchés, cumin moulu.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-353-chicharron-en-salsa-chipotle",
+      "etape": 1,
+      "avant": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates et les serranos 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments chipotles en adobo.",
+      "apres": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments chipotles en adobo.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-356-chicharron-en-salsa-pasilla",
+      "etape": 1,
+      "avant": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates et les serranos 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments pasilla séchés.",
+      "apres": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments pasilla séchés.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-357-chicharron-en-salsa-tacos",
+      "etape": 1,
+      "avant": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates et les serranos 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part galettes de maïs nixtamalisé, coriandre fraîche, citrons verts.",
+      "apres": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates et les serranos 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Préparer à part galettes de maïs nixtamalisé, coriandre fraîche, citrons verts.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "mx-357-chicharron-en-salsa-tacos",
+      "etape": 6,
+      "avant": "Servir la couenne en sauce en tacos avec le riz blanc et les tortillas chaudes.",
+      "apres": "Servir la couenne en sauce en tacos avec les tortillas chaudes et des quartiers de citron vert.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "mx-360-chicharron-en-salsa-morita",
+      "etape": 1,
+      "avant": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates et les serranos 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments morita séchés, tomatillos.",
+      "apres": "Casser le chicharrón en morceaux de 4 cm. Cuire les tomates 10 minutes à l’eau, puis les mixer avec l’ail, la moitié de l’oignon et 2 dl d’eau de cuisson. Cuire le riz 18 minutes à couvert dans 4 dl d’eau salée. Préparer à part piments morita séchés, tomatillos.",
+      "raison": "piments serranos retirés"
+    },
+    {
+      "id": "mx-366-pescado-a-la-veracruzana-atun",
+      "etape": 1,
+      "avant": "Saler les filets. Peler et concasser les tomates, émincer l’oignon et hacher l’ail. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part darnes de thon.",
+      "apres": "Saler les darnes. Peler et concasser les tomates, émincer l’oignon et hacher l’ail. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part darnes de thon.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-366-pescado-a-la-veracruzana-atun",
+      "etape": 4,
+      "avant": "Poser les filets de poisson dans la sauce, les napper, couvrir et cuire 8 à 10 minutes à feu doux jusqu’à ce que la chair se détache en lamelles nacrées.",
+      "apres": "Poser les darnes de thon saisies dans la sauce, les napper, couvrir et cuire 5 minutes à feu doux pour qu’elles restent rosées à cœur.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-370-pescado-a-la-veracruzana-entero",
+      "etape": 1,
+      "avant": "Saler les filets. Peler et concasser les tomates, émincer l’oignon et hacher l’ail. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part poisson entier vidé (huachinango ou dorade).",
+      "apres": "Rincer et éponger le poisson. Peler et concasser les tomates, émincer l’oignon et hacher l’ail. Cuire le riz 18 minutes à couvert dans 5 dl d’eau salée. Préparer à part poisson entier vidé (huachinango ou dorade).",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-370-pescado-a-la-veracruzana-entero",
+      "etape": 4,
+      "avant": "Poser les filets de poisson dans la sauce, les napper, couvrir et cuire 8 à 10 minutes à feu doux jusqu’à ce que la chair se détache en lamelles nacrées.",
+      "apres": "Poser le poisson entier dans un plat, le napper de la sauce et le cuire au four comme indiqué jusqu’à ce que la chair se détache en lamelles nacrées.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-416-tostadas-camaron",
+      "etape": 3,
+      "avant": "Réchauffer les haricots refrits 5 minutes dans une petite casserole avec 3 cuillerées d’eau en remuant, jusqu’à une purée chaude facile à étaler.",
+      "apres": "Égoutter la garniture de crevettes 5 minutes dans une passoire fine, pour qu’elle ne détrempe pas les galettes.",
+      "raison": "haricots refrits retirés"
+    },
+    {
+      "id": "mx-416-tostadas-camaron",
+      "etape": 4,
+      "avant": "Tartiner chaque galette croustillante d’une couche de haricots, répartir la garniture, puis la laitue, un trait de crème, le fromage émietté et une tranche d’avocat.",
+      "apres": "Répartir la garniture sur chaque galette croustillante, puis la laitue, le fromage émietté et une tranche d’avocat.",
+      "raison": "haricots refrits et crème retirés"
+    },
+    {
+      "id": "mx-423-tortas-ahogada",
+      "etape": 1,
+      "avant": "Couper tomates et oignon en fines rondelles, l’avocat en tranches, les jalapeños en lanières et émincer la laitue. Préparer à part pains birote salé, épaule de porc confite (carnitas), tomates pour la sauce, piments de árbol séchés, citron vert.",
+      "apres": "Couper tomates et oignon en fines rondelles et les jalapeños en lanières. Préparer à part pains birote salé, épaule de porc confite (carnitas), tomates pour la sauce, piments de árbol séchés, citron vert.",
+      "raison": "avocats et laitue retirés"
+    },
+    {
+      "id": "mx-423-tortas-ahogada",
+      "etape": 3,
+      "avant": "Tartiner la base de haricots refrits chauds et le chapeau de mayonnaise, puis superposer la garniture chaude, l’avocat, la tomate, l’oignon, les jalapeños et la laitue.",
+      "apres": "Tartiner la base de haricots refrits chauds, puis superposer les carnitas chaudes, la tomate, l’oignon et les jalapeños.",
+      "raison": "mayonnaise, avocats et laitue retirés"
+    },
+    {
+      "id": "mx-430-tortas-tamal",
+      "etape": 1,
+      "avant": "Couper tomates et oignon en fines rondelles, l’avocat en tranches, les jalapeños en lanières et émincer la laitue. Préparer à part tamales verts au poulet, tomatilles, piments serrano, coriandre fraîche.",
+      "apres": "Couper l’oignon en fines rondelles et les jalapeños en lanières. Préparer à part tamales verts au poulet, tomatilles, piments serrano, coriandre fraîche.",
+      "raison": "tomates, avocats et laitue retirés"
+    },
+    {
+      "id": "mx-430-tortas-tamal",
+      "etape": 4,
+      "avant": "Tartiner la base de haricots refrits chauds et le chapeau de mayonnaise, puis superposer la garniture chaude, l’avocat, la tomate, l’oignon, les jalapeños et la laitue.",
+      "apres": "Napper la base de salsa verde, puis superposer le tamal chaud, l’oignon et les jalapeños.",
+      "raison": "haricots, mayonnaise, avocats, tomates et laitue retirés"
+    },
+    {
+      "id": "mx-445-tlayudas-frijol",
+      "etape": 1,
+      "avant": "Émincer très finement le chou, couper tomates et avocat en tranches, effilocher le quesillo. Préparer à part haricots noirs refrits, piments pasilla séchés.",
+      "apres": "Émincer très finement le chou, couper tomates et avocat en tranches. Préparer à part haricots noirs refrits, piments pasilla séchés.",
+      "raison": "quesillo retiré"
+    },
+    {
+      "id": "mx-445-tlayudas-frijol",
+      "etape": 3,
+      "avant": "Étaler une fine couche d’asiento sur chaque grande galette, puis une couche de haricots refrits chauds et le quesillo effiloché.",
+      "apres": "Étaler une fine couche d’asiento sur chaque grande galette, puis une couche épaisse de haricots refrits chauds.",
+      "raison": "quesillo retiré"
+    },
+    {
+      "id": "mx-445-tlayudas-frijol",
+      "etape": 4,
+      "avant": "Poser chaque tlayuda ouverte (ou repliée) sur une grille au-dessus des braises ou sur un grand comal chaud, 3 à 4 minutes par face, jusqu’à ce que la galette soit croustillante et marquée et le fromage fondu.",
+      "apres": "Poser chaque tlayuda ouverte (ou repliée) sur une grille au-dessus des braises ou sur un grand comal chaud, 3 à 4 minutes par face, jusqu’à ce que la galette soit croustillante et marquée.",
+      "raison": "quesillo retiré"
+    },
+    {
+      "id": "mx-450-tlayudas-vegetariana",
+      "etape": 3,
+      "avant": "Étaler une fine couche d’asiento sur chaque grande galette, puis une couche de haricots refrits chauds et le quesillo effiloché.",
+      "apres": "Badigeonner d’huile au pinceau chaque grande galette, puis étaler une couche de haricots refrits chauds et le quesillo effiloché.",
+      "raison": "asiento retiré"
+    },
+    {
+      "id": "mx-473-pollo-asado-limon",
+      "etape": 1,
+      "avant": "Ouvrir le poulet le long de la colonne vertébrale et l’aplatir. Mixer le jus d’orange, le vinaigre, l’ail, l’origan, le cumin et le sel, ajouter citron vert et frotter le poulet de cette marinade; laisser mariner 2 heures au frais.",
+      "apres": "Ouvrir le poulet le long de la colonne vertébrale et l’aplatir. Mixer le jus des citrons verts, le vinaigre, l’ail, l’origan, le cumin et le sel, ajouter le zeste et frotter le poulet de cette marinade; laisser mariner 2 heures au frais.",
+      "raison": "jus d’orange retiré"
+    },
+    {
+      "id": "mx-485-alambre-vegetariano",
+      "etape": 1,
+      "avant": "Couper poivrons et oignon en petits carrés, le bacon en lardons, effilocher le fromage. Préparer courgettes, grains de maïs, haricots noirs cuits.",
+      "apres": "Couper poivrons et oignon en petits carrés, effilocher le fromage. Préparer courgettes, grains de maïs, haricots noirs cuits.",
+      "raison": "bacon retiré (végétarien)"
+    },
+    {
+      "id": "mx-485-alambre-vegetariano",
+      "etape": 3,
+      "avant": "Faire rissoler le bacon 4 minutes dans l’huile chaude d’une grande poêle, ajouter oignon et poivrons et sauter 5 minutes à feu vif, puis ajouter l’ingrédient principal et sauter jusqu’à cuisson.",
+      "apres": "Chauffer l’huile dans une grande poêle, ajouter oignon et poivrons et sauter 5 minutes à feu vif, puis ajouter l’ingrédient principal et sauter jusqu’à cuisson.",
+      "raison": "bacon retiré (végétarien)"
+    },
+    {
+      "id": "mx-492-tacos-de-pescado-asados",
+      "etape": 3,
+      "avant": "Fouetter la farine et la bière froide en pâte lisse, y passer les bâtonnets de poisson et les frire par petites quantités 3 à 4 minutes dans l’huile à 180 °C jusqu’à ce qu’ils soient dorés; égoutter sur du papier absorbant.",
+      "apres": "Arroser le poisson grillé d’un trait de jus de citron vert et le garder au chaud sur un coin de la plancha, sans le laisser sécher.",
+      "raison": "farine, bière et friture retirées"
+    },
+    {
+      "id": "mx-494-tacos-de-pescado-marlin",
+      "etape": 1,
+      "avant": "Couper le poisson en bâtonnets de 2 cm, les saler. Émincer très finement le chou, préparer un pico de gallo avec tomates, coriandre, piment et le jus d’un citron vert, et détendre la crème avec un trait de citron vert. Préparer à part poisson marlin fumé émietté, huile de tournesol, fromage Chihuahua râpé.",
+      "apres": "Émincer très finement le chou, préparer un pico de gallo avec tomates, coriandre, piment et le jus d’un citron vert, et détendre la crème avec un trait de citron vert. Préparer à part poisson marlin fumé émietté, huile de tournesol, fromage Chihuahua râpé.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-494-tacos-de-pescado-marlin",
+      "etape": 3,
+      "avant": "Fouetter la farine et la bière froide en pâte lisse, y passer les bâtonnets de poisson et les frire par petites quantités 3 à 4 minutes dans l’huile à 180 °C jusqu’à ce qu’ils soient dorés; égoutter sur du papier absorbant.",
+      "apres": "Égoutter le marlin revenu sur du papier absorbant et le garder au chaud à couvert, sans le laisser dessécher.",
+      "raison": "poisson blanc, farine, bière et friture retirés"
+    },
+    {
+      "id": "mx-495-tacos-de-pescado-gobernador",
+      "etape": 3,
+      "avant": "Fouetter la farine et la bière froide en pâte lisse, y passer les bâtonnets de poisson et les frire par petites quantités 3 à 4 minutes dans l’huile à 180 °C jusqu’à ce qu’ils soient dorés; égoutter sur du papier absorbant.",
+      "apres": "Égoutter le mélange de poisson et de poblanos sur du papier absorbant et le garder au chaud à couvert.",
+      "raison": "farine, bière et friture retirées"
+    },
+    {
+      "id": "mx-498-tacos-de-pescado-atun",
+      "etape": 1,
+      "avant": "Couper le poisson en bâtonnets de 2 cm, les saler. Émincer très finement le chou, préparer un pico de gallo avec tomates, coriandre, piment et le jus d’un citron vert, et détendre la crème avec un trait de citron vert. Préparer à part thon frais en pavés, huile de tournesol, sel gros.",
+      "apres": "Éponger les pavés de thon sans les couper. Émincer très finement le chou, préparer un pico de gallo avec tomates, coriandre, piment et le jus d’un citron vert, et détendre la crème avec un trait de citron vert. Préparer à part thon frais en pavés, huile de tournesol, sel gros.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-498-tacos-de-pescado-atun",
+      "etape": 3,
+      "avant": "Fouetter la farine et la bière froide en pâte lisse, y passer les bâtonnets de poisson et les frire par petites quantités 3 à 4 minutes dans l’huile à 180 °C jusqu’à ce qu’ils soient dorés; égoutter sur du papier absorbant.",
+      "apres": "Laisser reposer les lanières de thon 2 minutes sur une planche, puis les arroser d’un trait de jus de citron vert.",
+      "raison": "poisson blanc, farine, bière et friture retirés"
+    },
+    {
+      "id": "mx-499-tacos-de-pescado-pastor",
+      "etape": 3,
+      "avant": "Fouetter la farine et la bière froide en pâte lisse, y passer les bâtonnets de poisson et les frire par petites quantités 3 à 4 minutes dans l’huile à 180 °C jusqu’à ce qu’ils soient dorés; égoutter sur du papier absorbant.",
+      "apres": "Faire griller les dés d’ananas 2 minutes à la plancha dans un filet d’huile jusqu’à ce qu’ils caramélisent légèrement.",
+      "raison": "farine, bière et friture retirées"
+    },
+    {
+      "id": "mx-502-ceviche-camaron",
+      "etape": 3,
+      "avant": "Couper le poisson en dés de 1 cm, le saler, le couvrir entièrement de jus de citron vert dans un saladier en verre et le laisser mariner 20 minutes au réfrigérateur en remuant une fois, jusqu’à ce que la chair soit blanche et opaque à cœur.",
+      "apres": "Saler les crevettes, les couvrir entièrement de jus de citron vert dans un saladier en verre et les laisser mariner 10 minutes au réfrigérateur en remuant une fois, jusqu’à ce que la chair soit rose et opaque.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-503-ceviche-verde",
+      "etape": 1,
+      "avant": "Presser les citrons verts. Épépiner les tomates et les couper en petits dés, hacher finement l’oignon, les piments serrano et la coriandre. Préparer à part tomatilles, coriandre fraîche.",
+      "apres": "Presser les citrons verts. Hacher finement l’oignon, les piments serrano et la coriandre. Préparer à part tomatilles, coriandre fraîche.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-503-ceviche-verde",
+      "etape": 4,
+      "avant": "Égoutter la moitié du jus, ajouter tomates, oignon, piments et coriandre, mélanger délicatement et rectifier le sel; garder au frais jusqu’au service.",
+      "apres": "Égoutter la moitié du jus, ajouter oignon, piments et coriandre, mélanger délicatement et rectifier le sel; garder au frais jusqu’au service.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-504-ceviche-aguachile",
+      "etape": 1,
+      "avant": "Presser les citrons verts. Épépiner les tomates et les couper en petits dés, hacher finement l’oignon, les piments serrano et la coriandre. Préparer à part crevettes crues décortiquées, concombre, oignon rouge, piments serrano.",
+      "apres": "Presser les citrons verts. Hacher finement les piments serrano et la coriandre, et couper le concombre et l’oignon rouge en demi-lunes. Préparer à part crevettes crues décortiquées, concombre, oignon rouge, piments serrano.",
+      "raison": "tomates et oignon blanc retirés"
+    },
+    {
+      "id": "mx-504-ceviche-aguachile",
+      "etape": 3,
+      "avant": "Couper le poisson en dés de 1 cm, le saler, le couvrir entièrement de jus de citron vert dans un saladier en verre et le laisser mariner 20 minutes au réfrigérateur en remuant une fois, jusqu’à ce que la chair soit blanche et opaque à cœur.",
+      "apres": "Saler les crevettes ouvertes, les couvrir entièrement de la marinade au citron vert dans un plat en verre et les laisser mariner 10 minutes au réfrigérateur, jusqu’à ce que la chair soit rose et opaque.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-504-ceviche-aguachile",
+      "etape": 4,
+      "avant": "Égoutter la moitié du jus, ajouter tomates, oignon, piments et coriandre, mélanger délicatement et rectifier le sel; garder au frais jusqu’au service.",
+      "apres": "Égoutter la moitié du jus, ajouter concombre, oignon rouge, piments et coriandre, mélanger délicatement et rectifier le sel; garder au frais jusqu’au service.",
+      "raison": "tomates et oignon blanc retirés"
+    },
+    {
+      "id": "mx-507-ceviche-atun",
+      "etape": 3,
+      "avant": "Couper le poisson en dés de 1 cm, le saler, le couvrir entièrement de jus de citron vert dans un saladier en verre et le laisser mariner 20 minutes au réfrigérateur en remuant une fois, jusqu’à ce que la chair soit blanche et opaque à cœur.",
+      "apres": "Couper le thon en dés de 1 cm, le saler, le couvrir entièrement de jus de citron vert dans un saladier en verre et le laisser mariner 10 minutes au réfrigérateur en remuant une fois, en le gardant rosé à cœur.",
+      "raison": "filets de poisson blanc retirés"
+    },
+    {
+      "id": "mx-508-ceviche-soya",
+      "etape": 3,
+      "avant": "Couper le poisson en dés de 1 cm, le saler, le couvrir entièrement de jus de citron vert dans un saladier en verre et le laisser mariner 20 minutes au réfrigérateur en remuant une fois, jusqu’à ce que la chair soit blanche et opaque à cœur.",
+      "apres": "Saler le soja pressé, le couvrir entièrement de jus de citron vert dans un saladier en verre et le laisser mariner 20 minutes au réfrigérateur en remuant une fois, jusqu’à ce qu’il soit bien imprégné.",
+      "raison": "poisson retiré (végétalien)"
+    },
+    {
+      "id": "mx-509-ceviche-champinones",
+      "etape": 3,
+      "avant": "Couper le poisson en dés de 1 cm, le saler, le couvrir entièrement de jus de citron vert dans un saladier en verre et le laisser mariner 20 minutes au réfrigérateur en remuant une fois, jusqu’à ce que la chair soit blanche et opaque à cœur.",
+      "apres": "Saler les lamelles de champignons, les couvrir entièrement de jus de citron vert dans un saladier en verre et les laisser mariner 15 minutes au réfrigérateur en remuant une fois, jusqu’à ce qu’elles soient tendres.",
+      "raison": "poisson retiré (végétalien)"
+    },
+    {
+      "id": "mx-532-pastel-azteca-verde",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part tomatilles, piments serrano, coriandre fraîche.",
+      "apres": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Préparer à part tomatilles, piments serrano, coriandre fraîche.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-532-pastel-azteca-verde",
+      "etape": 3,
+      "avant": "Frire la sauce tomate 8 minutes dans une cuillerée d’huile en remuant et saler; passer rapidement les tortillas dans le reste d’huile chaude, 10 secondes par face, pour les assouplir sans les rendre croustillantes, et les égoutter.",
+      "apres": "Frire la salsa verde 8 minutes dans une cuillerée d’huile en remuant et saler; passer rapidement les tortillas dans le reste d’huile chaude, 10 secondes par face, pour les assouplir sans les rendre croustillantes, et les égoutter.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-534-pastel-azteca-mole",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part pâte de mole aux cacahuètes et au sésame, bouillon de volaille.",
+      "apres": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Préparer à part pâte de mole aux cacahuètes et au sésame, bouillon de volaille.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-534-pastel-azteca-mole",
+      "etape": 3,
+      "avant": "Frire la sauce tomate 8 minutes dans une cuillerée d’huile en remuant et saler; passer rapidement les tortillas dans le reste d’huile chaude, 10 secondes par face, pour les assouplir sans les rendre croustillantes, et les égoutter.",
+      "apres": "Garder la sauce au mole au chaud et la saler; passer rapidement les tortillas dans le reste d’huile chaude, 10 secondes par face, pour les assouplir sans les rendre croustillantes, et les égoutter.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "mx-535-pastel-azteca-picadillo",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part bœuf haché, pommes de terre, carotte.",
+      "apres": "Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part bœuf haché, pommes de terre, carotte.",
+      "raison": "blancs de poulet retirés"
+    },
+    {
+      "id": "mx-536-pastel-azteca-calabacitas",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part courgettes, grains de maïs.",
+      "apres": "Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part courgettes, grains de maïs.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-537-pastel-azteca-champinones",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part champignons de Paris, épazote.",
+      "apres": "Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part champignons de Paris, épazote.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-539-pastel-azteca-frijoles",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part haricots noirs cuits, épazote.",
+      "apres": "Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part haricots noirs cuits, épazote.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-540-pastel-azteca-elote",
+      "etape": 1,
+      "avant": "Pocher les blancs de poulet 18 minutes dans de l’eau salée avec un quartier d’oignon puis les effilocher. Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part grains de maïs, beurre doux, piments serrano.",
+      "apres": "Mixer les tomates avec le reste de l’oignon et l’ail. Préparer à part grains de maïs, beurre doux, piments serrano.",
+      "raison": "blancs de poulet retirés (végétarien)"
+    },
+    {
+      "id": "mx-547-tortitas-de-papa-horno",
+      "etape": 4,
+      "avant": "Chauffer l’huile dans une grande poêle à feu moyen et dorer les galettes 3 à 4 minutes par face sans les tasser, puis les égoutter sur du papier absorbant.",
+      "apres": "Sortir les galettes du four quand elles sont dorées des deux côtés et les laisser reposer 2 minutes sur la plaque sans les tasser.",
+      "raison": "huile pour la poêle retirée"
+    },
+    {
+      "id": "mx-598-sopa-de-milpa-pollo",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon et l’ail 4 minutes dans l’huile, ajouter la tomate mixée et la frire 4 minutes, puis verser le bouillon de légumes avec les grains de maïs et le second poblano entier fendu.",
+      "apres": "Faire revenir l’oignon et l’ail 4 minutes dans l’huile, ajouter la tomate mixée et la frire 4 minutes, puis verser le bouillon de volaille avec les grains de maïs et le second poblano entier fendu.",
+      "raison": "bouillon de légumes retiré"
+    },
+    {
+      "id": "mx-605-esquites-crema",
+      "etape": 6,
+      "avant": "Servir les esquites à la crème en gobelets ou en bols : maïs chaud avec un peu de bouillon, une cuillerée de mayonnaise, un filet de citron vert, le fromage cotija et une pincée de piment.",
+      "apres": "Servir les esquites à la crème en gobelets ou en bols : maïs chaud avec un peu de bouillon, un filet de crema, un filet de citron vert, le fromage cotija et une pincée de piment.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "mx-619-fruta-con-chile-chamoy",
+      "etape": 6,
+      "avant": "Servir les fruits au piment et citron vert au chamoy dans des gobelets, avec la sauce piquante à part et des pics pour les manger.",
+      "apres": "Servir les fruits au piment et citron vert au chamoy dans des gobelets, avec la sauce chamoy à part et des pics pour les manger.",
+      "raison": "sauce piquante retirée"
+    },
+    {
+      "id": "mx-634-cacahuates-enchilados-japoneses",
+      "etape": 1,
+      "avant": "Éplucher les gousses d’ail en les laissant entières, retirer les queues des piments et préparer farine de blé, fécule de maïs, sauce soja, sucre en poudre, eau froide.",
+      "apres": "Retirer les queues des piments et préparer farine de blé, fécule de maïs, sauce soja, sucre en poudre, eau froide.",
+      "raison": "ail retiré"
+    },
+    {
+      "id": "mx-634-cacahuates-enchilados-japoneses",
+      "etape": 3,
+      "avant": "Chauffer l’huile dans une grande poêle à feu moyen, y faire dorer l’ail 2 minutes, puis ajouter les cacahuètes et les remuer sans arrêt 10 à 12 minutes jusqu’à ce qu’elles soient dorées et parfumées.",
+      "apres": "Chauffer l’huile dans une grande poêle à feu moyen, puis ajouter les cacahuètes et les remuer sans arrêt 10 à 12 minutes jusqu’à ce qu’elles soient dorées et parfumées.",
+      "raison": "ail retiré"
+    },
+    {
+      "id": "mx-634-cacahuates-enchilados-japoneses",
+      "etape": 4,
+      "avant": "Ajouter les piments en fin de cuisson et les faire griller 1 minute sans les brûler, saler, arroser du jus de citron vert et mélanger hors du feu.",
+      "apres": "Ajouter les piments en fin de cuisson et les faire griller 1 minute sans les brûler, saler et mélanger hors du feu.",
+      "raison": "citron vert retiré"
+    },
+    {
+      "id": "mx-636-cacahuates-enchilados-garapinados",
+      "etape": 1,
+      "avant": "Éplucher les gousses d’ail en les laissant entières, retirer les queues des piments et préparer sucre en poudre, eau, cannelle moulue.",
+      "apres": "Retirer les queues des piments et préparer sucre en poudre, eau, cannelle moulue.",
+      "raison": "ail retiré"
+    },
+    {
+      "id": "mx-636-cacahuates-enchilados-garapinados",
+      "etape": 2,
+      "avant": "Chauffer l’huile dans une grande poêle à feu moyen, y faire dorer l’ail 2 minutes, puis ajouter les cacahuètes et les remuer sans arrêt 10 à 12 minutes jusqu’à ce qu’elles soient dorées et parfumées.",
+      "apres": "Chauffer l’huile dans une grande poêle à feu moyen, puis ajouter les cacahuètes et les remuer sans arrêt 10 à 12 minutes jusqu’à ce qu’elles soient dorées et parfumées.",
+      "raison": "ail retiré"
+    },
+    {
+      "id": "mx-636-cacahuates-enchilados-garapinados",
+      "etape": 4,
+      "avant": "Ajouter les piments en fin de cuisson et les faire griller 1 minute sans les brûler, saler, arroser du jus de citron vert et mélanger hors du feu.",
+      "apres": "Ajouter les piments en fin de cuisson et les faire griller 1 minute sans les brûler, saler et mélanger hors du feu.",
+      "raison": "citron vert retiré"
+    },
+    {
+      "id": "mx-638-cacahuates-enchilados-chipotle",
+      "etape": 1,
+      "avant": "Éplucher les gousses d’ail en les laissant entières, retirer les queues des piments et préparer piment chipotle en poudre.",
+      "apres": "Éplucher les gousses d’ail en les laissant entières et préparer piment chipotle en poudre.",
+      "raison": "piments de árbol retirés"
+    },
+    {
+      "id": "mx-638-cacahuates-enchilados-chipotle",
+      "etape": 4,
+      "avant": "Ajouter les piments en fin de cuisson et les faire griller 1 minute sans les brûler, saler, arroser du jus de citron vert et mélanger hors du feu.",
+      "apres": "Hors du feu, ajouter le chipotle en poudre et le sel, arroser du jus de citron vert et mélanger.",
+      "raison": "piments de árbol retirés"
+    },
+    {
+      "id": "mx-642-aguas-frescas-horchata",
+      "etape": 1,
+      "avant": "Préparer riz blanc, cannelle en bâton, lait entier, extrait de vanille : laver, peler et couper ce qui doit l’être, et presser le citron vert.",
+      "apres": "Préparer riz blanc, cannelle en bâton, lait entier, extrait de vanille : laver, peler et couper ce qui doit l’être.",
+      "raison": "citron vert retiré"
+    },
+    {
+      "id": "mx-642-aguas-frescas-horchata",
+      "etape": 4,
+      "avant": "Compléter avec le reste de l’eau et le jus de citron vert, goûter et ajuster le sucre, puis réfrigérer au moins 30 minutes.",
+      "apres": "Compléter avec le reste de l’eau, goûter et ajuster le sucre, puis réfrigérer au moins 30 minutes.",
+      "raison": "citron vert retiré"
+    },
+    {
+      "id": "mx-643-aguas-frescas-tamarindo",
+      "etape": 1,
+      "avant": "Préparer gousses de tamarin, piloncillo râpé : laver, peler et couper ce qui doit l’être, et presser le citron vert.",
+      "apres": "Préparer gousses de tamarin, piloncillo râpé : laver, peler et couper ce qui doit l’être.",
+      "raison": "citron vert retiré"
+    },
+    {
+      "id": "mx-643-aguas-frescas-tamarindo",
+      "etape": 4,
+      "avant": "Compléter avec le reste de l’eau et le jus de citron vert, goûter et ajuster le sucre, puis réfrigérer au moins 30 minutes.",
+      "apres": "Compléter avec le reste de l’eau, goûter et ajuster le sucre, puis réfrigérer au moins 30 minutes.",
+      "raison": "citron vert retiré"
+    },
+    {
+      "id": "mx-654-paletas-coco",
+      "etape": 1,
+      "avant": "Préparer un sirop en chauffant l’eau avec le sucre et le sel jusqu’à dissolution, le laisser refroidir, puis préparer lait entier, noix de coco râpée, lait concentré sucré, extrait de vanille.",
+      "apres": "Délayer le sel dans le lait concentré sucré, puis préparer lait entier, noix de coco râpée, extrait de vanille.",
+      "raison": "eau et sucre retirés"
+    },
+    {
+      "id": "mx-654-paletas-coco",
+      "etape": 3,
+      "avant": "Mixer l’ingrédient principal avec le sirop refroidi et le jus de citron vert, en gardant quelques morceaux si on aime les trouver dans la glace.",
+      "apres": "Mixer brièvement la préparation à la noix de coco refroidie, en gardant quelques morceaux si on aime les trouver dans la glace.",
+      "raison": "sirop et citron vert retirés"
+    },
+    {
+      "id": "mx-655-paletas-arroz-con-leche",
+      "etape": 1,
+      "avant": "Préparer un sirop en chauffant l’eau avec le sucre et le sel jusqu’à dissolution, le laisser refroidir, puis préparer riz rond, lait entier, cannelle en bâton.",
+      "apres": "Mesurer le sucre et le sel, puis préparer riz rond, lait entier, cannelle en bâton.",
+      "raison": "eau retirée"
+    },
+    {
+      "id": "mx-655-paletas-arroz-con-leche",
+      "etape": 3,
+      "avant": "Mixer l’ingrédient principal avec le sirop refroidi et le jus de citron vert, en gardant quelques morceaux si on aime les trouver dans la glace.",
+      "apres": "Remuer le riz au lait refroidi pour le détendre, en gardant les grains entiers qu’on aime trouver dans la glace.",
+      "raison": "sirop et citron vert retirés"
+    },
+    {
+      "id": "mx-689-pan-de-elote-rajas",
+      "etape": 3,
+      "avant": "Mixer les grains de maïs avec le lait concentré, les œufs et le beurre fondu jusqu’à obtenir une crème presque lisse, puis incorporer à la main la farine et la levure tamisées.",
+      "apres": "Mixer les grains de maïs avec le lait entier, les œufs et le beurre fondu jusqu’à obtenir une crème presque lisse, puis incorporer à la main la farine et la levure tamisées.",
+      "raison": "lait concentré sucré retiré"
+    },
+    {
+      "id": "mx-709-arroz-con-leche-almendra",
+      "etape": 3,
+      "avant": "Cuire le riz 10 minutes à feu moyen dans l’eau avec la cannelle, le zeste et le sel jusqu’à ce que l’eau soit presque absorbée, puis verser le liquide lacté chaud et cuire 25 minutes à feu doux en remuant souvent pour qu’il n’attache pas.",
+      "apres": "Cuire le riz 10 minutes à feu moyen dans l’eau avec la cannelle, le zeste et le sel jusqu’à ce que l’eau soit presque absorbée, puis verser la boisson d’amande chaude et cuire 25 minutes à feu doux en remuant souvent pour qu’il n’attache pas.",
+      "raison": "lait entier retiré (végétalien)"
+    },
+    {
+      "id": "mx-742-capirotada-leche",
+      "etape": 3,
+      "avant": "Faire frémir le liquide du sirop 15 minutes avec le sucrant, la cannelle et le girofle jusqu’à un sirop léger, puis le filtrer.",
+      "apres": "Chauffer doucement le lait entier 15 minutes avec le lait concentré, la cannelle et le girofle sans le faire bouillir, puis le filtrer.",
+      "raison": "eau et piloncillo retirés"
+    },
+    {
+      "id": "mx-742-capirotada-leche",
+      "etape": 4,
+      "avant": "Monter la capirotada dans un plat en alternant pain doré, fromage et garnitures, arroser chaque couche de sirop chaud, couvrir et cuire 25 minutes, puis découvrir 10 minutes et laisser reposer 30 minutes.",
+      "apres": "Monter la capirotada dans un plat en alternant pain doré, fromage et garnitures, arroser chaque couche de lait chaud, couvrir et cuire 25 minutes, puis découvrir 10 minutes et laisser reposer 30 minutes.",
+      "raison": "sirop de piloncillo retiré"
+    },
+    {
+      "id": "mx-750-capirotada-pan-de-caja",
+      "etape": 1,
+      "avant": "Couper les bolillos en tranches de 1,5 cm et les dorer des deux côtés au four ou à la poêle avec le beurre. Préchauffer le four à 180 °C et préparer pain de mie.",
+      "apres": "Dorer les tranches de pain de mie des deux côtés au four ou à la poêle avec le beurre. Préchauffer le four à 180 °C et préparer pain de mie.",
+      "raison": "bolillos retirés"
+    },
+    {
+      "id": "mx-753-bunuelos-viento",
+      "etape": 1,
+      "avant": "Sabler la farine, la levure et le sel avec le beurre, ajouter les œufs puis le liquide tiède petit à petit jusqu’à une pâte souple, et la pétrir 5 minutes; préparer lait entier, jaunes d’œufs.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter les œufs et les jaunes puis le lait tiède petit à petit jusqu’à une pâte coulante, et la fouetter 5 minutes; préparer lait entier, jaunes d’œufs.",
+      "raison": "beurre et eau tiède retirés"
+    },
+    {
+      "id": "mx-794-platanos-fritos-miel",
+      "etape": 4,
+      "avant": "Égoutter rapidement sur du papier absorbant et saupoudrer du sucre roux et du sel pendant qu’elles sont brûlantes.",
+      "apres": "Égoutter rapidement sur du papier absorbant et saupoudrer de sel pendant qu’elles sont brûlantes.",
+      "raison": "sucre roux retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "mx-358-chicharron-en-salsa-prensado",
+      "raison": "« chicharrón » désigne le chicharrón prensado présent ; « couenne en sauce façon prensado » est le nom du plat"
+    },
+    {
+      "id": "mx-363-pescado-a-la-veracruzana-bacalao",
+      "raison": "les filets de poisson cités sont les filets de cabillaud présents ; « poisson à la Veracruzana » est le nom du plat"
+    },
+    {
+      "id": "mx-406-sopes-salsa-verde",
+      "raison": "la salsa du service est la salsa verde de la variante ; aucune étape n’utilise la salsa roja"
+    },
+    {
+      "id": "mx-448-tlayudas-chapulines",
+      "raison": "la salsa du service est la salsa de chapulines de la variante"
+    },
+    {
+      "id": "mx-604-esquites-chile-piquin",
+      "raison": "la pincée de piment désigne les piments piquín moulus présents"
+    },
+    {
+      "id": "mx-644-aguas-frescas-limon-chia",
+      "raison": "le citron vert cité correspond aux citrons verts présents"
+    },
+    {
+      "id": "mx-756-bunuelos-naranja",
+      "raison": "le liquide tiède est le jus d’orange tiédi de la variante ; aucune étape ne demande d’eau tiède"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 2,
+    "retirees": 0,
+    "note": "Ajout de deux étapes non signalées qui nappaient encore de « salsa » (tomates et serranos retirés) au lieu du mole : mx-003 étape 4 et mx-307 étape 4. Reformulation de mx-450 étape 3 (verbe « étaler » manquant). Les 7 fiches inchangées sont confirmées."
+  }
+}

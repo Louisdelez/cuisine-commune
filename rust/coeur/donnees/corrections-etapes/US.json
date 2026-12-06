@@ -1,0 +1,1454 @@
+{
+  "pays": "US",
+  "corrections": [
+    {
+      "id": "us-001-pancakes-babeurre",
+      "etape": 1,
+      "avant": "Mélanger dans un saladier la farine, la levure, le sucre et le sel. Dans un autre bol, fouetter le lait, les œufs et le beurre fondu, puis verser sur les ingrédients secs et mélanger juste assez pour humidifier la farine : quelques grumeaux sont normaux. Préparer babeurre, bicarbonate de soude.",
+      "apres": "Mélanger dans un saladier la farine, la levure, le sucre et le sel. Dans un autre bol, fouetter le babeurre, les œufs et le beurre fondu, puis verser sur les ingrédients secs et mélanger juste assez pour humidifier la farine : quelques grumeaux sont normaux. Préparer babeurre, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-009-pancakes-babeurre-pecan",
+      "etape": 1,
+      "avant": "Mélanger dans un saladier la farine, la levure, le sucre et le sel. Dans un autre bol, fouetter le lait, les œufs et le beurre fondu, puis verser sur les ingrédients secs et mélanger juste assez pour humidifier la farine : quelques grumeaux sont normaux. Préparer babeurre, bicarbonate de soude, noix de pécan.",
+      "apres": "Mélanger dans un saladier la farine, la levure, le sucre et le sel. Dans un autre bol, fouetter le babeurre, les œufs et le beurre fondu, puis verser sur les ingrédients secs et mélanger juste assez pour humidifier la farine : quelques grumeaux sont normaux. Préparer babeurre, bicarbonate de soude, noix de pécan.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-012-waffles-babeurre",
+      "etape": 1,
+      "avant": "Préchauffer le gaufrier. Mélanger la farine, la levure, le sucre et le sel; fouetter à part le lait, les œufs, le beurre fondu et la vanille, puis réunir les deux sans trop travailler la pâte. Préparer babeurre, bicarbonate de soude.",
+      "apres": "Préchauffer le gaufrier. Mélanger la farine, la levure, le sucre et le sel; fouetter à part le babeurre, les œufs, le beurre fondu et la vanille, puis réunir les deux sans trop travailler la pâte. Préparer babeurre, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-020-waffles-fraises",
+      "etape": 6,
+      "avant": "Servir les gaufres américaines aux fraises et à la crème fouettée bien chaudes, avec le sirop d’érable versé à table dans les alvéoles.",
+      "apres": "Servir les gaufres américaines aux fraises et à la crème fouettée bien chaudes, avant que la crème fouettée ne retombe.",
+      "raison": "sirop d’érable retiré"
+    },
+    {
+      "id": "us-031-scrambled-eggs-cremeux",
+      "etape": 1,
+      "avant": "Battre les œufs avec le lait, le sel et le poivre jusqu’à ce que le mélange soit homogène et légèrement mousseux. Préparer crème liquide entière.",
+      "apres": "Battre les œufs avec la crème, le sel et le poivre jusqu’à ce que le mélange soit homogène et légèrement mousseux. Préparer crème liquide entière.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-059-breakfast-burrito-pepper-jack",
+      "etape": 4,
+      "avant": "Réchauffer les tortillas 20 secondes par face dans une poêle sèche, les garnir d’œufs, de cheddar et de salsa sur le tiers inférieur, rabattre les côtés puis rouler bien serré et dorer 1 minute côté fermeture.",
+      "apres": "Réchauffer les tortillas 20 secondes par face dans une poêle sèche, les garnir d’œufs, de pepper jack et de salsa sur le tiers inférieur, rabattre les côtés puis rouler bien serré et dorer 1 minute côté fermeture.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "us-060-breakfast-burrito-avocat-pico",
+      "etape": 4,
+      "avant": "Réchauffer les tortillas 20 secondes par face dans une poêle sèche, les garnir d’œufs, de cheddar et de salsa sur le tiers inférieur, rabattre les côtés puis rouler bien serré et dorer 1 minute côté fermeture.",
+      "apres": "Réchauffer les tortillas 20 secondes par face dans une poêle sèche, les garnir d’œufs, de cheddar, d’avocat et de pico de gallo sur le tiers inférieur, rabattre les côtés puis rouler bien serré et dorer 1 minute côté fermeture.",
+      "raison": "salsa retirée"
+    },
+    {
+      "id": "us-062-biscuits-and-gravy-bacon",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, dorer la saucisse émiettée 8 minutes dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "apres": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, dorer le bacon en lardons 6 minutes dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "us-065-biscuits-and-gravy-chocolat",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, dorer la saucisse émiettée 8 minutes dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "apres": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, faire fondre le beurre pour la sauce dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "us-065-biscuits-and-gravy-chocolat",
+      "etape": 4,
+      "avant": "Verser le lait progressivement en fouettant et laisser épaissir 5 à 6 minutes à feu moyen jusqu’à ce que la sauce nappe la cuillère; poivrer généreusement.",
+      "apres": "Verser le lait progressivement en fouettant et laisser épaissir 5 à 6 minutes à feu moyen jusqu’à ce que la sauce nappe la cuillère; parfumer à la vanille.",
+      "raison": "poivre retiré"
+    },
+    {
+      "id": "us-067-biscuits-and-gravy-jambon-campagne",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, dorer la saucisse émiettée 8 minutes dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "apres": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, faire revenir le jambon de campagne en dés 3 minutes dans le beurre pour la sauce, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "us-068-biscuits-and-gravy-red-eye",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, dorer la saucisse émiettée 8 minutes dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "apres": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, poêler les tranches de jambon 3 minutes par face et les réserver.",
+      "raison": "saucisse et farine pour la sauce retirées"
+    },
+    {
+      "id": "us-068-biscuits-and-gravy-red-eye",
+      "etape": 4,
+      "avant": "Verser le lait progressivement en fouettant et laisser épaissir 5 à 6 minutes à feu moyen jusqu’à ce que la sauce nappe la cuillère; poivrer généreusement.",
+      "apres": "Verser le café dans la poêle en grattant les sucs et laisser réduire 3 minutes à feu moyen jusqu’à obtenir une sauce claire; poivrer généreusement.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-070-biscuits-and-gravy-vegetal",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, dorer la saucisse émiettée 8 minutes dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "apres": "Abaisser la pâte à 2 cm, la plier deux fois sur elle-même, découper 8 biscuits à l’emporte-pièce et les cuire 12 à 14 minutes jusqu’à ce qu’ils soient bien dorés. Pendant ce temps, dorer les saucisses végétales émiettées 8 minutes dans une poêle, saupoudrer de farine pour la sauce et cuire 1 minute en remuant.",
+      "raison": "saucisse de porc retirée"
+    },
+    {
+      "id": "us-071-oatmeal-cassonade-cannelle",
+      "etape": 3,
+      "avant": "Hors du feu, incorporer le beurre et le sucre roux, couvrir et laisser reposer 2 minutes; détendre d’un trait d’eau chaude si la bouillie est trop épaisse.",
+      "apres": "Hors du feu, incorporer le beurre, couvrir et laisser reposer 2 minutes; détendre d’un trait d’eau chaude si la bouillie est trop épaisse.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "us-077-oatmeal-steel-cut",
+      "etape": 1,
+      "avant": "Verser les flocons d’avoine, le lait, l’eau et le sel dans une casserole à fond épais et mélanger. Préparer avoine concassée (steel-cut), eau.",
+      "apres": "Verser l’avoine concassée, l’eau et le sel dans une casserole à fond épais et mélanger, en réservant le lait. Préparer avoine concassée (steel-cut), eau.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "us-077-oatmeal-steel-cut",
+      "etape": 3,
+      "avant": "Porter à frémissement à feu moyen en remuant souvent, puis cuire 5 minutes à feu doux jusqu’à ce que les flocons aient gonflé et que la bouillie nappe la cuillère.",
+      "apres": "Porter à frémissement à feu moyen en remuant souvent, puis cuire 5 minutes à feu doux jusqu’à ce que les grains aient gonflé et que la bouillie nappe la cuillère.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "us-080-oatmeal-erable-pecan",
+      "etape": 3,
+      "avant": "Hors du feu, incorporer le beurre et le sucre roux, couvrir et laisser reposer 2 minutes; détendre d’un trait d’eau chaude si la bouillie est trop épaisse.",
+      "apres": "Hors du feu, incorporer le beurre, couvrir et laisser reposer 2 minutes; détendre d’un trait d’eau chaude si la bouillie est trop épaisse.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "us-081-grits-stone-ground",
+      "etape": 3,
+      "avant": "Verser la semoule de maïs en pluie en fouettant pour éviter les grumeaux, baisser à feu doux, couvrir et cuire 20 à 25 minutes en remuant toutes les 5 minutes, jusqu’à une texture épaisse et crémeuse.",
+      "apres": "Verser le gruau moulu à la meule en pluie en fouettant pour éviter les grumeaux, baisser à feu doux, couvrir et cuire 20 à 25 minutes en remuant toutes les 5 minutes, jusqu’à une texture épaisse et crémeuse.",
+      "raison": "semoule de maïs retirée"
+    },
+    {
+      "id": "us-091-breakfast-sandwich-bacon-egg-cheese",
+      "etape": 1,
+      "avant": "Ouvrir les muffins anglais en deux à la fourchette. Préparer bacon fumé, petits pains kaiser.",
+      "apres": "Ouvrir les petits pains kaiser en deux au couteau. Préparer bacon fumé, petits pains kaiser.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-091-breakfast-sandwich-bacon-egg-cheese",
+      "etape": 4,
+      "avant": "Griller les muffins et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "apres": "Griller les petits pains kaiser et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-094-breakfast-sandwich-croissant",
+      "etape": 1,
+      "avant": "Ouvrir les muffins anglais en deux à la fourchette. Préparer croissants au beurre, emmental en tranches.",
+      "apres": "Ouvrir les croissants en deux au couteau. Préparer croissants au beurre, emmental en tranches.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-094-breakfast-sandwich-croissant",
+      "etape": 3,
+      "avant": "Faire fondre la moitié du beurre dans une grande poêle à feu moyen-doux, y casser les œufs, crever les jaunes et cuire 3 minutes en galettes plates, retourner, poser une tranche de fromage sur chacun et couvrir 1 minute pour la faire fondre.",
+      "apres": "Faire fondre la moitié du beurre dans une grande poêle à feu moyen-doux, y casser les œufs, crever les jaunes et cuire 3 minutes en galettes plates, retourner, poser une tranche d’emmental sur chacun et couvrir 1 minute pour la faire fondre.",
+      "raison": "fromage fondu retiré"
+    },
+    {
+      "id": "us-094-breakfast-sandwich-croissant",
+      "etape": 4,
+      "avant": "Griller les muffins et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "apres": "Tiédir les croissants 3 minutes au four, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-095-breakfast-sandwich-biscuit",
+      "etape": 1,
+      "avant": "Ouvrir les muffins anglais en deux à la fourchette. Préparer biscuits au babeurre, miel.",
+      "apres": "Ouvrir les biscuits au babeurre en deux à la fourchette. Préparer biscuits au babeurre, miel.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-095-breakfast-sandwich-biscuit",
+      "etape": 4,
+      "avant": "Griller les muffins et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "apres": "Réchauffer les biscuits et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-096-breakfast-sandwich-bagel",
+      "etape": 1,
+      "avant": "Ouvrir les muffins anglais en deux à la fourchette. Préparer bagels nature à la farine de blé, fromage frais à tartiner (cream cheese).",
+      "apres": "Ouvrir les bagels en deux au couteau. Préparer bagels nature à la farine de blé, fromage frais à tartiner (cream cheese).",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-096-breakfast-sandwich-bagel",
+      "etape": 4,
+      "avant": "Griller les muffins et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "apres": "Griller les bagels et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-097-breakfast-sandwich-pork-roll",
+      "etape": 1,
+      "avant": "Ouvrir les muffins anglais en deux à la fourchette. Préparer pork roll (jambon de porc fumé en rouleau), petits pains kaiser.",
+      "apres": "Ouvrir les petits pains kaiser en deux au couteau. Préparer pork roll (jambon de porc fumé en rouleau), petits pains kaiser.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-097-breakfast-sandwich-pork-roll",
+      "etape": 4,
+      "avant": "Griller les muffins et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "apres": "Griller les petits pains kaiser et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-100-breakfast-sandwich-epinards-blancs",
+      "etape": 3,
+      "avant": "Faire fondre la moitié du beurre dans une grande poêle à feu moyen-doux, y casser les œufs, crever les jaunes et cuire 3 minutes en galettes plates, retourner, poser une tranche de fromage sur chacun et couvrir 1 minute pour la faire fondre.",
+      "apres": "Faire fondre la moitié du beurre dans une grande poêle à feu moyen-doux, y verser les blancs d’œufs battus et cuire 3 minutes en galettes plates, retourner, parsemer de feta émiettée et couvrir 1 minute pour la tiédir.",
+      "raison": "œufs entiers et fromage fondu retirés"
+    },
+    {
+      "id": "us-100-breakfast-sandwich-epinards-blancs",
+      "etape": 4,
+      "avant": "Griller les muffins et les beurrer avec le reste du beurre, saler et poivrer les œufs, puis monter les sandwichs bien chauds.",
+      "apres": "Griller les muffins et les beurrer avec le reste du beurre, saler et poivrer les blancs, puis monter les sandwichs bien chauds.",
+      "raison": "œufs entiers retirés"
+    },
+    {
+      "id": "us-114-breakfast-casserole-hash-browns",
+      "etape": 1,
+      "avant": "Beurrer un plat à gratin de 23 × 33 cm, couper le pain de mie en cubes de 2 cm et les étaler au fond. Fouetter les œufs avec le lait, la moutarde, le sel et le poivre. Préparer à part pommes de terre râpées, oignon jaune.",
+      "apres": "Beurrer un plat à gratin de 23 × 33 cm. Fouetter les œufs avec le lait, la moutarde, le sel et le poivre. Préparer à part pommes de terre râpées, oignon jaune.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "us-114-breakfast-casserole-hash-browns",
+      "etape": 3,
+      "avant": "Répartir la garniture et les trois quarts du fromage sur le pain, verser l’appareil aux œufs par-dessus, presser le pain pour qu’il s’imbibe, finir avec le reste du fromage, couvrir et laisser reposer une nuit au réfrigérateur.",
+      "apres": "Répartir la garniture et les trois quarts du fromage sur les pommes de terre, verser l’appareil aux œufs par-dessus, presser les pommes de terre pour qu’elles s’imbibent, finir avec le reste du fromage, couvrir et laisser reposer une nuit au réfrigérateur.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "us-116-breakfast-casserole-strata",
+      "etape": 1,
+      "avant": "Beurrer un plat à gratin de 23 × 33 cm, couper le pain de mie en cubes de 2 cm et les étaler au fond. Fouetter les œufs avec le lait, la moutarde, le sel et le poivre. Préparer à part pain de campagne rassis, asperges vertes, gruyère râpé.",
+      "apres": "Beurrer un plat à gratin de 23 × 33 cm, couper le pain de campagne en tranches. Fouetter les œufs avec le lait, la moutarde, le sel et le poivre. Préparer à part pain de campagne rassis, asperges vertes, gruyère râpé.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "us-117-breakfast-casserole-pain-perdu",
+      "etape": 1,
+      "avant": "Beurrer un plat à gratin de 23 × 33 cm, couper le pain de mie en cubes de 2 cm et les étaler au fond. Fouetter les œufs avec le lait, la moutarde, le sel et le poivre. Préparer à part sucre roux, cannelle moulue, extrait de vanille, sirop d’érable.",
+      "apres": "Beurrer un plat à gratin de 23 × 33 cm, couper le pain de mie en cubes de 2 cm et les étaler au fond. Fouetter les œufs avec le lait et le sel. Préparer à part sucre roux, cannelle moulue, extrait de vanille, sirop d’érable.",
+      "raison": "moutarde et poivre retirés"
+    },
+    {
+      "id": "us-117-breakfast-casserole-pain-perdu",
+      "etape": 3,
+      "avant": "Répartir la garniture et les trois quarts du fromage sur le pain, verser l’appareil aux œufs par-dessus, presser le pain pour qu’il s’imbibe, finir avec le reste du fromage, couvrir et laisser reposer une nuit au réfrigérateur.",
+      "apres": "Verser l’appareil aux œufs sur le pain, presser le pain pour qu’il s’imbibe, couvrir et laisser reposer une nuit au réfrigérateur.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "us-120-breakfast-casserole-biscuits",
+      "etape": 1,
+      "avant": "Beurrer un plat à gratin de 23 × 33 cm, couper le pain de mie en cubes de 2 cm et les étaler au fond. Fouetter les œufs avec le lait, la moutarde, le sel et le poivre. Préparer à part farine de blé, levure chimique, beurre doux froid, babeurre, chair à saucisse de porc.",
+      "apres": "Beurrer un plat à gratin de 23 × 33 cm. Fouetter les œufs avec le lait, la moutarde, le sel et le poivre. Préparer à part farine de blé, levure chimique, beurre doux froid, babeurre, chair à saucisse de porc.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "us-120-breakfast-casserole-biscuits",
+      "etape": 3,
+      "avant": "Répartir la garniture et les trois quarts du fromage sur le pain, verser l’appareil aux œufs par-dessus, presser le pain pour qu’il s’imbibe, finir avec le reste du fromage, couvrir et laisser reposer une nuit au réfrigérateur.",
+      "apres": "Répartir la garniture et les trois quarts du fromage sur les biscuits, verser l’appareil aux œufs par-dessus, presser les biscuits pour qu’ils s’imbibent, finir avec le reste du fromage, couvrir et laisser reposer une nuit au réfrigérateur.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "us-125-muffins-mais",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C et garnir un moule à muffins de douze alvéoles de caissettes en papier. Mélanger dans un bol farine, sucre, levure, bicarbonate et sel; fouetter dans un autre bol les œufs, le lait et l’huile. Préparer à part semoule de maïs fine, babeurre, beurre doux fondu.",
+      "apres": "Préchauffer le four à 200 °C et garnir un moule à muffins de douze alvéoles de caissettes en papier. Mélanger dans un bol farine, sucre, levure, bicarbonate et sel; fouetter dans un autre bol les œufs, le babeurre et l’huile. Préparer à part semoule de maïs fine, babeurre, beurre doux fondu.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-125-muffins-mais",
+      "etape": 6,
+      "avant": "Servir les muffins à la semoule de maïs tièdes, avec un café ou un verre de lait, ou les emporter pour la route.",
+      "apres": "Servir les muffins à la semoule de maïs tièdes, avec un café, ou les emporter pour la route.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-135-bagels-oeuf-fromage",
+      "etape": 1,
+      "avant": "Sortir le fromage frais 15 minutes à l’avance et le battre à la fourchette avec le sel et le poivre jusqu’à ce qu’il soit souple. Préparer à part œufs, cheddar en tranches, beurre doux pour la poêle.",
+      "apres": "Battre les œufs à la fourchette avec le sel et le poivre. Préparer à part œufs, cheddar en tranches, beurre doux pour la poêle.",
+      "raison": "fromage frais retiré"
+    },
+    {
+      "id": "us-135-bagels-oeuf-fromage",
+      "etape": 4,
+      "avant": "Tartiner généreusement chaque moitié encore tiède jusqu’au bord, puis répartir la garniture sur les moitiés du bas.",
+      "apres": "Répartir la garniture sur les moitiés du bas encore tièdes.",
+      "raison": "fromage frais retiré"
+    },
+    {
+      "id": "us-136-bagels-beurre-miel",
+      "etape": 1,
+      "avant": "Sortir le fromage frais 15 minutes à l’avance et le battre à la fourchette avec le sel et le poivre jusqu’à ce qu’il soit souple. Préparer à part beurre demi-sel, miel.",
+      "apres": "Sortir le beurre demi-sel 15 minutes à l’avance et le battre à la fourchette avec le sel et le poivre jusqu’à ce qu’il soit souple. Préparer à part beurre demi-sel, miel.",
+      "raison": "fromage frais retiré"
+    },
+    {
+      "id": "us-140-bagels-cacahuete-banane",
+      "etape": 1,
+      "avant": "Sortir le fromage frais 15 minutes à l’avance et le battre à la fourchette avec le sel et le poivre jusqu’à ce qu’il soit souple. Préparer à part beurre de cacahuète, bananes, miel.",
+      "apres": "Battre le beurre de cacahuète à la fourchette avec une pincée de sel jusqu’à ce qu’il soit souple. Préparer à part beurre de cacahuète, bananes, miel.",
+      "raison": "fromage frais et poivre retirés"
+    },
+    {
+      "id": "us-147-eggs-benedict-biscuits",
+      "etape": 1,
+      "avant": "Faire fondre le beurre et le garder tiède; porter à frémissement une grande casserole d’eau additionnée du vinaigre. Couper les muffins anglais en deux à la fourchette. Préparer à part farine de blé, levure chimique, beurre doux froid, babeurre, galettes de saucisse de porc.",
+      "apres": "Faire fondre le beurre et le garder tiède; porter à frémissement une grande casserole d’eau additionnée du vinaigre. Préparer à part farine de blé, levure chimique, beurre doux froid, babeurre, galettes de saucisse de porc.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-147-eggs-benedict-biscuits",
+      "etape": 4,
+      "avant": "Casser les œufs un à un dans un ramequin, les glisser dans l’eau frémissante tournée en tourbillon et les pocher 3 minutes; pendant ce temps, toaster les muffins, poser la garniture puis un œuf égoutté sur chaque moitié et napper de hollandaise.",
+      "apres": "Casser les œufs un à un dans un ramequin, les glisser dans l’eau frémissante tournée en tourbillon et les pocher 3 minutes; pendant ce temps, ouvrir les biscuits, poser la garniture puis un œuf égoutté sur chaque moitié et napper de hollandaise.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "us-158-smoothie-acai",
+      "etape": 2,
+      "avant": "Verser d’abord le lait et le yaourt dans le bol du blender, puis ajouter les fruits, le miel, la vanille et les glaçons, et mixer 45 secondes à 1 minute à pleine puissance jusqu’à obtenir une texture parfaitement lisse.",
+      "apres": "Verser d’abord le yaourt dans le bol du blender, puis ajouter les fruits, le miel, la vanille et les glaçons, et mixer 45 secondes à 1 minute à pleine puissance jusqu’à obtenir une texture parfaitement lisse.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-158-smoothie-acai",
+      "etape": 3,
+      "avant": "Vérifier l’épaisseur : allonger d’un trait de lait si le smoothie est trop épais, ajouter deux glaçons s’il est trop liquide, puis mixer encore quelques secondes.",
+      "apres": "Vérifier l’épaisseur : allonger d’un trait d’eau si le smoothie est trop épais, ajouter deux glaçons s’il est trop liquide, puis mixer encore quelques secondes.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-172-breakfast-hash-patate-douce",
+      "etape": 1,
+      "avant": "Couper les pommes de terre en dés de 1,5 cm, les cuire 6 minutes à l’eau salée puis les égoutter et les laisser sécher; couper le bœuf salé en dés et hacher l’oignon. Préparer à part patates douces, sauge séchée.",
+      "apres": "Couper les patates douces en dés de 1,5 cm, les cuire 3 minutes à l’eau salée puis les égoutter et les laisser sécher; couper le bœuf salé en dés et hacher l’oignon. Préparer à part patates douces, sauge séchée.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "us-172-breakfast-hash-patate-douce",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon 4 minutes dans le beurre et l’huile chauds d’une grande poêle en fonte, ajouter pommes de terre et bœuf, poivrer, tasser à la spatule et laisser saisir 5 minutes sans remuer; retourner par plaques et recommencer deux fois jusqu’à obtenir beaucoup de morceaux croustillants.",
+      "apres": "Faire fondre l’oignon 4 minutes dans le beurre et l’huile chauds d’une grande poêle en fonte, ajouter patates douces et bœuf, poivrer, tasser à la spatule et laisser saisir 5 minutes sans remuer; retourner par plaques et recommencer deux fois jusqu’à obtenir beaucoup de morceaux croustillants.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "us-183-huevos-rancheros-sauce-verte",
+      "etape": 1,
+      "avant": "Couper les tomates en quartiers, émincer l’oignon, peler l’ail et épépiner le jalapeño; égoutter les haricots en gardant un peu de leur jus. Préparer à part tomatilles, citron vert.",
+      "apres": "Débarrasser les tomatilles de leur enveloppe et les couper en quartiers, émincer l’oignon, peler l’ail et épépiner le jalapeño; égoutter les haricots en gardant un peu de leur jus. Préparer à part tomatilles, citron vert.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "us-183-huevos-rancheros-sauce-verte",
+      "etape": 3,
+      "avant": "Faire revenir oignon, ail et jalapeño 4 minutes dans une cuillerée d’huile, ajouter les tomates et le sel, mijoter 10 minutes puis mixer grossièrement en salsa; dans une autre casserole, réchauffer les haricots en les écrasant à la fourchette avec un peu de leur jus.",
+      "apres": "Faire revenir oignon, ail et jalapeño 4 minutes dans une cuillerée d’huile, ajouter les tomatilles et le sel, mijoter 10 minutes puis mixer grossièrement en salsa; dans une autre casserole, réchauffer les haricots en les écrasant à la fourchette avec un peu de leur jus.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "us-190-huevos-rancheros-galettes-ble",
+      "etape": 4,
+      "avant": "Dorer les galettes de maïs 30 secondes par face dans un peu d’huile, cuire les œufs au plat dans le reste d’huile, puis poser sur chaque assiette deux galettes, une couche de haricots, deux œufs et une louche de salsa chaude; parsemer de coriandre.",
+      "apres": "Dorer les tortillas de blé 30 secondes par face dans un peu de beurre, cuire les œufs au plat dans l’huile, puis poser sur chaque assiette deux tortillas, une couche de haricots, deux œufs et une louche de salsa chaude; parsemer de coriandre.",
+      "raison": "galettes de maïs retirées"
+    },
+    {
+      "id": "us-202-grilled-cheese-american",
+      "etape": 1,
+      "avant": "Émincer l’oignon et le faire fondre 5 minutes dans une noix de beurre, ajouter les tomates et le bouillon, saler, poivrer et laisser mijoter 15 minutes avant de mixer en soupe lisse. Trancher finement le cheddar et préparer à part fromage américain fondu en tranches.",
+      "apres": "Émincer l’oignon et le faire fondre 5 minutes dans une noix de beurre, ajouter les tomates et le bouillon, saler, poivrer et laisser mijoter 15 minutes avant de mixer en soupe lisse. Préparer à part fromage américain fondu en tranches.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "us-209-grilled-cheese-pesto",
+      "etape": 1,
+      "avant": "Émincer l’oignon et le faire fondre 5 minutes dans une noix de beurre, ajouter les tomates et le bouillon, saler, poivrer et laisser mijoter 15 minutes avant de mixer en soupe lisse. Trancher finement le cheddar et préparer à part mozzarella, pesto au basilic et parmesan.",
+      "apres": "Émincer l’oignon et le faire fondre 5 minutes dans une noix de beurre, ajouter les tomates et le bouillon, saler, poivrer et laisser mijoter 15 minutes avant de mixer en soupe lisse. Préparer à part mozzarella, pesto au basilic et parmesan.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "us-214-deli-sandwich-pastrami",
+      "etape": 3,
+      "avant": "Tartiner les tranches de pain de mayonnaise d’un côté et de moutarde de l’autre, puis monter les sandwichs en couches serrées : laitue, viande ou garniture, fromage, tomate.",
+      "apres": "Tartiner les tranches de pain de seigle de moutarde brune, puis monter les sandwichs en couches serrées de pastrami chaud.",
+      "raison": "pain de mie, mayonnaise et moutarde jaune retirés"
+    },
+    {
+      "id": "us-215-deli-sandwich-reuben",
+      "etape": 1,
+      "avant": "Laver et essorer la laitue, couper les tomates en rondelles fines et les cornichons en quartiers dans la longueur. Préparer à part poitrine de bœuf saumurée (corned-beef), choucroute, emmental, sauce russe (ketchup et raifort), pain de seigle.",
+      "apres": "Couper les cornichons en quartiers dans la longueur. Préparer à part poitrine de bœuf saumurée (corned-beef), choucroute, emmental, sauce russe (ketchup et raifort), pain de seigle.",
+      "raison": "laitue et tomates retirées"
+    },
+    {
+      "id": "us-215-deli-sandwich-reuben",
+      "etape": 3,
+      "avant": "Tartiner les tranches de pain de mayonnaise d’un côté et de moutarde de l’autre, puis monter les sandwichs en couches serrées : laitue, viande ou garniture, fromage, tomate.",
+      "apres": "Tartiner les tranches de pain de seigle de moutarde d’un côté et de sauce russe de l’autre, puis monter les sandwichs en couches serrées : corned-beef, choucroute, emmental.",
+      "raison": "pain de mie, laitue et tomates retirés"
+    },
+    {
+      "id": "us-218-deli-sandwich-sub-italien",
+      "etape": 3,
+      "avant": "Tartiner les tranches de pain de mayonnaise d’un côté et de moutarde de l’autre, puis monter les sandwichs en couches serrées : laitue, viande ou garniture, fromage, tomate.",
+      "apres": "Arroser l’intérieur des petits pains de vinaigrette d’un côté et les tartiner de moutarde de l’autre, puis monter les sandwichs en couches serrées : laitue, charcuteries, fromage, tomate.",
+      "raison": "pain de mie et mayonnaise retirés"
+    },
+    {
+      "id": "us-219-deli-sandwich-muffuletta",
+      "etape": 1,
+      "avant": "Laver et essorer la laitue, couper les tomates en rondelles fines et les cornichons en quartiers dans la longueur. Préparer à part pain rond au sésame, salade d’olives marinées, mortadelle de porc, salami de porc, fromage provolone.",
+      "apres": "Couper les tomates en rondelles fines et les cornichons en quartiers dans la longueur. Préparer à part pain rond au sésame, salade d’olives marinées, mortadelle de porc, salami de porc, fromage provolone.",
+      "raison": "laitue retirée"
+    },
+    {
+      "id": "us-219-deli-sandwich-muffuletta",
+      "etape": 3,
+      "avant": "Tartiner les tranches de pain de mayonnaise d’un côté et de moutarde de l’autre, puis monter les sandwichs en couches serrées : laitue, viande ou garniture, fromage, tomate.",
+      "apres": "Tartiner l’intérieur du pain rond de moutarde, puis monter le sandwich en couches serrées : charcuteries, fromage, tomate.",
+      "raison": "pain de mie, mayonnaise et laitue retirés"
+    },
+    {
+      "id": "us-220-deli-sandwich-cubain",
+      "etape": 1,
+      "avant": "Laver et essorer la laitue, couper les tomates en rondelles fines et les cornichons en quartiers dans la longueur. Préparer à part baguette moelleuse, rôti de porc froid en tranches, jambon blanc, emmental, beurre doux.",
+      "apres": "Couper les cornichons en quartiers dans la longueur. Préparer à part baguette moelleuse, rôti de porc froid en tranches, jambon blanc, emmental, beurre doux.",
+      "raison": "laitue et tomates retirées"
+    },
+    {
+      "id": "us-220-deli-sandwich-cubain",
+      "etape": 3,
+      "avant": "Tartiner les tranches de pain de mayonnaise d’un côté et de moutarde de l’autre, puis monter les sandwichs en couches serrées : laitue, viande ou garniture, fromage, tomate.",
+      "apres": "Tartiner la baguette de moutarde, puis monter les sandwichs en couches serrées : porc rôti, jambon, emmental, cornichons.",
+      "raison": "pain de mie, mayonnaise, laitue et tomates retirés"
+    },
+    {
+      "id": "us-225-hamburger-barbecue",
+      "etape": 4,
+      "avant": "Ouvrir les pains et les toaster 1 minute côté mie dans la poêle; tartiner de ketchup et de moutarde, puis monter laitue, steak, garniture, tomate, oignon et cornichons.",
+      "apres": "Ouvrir les pains et les toaster 1 minute côté mie dans la poêle; tartiner de sauce barbecue et de moutarde, puis monter laitue, steak, garniture, tomate, oignon et cornichons.",
+      "raison": "ketchup retiré"
+    },
+    {
+      "id": "us-227-hamburger-dinde",
+      "etape": 1,
+      "avant": "Diviser le bœuf haché en quatre boules sans trop le travailler, les aplatir en galettes un peu plus larges que les pains et creuser légèrement le centre du pouce. Couper tomate et oignon en rondelles, laver la laitue. Préparer à part dinde hachée, avocat, ail en poudre.",
+      "apres": "Diviser la dinde hachée en quatre boules sans trop la travailler, les aplatir en galettes un peu plus larges que les pains et creuser légèrement le centre du pouce. Couper tomate et oignon en rondelles, laver la laitue. Préparer à part dinde hachée, avocat, ail en poudre.",
+      "raison": "bœuf haché retiré"
+    },
+    {
+      "id": "us-228-hamburger-haricots-noirs",
+      "etape": 1,
+      "avant": "Diviser le bœuf haché en quatre boules sans trop le travailler, les aplatir en galettes un peu plus larges que les pains et creuser légèrement le centre du pouce. Couper tomate et oignon en rondelles, laver la laitue. Préparer à part haricots noirs cuits, chapelure, œuf, cumin moulu, maïs doux.",
+      "apres": "Couper tomate et oignon en rondelles, laver la laitue. Préparer à part haricots noirs cuits, chapelure, œuf, cumin moulu, maïs doux.",
+      "raison": "bœuf haché retiré"
+    },
+    {
+      "id": "us-228-hamburger-haricots-noirs",
+      "etape": 4,
+      "avant": "Ouvrir les pains et les toaster 1 minute côté mie dans la poêle; tartiner de ketchup et de moutarde, puis monter laitue, steak, garniture, tomate, oignon et cornichons.",
+      "apres": "Ouvrir les pains et les toaster 1 minute côté mie dans la poêle; tartiner de ketchup et de moutarde, puis monter laitue, galette, garniture, tomate, oignon et cornichons.",
+      "raison": "bœuf haché retiré (fiche végétarienne)"
+    },
+    {
+      "id": "us-230-hamburger-bleu",
+      "etape": 1,
+      "avant": "Diviser le bœuf haché en quatre boules sans trop le travailler, les aplatir en galettes un peu plus larges que les pains et creuser légèrement le centre du pouce. Couper tomate et oignon en rondelles, laver la laitue. Préparer à part fromage bleu émietté, roquette.",
+      "apres": "Diviser le bœuf haché en quatre boules sans trop le travailler, les aplatir en galettes un peu plus larges que les pains et creuser légèrement le centre du pouce. Couper tomate et oignon en rondelles, laver la roquette. Préparer à part fromage bleu émietté, roquette.",
+      "raison": "laitue retirée"
+    },
+    {
+      "id": "us-230-hamburger-bleu",
+      "etape": 4,
+      "avant": "Ouvrir les pains et les toaster 1 minute côté mie dans la poêle; tartiner de ketchup et de moutarde, puis monter laitue, steak, garniture, tomate, oignon et cornichons.",
+      "apres": "Ouvrir les pains et les toaster 1 minute côté mie dans la poêle; tartiner de ketchup et de moutarde, puis monter roquette, steak, garniture, tomate, oignon et cornichons.",
+      "raison": "laitue retirée"
+    },
+    {
+      "id": "us-235-hot-dog-corn-dog",
+      "etape": 1,
+      "avant": "Hacher finement l’oignon blanc, ouvrir les pains par le dessus sans les séparer. Préparer à part semoule de maïs, farine de blé, lait entier, œuf, huile de tournesol pour friture.",
+      "apres": "Préparer à part semoule de maïs, farine de blé, lait entier, œuf, huile de tournesol pour friture.",
+      "raison": "oignon blanc et pains retirés"
+    },
+    {
+      "id": "us-235-hot-dog-corn-dog",
+      "etape": 4,
+      "avant": "Tiédir les pains 2 minutes à la vapeur au-dessus de la casserole ou au four, y glisser les saucisses et tracer un zigzag de moutarde.",
+      "apres": "Égoutter les saucisses frites sur du papier absorbant et tracer un zigzag de moutarde et de ketchup.",
+      "raison": "pains à hot-dog retirés"
+    },
+    {
+      "id": "us-246-chicken-salad-avocat",
+      "etape": 3,
+      "avant": "Effilocher ou couper le poulet refroidi en petits dés, le mélanger dans un saladier avec le céleri, l’oignon, la mayonnaise, le jus de citron, le sel et le poivre, sans écraser.",
+      "apres": "Effilocher ou couper le poulet refroidi en petits dés, le mélanger dans un saladier avec le céleri, l’oignon, la purée d’avocat au citron vert, le sel et le poivre, sans écraser.",
+      "raison": "mayonnaise et jus de citron retirés"
+    },
+    {
+      "id": "us-248-chicken-salad-poulet-roti",
+      "etape": 1,
+      "avant": "Couvrir les blancs de poulet d’eau froide salée, porter à frémissement et pocher 15 minutes, puis les laisser tiédir dans l’eau. Couper le céleri en petits dés et hacher finement l’oignon rouge. Préparer à part poulet rôti du commerce, aneth.",
+      "apres": "Couper le céleri en petits dés et hacher finement l’oignon rouge. Préparer à part poulet rôti du commerce, aneth.",
+      "raison": "blancs de poulet retirés"
+    },
+    {
+      "id": "us-249-chicken-salad-grecque",
+      "etape": 3,
+      "avant": "Effilocher ou couper le poulet refroidi en petits dés, le mélanger dans un saladier avec le céleri, l’oignon, la mayonnaise, le jus de citron, le sel et le poivre, sans écraser.",
+      "apres": "Effilocher ou couper le poulet refroidi en petits dés, le mélanger dans un saladier avec le céleri, l’oignon, le yaourt grec, le jus de citron, le sel et le poivre, sans écraser.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "us-250-chicken-salad-croissant",
+      "etape": 6,
+      "avant": "Servir la salade de poulet en croissant bien fraîche, en sandwich sur le pain avec une feuille de laitue ou en grosse cuillerée sur un lit de laitue.",
+      "apres": "Servir la salade de poulet en croissant bien fraîche, dans les croissants avec une feuille de laitue ou en grosse cuillerée sur un lit de laitue.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "us-253-caesar-salad-kale",
+      "etape": 3,
+      "avant": "Laver, essorer soigneusement et couper la romaine en larges lanières, puis la mélanger dans un grand saladier avec la sauce, en enrobant chaque feuille.",
+      "apres": "Mélanger le kale massé dans un grand saladier avec la sauce, en enrobant chaque feuille.",
+      "raison": "laitue romaine retirée"
+    },
+    {
+      "id": "us-254-caesar-salad-cobb",
+      "etape": 1,
+      "avant": "Couper le pain en cubes, les mélanger à 3 cuillerées d’huile et à une gousse d’ail écrasée et les dorer 10 minutes au four à 190 °C. Mixer la mayonnaise, les anchois, l’ail restant, le citron, la Worcestershire, la moutarde, le reste d’huile et la moitié du parmesan râpé. Préparer à part blancs de poulet cuits, bacon, œufs, avocat, fromage bleu émietté.",
+      "apres": "Mixer la mayonnaise, une gousse d’ail, le citron, la Worcestershire, la moutarde et l’huile. Préparer à part blancs de poulet cuits, bacon, œufs, avocat, fromage bleu émietté.",
+      "raison": "pain, anchois et parmesan retirés"
+    },
+    {
+      "id": "us-254-caesar-salad-cobb",
+      "etape": 4,
+      "avant": "Ajouter les croûtons et la garniture préparée, puis couvrir de copeaux de parmesan taillés au couteau économe.",
+      "apres": "Ajouter la garniture préparée, puis parsemer de fromage bleu émietté.",
+      "raison": "pain (croûtons) et parmesan retirés"
+    },
+    {
+      "id": "us-255-caesar-salad-chef",
+      "etape": 1,
+      "avant": "Couper le pain en cubes, les mélanger à 3 cuillerées d’huile et à une gousse d’ail écrasée et les dorer 10 minutes au four à 190 °C. Mixer la mayonnaise, les anchois, l’ail restant, le citron, la Worcestershire, la moutarde, le reste d’huile et la moitié du parmesan râpé. Préparer à part jambon blanc, blanc de dinde rôti en tranches, emmental, œufs.",
+      "apres": "Couper le pain en cubes, les mélanger à 3 cuillerées d’huile et à une gousse d’ail écrasée et les dorer 10 minutes au four à 190 °C. Mixer la mayonnaise, l’ail restant, le citron, la Worcestershire, la moutarde et le reste d’huile. Préparer à part jambon blanc, blanc de dinde rôti en tranches, emmental, œufs.",
+      "raison": "anchois et parmesan retirés"
+    },
+    {
+      "id": "us-255-caesar-salad-chef",
+      "etape": 4,
+      "avant": "Ajouter les croûtons et la garniture préparée, puis couvrir de copeaux de parmesan taillés au couteau économe.",
+      "apres": "Ajouter les croûtons et la garniture préparée.",
+      "raison": "parmesan retiré"
+    },
+    {
+      "id": "us-256-caesar-salad-taco",
+      "etape": 1,
+      "avant": "Couper le pain en cubes, les mélanger à 3 cuillerées d’huile et à une gousse d’ail écrasée et les dorer 10 minutes au four à 190 °C. Mixer la mayonnaise, les anchois, l’ail restant, le citron, la Worcestershire, la moutarde, le reste d’huile et la moitié du parmesan râpé. Préparer à part bœuf haché, haricots rouges cuits, cheddar râpé, chips de maïs, salsa tomate.",
+      "apres": "Mixer la mayonnaise, une gousse d’ail, le citron, la moutarde et l’huile. Préparer à part bœuf haché, haricots rouges cuits, cheddar râpé, chips de maïs, salsa tomate.",
+      "raison": "pain, anchois, Worcestershire et parmesan retirés"
+    },
+    {
+      "id": "us-256-caesar-salad-taco",
+      "etape": 4,
+      "avant": "Ajouter les croûtons et la garniture préparée, puis couvrir de copeaux de parmesan taillés au couteau économe.",
+      "apres": "Ajouter la garniture préparée, puis parsemer de cheddar râpé.",
+      "raison": "pain (croûtons) et parmesan retirés"
+    },
+    {
+      "id": "us-257-caesar-salad-wedge",
+      "etape": 1,
+      "avant": "Couper le pain en cubes, les mélanger à 3 cuillerées d’huile et à une gousse d’ail écrasée et les dorer 10 minutes au four à 190 °C. Mixer la mayonnaise, les anchois, l’ail restant, le citron, la Worcestershire, la moutarde, le reste d’huile et la moitié du parmesan râpé. Préparer à part laitue iceberg, fromage bleu émietté, bacon, tomates cerises.",
+      "apres": "Mixer la mayonnaise, une gousse d’ail, le citron, la Worcestershire, la moutarde et l’huile. Préparer à part laitue iceberg, fromage bleu émietté, bacon, tomates cerises.",
+      "raison": "pain, anchois et parmesan retirés"
+    },
+    {
+      "id": "us-257-caesar-salad-wedge",
+      "etape": 3,
+      "avant": "Laver, essorer soigneusement et couper la romaine en larges lanières, puis la mélanger dans un grand saladier avec la sauce, en enrobant chaque feuille.",
+      "apres": "Disposer les quartiers d’iceberg nappés de sauce dans de grandes assiettes, en les gardant bien serrés.",
+      "raison": "laitue romaine retirée"
+    },
+    {
+      "id": "us-257-caesar-salad-wedge",
+      "etape": 4,
+      "avant": "Ajouter les croûtons et la garniture préparée, puis couvrir de copeaux de parmesan taillés au couteau économe.",
+      "apres": "Ajouter la garniture préparée, puis parsemer d’un peu plus de fromage bleu émietté.",
+      "raison": "pain (croûtons) et parmesan retirés"
+    },
+    {
+      "id": "us-261-wrap-cesar",
+      "etape": 1,
+      "avant": "Laver et essorer la laitue, couper les tomates en dés et émincer finement l’oignon rouge. Préparer à part blancs de poulet, parmesan, sauce César (anchois et jaune d’œuf), laitue romaine.",
+      "apres": "Laver et essorer la romaine et émincer finement l’oignon rouge. Préparer à part blancs de poulet, parmesan, sauce César (anchois et jaune d’œuf), laitue romaine.",
+      "raison": "laitue et tomates retirées"
+    },
+    {
+      "id": "us-281-tacos-boeuf-coquilles",
+      "etape": 1,
+      "avant": "Hacher finement l’oignon blanc et la coriandre, couper les citrons verts en quartiers et mettre la salsa dans un bol. Préparer à part bœuf haché, coquilles de maïs croustillantes, cheddar râpé, laitue iceberg, épices à tacos (cumin, piment, ail).",
+      "apres": "Hacher finement l’oignon blanc, couper les citrons verts en quartiers et mettre la salsa dans un bol. Préparer à part bœuf haché, coquilles de maïs croustillantes, cheddar râpé, laitue iceberg, épices à tacos (cumin, piment, ail).",
+      "raison": "coriandre retirée"
+    },
+    {
+      "id": "us-281-tacos-boeuf-coquilles",
+      "etape": 4,
+      "avant": "Chauffer les galettes une à une 30 secondes par face dans une poêle sèche bien chaude, puis les empiler dans un torchon propre pour qu’elles restent souples.",
+      "apres": "Sortir les coquilles du four et les ranger debout dans un plat pour qu’elles restent croustillantes.",
+      "raison": "galettes de maïs retirées"
+    },
+    {
+      "id": "us-281-tacos-boeuf-coquilles",
+      "etape": 6,
+      "avant": "Poser au centre de la table la garniture des tacos au bœuf haché en coquilles croustillantes, les galettes chaudes, l’oignon, la coriandre, la salsa et les citrons verts, et laisser chacun garnir les siennes.",
+      "apres": "Poser au centre de la table la garniture des tacos au bœuf haché en coquilles croustillantes, les coquilles chaudes, l’oignon, la salsa et les citrons verts, et laisser chacun garnir les siennes.",
+      "raison": "galettes de maïs et coriandre retirées"
+    },
+    {
+      "id": "us-289-tacos-matin",
+      "etape": 4,
+      "avant": "Chauffer les galettes une à une 30 secondes par face dans une poêle sèche bien chaude, puis les empiler dans un torchon propre pour qu’elles restent souples.",
+      "apres": "Chauffer les tortillas de blé une à une 30 secondes par face dans une poêle sèche bien chaude, puis les empiler dans un torchon propre pour qu’elles restent souples.",
+      "raison": "galettes de maïs retirées"
+    },
+    {
+      "id": "us-289-tacos-matin",
+      "etape": 6,
+      "avant": "Poser au centre de la table la garniture des tacos du matin aux œufs et pommes de terre, les galettes chaudes, l’oignon, la coriandre, la salsa et les citrons verts, et laisser chacun garnir les siennes.",
+      "apres": "Poser au centre de la table la garniture des tacos du matin aux œufs et pommes de terre, les tortillas chaudes, l’oignon, la coriandre, la salsa et les citrons verts, et laisser chacun garnir les siennes.",
+      "raison": "galettes de maïs retirées"
+    },
+    {
+      "id": "us-291-chili-texas",
+      "etape": 1,
+      "avant": "Hacher les oignons et l’ail, égoutter et rincer les haricots. Préparer à part paleron de bœuf, piments ancho séchés, bouillon de bœuf, farine de maïs.",
+      "apres": "Hacher les oignons et l’ail. Préparer à part paleron de bœuf, piments ancho séchés, bouillon de bœuf, farine de maïs.",
+      "raison": "haricots rouges retirés"
+    },
+    {
+      "id": "us-291-chili-texas",
+      "etape": 3,
+      "avant": "Faire fondre les oignons 6 minutes dans l’huile d’une cocotte, ajouter la viande et la saisir à feu vif en l’émiettant jusqu’à ce qu’elle brunisse, puis l’ail, le piment, le cumin et l’origan 1 minute pour torréfier les épices.",
+      "apres": "Faire fondre les oignons 6 minutes dans l’huile d’une cocotte, ajouter le paleron en dés et le saisir à feu vif par petites quantités jusqu’à ce qu’il brunisse, puis l’ail, le piment, le cumin et l’origan 1 minute pour torréfier les épices.",
+      "raison": "bœuf haché retiré"
+    },
+    {
+      "id": "us-291-chili-texas",
+      "etape": 4,
+      "avant": "Verser les tomates et les haricots avec 20 cl d’eau, saler et laisser mijoter 45 minutes à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que le chili soit épais.",
+      "apres": "Verser la purée de piments ancho avec 20 cl d’eau, saler et laisser mijoter à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que le chili soit épais.",
+      "raison": "tomates et haricots retirés"
+    },
+    {
+      "id": "us-293-chili-cincinnati",
+      "etape": 1,
+      "avant": "Hacher les oignons et l’ail, égoutter et rincer les haricots. Préparer à part spaghetti, cannelle, cacao non sucré, cheddar râpé, clous de girofle moulus.",
+      "apres": "Hacher les oignons et l’ail. Préparer à part spaghetti, cannelle, cacao non sucré, cheddar râpé, clous de girofle moulus.",
+      "raison": "haricots rouges retirés"
+    },
+    {
+      "id": "us-293-chili-cincinnati",
+      "etape": 4,
+      "avant": "Verser les tomates et les haricots avec 20 cl d’eau, saler et laisser mijoter 45 minutes à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que le chili soit épais.",
+      "apres": "Verser les tomates avec 20 cl d’eau, saler et laisser mijoter 45 minutes à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que le chili soit épais.",
+      "raison": "haricots rouges retirés"
+    },
+    {
+      "id": "us-294-chili-blanc-poulet",
+      "etape": 3,
+      "avant": "Faire fondre les oignons 6 minutes dans l’huile d’une cocotte, ajouter la viande et la saisir à feu vif en l’émiettant jusqu’à ce qu’elle brunisse, puis l’ail, le piment, le cumin et l’origan 1 minute pour torréfier les épices.",
+      "apres": "Faire fondre les oignons 6 minutes dans l’huile d’une cocotte, puis ajouter l’ail, le piment, le cumin et l’origan 1 minute pour torréfier les épices.",
+      "raison": "bœuf haché retiré"
+    },
+    {
+      "id": "us-294-chili-blanc-poulet",
+      "etape": 4,
+      "avant": "Verser les tomates et les haricots avec 20 cl d’eau, saler et laisser mijoter 45 minutes à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que le chili soit épais.",
+      "apres": "Verser les haricots blancs avec 20 cl d’eau, saler et laisser mijoter 45 minutes à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que le chili soit épais.",
+      "raison": "tomates et haricots rouges retirés"
+    },
+    {
+      "id": "us-297-chili-verde",
+      "etape": 1,
+      "avant": "Hacher les oignons et l’ail, égoutter et rincer les haricots. Préparer à part épaule de porc, tomatillos, piments poblanos, bouillon de volaille.",
+      "apres": "Hacher les oignons et l’ail. Préparer à part épaule de porc, tomatillos, piments poblanos, bouillon de volaille.",
+      "raison": "haricots rouges retirés"
+    },
+    {
+      "id": "us-297-chili-verde",
+      "etape": 3,
+      "avant": "Faire fondre les oignons 6 minutes dans l’huile d’une cocotte, ajouter la viande et la saisir à feu vif en l’émiettant jusqu’à ce qu’elle brunisse, puis l’ail, le piment, le cumin et l’origan 1 minute pour torréfier les épices.",
+      "apres": "Faire fondre les oignons 6 minutes dans l’huile d’une cocotte, ajouter l’épaule en cubes et la saisir à feu vif jusqu’à ce qu’elle brunisse, puis l’ail, le cumin et l’origan 1 minute pour torréfier les épices.",
+      "raison": "bœuf haché et piment en poudre retirés"
+    },
+    {
+      "id": "us-297-chili-verde",
+      "etape": 4,
+      "avant": "Verser les tomates et les haricots avec 20 cl d’eau, saler et laisser mijoter 45 minutes à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que le chili soit épais.",
+      "apres": "Verser la sauce verte avec 20 cl d’eau, saler et laisser mijoter à petit feu, à demi couvert, en remuant de temps en temps, jusqu’à ce que la viande soit fondante.",
+      "raison": "tomates et haricots retirés"
+    },
+    {
+      "id": "us-302-chowder-manhattan",
+      "etape": 3,
+      "avant": "Faire fondre le beurre dans une grande casserole à fond épais, y suer l’oignon et le céleri 6 minutes à feu moyen sans coloration, saupoudrer de farine et cuire 1 minute en remuant, puis verser peu à peu le bouillon en fouettant; ajouter les pommes de terre, le thym et le laurier et laisser frémir 15 minutes à couvert.",
+      "apres": "Faire fondre le beurre dans une grande casserole à fond épais, y suer l’oignon et le céleri 6 minutes à feu moyen sans coloration, puis verser peu à peu le bouillon; ajouter les pommes de terre, le thym et le laurier et laisser frémir 15 minutes à couvert.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "us-302-chowder-manhattan",
+      "etape": 4,
+      "avant": "Verser le lait et la crème, porter juste au frémissement sans faire bouillir et laisser épaissir 5 minutes à feu doux; écraser quelques dés de pommes de terre contre la paroi pour lier davantage, retirer le laurier, saler et poivrer.",
+      "apres": "Verser les tomates concassées et le jus des palourdes, porter juste au frémissement et laisser cuire 5 minutes à feu doux; écraser quelques dés de pommes de terre contre la paroi pour lier davantage, retirer le laurier, saler et poivrer.",
+      "raison": "lait et crème retirés"
+    },
+    {
+      "id": "us-312-chicken-noodle-soup-riz",
+      "etape": 4,
+      "avant": "Remettre le poulet effiloché dans le bouillon frémissant, ajouter les nouilles ou leur garniture et cuire le temps indiqué sur le paquet, en général 7 à 8 minutes, puis saler et poivrer.",
+      "apres": "Remettre le poulet effiloché dans le bouillon frémissant avec le riz cuit, réchauffer 2 minutes, puis saler et poivrer.",
+      "raison": "nouilles retirées"
+    },
+    {
+      "id": "us-313-chicken-noodle-soup-dumplings",
+      "etape": 4,
+      "avant": "Remettre le poulet effiloché dans le bouillon frémissant, ajouter les nouilles ou leur garniture et cuire le temps indiqué sur le paquet, en général 7 à 8 minutes, puis saler et poivrer.",
+      "apres": "Remettre le poulet effiloché dans le bouillon frémissant autour des dumplings, réchauffer quelques minutes, puis saler et poivrer.",
+      "raison": "nouilles retirées"
+    },
+    {
+      "id": "us-315-chicken-noodle-soup-citron-orzo",
+      "etape": 4,
+      "avant": "Remettre le poulet effiloché dans le bouillon frémissant, ajouter les nouilles ou leur garniture et cuire le temps indiqué sur le paquet, en général 7 à 8 minutes, puis saler et poivrer.",
+      "apres": "Remettre le poulet effiloché dans le bouillon frémissant avec l’orzo, réchauffer 2 minutes, puis saler et poivrer.",
+      "raison": "nouilles retirées"
+    },
+    {
+      "id": "us-317-chicken-noodle-soup-mijoteuse",
+      "etape": 3,
+      "avant": "Mettre les cuisses de poulet, les légumes et le thym dans une grande marmite, couvrir de bouillon, porter à ébullition puis écumer et laisser frémir 30 minutes à couvert; sortir le poulet, le laisser tiédir et l’effilocher à la fourchette en retirant les os.",
+      "apres": "Ajouter le thym dans la mijoteuse avec les légumes, couvrir et ne pas soulever le couvercle pendant la cuisson; sortir ensuite le poulet, le laisser tiédir et l’effilocher à la fourchette.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "us-318-chicken-noodle-soup-nouilles-maison",
+      "etape": 4,
+      "avant": "Remettre le poulet effiloché dans le bouillon frémissant, ajouter les nouilles ou leur garniture et cuire le temps indiqué sur le paquet, en général 7 à 8 minutes, puis saler et poivrer.",
+      "apres": "Remettre le poulet effiloché dans le bouillon frémissant, ajouter les nouilles maison et cuire 6 minutes, puis saler et poivrer.",
+      "raison": "nouilles du commerce retirées"
+    },
+    {
+      "id": "us-329-mac-and-cheese-mijoteuse",
+      "etape": 3,
+      "avant": "Cuire les macaronis 2 minutes de moins que le temps indiqué dans une grande casserole d’eau salée, puis les égoutter; dans la même casserole, faire fondre le beurre, ajouter la farine et cuire 1 minute en fouettant, verser le lait tiède peu à peu et laisser épaissir 5 minutes en remuant.",
+      "apres": "Beurrer généreusement la cuve de la mijoteuse, puis battre le lait concentré avec les œufs et le lait tiède jusqu’à ce que le mélange soit homogène.",
+      "raison": "farine retirée (pas de béchamel)"
+    },
+    {
+      "id": "us-332-pasta-salad-macaroni",
+      "etape": 1,
+      "avant": "Couper les tomates cerises en deux, le concombre en petits dés et l’oignon rouge en fines lamelles. Préparer à part macaronis coudés, mayonnaise, céleri-branche, œufs durs, moutarde jaune, cornichons sucrés.",
+      "apres": "Couper l’oignon rouge en fines lamelles. Préparer à part macaronis coudés, mayonnaise, céleri-branche, œufs durs, moutarde jaune, cornichons sucrés.",
+      "raison": "tomates cerises et concombre retirés"
+    },
+    {
+      "id": "us-332-pasta-salad-macaroni",
+      "etape": 4,
+      "avant": "Fouetter l’huile, le vinaigre, le sel et le poivre, verser sur les pâtes avec les légumes et mélanger, puis laisser reposer au moins 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "apres": "Fouetter la mayonnaise, la moutarde, le sel et le poivre, verser sur les pâtes avec les légumes et mélanger, puis laisser reposer au moins 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "us-335-pasta-salad-blt",
+      "etape": 1,
+      "avant": "Couper les tomates cerises en deux, le concombre en petits dés et l’oignon rouge en fines lamelles. Préparer à part bacon, laitue romaine, mayonnaise.",
+      "apres": "Couper les tomates cerises en deux, la romaine en fines lanières et l’oignon rouge en fines lamelles. Préparer à part bacon, laitue romaine, mayonnaise.",
+      "raison": "concombre retiré"
+    },
+    {
+      "id": "us-336-pasta-salad-poulet-ranch",
+      "etape": 4,
+      "avant": "Fouetter l’huile, le vinaigre, le sel et le poivre, verser sur les pâtes avec les légumes et mélanger, puis laisser reposer au moins 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "apres": "Assaisonner la sauce ranch de sel et de poivre, la verser sur les pâtes avec les légumes et le poulet et mélanger, puis laisser reposer au moins 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "us-340-pasta-salad-hawaienne",
+      "etape": 1,
+      "avant": "Couper les tomates cerises en deux, le concombre en petits dés et l’oignon rouge en fines lamelles. Préparer à part macaronis coudés, mayonnaise, lait entier, carottes râpées, vinaigre de cidre.",
+      "apres": "Couper l’oignon rouge en fines lamelles. Préparer à part macaronis coudés, mayonnaise, lait entier, carottes râpées, vinaigre de cidre.",
+      "raison": "tomates cerises et concombre retirés"
+    },
+    {
+      "id": "us-340-pasta-salad-hawaienne",
+      "etape": 4,
+      "avant": "Fouetter l’huile, le vinaigre, le sel et le poivre, verser sur les pâtes avec les légumes et mélanger, puis laisser reposer au moins 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "apres": "Fouetter la mayonnaise, le lait, le sel et le poivre, verser sur les pâtes avec les légumes et mélanger, puis laisser reposer au moins 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "raison": "huile d’olive et vinaigre de vin retirés"
+    },
+    {
+      "id": "us-344-sloppy-joe-barbecue",
+      "etape": 1,
+      "avant": "Hacher finement l’oignon et le poivron vert, mélanger ketchup, sauce tomate, cassonade et moutarde dans un bol. Préparer à part sauce barbecue, paprika fumé.",
+      "apres": "Hacher finement l’oignon et le poivron vert, mélanger sauce barbecue, sauce tomate, cassonade et moutarde dans un bol. Préparer à part sauce barbecue, paprika fumé.",
+      "raison": "ketchup retiré"
+    },
+    {
+      "id": "us-349-sloppy-joe-tater-tot",
+      "etape": 6,
+      "avant": "Faire griller les pains coupés en deux, y répartir généreusement le sloppy joe en gratin aux tater tots et servir aussitôt avec des chips ou des bâtonnets de carotte.",
+      "apres": "Servir le sloppy joe en gratin aux tater tots bien chaud, directement dans le plat, avec des chips ou des bâtonnets de carotte.",
+      "raison": "pains à hamburger retirés"
+    },
+    {
+      "id": "us-374-pulled-pork-sandwich-brisket",
+      "etape": 6,
+      "avant": "Garnir les pains grillés de sandwich de porc effiloché façon brisket texan, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "apres": "Garnir les pains grillés de brisket de bœuf haché façon Texas, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "raison": "épaule de porc retirée"
+    },
+    {
+      "id": "us-375-pulled-pork-sandwich-poulet",
+      "etape": 6,
+      "avant": "Garnir les pains grillés de sandwich de porc effiloché version poulet effiloché, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "apres": "Garnir les pains grillés de poulet effiloché, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "raison": "épaule de porc retirée"
+    },
+    {
+      "id": "us-379-pulled-pork-sandwich-kalua",
+      "etape": 1,
+      "avant": "Mélanger la cassonade, le paprika, l’ail en poudre, le sel et le poivre et en frotter toute la viande; émincer finement le chou, râper la carotte et les mélanger à la mayonnaise et à 1 cuillère de vinaigre pour le coleslaw. Préparer à part sel rouge hawaïen alaea, fumée liquide, petits pains hawaïens sucrés.",
+      "apres": "Mélanger la cassonade, l’ail en poudre, le sel et le poivre et en frotter toute la viande; émincer finement le chou, râper la carotte et les mélanger à la mayonnaise et à 1 cuillère de vinaigre pour le coleslaw. Préparer à part sel rouge hawaïen alaea, fumée liquide, petits pains hawaïens sucrés.",
+      "raison": "paprika fumé retiré"
+    },
+    {
+      "id": "us-379-pulled-pork-sandwich-kalua",
+      "etape": 6,
+      "avant": "Garnir les pains grillés de sandwich de porc effiloché façon kalua hawaïen, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "apres": "Garnir les petits pains hawaïens grillés de sandwich de porc effiloché façon kalua hawaïen, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "raison": "pains à hamburger retirés"
+    },
+    {
+      "id": "us-380-pulled-pork-sandwich-jacque",
+      "etape": 1,
+      "avant": "Mélanger la cassonade, le paprika, l’ail en poudre, le sel et le poivre et en frotter toute la viande; émincer finement le chou, râper la carotte et les mélanger à la mayonnaise et à 1 cuillère de vinaigre pour le coleslaw. Préparer à part jacque vert en conserve, sauce barbecue, huile de tournesol.",
+      "apres": "Mélanger la cassonade, le paprika, l’ail en poudre, le sel et le poivre et en frotter le jacque égoutté; émincer finement le chou, râper la carotte et les mélanger à la mayonnaise et à 1 cuillère de vinaigre pour le coleslaw. Préparer à part jacque vert en conserve, sauce barbecue, huile de tournesol.",
+      "raison": "épaule de porc retirée (fiche végétarienne)"
+    },
+    {
+      "id": "us-380-pulled-pork-sandwich-jacque",
+      "etape": 3,
+      "avant": "Poser la viande dans une cocotte avec 150 ml d’eau et le reste du vinaigre, couvrir et cuire 4 heures au four à 150 °C jusqu’à ce qu’elle se défasse à la fourchette.",
+      "apres": "Poser le jacque dans une cocotte avec 150 ml d’eau et le reste du vinaigre, couvrir et cuire 30 minutes au four à 150 °C jusqu’à ce qu’il se défasse à la fourchette.",
+      "raison": "épaule de porc retirée (fiche végétarienne)"
+    },
+    {
+      "id": "us-380-pulled-pork-sandwich-jacque",
+      "etape": 4,
+      "avant": "Laisser reposer la viande 20 minutes, l’effilocher avec deux fourchettes en retirant le gras, puis la mélanger avec quelques louches de jus de cuisson et la sauce prévue.",
+      "apres": "Laisser reposer le jacque 5 minutes, l’effilocher avec deux fourchettes, puis le mélanger avec quelques louches de jus de cuisson et la sauce barbecue.",
+      "raison": "épaule de porc retirée (fiche végétarienne)"
+    },
+    {
+      "id": "us-380-pulled-pork-sandwich-jacque",
+      "etape": 6,
+      "avant": "Garnir les pains grillés de sandwich de porc effiloché version végétarienne au jacque, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "apres": "Garnir les pains grillés de jacque effiloché, couvrir de coleslaw et servir avec des cornichons et des haricots au four.",
+      "raison": "épaule de porc retirée (fiche végétarienne)"
+    },
+    {
+      "id": "us-385-cheesesteak-poulet",
+      "etape": 1,
+      "avant": "Placer l’entrecôte 30 minutes au congélateur puis la trancher le plus finement possible au couteau. Préparer à part blancs de poulet, fromage provolone en tranches, oignons jaunes.",
+      "apres": "Placer les blancs de poulet 30 minutes au congélateur puis les trancher le plus finement possible au couteau. Préparer à part blancs de poulet, fromage provolone en tranches, oignons jaunes.",
+      "raison": "entrecôte retirée"
+    },
+    {
+      "id": "us-387-cheesesteak-buffalo",
+      "etape": 1,
+      "avant": "Placer l’entrecôte 30 minutes au congélateur puis la trancher le plus finement possible au couteau. Préparer à part blancs de poulet, sauce buffalo au beurre, fromage bleu émietté, fromage provolone en tranches.",
+      "apres": "Placer les blancs de poulet 30 minutes au congélateur puis les trancher le plus finement possible au couteau. Préparer à part blancs de poulet, sauce buffalo au beurre, fromage bleu émietté, fromage provolone en tranches.",
+      "raison": "entrecôte retirée"
+    },
+    {
+      "id": "us-388-cheesesteak-wrap",
+      "etape": 4,
+      "avant": "Couvrir chaque tas de fromage, laisser fondre 1 minute, puis poser le pain ouvert, légèrement beurré et toasté, sur la viande et retourner l’ensemble d’un geste à la spatule.",
+      "apres": "Couvrir chaque tas de fromage, laisser fondre 1 minute, puis poser une tortilla réchauffée sur la viande et retourner l’ensemble d’un geste à la spatule.",
+      "raison": "pains et beurre pour les pains retirés"
+    },
+    {
+      "id": "us-390-cheesesteak-vegetarien",
+      "etape": 1,
+      "avant": "Placer l’entrecôte 30 minutes au congélateur puis la trancher le plus finement possible au couteau. Préparer à part champignons portobello, poivron rouge, oignons jaunes, fromage provolone en tranches.",
+      "apres": "Émincer finement les oignons et le poivron rouge au couteau. Préparer à part champignons portobello, poivron rouge, oignons jaunes, fromage provolone en tranches.",
+      "raison": "entrecôte retirée (fiche végétarienne)"
+    },
+    {
+      "id": "us-390-cheesesteak-vegetarien",
+      "etape": 3,
+      "avant": "Chauffer l’huile dans une grande poêle en fonte à feu très vif, y saisir la viande en couche fine 3 minutes en la hachant grossièrement à la spatule, saler et poivrer, puis la rassembler en quatre tas.",
+      "apres": "Chauffer l’huile dans une grande poêle en fonte à feu très vif, y saisir les champignons en couche fine 3 minutes en les hachant grossièrement à la spatule, saler et poivrer, puis les rassembler en quatre tas.",
+      "raison": "entrecôte retirée (fiche végétarienne)"
+    },
+    {
+      "id": "us-390-cheesesteak-vegetarien",
+      "etape": 4,
+      "avant": "Couvrir chaque tas de fromage, laisser fondre 1 minute, puis poser le pain ouvert, légèrement beurré et toasté, sur la viande et retourner l’ensemble d’un geste à la spatule.",
+      "apres": "Couvrir chaque tas de fromage, laisser fondre 1 minute, puis poser le pain ouvert, légèrement beurré et toasté, sur les légumes et retourner l’ensemble d’un geste à la spatule.",
+      "raison": "entrecôte retirée (fiche végétarienne)"
+    },
+    {
+      "id": "us-398-baked-potato-patate-douce",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C, brosser les pommes de terre sous l’eau, les sécher, les piquer à la fourchette et les frotter d’huile et de gros sel. Préparer à part patates douces, haricots noirs en conserve, grains de maïs doux, crème aigre.",
+      "apres": "Préchauffer le four à 200 °C, brosser les patates douces sous l’eau, les sécher, les piquer à la fourchette et les frotter d’huile et de gros sel. Préparer à part patates douces, haricots noirs en conserve, grains de maïs doux, crème aigre.",
+      "raison": "pommes de terre Russet retirées"
+    },
+    {
+      "id": "us-398-baked-potato-patate-douce",
+      "etape": 3,
+      "avant": "Poser les pommes de terre directement sur la grille du four et les cuire 60 minutes, jusqu’à ce qu’une pique s’y enfonce sans résistance et que la peau soit croustillante.",
+      "apres": "Poser les patates douces sur une plaque et les cuire 50 minutes, jusqu’à ce qu’une pique s’y enfonce sans résistance et que la peau soit croustillante.",
+      "raison": "pommes de terre Russet retirées"
+    },
+    {
+      "id": "us-398-baked-potato-patate-douce",
+      "etape": 4,
+      "avant": "Fendre chaque pomme de terre en croix, presser les extrémités pour faire gonfler la chair, y glisser une noix de beurre et poivrer.",
+      "apres": "Fendre chaque patate douce en croix, presser les extrémités pour faire gonfler la chair, y glisser une noix de beurre et poivrer.",
+      "raison": "pommes de terre Russet retirées"
+    },
+    {
+      "id": "us-398-baked-potato-patate-douce",
+      "etape": 6,
+      "avant": "Garnir la pomme de terre au four version patate douce au dernier moment et servir bien chaude avec une salade verte.",
+      "apres": "Garnir la patate douce au four au dernier moment et servir bien chaude avec une salade verte.",
+      "raison": "pommes de terre Russet retirées"
+    },
+    {
+      "id": "us-402-meatloaf-barbecue",
+      "etape": 4,
+      "avant": "Mélanger le glaçage prévu (ketchup et cassonade, ou sauce de la variante), en badigeonner généreusement le dessus et les côtés, puis cuire encore 20 minutes jusqu’à 71 °C à cœur et un glaçage bien laqué.",
+      "apres": "Mélanger le glaçage prévu (sauce barbecue et cassonade), en badigeonner généreusement le dessus et les côtés, puis cuire encore 20 minutes jusqu’à 71 °C à cœur et un glaçage bien laqué.",
+      "raison": "ketchup retiré"
+    },
+    {
+      "id": "us-406-meatloaf-italian",
+      "etape": 4,
+      "avant": "Mélanger le glaçage prévu (ketchup et cassonade, ou sauce de la variante), en badigeonner généreusement le dessus et les côtés, puis cuire encore 20 minutes jusqu’à 71 °C à cœur et un glaçage bien laqué.",
+      "apres": "Mélanger le glaçage prévu (sauce marinara et une pincée de cassonade), en badigeonner généreusement le dessus et les côtés, puis cuire encore 20 minutes jusqu’à 71 °C à cœur et un glaçage bien laqué.",
+      "raison": "ketchup retiré"
+    },
+    {
+      "id": "us-412-pot-roast-mississippi",
+      "etape": 3,
+      "avant": "Chauffer l’huile dans une cocotte en fonte, saisir le paleron 4 minutes par face jusqu’à une croûte brune, le retirer, faire revenir les oignons 5 minutes, ajouter le concentré de tomate, déglacer avec le bouillon en grattant les sucs, remettre la viande avec le thym, couvrir et enfourner 2 heures.",
+      "apres": "Chauffer l’huile dans une cocotte en fonte, saisir le paleron 4 minutes par face jusqu’à une croûte brune, le retirer, faire revenir les oignons 5 minutes, remettre la viande avec le thym, les assaisonnements, le beurre et les pepperoncini, couvrir et enfourner 2 heures.",
+      "raison": "bouillon et concentré de tomate retirés"
+    },
+    {
+      "id": "us-419-pot-roast-sweet-potato",
+      "etape": 1,
+      "avant": "Préchauffer le four à 150 °C. Sortir la viande 30 minutes à l’avance, la sécher, la saler, la poivrer et la fariner légèrement; éplucher les carottes en tronçons de 5 cm, couper les oignons en quartiers et laisser les grenailles entières. Préparer à part patates douces, paprika fumé.",
+      "apres": "Préchauffer le four à 150 °C. Sortir la viande 30 minutes à l’avance, la sécher, la saler, la poivrer et la fariner légèrement; éplucher les carottes en tronçons de 5 cm, couper les oignons en quartiers et couper les patates douces en gros cubes. Préparer à part patates douces, paprika fumé.",
+      "raison": "pommes de terre grenaille retirées"
+    },
+    {
+      "id": "us-419-pot-roast-sweet-potato",
+      "etape": 4,
+      "avant": "Disposer les carottes et les pommes de terre autour de la viande, couvrir et poursuivre la cuisson 1 heure 30 jusqu’à ce que le bœuf se défasse à la fourchette; réduire ensuite le jus 5 minutes sur le feu pour le napper.",
+      "apres": "Disposer les carottes autour de la viande, couvrir et poursuivre la cuisson 1 heure 30, en ajoutant les patates douces pour la dernière heure, jusqu’à ce que le bœuf se défasse à la fourchette; réduire ensuite le jus 5 minutes sur le feu pour le napper.",
+      "raison": "pommes de terre grenaille retirées"
+    },
+    {
+      "id": "us-443-barbecue-ribs-memphis",
+      "etape": 4,
+      "avant": "Déballer les travers, les badigeonner de sauce et les passer 10 à 15 minutes sur la grille chaude ou sous le gril du four, en renouvelant la sauce une fois, jusqu’à ce qu’elle caramélise.",
+      "apres": "Déballer les travers, les arroser de vinaigre, les saupoudrer d’une dernière pincée d’épices et les passer 10 à 15 minutes sur la grille chaude ou sous le gril du four, jusqu’à ce que le rub caramélise.",
+      "raison": "sauce barbecue retirée"
+    },
+    {
+      "id": "us-445-barbecue-ribs-carolina",
+      "etape": 4,
+      "avant": "Déballer les travers, les badigeonner de sauce et les passer 10 à 15 minutes sur la grille chaude ou sous le gril du four, en renouvelant la sauce une fois, jusqu’à ce qu’elle caramélise.",
+      "apres": "Déballer les travers et les passer 10 à 15 minutes sur la grille chaude ou sous le gril du four, jusqu’à ce que le rub caramélise.",
+      "raison": "sauce barbecue retirée"
+    },
+    {
+      "id": "us-450-barbecue-ribs-country-style",
+      "etape": 1,
+      "avant": "Retirer la membrane blanche au dos des travers en la soulevant avec un couteau puis en tirant avec un papier absorbant. Mélanger cassonade, paprika, poudres d’ail et d’oignon, sel et poivre, frotter les travers de ce mélange sur toutes les faces. Préparer à part échine de porc en lanières, oignon rouge.",
+      "apres": "Éponger les lanières d’échine avec un papier absorbant. Mélanger cassonade, paprika, poudres d’ail et d’oignon, sel et poivre, frotter l’échine de ce mélange sur toutes les faces. Préparer à part échine de porc en lanières, oignon rouge.",
+      "raison": "travers de porc retirés"
+    },
+    {
+      "id": "us-450-barbecue-ribs-country-style",
+      "etape": 3,
+      "avant": "Cuire les travers en cuisson indirecte au barbecue couvert à 130 °C, ou au four à 150 °C emballés dans du papier aluminium, pendant 2 heures 30 à 3 heures jusqu’à ce que la viande se rétracte de 1 cm sur les os.",
+      "apres": "Cuire l’échine en cuisson indirecte au barbecue couvert à 130 °C, ou au four à 160 °C emballée dans du papier aluminium, pendant 2 heures jusqu’à ce que la viande soit tendre.",
+      "raison": "travers de porc retirés"
+    },
+    {
+      "id": "us-450-barbecue-ribs-country-style",
+      "etape": 4,
+      "avant": "Déballer les travers, les badigeonner de sauce et les passer 10 à 15 minutes sur la grille chaude ou sous le gril du four, en renouvelant la sauce une fois, jusqu’à ce qu’elle caramélise.",
+      "apres": "Déballer l’échine, la badigeonner de sauce et la passer 10 à 15 minutes sur la grille chaude ou sous le gril du four, en renouvelant la sauce une fois, jusqu’à ce qu’elle caramélise.",
+      "raison": "travers de porc retirés"
+    },
+    {
+      "id": "us-450-barbecue-ribs-country-style",
+      "etape": 6,
+      "avant": "Laisser reposer 5 minutes, découper les travers de porc barbecue à la campagnarde en échine entre les os et servir avec coleslaw, haricots blancs à la sauce et pain de maïs.",
+      "apres": "Laisser reposer 5 minutes, découper les côtes d’échine de porc barbecue à la campagnarde en tranches et servir avec coleslaw, haricots blancs à la sauce et pain de maïs.",
+      "raison": "travers de porc retirés"
+    },
+    {
+      "id": "us-451-grilled-steak-ribeye",
+      "etape": 3,
+      "avant": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir les steaks 3 à 4 minutes par face sans les bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "apres": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir les entrecôtes 3 à 4 minutes par face sans les bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "raison": "steaks de bœuf retirés"
+    },
+    {
+      "id": "us-452-grilled-steak-strip",
+      "etape": 3,
+      "avant": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir les steaks 3 à 4 minutes par face sans les bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "apres": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir les faux-filets 3 à 4 minutes par face sans les bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "raison": "steaks de bœuf retirés"
+    },
+    {
+      "id": "us-453-grilled-steak-flank",
+      "etape": 3,
+      "avant": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir les steaks 3 à 4 minutes par face sans les bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "apres": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir la bavette 3 à 4 minutes par face sans la bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "raison": "steaks de bœuf retirés"
+    },
+    {
+      "id": "us-457-grilled-steak-tri-tip",
+      "etape": 3,
+      "avant": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir les steaks 3 à 4 minutes par face sans les bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "apres": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir l’aiguillette baronne sur toutes ses faces pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "raison": "steaks de bœuf retirés"
+    },
+    {
+      "id": "us-458-grilled-steak-skirt-fajitas",
+      "etape": 3,
+      "avant": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir les steaks 3 à 4 minutes par face sans les bouger pour une belle croûte, puis ajouter le beurre, l’ail et le thym et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "apres": "Chauffer le barbecue ou une poêle en fonte jusqu’à ce qu’elle fume, saisir la hampe 2 à 3 minutes par face sans la bouger pour une belle croûte, puis ajouter le beurre et l’ail et arroser la viande de beurre moussant 1 minute (54 °C à cœur pour saignant à point).",
+      "raison": "steaks de bœuf et thym retirés"
+    },
+    {
+      "id": "us-463-pizza-deep-dish",
+      "etape": 3,
+      "avant": "Préchauffer le four à 250 °C avec une plaque à l’intérieur; diviser la pâte en deux, l’étaler en disques de 30 cm sur du papier cuisson, napper de sauce tomate en laissant un bord, parsemer d’origan et de mozzarella.",
+      "apres": "Préchauffer le four à 250 °C avec une plaque à l’intérieur; diviser la pâte en deux, l’étaler en disques de 30 cm sur du papier cuisson, parsemer de mozzarella et de saucisse émiettée, puis couvrir de tomates concassées et d’origan.",
+      "raison": "sauce tomate pour pizza retirée"
+    },
+    {
+      "id": "us-465-pizza-bbq-chicken",
+      "etape": 2,
+      "avant": "Préchauffer le four à 250 °C avec une plaque à l’intérieur; diviser la pâte en deux, l’étaler en disques de 30 cm sur du papier cuisson, napper de sauce tomate en laissant un bord, parsemer d’origan et de mozzarella.",
+      "apres": "Préchauffer le four à 250 °C avec une plaque à l’intérieur; diviser la pâte en deux, l’étaler en disques de 30 cm sur du papier cuisson, napper de sauce barbecue en laissant un bord, parsemer d’origan et de mozzarella.",
+      "raison": "sauce tomate pour pizza retirée"
+    },
+    {
+      "id": "us-468-pizza-white",
+      "etape": 3,
+      "avant": "Préchauffer le four à 250 °C avec une plaque à l’intérieur; diviser la pâte en deux, l’étaler en disques de 30 cm sur du papier cuisson, napper de sauce tomate en laissant un bord, parsemer d’origan et de mozzarella.",
+      "apres": "Préchauffer le four à 250 °C avec une plaque à l’intérieur; diviser la pâte en deux, l’étaler en disques de 30 cm sur du papier cuisson, napper de ricotta à l’ail en laissant un bord, parsemer d’origan et de mozzarella.",
+      "raison": "sauce tomate pour pizza retirée"
+    },
+    {
+      "id": "us-485-lasagna-mexican",
+      "etape": 3,
+      "avant": "Dans un plat de 23 × 33 cm, alterner une louche de sauce, une couche de pâtes, de la ricotta, de la mozzarella et de la sauce, sur trois étages, et terminer par la sauce, la mozzarella restante et le parmesan.",
+      "apres": "Dans un plat de 23 × 33 cm, alterner une louche de sauce, une couche de tortillas, de la ricotta, de la mozzarella et de la sauce, sur trois étages, et terminer par la sauce, la mozzarella restante et le parmesan.",
+      "raison": "feuilles de lasagne retirées"
+    },
+    {
+      "id": "us-490-lasagna-zucchini",
+      "etape": 3,
+      "avant": "Dans un plat de 23 × 33 cm, alterner une louche de sauce, une couche de pâtes, de la ricotta, de la mozzarella et de la sauce, sur trois étages, et terminer par la sauce, la mozzarella restante et le parmesan.",
+      "apres": "Dans un plat de 23 × 33 cm, alterner une louche de sauce, une couche de courgettes, de la ricotta, de la mozzarella et de la sauce, sur trois étages, et terminer par la sauce, la mozzarella restante et le parmesan.",
+      "raison": "feuilles de lasagne retirées"
+    },
+    {
+      "id": "us-504-chicken-pot-pie-pennsylvania-dutch",
+      "etape": 2,
+      "avant": "Faire fondre le beurre dans une sauteuse, y cuire l’oignon, les carottes et le céleri 6 minutes, saupoudrer de farine et remuer 1 minute, puis verser peu à peu le bouillon chaud et le lait en fouettant; laisser épaissir 4 minutes, ajouter le thym, les petits pois et le poulet, saler et poivrer.",
+      "apres": "Faire fondre le beurre dans une sauteuse, y cuire l’oignon, les carottes et le céleri 6 minutes, saupoudrer de farine et remuer 1 minute, puis verser peu à peu le bouillon chaud en fouettant; laisser épaissir 4 minutes, ajouter le thym, les petits pois et le poulet, saler et poivrer.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-509-chicken-pot-pie-brocoli-cheddar",
+      "etape": 3,
+      "avant": "Faire fondre le beurre dans une sauteuse, y cuire l’oignon, les carottes et le céleri 6 minutes, saupoudrer de farine et remuer 1 minute, puis verser peu à peu le bouillon chaud et le lait en fouettant; laisser épaissir 4 minutes, ajouter le thym, les petits pois et le poulet, saler et poivrer.",
+      "apres": "Faire fondre le beurre dans une sauteuse, y cuire l’oignon, les carottes et le céleri 6 minutes, saupoudrer de farine et remuer 1 minute, puis verser peu à peu le bouillon chaud et le lait en fouettant; laisser épaissir 4 minutes, ajouter le thym et le poulet, saler et poivrer.",
+      "raison": "petits pois retirés"
+    },
+    {
+      "id": "us-512-gumbo-fruits-de-mer",
+      "etape": 2,
+      "avant": "Chauffer l’huile dans une grande cocotte en fonte, y ajouter la farine et remuer sans arrêt à la cuillère en bois 20 à 30 minutes à feu moyen-doux jusqu’à obtenir un roux brun noisette; jeter aussitôt la trinité et l’ail dans le roux pour stopper la cuisson et remuer 5 minutes, puis verser le bouillon chaud peu à peu en fouettant, ajouter assaisonnement cajun, laurier et thym et laisser frémir 45 minutes.",
+      "apres": "Chauffer l’huile dans une grande cocotte en fonte, y ajouter la farine et remuer sans arrêt à la cuillère en bois 20 à 30 minutes à feu moyen-doux jusqu’à obtenir un roux brun noisette; jeter aussitôt la trinité et l’ail dans le roux pour stopper la cuisson et remuer 5 minutes, puis verser le fumet de poisson chaud peu à peu en fouettant, ajouter assaisonnement cajun, laurier et thym et laisser frémir 45 minutes.",
+      "raison": "bouillon de volaille retiré"
+    },
+    {
+      "id": "us-517-gumbo-crabe",
+      "etape": 2,
+      "avant": "Chauffer l’huile dans une grande cocotte en fonte, y ajouter la farine et remuer sans arrêt à la cuillère en bois 20 à 30 minutes à feu moyen-doux jusqu’à obtenir un roux brun noisette; jeter aussitôt la trinité et l’ail dans le roux pour stopper la cuisson et remuer 5 minutes, puis verser le bouillon chaud peu à peu en fouettant, ajouter assaisonnement cajun, laurier et thym et laisser frémir 45 minutes.",
+      "apres": "Chauffer l’huile dans une grande cocotte en fonte, y ajouter la farine et remuer sans arrêt à la cuillère en bois 20 à 30 minutes à feu moyen-doux jusqu’à obtenir un roux brun noisette; jeter aussitôt la trinité et l’ail dans le roux pour stopper la cuisson et remuer 5 minutes, puis verser le fumet de poisson chaud peu à peu en fouettant, ajouter assaisonnement cajun, laurier et thym et laisser frémir 45 minutes.",
+      "raison": "bouillon de volaille retiré"
+    },
+    {
+      "id": "us-525-jambalaya-fruits-de-mer",
+      "etape": 4,
+      "avant": "Verser le riz, remuer 1 minute pour l’enrober, mouiller avec le bouillon chaud, porter à ébullition puis couvrir et cuire 20 minutes à feu très doux sans soulever le couvercle; laisser reposer 10 minutes hors du feu et égrainer à la fourchette.",
+      "apres": "Verser le riz, remuer 1 minute pour l’enrober, mouiller avec le fumet de poisson chaud, porter à ébullition puis couvrir et cuire 20 minutes à feu très doux sans soulever le couvercle; laisser reposer 10 minutes hors du feu et égrainer à la fourchette.",
+      "raison": "bouillon de volaille retiré"
+    },
+    {
+      "id": "us-532-enchiladas-poulet-verte",
+      "etape": 1,
+      "avant": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter chili, cumin, ail haché et concentré de tomate, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part tomatillos, piment jalapeño, coriandre fraîche, poulet rôti effiloché.",
+      "apres": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter cumin et ail haché, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part tomatillos, piment jalapeño, coriandre fraîche, poulet rôti effiloché.",
+      "raison": "chili en poudre et concentré de tomate retirés"
+    },
+    {
+      "id": "us-534-enchiladas-creme-aigre",
+      "etape": 1,
+      "avant": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter chili, cumin, ail haché et concentré de tomate, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part crème aigre, piments verts doux en conserve, poulet rôti effiloché.",
+      "apres": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter cumin et ail haché, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part crème aigre, piments verts doux en conserve, poulet rôti effiloché.",
+      "raison": "chili en poudre et concentré de tomate retirés"
+    },
+    {
+      "id": "us-535-enchiladas-nouveau-mexique",
+      "etape": 1,
+      "avant": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter chili, cumin, ail haché et concentré de tomate, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part piments rouges séchés du Nouveau-Mexique, œufs, bœuf haché, huile pour les œufs.",
+      "apres": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter cumin, ail haché et concentré de tomate, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part piments rouges séchés du Nouveau-Mexique, œufs, bœuf haché, huile pour les œufs.",
+      "raison": "chili en poudre retiré"
+    },
+    {
+      "id": "us-538-enchiladas-suizas",
+      "etape": 1,
+      "avant": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter chili, cumin, ail haché et concentré de tomate, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part tomatillos, crème fraîche, poulet rôti effiloché, fromage gruyère râpé.",
+      "apres": "Préparer la sauce : chauffer 2 cuillerées d’huile, y blondir la farine 1 minute, ajouter cumin et ail haché, verser le bouillon en fouettant et cuire 8 minutes jusqu’à nappe; saler. Hacher l’oignon. Préparer à part tomatillos, crème fraîche, poulet rôti effiloché, fromage gruyère râpé.",
+      "raison": "chili en poudre et concentré de tomate retirés"
+    },
+    {
+      "id": "us-546-stir-fry-lo-mein",
+      "etape": 1,
+      "avant": "Cuire l’accompagnement prévu, en général le riz jasmin rincé, 12 minutes à couvert dans 4,5 dl d’eau, puis le laisser gonfler. Hacher l’ail et le gingembre, ciseler les oignons verts; délayer la fécule dans la sauce soja, le sucre et 1 dl d’eau. Préparer à part nouilles aux œufs, blancs de poulet, chou chinois, carottes.",
+      "apres": "Cuire les nouilles aux œufs 3 minutes à l’eau bouillante, puis les rincer à l’eau froide. Hacher l’ail et le gingembre, ciseler les oignons verts; délayer la fécule dans la sauce soja, le sucre et 1 dl d’eau. Préparer à part nouilles aux œufs, blancs de poulet, chou chinois, carottes.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "us-546-stir-fry-lo-mein",
+      "etape": 6,
+      "avant": "Servir le sauté au wok en lo mein au poulet immédiatement sur le riz chaud, dans des bols, avec des baguettes ou une fourchette.",
+      "apres": "Servir le sauté au wok en lo mein au poulet immédiatement, bien chaud, dans des bols, avec des baguettes ou une fourchette.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "us-558-baked-salmon-galettes",
+      "etape": 1,
+      "avant": "Couper les pommes de terre en deux, les enrober de 2 cuillerées d’huile, saler et les rôtir 20 minutes à 220 °C; équeuter les haricots verts, hacher l’ail, éponger le saumon et le saler. Préparer à part saumon rose en conserve, œufs, chapelure, oignon jaune, huile de tournesol pour la poêle.",
+      "apres": "Couper les pommes de terre en deux, les enrober de 2 cuillerées d’huile, saler et les rôtir 20 minutes à 220 °C; équeuter les haricots verts, hacher l’ail. Préparer à part saumon rose en conserve, œufs, chapelure, oignon jaune, huile de tournesol pour la poêle.",
+      "raison": "pavés de saumon retirés"
+    },
+    {
+      "id": "us-558-baked-salmon-galettes",
+      "etape": 3,
+      "avant": "Poser les pavés de saumon côté peau sur une plaque garnie de papier cuisson, les badigeonner du reste d’huile et d’ail, et les enfourner à 200 °C pour 12 à 15 minutes selon l’épaisseur, jusqu’à ce que la chair se détache à la fourchette tout en restant rosée à cœur.",
+      "apres": "Poser les galettes de saumon dorées sur une plaque garnie de papier cuisson, les badigeonner du reste d’huile et d’ail, et les enfourner à 200 °C pour 12 à 15 minutes, jusqu’à ce qu’elles soient chaudes à cœur.",
+      "raison": "pavés de saumon retirés"
+    },
+    {
+      "id": "us-560-baked-salmon-plaque",
+      "etape": 1,
+      "avant": "Couper les pommes de terre en deux, les enrober de 2 cuillerées d’huile, saler et les rôtir 20 minutes à 220 °C; équeuter les haricots verts, hacher l’ail, éponger le saumon et le saler. Préparer à part asperges vertes, poivron rouge, herbes de Provence.",
+      "apres": "Couper les pommes de terre en deux, les enrober de 2 cuillerées d’huile, saler et les rôtir 20 minutes à 220 °C; casser la base des asperges, couper le poivron en lanières, hacher l’ail, éponger le saumon et le saler. Préparer à part asperges vertes, poivron rouge, herbes de Provence.",
+      "raison": "haricots verts retirés"
+    },
+    {
+      "id": "us-560-baked-salmon-plaque",
+      "etape": 4,
+      "avant": "Pendant la cuisson du poisson, cuire les haricots verts 6 minutes à l’eau bouillante salée et les égoutter; arroser le saumon d’un trait de jus de citron à la sortie du four.",
+      "apres": "Pendant la cuisson du poisson, retourner une fois les légumes sur la plaque; arroser le saumon d’un trait de jus de citron à la sortie du four.",
+      "raison": "haricots verts retirés"
+    },
+    {
+      "id": "us-560-baked-salmon-plaque",
+      "etape": 6,
+      "avant": "Dresser le saumon au four sur plaque avec légumes avec les pommes de terre rôties et les haricots verts, accompagné de quartiers de citron.",
+      "apres": "Dresser le saumon au four sur plaque avec légumes avec les pommes de terre rôties, les asperges et le poivron, accompagné de quartiers de citron.",
+      "raison": "haricots verts retirés"
+    },
+    {
+      "id": "us-578-fajitas-bol",
+      "etape": 3,
+      "avant": "Sauf pour la version en bol, réchauffer les tortillas de blé 20 secondes de chaque côté dans une poêle sèche et les garder enveloppées dans un torchon; remettre l’élément principal sur les légumes pour l’apporter grésillant.",
+      "apres": "Remettre l’élément principal sur les légumes pour l’apporter grésillant.",
+      "raison": "tortillas de blé retirées"
+    },
+    {
+      "id": "us-578-fajitas-bol",
+      "etape": 6,
+      "avant": "Poser la poêle de fajitas en bol de riz au centre de la table avec les tortillas chaudes, la crème aigre et l’avocat écrasé, chacun garnissant et roulant les siennes.",
+      "apres": "Poser la poêle de fajitas en bol de riz au centre de la table avec les bols de riz, la crème aigre et l’avocat écrasé, chacun garnissant le sien.",
+      "raison": "tortillas de blé retirées"
+    },
+    {
+      "id": "us-586-beef-stew-goulash",
+      "etape": 1,
+      "avant": "Couper le bœuf en cubes de 4 cm, le saler, le poivrer et le rouler dans la farine. Éplucher et couper pommes de terre et carottes en gros morceaux, émincer oignons et céleri-branche. Préparer à part bœuf haché, macaronis, tomates concassées, cheddar râpé.",
+      "apres": "Saler et poivrer le bœuf haché. Éplucher et couper les carottes en gros morceaux, émincer oignons et céleri-branche. Préparer à part bœuf haché, macaronis, tomates concassées, cheddar râpé.",
+      "raison": "paleron et pommes de terre retirés"
+    },
+    {
+      "id": "us-586-beef-stew-goulash",
+      "etape": 3,
+      "avant": "Saisir le bœuf en deux fois dans l’huile très chaude d’une cocotte en fonte jusqu’à ce qu’il soit bien brun sur toutes les faces, le réserver; faire revenir oignons et céleri 5 minutes, ajouter le concentré de tomate 1 minute, puis remettre la viande, mouiller avec le bouillon, ajouter thym et laurier et laisser mijoter 1 heure 30 à couvert.",
+      "apres": "Faire revenir le bœuf haché dans l’huile très chaude d’une cocotte en fonte en l’émiettant jusqu’à ce qu’il soit bien brun, le réserver; faire revenir oignons et céleri 5 minutes, ajouter le concentré de tomate 1 minute, puis remettre la viande avec les carottes et les tomates, ajouter thym et laurier et laisser mijoter 15 minutes.",
+      "raison": "paleron retiré"
+    },
+    {
+      "id": "us-586-beef-stew-goulash",
+      "etape": 4,
+      "avant": "Ajouter les pommes de terre et les carottes et poursuivre la cuisson 40 minutes, jusqu’à ce que la viande se coupe à la cuillère et que la sauce ait épaissi; retirer le laurier.",
+      "apres": "Ajouter les macaronis crus et le bouillon et poursuivre la cuisson 12 minutes en remuant, jusqu’à ce que les pâtes soient tendres et que la sauce ait épaissi; retirer le laurier.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "us-597-fish-fry-four",
+      "etape": 3,
+      "avant": "Chauffer l’huile à 180 °C dans une grande casserole à bord haut, éponger le poisson, l’enrober de panure en appuyant bien et le plonger quelques morceaux à la fois pendant 3 à 5 minutes, jusqu’à ce qu’il soit doré et remonte en surface.",
+      "apres": "Préchauffer le four à 220 °C, éponger le poisson et l’enrober de panure en appuyant bien sur chaque face.",
+      "raison": "huile de friture retirée"
+    },
+    {
+      "id": "us-597-fish-fry-four",
+      "etape": 4,
+      "avant": "Égoutter la friture sur une grille posée sur une plaque, la saler aussitôt et la garder au four à 90 °C le temps de frire le reste.",
+      "apres": "À la sortie du four, poser le poisson sur une grille et le saler aussitôt.",
+      "raison": "huile de friture retirée"
+    },
+    {
+      "id": "us-605-cookies-sugar",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et tapisser deux plaques de papier cuisson. Crémer le beurre mou avec la cassonade et le sucre 3 minutes au batteur jusqu’à ce qu’il pâlisse, puis ajouter l’œuf et la vanille. Mélanger à part la farine, le bicarbonate et le sel, et préparer sucre, sucre glace, lait entier, perles de sucre colorées.",
+      "apres": "Préchauffer le four à 180 °C et tapisser deux plaques de papier cuisson. Crémer le beurre mou avec le sucre 3 minutes au batteur jusqu’à ce qu’il pâlisse, puis ajouter l’œuf et la vanille. Mélanger à part la farine, le bicarbonate et le sel, et préparer sucre, sucre glace, lait entier, perles de sucre colorées.",
+      "raison": "cassonade retirée"
+    },
+    {
+      "id": "us-640-nachos-irish",
+      "etape": 3,
+      "avant": "Étaler la moitié des chips sur la plaque en les faisant se chevaucher, couvrir de la moitié du fromage et de la garniture, puis recommencer avec le reste; enfourner 8 à 10 minutes, jusqu’à ce que le fromage soit fondu et bouillonnant sur les bords.",
+      "apres": "Étaler la moitié des rondelles de pommes de terre rôties sur la plaque en les faisant se chevaucher, couvrir de la moitié du fromage et de la garniture, puis recommencer avec le reste; enfourner 8 à 10 minutes, jusqu’à ce que le fromage soit fondu et bouillonnant sur les bords.",
+      "raison": "chips de maïs retirées"
+    },
+    {
+      "id": "us-640-nachos-irish",
+      "etape": 6,
+      "avant": "Poser la plaque de nachos à l’irlandaise sur pommes de terre au milieu de la table et la partager aussitôt, avant que les chips ne ramollissent.",
+      "apres": "Poser la plaque de nachos à l’irlandaise sur pommes de terre au milieu de la table et la partager aussitôt, avant que les pommes de terre ne ramollissent.",
+      "raison": "chips de maïs retirées"
+    },
+    {
+      "id": "us-644-trail-mix-puppy-chow",
+      "etape": 1,
+      "avant": "Peser tous les éléments, couper en deux les plus gros morceaux de fruits secs et sortir un grand saladier. Préparer à part céréales carrées de riz, pépites de chocolat mi-sucré, beurre de cacahuètes crémeux, beurre doux, sucre glace.",
+      "apres": "Peser tous les éléments et sortir un grand saladier. Préparer à part céréales carrées de riz, pépites de chocolat mi-sucré, beurre de cacahuètes crémeux, beurre doux, sucre glace.",
+      "raison": "raisins secs et amandes retirés"
+    },
+    {
+      "id": "us-644-trail-mix-puppy-chow",
+      "etape": 3,
+      "avant": "Réunir tous les éléments dans le saladier et les mélanger à la main ou avec une grande cuillère, en soulevant le fond pour que les graines et les petits morceaux ne se tassent pas tous en dessous.",
+      "apres": "Réunir tous les éléments dans le saladier et les mélanger à la main ou avec une grande cuillère, en soulevant le fond pour que les cacahuètes et les petits morceaux ne se tassent pas tous en dessous.",
+      "raison": "graines de tournesol retirées"
+    },
+    {
+      "id": "us-654-deviled-eggs-avocado",
+      "etape": 3,
+      "avant": "Couper les œufs en deux dans la longueur, retirer délicatement les jaunes et les écraser finement à la fourchette avec la mayonnaise, la moutarde, le vinaigre, le sel et le poivre jusqu’à une crème lisse.",
+      "apres": "Couper les œufs en deux dans la longueur, retirer délicatement les jaunes et les écraser finement à la fourchette avec l’avocat écrasé, la moutarde, le vinaigre, le sel et le poivre jusqu’à une crème lisse.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "us-656-deviled-eggs-old-bay",
+      "etape": 6,
+      "avant": "Saupoudrer de paprika juste avant de servir et disposer les œufs mimosa à l’Old Bay et aux crevettes sur un plat bien froid, deux moitiés par personne.",
+      "apres": "Saupoudrer d’Old Bay juste avant de servir et disposer les œufs mimosa à l’Old Bay et aux crevettes sur un plat bien froid, deux moitiés par personne.",
+      "raison": "paprika doux retiré"
+    },
+    {
+      "id": "us-671-cornbread-southern",
+      "etape": 1,
+      "avant": "Mettre le beurre dans une poêle en fonte de 25 cm, ou dans le moule prévu, et enfourner à 220 °C pour le faire fondre pendant que le four chauffe. Mélanger la semoule, la farine, la levure, le bicarbonate et le sel; fouetter à part le babeurre et les œufs, et préparer graisse de bacon.",
+      "apres": "Mettre la graisse de bacon dans une poêle en fonte de 25 cm, ou dans le moule prévu, et enfourner à 220 °C pour le faire fondre pendant que le four chauffe. Mélanger la semoule, la farine, la levure, le bicarbonate et le sel; fouetter à part le babeurre et les œufs, et préparer graisse de bacon.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "us-671-cornbread-southern",
+      "etape": 3,
+      "avant": "Verser la plus grande partie du beurre fondu chaud dans le mélange liquide, puis réunir liquide et secs en quelques coups de spatule seulement; verser la pâte dans la poêle brûlante où elle doit grésiller.",
+      "apres": "Verser la plus grande partie de la graisse de bacon fondue chaude dans le mélange liquide, puis réunir liquide et secs en quelques coups de spatule seulement; verser la pâte dans la poêle brûlante où elle doit grésiller.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "us-671-cornbread-southern",
+      "etape": 6,
+      "avant": "Couper le pain de maïs à la graisse de bacon, sans sucre en parts dans la poêle et le servir tiède avec du beurre, en goûter ou à côté d’un bol de chili.",
+      "apres": "Couper le pain de maïs à la graisse de bacon, sans sucre en parts dans la poêle et le servir tiède, en goûter ou à côté d’un bol de chili.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "us-685-granola-bars-maple-pecan",
+      "etape": 3,
+      "avant": "Chauffer le miel, le beurre, la cassonade et le sel 2 minutes en remuant jusqu’à dissolution du sucre, ajouter la vanille hors du feu, verser sur les flocons grillés et les éléments secs, mélanger pour tout enrober puis tasser très fermement dans le moule avec le dos d’une cuillère.",
+      "apres": "Chauffer le sirop d’érable, le beurre, la cassonade et le sel 2 minutes en remuant jusqu’à dissolution du sucre, ajouter la vanille hors du feu, verser sur les flocons grillés et les éléments secs, mélanger pour tout enrober puis tasser très fermement dans le moule avec le dos d’une cuillère.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "us-705-pie-key-lime",
+      "etape": 1,
+      "avant": "Mélanger la farine et le sel, y sabler du bout des doigts le beurre froid coupé en dés en gardant des morceaux de la taille d’un petit pois, puis lier avec l’eau glacée sans pétrir; former un disque, l’envelopper et le réfrigérer 1 heure. Préparer à part biscuits Graham émiettés, beurre doux fondu, lait concentré sucré, jaunes d’œufs, jus de citron vert.",
+      "apres": "Préparer à part biscuits Graham émiettés, beurre doux fondu, lait concentré sucré, jaunes d’œufs, jus de citron vert.",
+      "raison": "farine, beurre froid et eau glacée retirés"
+    },
+    {
+      "id": "us-705-pie-key-lime",
+      "etape": 3,
+      "avant": "Étaler la pâte sur 3 mm sur un plan fariné, foncer un moule à tarte de 23 cm à bord haut en laissant dépasser 1 cm, replier et cranter le bord avec les doigts, puis garder le fond de la tarte au citron vert de Floride au réfrigérateur pendant la préparation de la garniture.",
+      "apres": "Laisser refroidir le fond de biscuits cuit dans un moule à tarte de 23 cm, puis garder le fond de la tarte au citron vert de Floride au réfrigérateur pendant la préparation de la garniture.",
+      "raison": "farine, beurre froid et eau glacée retirés (pas de pâte brisée)"
+    },
+    {
+      "id": "us-719-cheesecake-cookies-cream",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C. Mélanger les biscuits émiettés et le beurre fondu, tasser ce sable au fond d’un moule à charnière de 23 cm chemisé de papier cuisson et cuire 10 minutes; laisser refroidir et entourer le moule de papier aluminium. Préparer à part biscuits fourrés au chocolat, beurre doux fondu.",
+      "apres": "Préchauffer le four à 160 °C. Mélanger les biscuits fourrés émiettés et le beurre fondu, tasser ce sable au fond d’un moule à charnière de 23 cm chemisé de papier cuisson et cuire 10 minutes; laisser refroidir et entourer le moule de papier aluminium. Préparer à part biscuits fourrés au chocolat, beurre doux fondu.",
+      "raison": "biscuits Graham retirés"
+    },
+    {
+      "id": "us-733-layer-cake-red-velvet",
+      "etape": 3,
+      "avant": "Battre le beurre mou et le sucre 4 minutes jusqu’à ce qu’ils blanchissent, ajouter les œufs un à un puis la vanille, et incorporer en alternance les ingrédients secs et le lait; répartir la pâte dans les deux moules et cuire 28 à 32 minutes, jusqu’à ce qu’une pique en ressorte sèche.",
+      "apres": "Battre le beurre mou et le sucre 4 minutes jusqu’à ce qu’ils blanchissent, ajouter les œufs un à un puis la vanille, et incorporer en alternance les ingrédients secs et le babeurre; répartir la pâte dans les deux moules et cuire 28 à 32 minutes, jusqu’à ce qu’une pique en ressorte sèche.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-737-layer-cake-italian-cream",
+      "etape": 3,
+      "avant": "Battre le beurre mou et le sucre 4 minutes jusqu’à ce qu’ils blanchissent, ajouter les œufs un à un puis la vanille, et incorporer en alternance les ingrédients secs et le lait; répartir la pâte dans les deux moules et cuire 28 à 32 minutes, jusqu’à ce qu’une pique en ressorte sèche.",
+      "apres": "Battre le beurre mou et le sucre 4 minutes jusqu’à ce qu’ils blanchissent, ajouter les œufs un à un puis la vanille, et incorporer en alternance les ingrédients secs et le babeurre; répartir la pâte dans les deux moules et cuire 28 à 32 minutes, jusqu’à ce qu’une pique en ressorte sèche.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-743-cupcakes-red-velvet",
+      "etape": 3,
+      "avant": "Battre le beurre et le sucre jusqu’à ce qu’ils blanchissent, ajouter les œufs un à un et la vanille, puis incorporer la farine en alternance avec le lait; remplir les caissettes aux deux tiers et cuire 18 à 20 minutes, jusqu’à ce qu’une pique en ressorte sèche.",
+      "apres": "Battre le beurre et le sucre jusqu’à ce qu’ils blanchissent, ajouter les œufs un à un et la vanille, puis incorporer la farine en alternance avec le babeurre; remplir les caissettes aux deux tiers et cuire 18 à 20 minutes, jusqu’à ce qu’une pique en ressorte sèche.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-782-pound-cake-cream-cheese",
+      "etape": 3,
+      "avant": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec le lait et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "apres": "Battre le beurre et le fromage frais 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-785-pound-cake-sour-cream",
+      "etape": 3,
+      "avant": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec le lait et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "apres": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec la crème aigre et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-788-pound-cake-coffee-cake",
+      "etape": 3,
+      "avant": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec le lait et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "apres": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec la crème aigre et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "us-789-pound-cake-olive-oil",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C, beurrer et fariner généreusement un moule à kouglof de 25 cm (moule bundt). Sortir tous les ingrédients une heure à l’avance et préparer huile d’olive, oranges non traitées.",
+      "apres": "Préchauffer le four à 160 °C, huiler et fariner généreusement un moule à kouglof de 25 cm (moule bundt). Sortir tous les ingrédients une heure à l’avance et préparer huile d’olive, oranges non traitées.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "us-789-pound-cake-olive-oil",
+      "etape": 3,
+      "avant": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec le lait et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "apres": "Incorporer au mélange d’œufs, de sucre et d’huile la farine mélangée au sel, en alternance avec le lait et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "us-790-pound-cake-seven-up",
+      "etape": 3,
+      "avant": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec le lait et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "apres": "Battre le beurre 2 minutes, ajouter le sucre et battre 5 minutes jusqu’à ce que le mélange soit très pâle, incorporer les œufs un à un, puis la farine mélangée au sel en alternance avec le soda citron-lime et la vanille, à vitesse lente; verser dans le moule et lisser.",
+      "raison": "lait entier retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "us-021-french-toast-brioche",
+      "raison": "« tranche » désigne la brioche tranchée; « pain perdu » est le nom du plat; l’étape propre dit « remplacer le pain »"
+    },
+    {
+      "id": "us-166-yogurt-parfait-granola-maison",
+      "raison": "« granola » désigne le granola maison préparé avec les ingrédients ajoutés"
+    },
+    {
+      "id": "us-239-hot-dog-bratwurst",
+      "raison": "« les saucisses » désigne les bratwursts présentes; ni ketchup ni saucisse de bœuf cités"
+    },
+    {
+      "id": "us-339-pasta-salad-caprese",
+      "raison": "« le vinaigre » désigne le balsamique ajouté; l’étape propre dit « remplacer le vinaigre de vin »"
+    },
+    {
+      "id": "us-448-barbecue-ribs-honey-garlic",
+      "raison": "« la sauce » désigne la laque miel-ail-soja de la variante"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 1,
+    "retirees": 0,
+    "note": "Ajout us-125 étape 6 (« un verre de lait » servi alors que le lait entier est retiré). us-380 étape 3 : durée de cuisson rétablie (30 minutes au four, cohérente avec l’étape propre) au lieu d’une cuisson sans durée. Les 202 autres corrections et les 5 fiches inchangées sont validées."
+  }
+}

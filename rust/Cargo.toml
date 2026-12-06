@@ -1,6 +1,6 @@
 # Espace de travail Rust de Cuisine Commune (refonte, étape 2 : prototype).
 [workspace]
-members = ["prototype", "coeur"]
+members = ["prototype", "coeur", "appli"]
 resolver = "3"
 
 [workspace.package]

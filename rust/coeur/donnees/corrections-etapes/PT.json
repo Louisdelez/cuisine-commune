@@ -1,0 +1,834 @@
+{
+  "pays": "PT",
+  "corrections": [
+    {
+      "id": "pt-008-torradas-azeite",
+      "etape": 1,
+      "avant": "Préparer un café serré à la cafetière, chauffer le lait sans le faire bouillir puis le faire mousser au fouet; sortir le beurre pour qu’il soit bien souple. Préparer à part huile d’olive vierge extra, ail.",
+      "apres": "Préparer un café serré à la cafetière, chauffer le lait sans le faire bouillir puis le faire mousser au fouet. Préparer à part huile d’olive vierge extra, ail.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "pt-008-torradas-azeite",
+      "etape": 4,
+      "avant": "Beurrer aussitôt les tranches brûlantes des deux côtés, saupoudrer d’une pincée de sel, retirer éventuellement les croûtes et couper chaque tranche en trois bâtonnets.",
+      "apres": "Huiler aussitôt les tranches brûlantes des deux côtés, saupoudrer d’une pincée de sel, retirer éventuellement les croûtes et couper chaque tranche en trois bâtonnets.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "pt-038-papas-de-aveia-soja",
+      "etape": 1,
+      "avant": "Verser le lait et l’eau dans une casserole à fond épais avec le sel et le sucre; mesurer les flocons d’avoine. Préparer à part boisson de soja nature, banane mûre, cannelle moulue.",
+      "apres": "Verser la boisson de soja et l’eau dans une casserole à fond épais avec le sel et le sucre; mesurer les flocons d’avoine. Préparer à part boisson de soja nature, banane mûre, cannelle moulue.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-046-papas-de-milho-chourico",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans l’eau froide jusqu’à obtenir une pâte lisse sans grumeaux; verser le lait dans une casserole à fond épais avec le sel. Préparer à part bouillon de légumes, chouriço de porc, oignon, huile d’olive.",
+      "apres": "Délayer la farine de maïs dans l’eau froide jusqu’à obtenir une pâte lisse sans grumeaux; mesurer le bouillon de légumes et le sel. Préparer à part bouillon de légumes, chouriço de porc, oignon, huile d’olive.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-046-papas-de-milho-chourico",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement, verser la farine délayée en fouettant sans arrêt, puis cuire 15 minutes à feu très doux en remuant à la cuillère en bois, jusqu’à ce que la bouillie épaississe et n’ait plus le goût de farine crue.",
+      "apres": "Porter le bouillon à frémissement, verser la farine délayée en fouettant sans arrêt, puis cuire 15 minutes à feu très doux en remuant à la cuillère en bois, jusqu’à ce que la bouillie épaississe et n’ait plus le goût de farine crue.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-046-papas-de-milho-chourico",
+      "etape": 4,
+      "avant": "Ajouter le sucre et le beurre hors du feu, mélanger jusqu’à ce que la bouillie soit lisse et brillante, puis laisser reposer 2 minutes.",
+      "apres": "Ajouter le beurre hors du feu, mélanger jusqu’à ce que la bouillie soit lisse et brillante, puis laisser reposer 2 minutes.",
+      "raison": "sucre retiré"
+    },
+    {
+      "id": "pt-047-papas-de-milho-toucinho",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans l’eau froide jusqu’à obtenir une pâte lisse sans grumeaux; verser le lait dans une casserole à fond épais avec le sel. Préparer à part bouillon de légumes, lard fumé, chou kale, ail.",
+      "apres": "Délayer la farine de maïs dans l’eau froide jusqu’à obtenir une pâte lisse sans grumeaux; mesurer le bouillon de légumes et le sel. Préparer à part bouillon de légumes, lard fumé, chou kale, ail.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-047-papas-de-milho-toucinho",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement, verser la farine délayée en fouettant sans arrêt, puis cuire 15 minutes à feu très doux en remuant à la cuillère en bois, jusqu’à ce que la bouillie épaississe et n’ait plus le goût de farine crue.",
+      "apres": "Porter le bouillon à frémissement, verser la farine délayée en fouettant sans arrêt, puis cuire 15 minutes à feu très doux en remuant à la cuillère en bois, jusqu’à ce que la bouillie épaississe et n’ait plus le goût de farine crue.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-047-papas-de-milho-toucinho",
+      "etape": 4,
+      "avant": "Ajouter le sucre et le beurre hors du feu, mélanger jusqu’à ce que la bouillie soit lisse et brillante, puis laisser reposer 2 minutes.",
+      "apres": "Ajouter le beurre hors du feu, mélanger jusqu’à ce que la bouillie soit lisse et brillante, puis laisser reposer 2 minutes.",
+      "raison": "sucre retiré"
+    },
+    {
+      "id": "pt-105-queques-cenoura",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et graisser douze petits moules à queques ou des empreintes à muffins. Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter le beurre fondu et le lait. Préparer à part carottes, huile de tournesol.",
+      "apres": "Préchauffer le four à 180 °C et graisser douze petits moules à queques ou des empreintes à muffins. Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter le beurre fondu. Préparer à part carottes, huile de tournesol.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-105-queques-cenoura",
+      "etape": 6,
+      "avant": "Servir les petits cakes à la carotte tièdes ou froids, avec un galão, un café au lait ou un verre de lait.",
+      "apres": "Servir les petits cakes à la carotte tièdes ou froids, au goûter ou au petit-déjeuner.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-107-queques-iogurte",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et graisser douze petits moules à queques ou des empreintes à muffins. Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter le beurre fondu et le lait. Préparer à part yaourt nature, huile de tournesol.",
+      "apres": "Préchauffer le four à 180 °C et graisser douze petits moules à queques ou des empreintes à muffins. Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, puis ajouter le beurre fondu. Préparer à part yaourt nature, huile de tournesol.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-107-queques-iogurte",
+      "etape": 6,
+      "avant": "Servir les petits cakes au yaourt tièdes ou froids, avec un galão, un café au lait ou un verre de lait.",
+      "apres": "Servir les petits cakes au yaourt tièdes ou froids, au goûter ou au petit-déjeuner.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-111-broa-de-milho-avintes",
+      "etape": 3,
+      "avant": "Ajouter la levure délayée et la farine de blé, puis pétrir 10 minutes à la main jusqu’à obtenir une pâte lourde et collante; couvrir d’un linge et laisser lever 1 h 30 au chaud jusqu’à ce que la surface se fendille.",
+      "apres": "Ajouter la levure délayée et le seigle ébouillanté, puis pétrir 10 minutes à la main jusqu’à obtenir une pâte lourde et collante; couvrir d’un linge et laisser lever 1 h 30 au chaud jusqu’à ce que la surface se fendille.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "pt-111-broa-de-milho-avintes",
+      "etape": 6,
+      "avant": "Laisser tiédir la broa façon Avintes au moins 30 minutes sur une grille, puis la couper en tranches épaisses à servir avec du beurre et un café au lait.",
+      "apres": "Laisser tiédir la broa façon Avintes au moins 30 minutes sur une grille, puis la couper en tranches épaisses à servir au petit-déjeuner.",
+      "raison": "fiche végétalienne : beurre et lait"
+    },
+    {
+      "id": "pt-175-requeijao-com-doce-marmelo",
+      "etape": 4,
+      "avant": "Beurrer légèrement les tranches de pain, disposer requeijão, quartiers de poire et pain dans les assiettes et déposer la confiture en généreuses cuillerées à côté du fromage.",
+      "apres": "Beurrer légèrement les tranches de pain, disposer requeijão, quartiers de poire et pain dans les assiettes et déposer le reste de pâte de coing en tranches à côté du fromage.",
+      "raison": "confiture de courge retirée"
+    },
+    {
+      "id": "pt-200-batido-de-fruta-laranja",
+      "etape": 1,
+      "avant": "Bien refroidir le lait et le yaourt. Laver, peler et couper les fruits si nécessaire. Préparer à part jus d’orange pressé, banane.",
+      "apres": "Bien refroidir le jus d’orange et le yaourt. Laver, peler et couper les fruits si nécessaire. Préparer à part jus d’orange pressé, banane.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-200-batido-de-fruta-laranja",
+      "etape": 3,
+      "avant": "Verser dans le blender le lait, le yaourt, le miel, le jus de citron et les fruits préparés, puis mixer 1 minute à pleine vitesse jusqu’à un mélange parfaitement lisse.",
+      "apres": "Verser dans le blender le jus d’orange, le yaourt, le miel, le jus de citron et les fruits préparés, puis mixer 1 minute à pleine vitesse jusqu’à un mélange parfaitement lisse.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-200-batido-de-fruta-laranja",
+      "etape": 4,
+      "avant": "Ajouter les glaçons et mixer encore 20 secondes, goûter et ajuster la consistance avec un peu de lait froid si le batido est trop épais.",
+      "apres": "Ajouter les glaçons et mixer encore 20 secondes, goûter et ajuster la consistance avec un peu de jus d’orange froid si le batido est trop épais.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-222-arroz-de-pato-sem-chourico",
+      "etape": 1,
+      "avant": "Couper le canard en morceaux, peler un oignon et la carotte, couper le chouriço en deux. Préparer à part persil plat, citron.",
+      "apres": "Couper le canard en morceaux, peler un oignon et la carotte. Préparer à part persil plat, citron.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-222-arroz-de-pato-sem-chourico",
+      "etape": 3,
+      "avant": "Mettre le canard, un oignon, la carotte, le laurier, la moitié du chouriço s’il est prévu et le vin blanc dans une grande marmite, couvrir d’eau froide, saler et cuire 1 h 30 à frémissement; retirer la viande, l’effilocher sans peau ni os et filtrer 1 litre de bouillon dégraissé.",
+      "apres": "Mettre le canard, un oignon, la carotte, le laurier et le vin blanc dans une grande marmite, couvrir d’eau froide, saler et cuire 1 h 30 à frémissement; retirer la viande, l’effilocher sans peau ni os et filtrer 1 litre de bouillon dégraissé.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-222-arroz-de-pato-sem-chourico",
+      "etape": 4,
+      "avant": "Faire revenir le second oignon et l’ail hachés dans l’huile d’olive, ajouter le riz, le nacrer 2 minutes, verser le bouillon bouillant et cuire 12 minutes; mélanger le riz et le canard dans un plat à four, couvrir, selon la version, de rondelles du chouriço restant et gratiner 15 minutes à 200 °C.",
+      "apres": "Faire revenir le second oignon et l’ail hachés dans l’huile d’olive, ajouter le riz, le nacrer 2 minutes, verser le bouillon bouillant et cuire 12 minutes; mélanger le riz et le canard dans un plat à four, couvrir et gratiner 15 minutes à 200 °C.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-256-feijoada-transmontana-vegetariana",
+      "etape": 1,
+      "avant": "Faire tremper les haricots la veille, les égoutter; dessaler la poitrine 2 heures dans l’eau froide; couper les viandes en morceaux, les carottes en rondelles, le chou en lanières, hacher oignons et ail. Préparer à part courge butternut, champignons de Paris, paprika fumé.",
+      "apres": "Faire tremper les haricots la veille, les égoutter; couper les carottes en rondelles, le chou en lanières, hacher oignons et ail. Préparer à part courge butternut, champignons de Paris, paprika fumé.",
+      "raison": "viandes retirées"
+    },
+    {
+      "id": "pt-256-feijoada-transmontana-vegetariana",
+      "etape": 3,
+      "avant": "Cuire les haricots 1 heure à l’eau non salée avec une feuille de laurier. Dans une cocotte, faire revenir oignons et ail dans l’huile d’olive, ajouter les viandes ou la garniture prévue et les dorer 10 minutes, puis les tomates et 3 dl d’eau; mijoter 40 minutes à couvert.",
+      "apres": "Cuire les haricots 1 heure à l’eau non salée avec une feuille de laurier. Dans une cocotte, faire revenir oignons et ail dans l’huile d’olive, ajouter les champignons et la courge et les dorer 10 minutes, puis les tomates et 3 dl d’eau; mijoter 40 minutes à couvert.",
+      "raison": "viandes retirées"
+    },
+    {
+      "id": "pt-256-feijoada-transmontana-vegetariana",
+      "etape": 4,
+      "avant": "Ajouter les haricots égouttés avec un peu de leur eau, les carottes, le chou ou les légumes verts prévus et, selon la version, le chouriço en rondelles; mijoter encore 25 minutes jusqu’à une sauce épaisse. Cuire le riz à l’eau salée pendant ce temps.",
+      "apres": "Ajouter les haricots égouttés avec un peu de leur eau, les carottes et le chou; mijoter encore 25 minutes jusqu’à une sauce épaisse. Cuire le riz à l’eau salée pendant ce temps.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-260-feijoada-transmontana-grelos",
+      "etape": 1,
+      "avant": "Faire tremper les haricots la veille, les égoutter; dessaler la poitrine 2 heures dans l’eau froide; couper les viandes en morceaux, les carottes en rondelles, le chou en lanières, hacher oignons et ail. Préparer à part grelos (pousses de navet en fleur).",
+      "apres": "Faire tremper les haricots la veille, les égoutter; dessaler la poitrine 2 heures dans l’eau froide; couper les viandes en morceaux, les carottes en rondelles, hacher oignons et ail. Préparer à part grelos (pousses de navet en fleur).",
+      "raison": "chou retiré"
+    },
+    {
+      "id": "pt-260-feijoada-transmontana-grelos",
+      "etape": 4,
+      "avant": "Ajouter les haricots égouttés avec un peu de leur eau, les carottes, le chou ou les légumes verts prévus et, selon la version, le chouriço en rondelles; mijoter encore 25 minutes jusqu’à une sauce épaisse. Cuire le riz à l’eau salée pendant ce temps.",
+      "apres": "Ajouter les haricots égouttés avec un peu de leur eau, les carottes et le chouriço en rondelles; mijoter encore 25 minutes jusqu’à une sauce épaisse. Cuire le riz à l’eau salée pendant ce temps.",
+      "raison": "chou retiré"
+    },
+    {
+      "id": "pt-281-carne-de-porco-a-alentejana-berbigao",
+      "etape": 1,
+      "avant": "Couper le porc en cubes de 3 cm et le mariner avec le vin, l’ail écrasé, le laurier et la massa de pimentão toute une nuit; faire dégorger les palourdes 2 heures; peler et couper les pommes de terre en dés. Préparer à part coques.",
+      "apres": "Couper le porc en cubes de 3 cm et le mariner avec le vin, l’ail écrasé, le laurier et la massa de pimentão toute une nuit; faire dégorger les coques 2 heures; peler et couper les pommes de terre en dés. Préparer à part coques.",
+      "raison": "palourdes retirées"
+    },
+    {
+      "id": "pt-282-carne-de-porco-a-alentejana-pickles",
+      "etape": 1,
+      "avant": "Couper le porc en cubes de 3 cm et le mariner avec le vin, l’ail écrasé, le laurier et la massa de pimentão toute une nuit; faire dégorger les palourdes 2 heures; peler et couper les pommes de terre en dés. Préparer à part légumes au vinaigre (pickles).",
+      "apres": "Couper le porc en cubes de 3 cm et le mariner avec le vin, l’ail écrasé, le laurier et la massa de pimentão toute une nuit; peler et couper les pommes de terre en dés. Préparer à part légumes au vinaigre (pickles).",
+      "raison": "palourdes retirées"
+    },
+    {
+      "id": "pt-282-carne-de-porco-a-alentejana-pickles",
+      "etape": 3,
+      "avant": "Ajouter les coquillages prévus, couvrir et cuire 5 minutes jusqu’à ce qu’ils s’ouvrent; incorporer les pommes de terre frites et la coriandre hachée.",
+      "apres": "Incorporer à la viande les pommes de terre frites et la coriandre hachée.",
+      "raison": "palourdes retirées"
+    },
+    {
+      "id": "pt-283-carne-de-porco-a-alentejana-forno",
+      "etape": 3,
+      "avant": "Frire les dés de pommes de terre 8 minutes dans l’huile de tournesol à 175 °C et les égoutter, sauf pour la version au four. Égoutter la viande en gardant la marinade, la dorer 10 minutes dans le saindoux bien chaud, verser la marinade et laisser réduire 10 minutes.",
+      "apres": "Égoutter la viande en gardant la marinade, la dorer 10 minutes dans le saindoux bien chaud, verser la marinade et laisser réduire 10 minutes.",
+      "raison": "huile de tournesol retirée"
+    },
+    {
+      "id": "pt-283-carne-de-porco-a-alentejana-forno",
+      "etape": 4,
+      "avant": "Ajouter les coquillages prévus, couvrir et cuire 5 minutes jusqu’à ce qu’ils s’ouvrent; incorporer les pommes de terre frites et la coriandre hachée.",
+      "apres": "Ajouter les coquillages prévus, couvrir et cuire 5 minutes jusqu’à ce qu’ils s’ouvrent; incorporer les pommes de terre rôties et la coriandre hachée.",
+      "raison": "friture supprimée"
+    },
+    {
+      "id": "pt-290-carne-de-porco-a-alentejana-mexilhao",
+      "etape": 1,
+      "avant": "Couper le porc en cubes de 3 cm et le mariner avec le vin, l’ail écrasé, le laurier et la massa de pimentão toute une nuit; faire dégorger les palourdes 2 heures; peler et couper les pommes de terre en dés. Préparer à part moules de bouchot.",
+      "apres": "Couper le porc en cubes de 3 cm et le mariner avec le vin, l’ail écrasé, le laurier et la massa de pimentão toute une nuit; gratter et ébarber les moules; peler et couper les pommes de terre en dés. Préparer à part moules de bouchot.",
+      "raison": "palourdes retirées"
+    },
+    {
+      "id": "pt-293-rojoes-sarrabulho",
+      "etape": 1,
+      "avant": "Couper l’épaule en cubes de 4 cm et la mariner une nuit avec le vin, l’ail écrasé, le laurier, le paprika, le sel et le poivre; peler les pommes de terre et les couper en dés. Préparer à part riz long, sang de porc cuit, bouillon de volaille, clous de girofle.",
+      "apres": "Couper l’épaule en cubes de 4 cm et la mariner une nuit avec le vin, l’ail écrasé, le laurier, le paprika, le sel et le poivre. Préparer à part riz long, sang de porc cuit, bouillon de volaille, clous de girofle.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-293-rojoes-sarrabulho",
+      "etape": 3,
+      "avant": "Découvrir et laisser frire les rojões dans leur graisse 10 minutes en les retournant jusqu’à ce qu’ils soient bien dorés; rissoler les dés de pommes de terre, s’ils sont prévus, dans une partie de cette graisse 20 minutes.",
+      "apres": "Découvrir et laisser frire les rojões dans leur graisse 10 minutes en les retournant jusqu’à ce qu’ils soient bien dorés.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-316-empadao-arroz",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre pelées 20 minutes à l’eau salée, les écraser avec le lait chaud, le beurre et la muscade. Émincer l’oignon et l’ail. Préparer à part riz rond carolino, cuisses de poulet, chouriço de porc, bouillon de volaille.",
+      "apres": "Émincer l’oignon et l’ail. Préparer à part riz rond carolino, cuisses de poulet, chouriço de porc, bouillon de volaille.",
+      "raison": "purée retirée"
+    },
+    {
+      "id": "pt-316-empadao-arroz",
+      "etape": 4,
+      "avant": "Préchauffer le four à 200 °C. Étaler la moitié de la purée dans un plat à gratin huilé, couvrir de farce, recouvrir du reste de purée, lisser, rayer à la fourchette et badigeonner de jaune d’œuf battu; cuire 25 minutes jusqu’à une surface bien dorée.",
+      "apres": "Préchauffer le four à 200 °C. Étaler la moitié du riz dans un plat à gratin huilé, couvrir de farce, recouvrir du reste de riz, lisser, rayer à la fourchette et badigeonner de jaune d’œuf battu; cuire 25 minutes jusqu’à une surface bien dorée.",
+      "raison": "purée retirée"
+    },
+    {
+      "id": "pt-325-bacalhau-com-natas-batata-cozida",
+      "etape": 3,
+      "avant": "Frire les dés de pommes de terre en deux fois dans l’huile de tournesol chaude jusqu’à ce qu’ils soient blonds, les égoutter. Faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive, ajouter la morue et remuer 3 minutes. Préparer la béchamel avec le beurre, la farine et le lait, la cuire 5 minutes, puis ajouter la moitié de la crème, la muscade et le poivre.",
+      "apres": "Faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive, ajouter la morue et remuer 3 minutes. Préparer la béchamel avec le beurre, la farine et le lait, la cuire 5 minutes, puis ajouter la moitié de la crème, la muscade et le poivre.",
+      "raison": "huile de tournesol retirée"
+    },
+    {
+      "id": "pt-326-bacalhau-com-natas-batata-palha",
+      "etape": 1,
+      "avant": "Pocher la morue 5 minutes dans l’eau frémissante avec le laurier, l’effeuiller en retirant peau et arêtes. Couper les pommes de terre en petits dés et émincer les oignons. Préparer à part pommes de terre allumettes du commerce.",
+      "apres": "Pocher la morue 5 minutes dans l’eau frémissante avec le laurier, l’effeuiller en retirant peau et arêtes. Émincer les oignons. Préparer à part pommes de terre allumettes du commerce.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-326-bacalhau-com-natas-batata-palha",
+      "etape": 2,
+      "avant": "Frire les dés de pommes de terre en deux fois dans l’huile de tournesol chaude jusqu’à ce qu’ils soient blonds, les égoutter. Faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive, ajouter la morue et remuer 3 minutes. Préparer la béchamel avec le beurre, la farine et le lait, la cuire 5 minutes, puis ajouter la moitié de la crème, la muscade et le poivre.",
+      "apres": "Faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive, ajouter la morue et remuer 3 minutes. Préparer la béchamel avec le beurre, la farine et le lait, la cuire 5 minutes, puis ajouter la moitié de la crème, la muscade et le poivre.",
+      "raison": "pommes de terre et huile de tournesol retirées"
+    },
+    {
+      "id": "pt-330-bacalhau-com-natas-light",
+      "etape": 3,
+      "avant": "Frire les dés de pommes de terre en deux fois dans l’huile de tournesol chaude jusqu’à ce qu’ils soient blonds, les égoutter. Faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive, ajouter la morue et remuer 3 minutes. Préparer la béchamel avec le beurre, la farine et le lait, la cuire 5 minutes, puis ajouter la moitié de la crème, la muscade et le poivre.",
+      "apres": "Faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive, ajouter la morue et remuer 3 minutes. Préparer la béchamel avec le beurre, la farine et le lait, la cuire 5 minutes, puis ajouter la moitié de la crème, la muscade et le poivre.",
+      "raison": "huile de tournesol retirée"
+    },
+    {
+      "id": "pt-349-salada-de-feijao-frade-coentros",
+      "etape": 1,
+      "avant": "Faire tremper les haricots une nuit dans l’eau froide, puis hacher finement l’oignon, l’ail et le persil. Préparer à part coriandre fraîche.",
+      "apres": "Faire tremper les haricots une nuit dans l’eau froide, puis hacher finement l’oignon et l’ail. Préparer à part coriandre fraîche.",
+      "raison": "persil retiré"
+    },
+    {
+      "id": "pt-349-salada-de-feijao-frade-coentros",
+      "etape": 3,
+      "avant": "Assaisonner les haricots encore tièdes avec l’oignon, l’ail, l’huile d’olive, le vinaigre, le sel et le poivre, mélanger délicatement puis parsemer de persil.",
+      "apres": "Assaisonner les haricots encore tièdes avec l’oignon, l’ail, l’huile d’olive, le vinaigre, le sel et le poivre, mélanger délicatement.",
+      "raison": "persil retiré"
+    },
+    {
+      "id": "pt-352-francesinha-frango",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et poulet, refermer avec les autres tranches.",
+      "raison": "steaks de bœuf retirés"
+    },
+    {
+      "id": "pt-353-francesinha-vegetariana",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Sur quatre tranches de pain, répartir les légumes poêlés, refermer avec les autres tranches.",
+      "raison": "viandes retirées"
+    },
+    {
+      "id": "pt-354-francesinha-peixe",
+      "etape": 1,
+      "avant": "Pour la sauce, faire fondre l’oignon et l’ail hachés dans le beurre, ajouter concentré, laurier, piment, bière, Porto et bouillon, mijoter 20 minutes, mixer et lier à la fécule délayée. Préparer à part filets de merlu, fumet de poisson, farine de blé pour paner.",
+      "apres": "Pour la sauce, faire fondre l’oignon et l’ail hachés dans le beurre, ajouter concentré, laurier, piment, bière, Porto et fumet de poisson, mijoter 20 minutes, mixer et lier à la fécule délayée. Préparer à part filets de merlu, fumet de poisson, farine de blé pour paner.",
+      "raison": "bouillon de bœuf retiré : la sauce se monte au fumet de poisson"
+    },
+    {
+      "id": "pt-354-francesinha-peixe",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Sur quatre tranches de pain, poser les filets de merlu dorés, refermer avec les autres tranches.",
+      "raison": "viandes retirées"
+    },
+    {
+      "id": "pt-356-francesinha-sem-salsicha",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Saisir les steaks 1 minute par face dans une poêle très chaude. Sur quatre tranches de pain, superposer deux tranches de jambon et le steak, refermer avec les autres tranches.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "pt-357-francesinha-polvo",
+      "etape": 1,
+      "avant": "Pour la sauce, faire fondre l’oignon et l’ail hachés dans le beurre, ajouter concentré, laurier, piment, bière, Porto et bouillon, mijoter 20 minutes, mixer et lier à la fécule délayée. Préparer à part poulpe cuit, fumet de poisson, huile d’olive pour le poulpe.",
+      "apres": "Pour la sauce, faire fondre l’oignon et l’ail hachés dans le beurre, ajouter concentré, laurier, piment, bière, Porto et fumet de poisson, mijoter 20 minutes, mixer et lier à la fécule délayée. Préparer à part poulpe cuit, fumet de poisson, huile d’olive pour le poulpe.",
+      "raison": "bouillon de bœuf retiré : la sauce se monte au fumet de poisson"
+    },
+    {
+      "id": "pt-357-francesinha-polvo",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Sur quatre tranches de pain, répartir le poulpe grillé, refermer avec les autres tranches.",
+      "raison": "viandes retirées"
+    },
+    {
+      "id": "pt-358-francesinha-camarao",
+      "etape": 1,
+      "avant": "Pour la sauce, faire fondre l’oignon et l’ail hachés dans le beurre, ajouter concentré, laurier, piment, bière, Porto et bouillon, mijoter 20 minutes, mixer et lier à la fécule délayée. Préparer à part crevettes décortiquées, fumet de poisson, ail pour les crevettes.",
+      "apres": "Pour la sauce, faire fondre l’oignon et l’ail hachés dans le beurre, ajouter concentré, laurier, piment, bière, Porto et fumet de poisson, mijoter 20 minutes, mixer et lier à la fécule délayée. Préparer à part crevettes décortiquées, fumet de poisson, ail pour les crevettes.",
+      "raison": "bouillon de bœuf retiré : la sauce se monte au fumet de poisson"
+    },
+    {
+      "id": "pt-358-francesinha-camarao",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Sur quatre tranches de pain, répartir les crevettes sautées, refermer avec les autres tranches.",
+      "raison": "viandes retirées"
+    },
+    {
+      "id": "pt-359-francesinha-peru",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et dinde, refermer avec les autres tranches.",
+      "raison": "steaks de bœuf retirés"
+    },
+    {
+      "id": "pt-360-francesinha-poveira",
+      "etape": 3,
+      "avant": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Sur quatre tranches de pain, superposer jambon, saucisse et steak, refermer avec les autres tranches.",
+      "apres": "Saisir les steaks 1 minute par face dans une poêle très chaude, fendre les saucisses en deux et les griller 4 minutes. Garnir les petits pains fendus de jambon, de saucisse et de steak, puis les refermer.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "pt-364-prego-bolo-do-caco",
+      "etape": 3,
+      "avant": "Ouvrir les petits pains, les passer 2 minutes au four chaud et tremper légèrement leur mie dans le jus de cuisson.",
+      "apres": "Ouvrir les bolos do caco, les passer 2 minutes au four chaud et tremper légèrement leur mie dans le jus de cuisson.",
+      "raison": "petits pains papo-seco retirés"
+    },
+    {
+      "id": "pt-366-prego-porco",
+      "etape": 1,
+      "avant": "Aplatir les tranches de bœuf au rouleau entre deux feuilles de papier, les frotter d’ail écrasé avec le gros sel, les poser dans un plat avec le laurier, le vin blanc et l’huile et laisser mariner 30 minutes. Préparer à part escalopes de porc fines.",
+      "apres": "Aplatir les escalopes de porc au rouleau entre deux feuilles de papier, les frotter d’ail écrasé avec le gros sel, les poser dans un plat avec le laurier, le vin blanc et l’huile et laisser mariner 30 minutes. Préparer à part escalopes de porc fines.",
+      "raison": "bœuf retiré"
+    },
+    {
+      "id": "pt-367-prego-peru",
+      "etape": 1,
+      "avant": "Aplatir les tranches de bœuf au rouleau entre deux feuilles de papier, les frotter d’ail écrasé avec le gros sel, les poser dans un plat avec le laurier, le vin blanc et l’huile et laisser mariner 30 minutes. Préparer à part escalopes de dinde fines.",
+      "apres": "Aplatir les escalopes de dinde au rouleau entre deux feuilles de papier, les frotter d’ail écrasé avec le gros sel, les poser dans un plat avec le laurier, le vin blanc et l’huile et laisser mariner 30 minutes. Préparer à part escalopes de dinde fines.",
+      "raison": "bœuf retiré"
+    },
+    {
+      "id": "pt-385-arroz-de-cabidela-sem-sangue",
+      "etape": 1,
+      "avant": "Mélanger le sang au vinaigre et le garder au frais. Émincer l’oignon, hacher l’ail et saler les morceaux de volaille. Préparer à part concentré de tomate, vinaigre de vin rouge pour finir.",
+      "apres": "Émincer l’oignon, hacher l’ail et saler les morceaux de volaille. Préparer à part concentré de tomate, vinaigre de vin rouge pour finir.",
+      "raison": "sang retiré"
+    },
+    {
+      "id": "pt-385-arroz-de-cabidela-sem-sangue",
+      "etape": 4,
+      "avant": "Hors du feu, verser le sang vinaigré en filet en remuant sans arrêt, remettre 1 minute sur feu très doux sans laisser bouillir pour que la sauce épaississe sans grumeler.",
+      "apres": "Hors du feu, verser le vinaigre en filet en remuant sans arrêt, puis remettre 1 minute sur feu très doux sans laisser bouillir.",
+      "raison": "sang retiré"
+    },
+    {
+      "id": "pt-405-caldo-verde-espinafres",
+      "etape": 1,
+      "avant": "Peler les pommes de terre et les couper en morceaux, émincer l’oignon et l’ail, rouler les feuilles de chou en cigare et les trancher en lanières de 1 à 2 mm. Préparer à part épinards frais.",
+      "apres": "Peler les pommes de terre et les couper en morceaux, émincer l’oignon et l’ail. Préparer à part épinards frais.",
+      "raison": "chou retiré"
+    },
+    {
+      "id": "pt-405-caldo-verde-espinafres",
+      "etape": 4,
+      "avant": "Porter le velouté à ébullition, y plonger le chou émincé et cuire 4 à 5 minutes à découvert seulement, pour qu’il reste vert vif et légèrement croquant.",
+      "apres": "Porter le velouté à ébullition, y plonger les épinards ciselés et cuire 2 minutes à découvert seulement, pour qu’ils restent vert vif.",
+      "raison": "chou retiré"
+    },
+    {
+      "id": "pt-406-caldo-verde-grelos",
+      "etape": 1,
+      "avant": "Peler les pommes de terre et les couper en morceaux, émincer l’oignon et l’ail, rouler les feuilles de chou en cigare et les trancher en lanières de 1 à 2 mm. Préparer à part grelos (pousses de navet).",
+      "apres": "Peler les pommes de terre et les couper en morceaux, émincer l’oignon et l’ail. Préparer à part grelos (pousses de navet).",
+      "raison": "chou retiré"
+    },
+    {
+      "id": "pt-406-caldo-verde-grelos",
+      "etape": 4,
+      "avant": "Porter le velouté à ébullition, y plonger le chou émincé et cuire 4 à 5 minutes à découvert seulement, pour qu’il reste vert vif et légèrement croquant.",
+      "apres": "Porter le velouté à ébullition, y plonger les grelos émincés et cuire 6 minutes à découvert seulement, pour qu’ils restent vert vif et légèrement croquants.",
+      "raison": "chou retiré"
+    },
+    {
+      "id": "pt-412-canja-de-galinha-massinhas",
+      "etape": 4,
+      "avant": "Remettre le bouillon sur le feu, y verser le riz et le cuire 15 minutes à petit bouillon jusqu’à ce qu’il soit fondant, puis ajouter la chair effilochée et poivrer.",
+      "apres": "Remettre le bouillon sur le feu, y verser les massinhas et les cuire 6 à 8 minutes à petit bouillon jusqu’à ce qu’elles soient tendres, puis ajouter la chair effilochée et poivrer.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "pt-437-sopa-da-pedra-vegetariana",
+      "etape": 3,
+      "avant": "Cuire les haricots égouttés 1 heure dans l’eau avec le laurier, l’oignon, l’ail, l’huile d’olive et le chouriço entier, jusqu’à ce qu’ils soient tendres; sortir le chouriço et le couper en rondelles.",
+      "apres": "Cuire les haricots égouttés 1 heure dans l’eau avec le laurier, l’oignon, l’ail, l’huile d’olive et le paprika, jusqu’à ce qu’ils soient tendres.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-437-sopa-da-pedra-vegetariana",
+      "etape": 4,
+      "avant": "Ajouter pommes de terre, carotte, chou et sel, cuire encore 25 minutes, puis remettre le chouriço et la coriandre ciselée et laisser reposer 5 minutes hors du feu.",
+      "apres": "Ajouter pommes de terre, navet, carotte, chou et sel, cuire encore 25 minutes, puis ajouter la coriandre ciselée et laisser reposer 5 minutes hors du feu.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-438-sopa-da-pedra-grao",
+      "etape": 1,
+      "avant": "La veille, mettre les haricots à tremper dans un grand volume d’eau froide. Le jour même, les égoutter, émincer l’oignon et l’ail, couper pommes de terre et carotte en dés, émincer le chou. Préparer à part pois chiches secs.",
+      "apres": "La veille, mettre les pois chiches à tremper dans un grand volume d’eau froide. Le jour même, les égoutter, émincer l’oignon et l’ail, couper pommes de terre et carotte en dés, émincer le chou. Préparer à part pois chiches secs.",
+      "raison": "haricots rouges retirés"
+    },
+    {
+      "id": "pt-438-sopa-da-pedra-grao",
+      "etape": 3,
+      "avant": "Cuire les haricots égouttés 1 heure dans l’eau avec le laurier, l’oignon, l’ail, l’huile d’olive et le chouriço entier, jusqu’à ce qu’ils soient tendres; sortir le chouriço et le couper en rondelles.",
+      "apres": "Cuire les pois chiches égouttés 1 heure 30 dans l’eau avec le laurier, l’oignon, l’ail, l’huile d’olive et le chouriço entier, jusqu’à ce qu’ils soient tendres; sortir le chouriço et le couper en rondelles.",
+      "raison": "haricots rouges retirés"
+    },
+    {
+      "id": "pt-448-acorda-alentejana-sem-ovo",
+      "etape": 2,
+      "avant": "Piler au mortier l’ail, la coriandre et le gros sel jusqu’à obtenir une pâte verte, puis y incorporer l’huile d’olive et la répartir au fond d’une soupière; porter l’eau à ébullition et y pocher les œufs 3 minutes, puis les sortir à l’écumoire.",
+      "apres": "Piler au mortier l’ail, la coriandre et le gros sel jusqu’à obtenir une pâte verte, puis y incorporer l’huile d’olive et la répartir au fond d’une soupière; porter l’eau à ébullition.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "pt-448-acorda-alentejana-sem-ovo",
+      "etape": 3,
+      "avant": "Verser l’eau bouillante de pochage sur la pâte d’ail, mélanger, ajouter les tranches de pain et laisser gonfler 2 minutes à couvert.",
+      "apres": "Verser l’eau bouillante sur la pâte d’ail, mélanger, ajouter les tranches de pain et laisser gonfler 2 minutes à couvert.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "pt-448-acorda-alentejana-sem-ovo",
+      "etape": 4,
+      "avant": "Supprimer les œufs et servir l’açorda avec des olives noires à côté, comme le faisaient les travailleurs des champs, ou en accompagnement d’une sardine grillée.",
+      "apres": "Supprimer les œufs et servir l’açorda avec des olives noires à côté, comme le faisaient les travailleurs des champs.",
+      "raison": "fiche végétalienne : sardine"
+    },
+    {
+      "id": "pt-448-acorda-alentejana-sem-ovo",
+      "etape": 6,
+      "avant": "Servir l’açorda alentejana sans œuf, aux olives aussitôt dans des assiettes creuses, un œuf poché posé sur le pain imbibé.",
+      "apres": "Servir l’açorda alentejana sans œuf, aux olives aussitôt dans des assiettes creuses, le pain bien imbibé.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "pt-464-bacalhau-a-gomes-de-sa-sem-ovos",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre en robe des champs 20 minutes et les œufs 10 minutes dans l’eau, puis les peler et les couper en rondelles; émincer les oignons et l’ail. Préparer à part feuilles de laurier.",
+      "apres": "Cuire les pommes de terre en robe des champs 20 minutes dans l’eau, puis les peler et les couper en rondelles; émincer les oignons et l’ail. Préparer à part feuilles de laurier.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "pt-464-bacalhau-a-gomes-de-sa-sem-ovos",
+      "etape": 4,
+      "avant": "Verser le tout dans un plat à four, enfourner 20 minutes à 200 °C jusqu’à ce que le dessus dore, puis disposer les rondelles d’œufs durs et les olives.",
+      "apres": "Verser le tout dans un plat à four, enfourner 20 minutes à 200 °C jusqu’à ce que le dessus dore, puis disposer les olives.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "pt-468-bacalhau-a-gomes-de-sa-batata-doce",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre en robe des champs 20 minutes et les œufs 10 minutes dans l’eau, puis les peler et les couper en rondelles; émincer les oignons et l’ail. Préparer à part patate douce.",
+      "apres": "Cuire les œufs 10 minutes dans l’eau, puis les écaler et les couper en rondelles; émincer les oignons et l’ail. Préparer à part patate douce.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-468-bacalhau-a-gomes-de-sa-batata-doce",
+      "etape": 3,
+      "avant": "Pocher la morue 8 minutes, l’effeuiller en retirant peau et arêtes; faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive sans coloration, ajouter la morue et les pommes de terre, poivrer et mélanger délicatement.",
+      "apres": "Pocher la morue 8 minutes, l’effeuiller en retirant peau et arêtes; faire fondre les oignons et l’ail 10 minutes dans l’huile d’olive sans coloration, ajouter la morue et la patate douce, poivrer et mélanger délicatement.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-480-caldeirada-de-peixe-coentros",
+      "etape": 3,
+      "avant": "Dans une grande cocotte, monter des couches successives : oignons, tomates, poivron, pommes de terre puis poisson, en répétant et en parsemant ail, persil, laurier et paprika; arroser d’huile d’olive et de vin blanc.",
+      "apres": "Dans une grande cocotte, monter des couches successives : oignons, tomates, poivron, pommes de terre puis poisson, en répétant et en parsemant ail, coriandre, laurier et paprika; arroser d’huile d’olive et de vin blanc.",
+      "raison": "persil retiré"
+    },
+    {
+      "id": "pt-483-polvo-a-lagareiro-batata-doce",
+      "etape": 1,
+      "avant": "Laver les pommes de terre sans les peler, les rouler dans le gros sel sur une plaque; émincer l’ail en lamelles. Préparer à part petites patates douces.",
+      "apres": "Laver les patates douces sans les peler, les rouler dans le gros sel sur une plaque; émincer l’ail en lamelles. Préparer à part petites patates douces.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-483-polvo-a-lagareiro-batata-doce",
+      "etape": 3,
+      "avant": "Plonger le poulpe trois fois dans l’eau bouillante puis l’y laisser cuire 45 à 50 minutes avec l’oignon et le laurier, sans sel, jusqu’à ce qu’une pointe de couteau s’enfonce facilement; pendant ce temps, rôtir les pommes de terre 40 minutes à 200 °C.",
+      "apres": "Plonger le poulpe trois fois dans l’eau bouillante puis l’y laisser cuire 45 à 50 minutes avec l’oignon et le laurier, sans sel, jusqu’à ce qu’une pointe de couteau s’enfonce facilement; pendant ce temps, rôtir les patates douces 35 minutes à 200 °C.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-483-polvo-a-lagareiro-batata-doce",
+      "etape": 4,
+      "avant": "Écraser chaque pomme de terre d’un coup de poing dans un torchon, découper le poulpe en tentacules, disposer le tout dans un plat, couvrir d’ail et d’huile d’olive et rôtir 15 minutes à 220 °C.",
+      "apres": "Écraser chaque patate douce d’un coup de poing dans un torchon, découper le poulpe en tentacules, disposer le tout dans un plat, couvrir d’ail et d’huile d’olive et rôtir 15 minutes à 220 °C.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-494-pataniscas-de-bacalhau-cebolinho",
+      "etape": 1,
+      "avant": "Pocher la morue 6 minutes, l’égoutter et l’effilocher finement en ôtant peau et arêtes; hacher l’oignon et l’ail. Préparer à part oignons nouveaux.",
+      "apres": "Pocher la morue 6 minutes, l’égoutter et l’effilocher finement en ôtant peau et arêtes; hacher l’ail. Préparer à part oignons nouveaux.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "pt-494-pataniscas-de-bacalhau-cebolinho",
+      "etape": 3,
+      "avant": "Fouetter la farine, les œufs et le lait en une pâte épaisse et lisse, poivrer, puis incorporer la morue, l’oignon et l’ail; laisser reposer 15 minutes.",
+      "apres": "Fouetter la farine, les œufs et le lait en une pâte épaisse et lisse, poivrer, puis incorporer la morue, les oignons nouveaux et l’ail; laisser reposer 15 minutes.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "pt-514-febras-grelhadas-limao",
+      "etape": 1,
+      "avant": "Aplatir légèrement les tranches de porc au rouleau entre deux feuilles de papier, écraser l’ail et le mélanger au vin blanc, au paprika, au laurier émietté, à l’huile d’olive, au sel et au poivre; y retourner la viande et laisser mariner 30 minutes. Préparer à part citron, huile d’olive.",
+      "apres": "Aplatir légèrement les tranches de porc au rouleau entre deux feuilles de papier, écraser l’ail et le mélanger au jus de citron, au paprika, au laurier émietté, à l’huile d’olive, au sel et au poivre; y retourner la viande et laisser mariner 30 minutes. Préparer à part citron, huile d’olive.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "pt-544-favas-a-portuguesa-sem-carne",
+      "etape": 1,
+      "avant": "Hacher l’oignon et l’ail, couper le chouriço en rondelles, ciseler la coriandre en gardant les tiges à part. Préparer à part paprika fumé, tomate.",
+      "apres": "Hacher l’oignon et l’ail, ciseler la coriandre en gardant les tiges à part. Préparer à part paprika fumé, tomate.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-544-favas-a-portuguesa-sem-carne",
+      "etape": 3,
+      "avant": "Faire revenir le chouriço 3 minutes dans l’huile d’olive, ajouter l’oignon et l’ail et les faire fondre 5 minutes; verser les fèves, le laurier et les tiges de coriandre, mouiller avec le vin blanc et 2 dl d’eau, saler, poivrer et mijoter 25 minutes à couvert à feu doux.",
+      "apres": "Faire fondre l’oignon et l’ail 5 minutes dans l’huile d’olive; verser les fèves, le laurier et les tiges de coriandre, mouiller avec le vin blanc et 2 dl d’eau, saler, poivrer et mijoter 25 minutes à couvert à feu doux.",
+      "raison": "chouriço retiré"
+    },
+    {
+      "id": "pt-553-ervilhas-com-ovos-coentros",
+      "etape": 1,
+      "avant": "Émincer finement les oignons et l’ail, ciseler le persil. Préparer à part coriandre fraîche.",
+      "apres": "Émincer finement les oignons et l’ail, ciseler la coriandre. Préparer à part coriandre fraîche.",
+      "raison": "persil retiré"
+    },
+    {
+      "id": "pt-553-ervilhas-com-ovos-coentros",
+      "etape": 4,
+      "avant": "Creuser quatre puits dans les petits pois, y casser les œufs, couvrir et laisser pocher 5 à 6 minutes à feu doux; parsemer de persil ciselé.",
+      "apres": "Creuser quatre puits dans les petits pois, y casser les œufs, couvrir et laisser pocher 5 à 6 minutes à feu doux; parsemer de coriandre ciselée.",
+      "raison": "persil retiré"
+    },
+    {
+      "id": "pt-605-pasteis-de-bacalhau-patate-douce",
+      "etape": 1,
+      "avant": "Pocher la morue 5 minutes dans l’eau frémissante, l’égoutter, retirer peau et arêtes puis l’effilocher très finement dans un linge. Cuire les pommes de terre en robe des champs, les peler et les passer au presse-purée encore chaudes; hacher l’oignon très fin. Préparer à part patate douce, fécule de maïs.",
+      "apres": "Pocher la morue 5 minutes dans l’eau frémissante, l’égoutter, retirer peau et arêtes puis l’effilocher très finement dans un linge. Hacher l’oignon très fin. Préparer à part patate douce, fécule de maïs.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "pt-647-bifana-cerveja",
+      "etape": 1,
+      "avant": "Aplatir les escalopes au rouleau entre deux feuilles de papier, les mettre dans un plat avec l’ail écrasé, le vin blanc, le paprika, le laurier et le sel, et laisser mariner au moins 2 heures au réfrigérateur. Préparer à part bière blonde.",
+      "apres": "Aplatir les escalopes au rouleau entre deux feuilles de papier, les mettre dans un plat avec l’ail écrasé, la bière, le paprika, le laurier et le sel, et laisser mariner au moins 2 heures au réfrigérateur. Préparer à part bière blonde.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "pt-648-bifana-prato",
+      "etape": 3,
+      "avant": "Ouvrir les petits pains, les tremper rapidement côté mie dans la sauce, y glisser une ou deux escalopes bien chaudes et refermer.",
+      "apres": "Garder les escalopes bien chaudes dans leur sauce, à couvert, le temps de préparer la garniture.",
+      "raison": "petits pains retirés"
+    },
+    {
+      "id": "pt-648-bifana-prato",
+      "etape": 6,
+      "avant": "Servir la bifana en assiette aussitôt, brûlante, avec le reste de sauce à part pour y tremper le pain.",
+      "apres": "Servir la bifana en assiette aussitôt, brûlante, avec le reste de sauce à part pour y tremper les frites.",
+      "raison": "petits pains retirés"
+    },
+    {
+      "id": "pt-669-pastel-de-nata-quebrada",
+      "etape": 1,
+      "avant": "Rouler la pâte feuilletée serrée en boudin, le couper en 24 tronçons et foncer chaque moule à tartelette beurré en poussant la pâte du pouce depuis le centre jusqu’au bord. Préparer à part pâte brisée.",
+      "apres": "Beurrer 24 moules à tartelette. Préparer à part pâte brisée.",
+      "raison": "pâte feuilletée retirée"
+    },
+    {
+      "id": "pt-678-torta-enrolada-amendoa",
+      "etape": 3,
+      "avant": "Battre les œufs entiers avec le sucre et le sel au fouet électrique 10 minutes jusqu’à ce que le mélange blanchisse et triple de volume, puis incorporer délicatement la farine et la levure tamisées. Étaler sur la plaque et cuire 10 à 12 minutes, jusqu’à ce que le biscuit soit doré et souple.",
+      "apres": "Battre les œufs entiers avec le sucre et le sel au fouet électrique 10 minutes jusqu’à ce que le mélange blanchisse et triple de volume, puis incorporer délicatement la poudre d’amandes et la levure. Étaler sur la plaque et cuire 10 à 12 minutes, jusqu’à ce que le biscuit soit doré et souple.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "pt-704-arroz-doce-laranja",
+      "etape": 1,
+      "avant": "Rincer rapidement le riz, prélever le zeste de citron en ruban sans la peau blanche et chauffer le lait dans une casserole à part. Préparer à part zeste d’orange, jus d’orange.",
+      "apres": "Rincer rapidement le riz, prélever le zeste d’orange en ruban sans la peau blanche et chauffer le lait dans une casserole à part. Préparer à part zeste d’orange, jus d’orange.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "pt-704-arroz-doce-laranja",
+      "etape": 2,
+      "avant": "Porter l’eau à ébullition avec le sel, le zeste de citron et le bâton de cannelle, ajouter le riz et cuire 10 minutes à feu doux jusqu’à absorption; verser le lait chaud louche par louche en remuant souvent, et cuire 30 minutes à feu doux jusqu’à ce que le riz soit très tendre et nappé.",
+      "apres": "Porter l’eau à ébullition avec le sel, le zeste d’orange et le bâton de cannelle, ajouter le riz et cuire 10 minutes à feu doux jusqu’à absorption; verser le lait chaud louche par louche en remuant souvent, et cuire 30 minutes à feu doux jusqu’à ce que le riz soit très tendre et nappé.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "pt-708-arroz-doce-baunilha",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition avec le sel, le zeste de citron et le bâton de cannelle, ajouter le riz et cuire 10 minutes à feu doux jusqu’à absorption; verser le lait chaud louche par louche en remuant souvent, et cuire 30 minutes à feu doux jusqu’à ce que le riz soit très tendre et nappé.",
+      "apres": "Porter l’eau à ébullition avec le sel, le zeste de citron et la gousse de vanille, ajouter le riz et cuire 10 minutes à feu doux jusqu’à absorption; verser le lait chaud louche par louche en remuant souvent, et cuire 30 minutes à feu doux jusqu’à ce que le riz soit très tendre et nappé.",
+      "raison": "bâton de cannelle retiré"
+    },
+    {
+      "id": "pt-708-arroz-doce-baunilha",
+      "etape": 4,
+      "avant": "Hors du feu, retirer le zeste et le bâton de cannelle, ajouter le sucre et remuer 2 minutes à feu très doux jusqu’à ce qu’il soit fondu et que le riz redevienne crémeux.",
+      "apres": "Hors du feu, retirer le zeste et la gousse de vanille, ajouter le sucre et remuer 2 minutes à feu très doux jusqu’à ce qu’il soit fondu et que le riz redevienne crémeux.",
+      "raison": "bâton de cannelle retiré"
+    },
+    {
+      "id": "pt-718-leite-creme-sem-ovos",
+      "etape": 1,
+      "avant": "Délayer la fécule de maïs dans un verre de lait froid, fouetter les jaunes avec le sucre en poudre et le sel jusqu’à ce qu’ils blanchissent. Préparer à part fécule de maïs, curcuma.",
+      "apres": "Délayer la fécule de maïs dans un verre de lait froid, ajouter le sucre en poudre et le sel. Préparer à part fécule de maïs, curcuma.",
+      "raison": "jaunes d’œufs retirés"
+    },
+    {
+      "id": "pt-718-leite-creme-sem-ovos",
+      "etape": 3,
+      "avant": "Chauffer le reste du lait jusqu’au frémissement, le verser sur les jaunes en fouettant, ajouter la fécule délayée puis remettre le tout dans la casserole et cuire 8 minutes à feu doux sans cesser de remuer, jusqu’à ce que la crème nappe épaisse.",
+      "apres": "Chauffer le reste du lait jusqu’au frémissement, y verser la fécule délayée en fouettant et cuire 8 minutes à feu doux sans cesser de remuer, jusqu’à ce que la crème nappe épaisse.",
+      "raison": "jaunes d’œufs retirés"
+    },
+    {
+      "id": "pt-721-pudim-flan-laranja",
+      "etape": 3,
+      "avant": "Battre les œufs avec le sucre en poudre sans faire mousser, ajouter le lait tiède infusé avec le zeste de citron puis filtrer l’appareil au chinois directement dans le moule caramélisé.",
+      "apres": "Battre les œufs avec le sucre en poudre sans faire mousser, ajouter le jus d’orange avec le zeste d’orange puis filtrer l’appareil au chinois directement dans le moule caramélisé.",
+      "raison": "lait et zeste de citron retirés"
+    },
+    {
+      "id": "pt-730-pudim-flan-abade-priscos",
+      "etape": 3,
+      "avant": "Battre les œufs avec le sucre en poudre sans faire mousser, ajouter le lait tiède infusé avec le zeste de citron puis filtrer l’appareil au chinois directement dans le moule caramélisé.",
+      "apres": "Battre les jaunes sans faire mousser, ajouter le sirop tiède et le porto puis filtrer l’appareil au chinois directement dans le moule caramélisé.",
+      "raison": "œufs, lait et sucre en poudre retirés"
+    },
+    {
+      "id": "pt-742-aletria-laranja",
+      "etape": 1,
+      "avant": "Chauffer le lait avec le zeste de citron et le bâton de cannelle, et porter l’eau salée à ébullition dans une autre casserole. Préparer à part zeste d’orange, jus d’orange.",
+      "apres": "Chauffer le lait avec le zeste d’orange et le bâton de cannelle, et porter l’eau salée à ébullition dans une autre casserole. Préparer à part zeste d’orange, jus d’orange.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "pt-743-aletria-sem-ovos",
+      "etape": 4,
+      "avant": "Retirer le zeste et la cannelle, battre les jaunes avec une louche du mélange chaud puis les verser dans la casserole et cuire 2 minutes à feu très doux sans bouillir, jusqu’à ce que la crème nappe.",
+      "apres": "Retirer le zeste et la cannelle, puis remuer 2 minutes à feu très doux sans bouillir, jusqu’à ce que la crème nappe.",
+      "raison": "jaunes d’œufs retirés"
+    },
+    {
+      "id": "pt-748-aletria-baunilha",
+      "etape": 1,
+      "avant": "Chauffer le lait avec le zeste de citron et le bâton de cannelle, et porter l’eau salée à ébullition dans une autre casserole. Préparer à part gousse de vanille.",
+      "apres": "Chauffer le lait avec le zeste de citron et la gousse de vanille fendue, et porter l’eau salée à ébullition dans une autre casserole. Préparer à part gousse de vanille.",
+      "raison": "bâton de cannelle retiré"
+    },
+    {
+      "id": "pt-748-aletria-baunilha",
+      "etape": 4,
+      "avant": "Retirer le zeste et la cannelle, battre les jaunes avec une louche du mélange chaud puis les verser dans la casserole et cuire 2 minutes à feu très doux sans bouillir, jusqu’à ce que la crème nappe.",
+      "apres": "Retirer le zeste et la vanille, battre les jaunes avec une louche du mélange chaud puis les verser dans la casserole et cuire 2 minutes à feu très doux sans bouillir, jusqu’à ce que la crème nappe.",
+      "raison": "bâton de cannelle retiré"
+    },
+    {
+      "id": "pt-750-aletria-vegetal",
+      "etape": 1,
+      "avant": "Chauffer le lait avec le zeste de citron et le bâton de cannelle, et porter l’eau salée à ébullition dans une autre casserole. Préparer à part lait d’avoine, huile de tournesol, fécule de maïs.",
+      "apres": "Chauffer le lait d’avoine avec le zeste de citron et le bâton de cannelle, et porter l’eau salée à ébullition dans une autre casserole. Préparer à part lait d’avoine, huile de tournesol, fécule de maïs.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "pt-750-aletria-vegetal",
+      "etape": 3,
+      "avant": "Cuire les vermicelles 3 minutes dans l’eau bouillante salée, ajouter le lait chaud aromatisé et le beurre, puis cuire 10 minutes à feu doux en remuant jusqu’à ce que le lait soit en grande partie absorbé; ajouter le sucre.",
+      "apres": "Cuire les vermicelles 3 minutes dans l’eau bouillante salée, ajouter le lait d’avoine chaud aromatisé et l’huile, puis cuire 10 minutes à feu doux en remuant jusqu’à ce que le lait d’avoine soit en grande partie absorbé; ajouter le sucre.",
+      "raison": "lait et beurre retirés"
+    },
+    {
+      "id": "pt-750-aletria-vegetal",
+      "etape": 4,
+      "avant": "Retirer le zeste et la cannelle, battre les jaunes avec une louche du mélange chaud puis les verser dans la casserole et cuire 2 minutes à feu très doux sans bouillir, jusqu’à ce que la crème nappe.",
+      "apres": "Retirer le zeste et la cannelle, verser la fécule délayée dans un peu d’eau froide et cuire 2 minutes à feu très doux sans bouillir, jusqu’à ce que la crème nappe.",
+      "raison": "jaunes d’œufs retirés"
+    },
+    {
+      "id": "pt-755-salame-de-chocolate-branco",
+      "etape": 3,
+      "avant": "Faire fondre le chocolat et le beurre au bain-marie, retirer du feu, fouetter le sucre et le cacao puis les œufs un à un jusqu’à un mélange lisse et brillant; ajouter les biscuits et mélanger pour bien les enrober.",
+      "apres": "Faire fondre le chocolat blanc et le beurre au bain-marie, retirer du feu, fouetter le sucre puis les œufs un à un jusqu’à un mélange lisse et brillant; ajouter les biscuits et mélanger pour bien les enrober.",
+      "raison": "cacao et chocolat noir retirés"
+    },
+    {
+      "id": "pt-756-salame-de-chocolate-sem-ovos",
+      "etape": 3,
+      "avant": "Faire fondre le chocolat et le beurre au bain-marie, retirer du feu, fouetter le sucre et le cacao puis les œufs un à un jusqu’à un mélange lisse et brillant; ajouter les biscuits et mélanger pour bien les enrober.",
+      "apres": "Faire fondre le chocolat et le beurre au bain-marie, retirer du feu, fouetter le sucre et le cacao puis la crème chaude jusqu’à un mélange lisse et brillant; ajouter les biscuits et mélanger pour bien les enrober.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "pt-773-bolo-de-bolacha-laranja",
+      "etape": 1,
+      "avant": "Préparer le café, le sucrer avec le sucre en poudre et le laisser refroidir; garder 6 biscuits pour la décoration. Préparer à part jus d’orange, zeste d’orange.",
+      "apres": "Sucrer le jus d’orange avec le sucre en poudre et le laisser refroidir; garder 6 biscuits pour la décoration. Préparer à part jus d’orange, zeste d’orange.",
+      "raison": "café retiré"
+    },
+    {
+      "id": "pt-773-bolo-de-bolacha-laranja",
+      "etape": 4,
+      "avant": "Tremper rapidement chaque biscuit dans le café, en poser une couche sur le plat, couvrir de crème et répéter jusqu’à épuisement; masquer le dessus et les bords de crème et parsemer des biscuits réservés émiettés.",
+      "apres": "Tremper rapidement chaque biscuit dans le jus d’orange, en poser une couche sur le plat, couvrir de crème et répéter jusqu’à épuisement; masquer le dessus et les bords de crème et parsemer des biscuits réservés émiettés.",
+      "raison": "café retiré"
+    },
+    {
+      "id": "pt-773-bolo-de-bolacha-laranja",
+      "etape": 6,
+      "avant": "Réfrigérer le gâteau aux biscuits à l’orange une nuit, puis le couper en carrés et le servir bien frais avec un café.",
+      "apres": "Réfrigérer le gâteau aux biscuits à l’orange une nuit, puis le couper en carrés et le servir bien frais.",
+      "raison": "café retiré"
+    },
+    {
+      "id": "pt-776-bolo-de-bolacha-natas",
+      "etape": 3,
+      "avant": "Fouetter le beurre mou avec le sucre glace 5 minutes jusqu’à ce qu’il soit blanc et mousseux, puis ajouter les jaunes un à un en fouettant jusqu’à une crème lisse.",
+      "apres": "Fouetter la crème bien froide avec le sucre glace et la vanille 5 minutes jusqu’à une chantilly ferme et lisse.",
+      "raison": "beurre et jaunes d’œufs retirés"
+    },
+    {
+      "id": "pt-777-bolo-de-bolacha-doce-leite",
+      "etape": 3,
+      "avant": "Fouetter le beurre mou avec le sucre glace 5 minutes jusqu’à ce qu’il soit blanc et mousseux, puis ajouter les jaunes un à un en fouettant jusqu’à une crème lisse.",
+      "apres": "Fouetter le beurre mou avec la confiture de lait 5 minutes jusqu’à ce qu’il soit lisse et mousseux, puis ajouter les jaunes un à un en fouettant jusqu’à une crème lisse.",
+      "raison": "sucre glace retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "pt-372-chanfana-borrego",
+      "raison": "« la viande » désigne l’épaule d’agneau ; aucune étape ne cite la chèvre hors du remplacement"
+    },
+    {
+      "id": "pt-373-chanfana-carneiro",
+      "raison": "« la viande » désigne l’épaule de mouton ; aucune étape ne cite la chèvre hors du remplacement"
+    },
+    {
+      "id": "pt-374-chanfana-vaca",
+      "raison": "« la viande » désigne le paleron de bœuf ; aucune étape ne cite la chèvre hors du remplacement"
+    },
+    {
+      "id": "pt-375-chanfana-porco",
+      "raison": "« la viande » désigne l’échine de porc ; aucune étape ne cite la chèvre hors du remplacement"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 3,
+    "retirees": 0,
+    "note": "Ajout de la correction de l’étape 1 (« bouillon » → « fumet de poisson ») pour pt-354, pt-357 et pt-358, où le bouillon de bœuf est retiré ; tournure de l’étape 6 de pt-448 reformulée. Les autres corrections et les 4 fiches chanfana inchangées sont validées."
+  }
+}

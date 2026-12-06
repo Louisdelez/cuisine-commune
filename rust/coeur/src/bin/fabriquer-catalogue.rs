@@ -6,7 +6,7 @@
 //! - `<CC>.fiches.json` : les fiches complètes, chargées à l’ouverture d’une recette et en
 //!   arrière-plan pour le hors-ligne ;
 //!
-//! en appliquant la liste rejouable des corrections d’étapes (`donnees/corrections-etapes/*.json`,
+//! en appliquant la liste rejouable des corrections d’étapes (`coeur/donnees/corrections-etapes/*.json`,
 //! relues) : chaque correction vérifie que le texte d’origine n’a pas changé.
 //!
 //!   cargo run --release -p cuisine-coeur --bin fabriquer-catalogue -- <donnees> <sortie>
@@ -48,13 +48,13 @@ fn corrections(dossier: &Path) -> HashMap<String, Vec<(usize, String, String)>> 
 fn main() {
     let args: Vec<String> = std::env::args().collect();
     let donnees = PathBuf::from(args.get(1).map_or("rust/donnees", String::as_str));
-    let sortie = PathBuf::from(args.get(2).map_or("rust/appli/public/catalogue", String::as_str));
+    let sortie = PathBuf::from(args.get(2).map_or("rust/appli/dist/catalogue", String::as_str));
     fs::create_dir_all(&sortie).expect("dossier de sortie");
 
     let index = lire(&donnees.join("catalogue/empreintes.json"));
     let images_pays = lire(&donnees.join("images-pays.json"));
     let images = images_pays["images"].as_object().expect("images");
-    let mut a_corriger = corrections(&donnees.join("corrections-etapes"));
+    let mut a_corriger = corrections(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("donnees/corrections-etapes"));
     let nb_corrections: usize = a_corriger.values().map(Vec::len).sum();
 
     let mut fichiers = Map::new();
@@ -95,14 +95,14 @@ fn main() {
             }
             lignes.push(json!([
                 id, titre, local, moments, r["totalTime"], image.unwrap_or_default(), r["category"],
-                r["dietary"], r["allergens"], r["difficulty"], mots.into_iter().collect::<Vec<_>>().join(" "),
+                r["dietary"], r["allergens"], r["difficulty"], r["slug"], mots.into_iter().collect::<Vec<_>>().join(" "),
             ]));
         }
         total += recettes.len();
         if avec_image == recettes.len() {
             publient.push(code.to_owned());
         }
-        let texte_index = serde_json::to_string(&json!({ "version": 1, "pays": code, "colonnes": ["id", "titre", "local", "moments", "minutes", "image", "categorie", "regimes", "allergenes", "difficulte", "mots"], "recettes": lignes })).unwrap();
+        let texte_index = serde_json::to_string(&json!({ "version": 1, "pays": code, "colonnes": ["id", "titre", "local", "moments", "minutes", "image", "categorie", "regimes", "allergenes", "difficulte", "slug", "mots"], "recettes": lignes })).unwrap();
         let texte_fiches = serde_json::to_string(&recettes).unwrap();
         octets_index += texte_index.len();
         octets_fiches += texte_fiches.len();

@@ -1,0 +1,521 @@
+{
+  "pays": "NP",
+  "corrections": [
+    {
+      "id": "np-001-chiya-dudh",
+      "etape": 1,
+      "avant": "Écraser le gingembre au pilon ou du plat d’un couteau, mesurer le thé et le sucre, disposer les biscuits sur une assiette et peler les bananes; préparer à part lait entier.",
+      "apres": "Mesurer le thé et le sucre, disposer les biscuits sur une assiette et peler les bananes; préparer à part lait entier.",
+      "raison": "gingembre retiré"
+    },
+    {
+      "id": "np-004-chiya-kagati",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le thé et le sucre s’il est prévu et laisser bouillir 2 minutes jusqu’à une couleur acajou; verser ensuite le lait si la version en contient et ramener trois fois à ébullition en retirant la casserole du feu entre chaque montée.",
+      "apres": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le thé et le sucre s’il est prévu et laisser bouillir 2 minutes jusqu’à une couleur acajou.",
+      "raison": "lait retiré (fiche végétalienne)"
+    },
+    {
+      "id": "np-004-chiya-kagati",
+      "etape": 6,
+      "avant": "Servir le thé au lait népalais décliné au citron, sans lait brûlant dans des verres ou des tasses, avec les biscuits secs et les bananes coupées en morceaux.",
+      "apres": "Servir le thé népalais au citron, sans lait, brûlant dans des verres ou des tasses, avec les biscuits secs et les bananes coupées en morceaux.",
+      "raison": "lait retiré (fiche végétalienne)"
+    },
+    {
+      "id": "np-005-chiya-kalo",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le thé et le sucre s’il est prévu et laisser bouillir 2 minutes jusqu’à une couleur acajou; verser ensuite le lait si la version en contient et ramener trois fois à ébullition en retirant la casserole du feu entre chaque montée.",
+      "apres": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le thé et le sucre s’il est prévu et laisser bouillir 2 minutes jusqu’à une couleur acajou.",
+      "raison": "lait retiré (fiche végétalienne)"
+    },
+    {
+      "id": "np-005-chiya-kalo",
+      "etape": 6,
+      "avant": "Servir le thé au lait népalais décliné en thé noir sans lait brûlant dans des verres ou des tasses, avec les biscuits secs et les bananes coupées en morceaux.",
+      "apres": "Servir le thé noir népalais sans lait brûlant dans des verres ou des tasses, avec les biscuits secs et les bananes coupées en morceaux.",
+      "raison": "lait retiré (fiche végétalienne)"
+    },
+    {
+      "id": "np-009-chiya-sherpa",
+      "etape": 1,
+      "avant": "Écraser le gingembre au pilon ou du plat d’un couteau, mesurer le thé et le sucre, disposer les biscuits sur une assiette et peler les bananes; préparer à part beurre doux, sel fin.",
+      "apres": "Mesurer le thé, disposer les biscuits sur une assiette et peler les bananes; préparer à part beurre doux, sel fin.",
+      "raison": "gingembre et sucre retirés"
+    },
+    {
+      "id": "np-009-chiya-sherpa",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le thé et le sucre s’il est prévu et laisser bouillir 2 minutes jusqu’à une couleur acajou; verser ensuite le lait si la version en contient et ramener trois fois à ébullition en retirant la casserole du feu entre chaque montée.",
+      "apres": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le thé et laisser bouillir 2 minutes jusqu’à une couleur acajou; verser ensuite le lait si la version en contient et ramener trois fois à ébullition en retirant la casserole du feu entre chaque montée.",
+      "raison": "sucre retiré"
+    },
+    {
+      "id": "np-010-chiya-ilam",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le thé et le sucre s’il est prévu et laisser bouillir 2 minutes jusqu’à une couleur acajou; verser ensuite le lait si la version en contient et ramener trois fois à ébullition en retirant la casserole du feu entre chaque montée.",
+      "apres": "Porter l’eau à ébullition dans une casserole avec les aromates prévus, ajouter le sucre s’il est prévu, puis retirer du feu et infuser le thé vert comme indiqué, sans le faire bouillir.",
+      "raison": "thé noir CTC et lait retirés (fiche végétalienne)"
+    },
+    {
+      "id": "np-010-chiya-ilam",
+      "etape": 6,
+      "avant": "Servir le thé au lait népalais décliné en thé vert d’Ilam brûlant dans des verres ou des tasses, avec les biscuits secs et les bananes coupées en morceaux.",
+      "apres": "Servir le thé vert d’Ilam brûlant dans des verres ou des tasses, avec les biscuits secs et les bananes coupées en morceaux.",
+      "raison": "lait retiré (fiche végétalienne)"
+    },
+    {
+      "id": "np-025-chiura-dahi-nunilo",
+      "etape": 3,
+      "avant": "Fouetter le yaourt avec le lait, le sucre, le sel et la cardamome jusqu’à une crème lisse, puis y incorporer le riz battu à la cuillère sans l’écraser et laisser reposer 5 minutes pour qu’il s’imprègne.",
+      "apres": "Fouetter le yaourt avec le lait et le sel jusqu’à une crème lisse, puis y incorporer le riz battu à la cuillère sans l’écraser et laisser reposer 5 minutes pour qu’il s’imprègne.",
+      "raison": "sucre et cardamome retirés"
+    },
+    {
+      "id": "np-040-puri-tarkari-pharsi",
+      "etape": 1,
+      "avant": "Pétrir la farine avec une demi-cuillère de sel, une cuillère d’huile de moutarde et l’eau en une pâte ferme, la laisser reposer 20 minutes sous un linge; peler et couper les pommes de terre en dés, émincer l’oignon, hacher les tomates et les piments, et préparer potiron, sucre en poudre.",
+      "apres": "Pétrir la farine avec une demi-cuillère de sel, une cuillère d’huile de moutarde et l’eau en une pâte ferme, la laisser reposer 20 minutes sous un linge; peler et couper le potiron en dés, émincer l’oignon, hacher les tomates et les piments, et mesurer le sucre en poudre.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "np-079-anda-bhujiya-chiura",
+      "etape": 6,
+      "avant": "Faire griller le pain et servir les œufs brouillés épicés avec du chiura aussitôt, avec un verre de chiya.",
+      "apres": "Disposer le riz battu à côté et servir les œufs brouillés épicés avec du chiura aussitôt, avec un verre de chiya.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "np-172-lassi-nunilo",
+      "etape": 4,
+      "avant": "Répartir les glaçons dans quatre grands verres, verser le lassi bien mousseux et, pour les versions sucrées, déposer une cuillerée de crème de lait sur le dessus.",
+      "apres": "Répartir les glaçons dans quatre grands verres, verser le lassi bien mousseux par-dessus.",
+      "raison": "crème de lait retirée"
+    },
+    {
+      "id": "np-175-lassi-jira",
+      "etape": 4,
+      "avant": "Répartir les glaçons dans quatre grands verres, verser le lassi bien mousseux et, pour les versions sucrées, déposer une cuillerée de crème de lait sur le dessus.",
+      "apres": "Répartir les glaçons dans quatre grands verres, verser le lassi bien mousseux par-dessus.",
+      "raison": "crème de lait retirée"
+    },
+    {
+      "id": "np-176-lassi-pudina",
+      "etape": 4,
+      "avant": "Répartir les glaçons dans quatre grands verres, verser le lassi bien mousseux et, pour les versions sucrées, déposer une cuillerée de crème de lait sur le dessus.",
+      "apres": "Répartir les glaçons dans quatre grands verres, verser le lassi bien mousseux par-dessus.",
+      "raison": "crème de lait retirée"
+    },
+    {
+      "id": "np-203-dal-bhat-kerau",
+      "etape": 1,
+      "avant": "Rincer le riz à plusieurs eaux jusqu’à ce qu’elle soit claire et le laisser égoutter. Trier et rincer les lentilles. Hacher finement l’ail et râper le gingembre. Préparer à part pois cassés jaunes, graines de fenugrec.",
+      "apres": "Rincer le riz à plusieurs eaux jusqu’à ce qu’elle soit claire et le laisser égoutter. Trier et rincer les pois cassés. Hacher finement l’ail et râper le gingembre. Préparer à part les graines de fenugrec.",
+      "raison": "lentilles corail retirées"
+    },
+    {
+      "id": "np-203-dal-bhat-kerau",
+      "etape": 3,
+      "avant": "Porter l’eau pour le dal à ébullition avec les lentilles, le curcuma et le sel, écumer puis cuire 25 à 30 minutes à frémissement en remuant de temps en temps, jusqu’à ce que les lentilles se défassent; fouetter vivement pour lier. En parallèle, cuire le riz dans l’eau salée à couvert 12 minutes à feu doux puis laisser reposer 10 minutes hors du feu.",
+      "apres": "Porter l’eau pour le dal à ébullition avec les pois cassés, le curcuma et le sel, écumer puis cuire 40 minutes à frémissement en remuant de temps en temps, jusqu’à ce que les pois cassés se défassent; fouetter vivement pour lier. En parallèle, cuire le riz dans l’eau salée à couvert 12 minutes à feu doux puis laisser reposer 10 minutes hors du feu.",
+      "raison": "lentilles corail retirées"
+    },
+    {
+      "id": "np-204-dal-bhat-mugi",
+      "etape": 1,
+      "avant": "Rincer le riz à plusieurs eaux jusqu’à ce qu’elle soit claire et le laisser égoutter. Trier et rincer les lentilles. Hacher finement l’ail et râper le gingembre. Préparer à part haricots mungo cassés, graines de cumin.",
+      "apres": "Rincer le riz à plusieurs eaux jusqu’à ce qu’elle soit claire et le laisser égoutter. Trier et rincer les haricots mungo cassés. Hacher finement l’ail et râper le gingembre. Préparer à part les graines de cumin.",
+      "raison": "lentilles corail retirées"
+    },
+    {
+      "id": "np-204-dal-bhat-mugi",
+      "etape": 3,
+      "avant": "Porter l’eau pour le dal à ébullition avec les lentilles, le curcuma et le sel, écumer puis cuire 25 à 30 minutes à frémissement en remuant de temps en temps, jusqu’à ce que les lentilles se défassent; fouetter vivement pour lier. En parallèle, cuire le riz dans l’eau salée à couvert 12 minutes à feu doux puis laisser reposer 10 minutes hors du feu.",
+      "apres": "Porter l’eau pour le dal à ébullition avec les haricots mungo, le curcuma et le sel, écumer puis cuire 20 minutes à frémissement en remuant de temps en temps, jusqu’à ce que les haricots se défassent; fouetter vivement pour lier. En parallèle, cuire le riz dans l’eau salée à couvert 12 minutes à feu doux puis laisser reposer 10 minutes hors du feu.",
+      "raison": "lentilles corail retirées"
+    },
+    {
+      "id": "np-210-dal-bhat-ghiu",
+      "etape": 4,
+      "avant": "Pour la friture d’épices (jhannu), chauffer l’huile de moutarde jusqu’à ce qu’elle fume légèrement, y faire blondir l’ail et le gingembre 30 secondes, puis verser d’un coup sur le dal en couvrant aussitôt pour garder les arômes.",
+      "apres": "Pour la friture d’épices (jhannu), chauffer le ghee jusqu’à ce qu’il soit bien chaud, y faire blondir l’ail et le gingembre 30 secondes, puis verser d’un coup sur le dal en couvrant aussitôt pour garder les arômes.",
+      "raison": "huile de moutarde retirée"
+    },
+    {
+      "id": "np-287-aloo-kauli-panch-phoron",
+      "etape": 3,
+      "avant": "Chauffer l’huile de moutarde dans une large sauteuse, faire crépiter le cumin, ajouter les pommes de terre et les faire dorer 6 minutes; ajouter le chou-fleur, ail, gingembre, piments, curcuma et sel et faire sauter 5 minutes à feu vif.",
+      "apres": "Chauffer l’huile de moutarde dans une large sauteuse, faire crépiter le panch phoron, ajouter les pommes de terre et les faire dorer 6 minutes; ajouter le chou-fleur, ail, gingembre, piments, curcuma et sel et faire sauter 5 minutes à feu vif.",
+      "raison": "cumin retiré"
+    },
+    {
+      "id": "np-311-litti-chokha-aubergine",
+      "etape": 4,
+      "avant": "Griller l’aubergine et les tomates directement sur la flamme jusqu’à ce que la peau noircisse, cuire les pommes de terre à l’eau, peler le tout et l’écraser avec l’oignon haché, le reste de l’ail et des piments et un filet d’huile de moutarde.",
+      "apres": "Griller l’aubergine et les tomates directement sur la flamme jusqu’à ce que la peau noircisse, peler le tout et l’écraser avec l’oignon haché, le reste de l’ail et des piments et un filet d’huile de moutarde.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "np-312-litti-chokha-pommes-de-terre",
+      "etape": 4,
+      "avant": "Griller l’aubergine et les tomates directement sur la flamme jusqu’à ce que la peau noircisse, cuire les pommes de terre à l’eau, peler le tout et l’écraser avec l’oignon haché, le reste de l’ail et des piments et un filet d’huile de moutarde.",
+      "apres": "Griller les tomates directement sur la flamme jusqu’à ce que la peau noircisse, cuire les pommes de terre à l’eau, peler le tout et l’écraser avec l’oignon haché, le reste de l’ail et des piments et un filet d’huile de moutarde.",
+      "raison": "aubergine retirée"
+    },
+    {
+      "id": "np-313-litti-chokha-tomate",
+      "etape": 4,
+      "avant": "Griller l’aubergine et les tomates directement sur la flamme jusqu’à ce que la peau noircisse, cuire les pommes de terre à l’eau, peler le tout et l’écraser avec l’oignon haché, le reste de l’ail et des piments et un filet d’huile de moutarde.",
+      "apres": "Griller les tomates directement sur la flamme jusqu’à ce que la peau noircisse, cuire les pommes de terre à l’eau, peler le tout et l’écraser avec l’oignon haché, le reste de l’ail et des piments et un filet d’huile de moutarde.",
+      "raison": "aubergine retirée"
+    },
+    {
+      "id": "np-360-khichadi-kodo",
+      "etape": 1,
+      "avant": "Rincer ensemble le riz et les lentilles jusqu’à ce que l’eau soit presque claire, les laisser tremper 15 minutes, râper le gingembre et préparer millet éleusine (kodo) décortiqué.",
+      "apres": "Rincer ensemble le millet et les lentilles jusqu’à ce que l’eau soit presque claire, les laisser tremper 15 minutes et râper le gingembre.",
+      "raison": "riz blanc retiré"
+    },
+    {
+      "id": "np-360-khichadi-kodo",
+      "etape": 3,
+      "avant": "Mettre le riz, les lentilles, le gingembre, le curcuma, le sel et l’eau dans l’autocuiseur, cuire 3 sifflets puis laisser retomber la pression (ou 35 minutes à couvert à la casserole en remuant souvent).",
+      "apres": "Mettre le millet, les lentilles, le gingembre, le curcuma, le sel et l’eau dans l’autocuiseur, cuire 3 sifflets puis laisser retomber la pression (ou 35 minutes à couvert à la casserole en remuant souvent).",
+      "raison": "riz blanc retiré"
+    },
+    {
+      "id": "np-429-chowmein-chou-seul",
+      "etape": 1,
+      "avant": "Cuire les nouilles 1 minute de moins que le temps indiqué, les égoutter, les rincer à l’eau froide et les huiler légèrement. Émincer finement chou, oignon et poivron, tailler les carottes en julienne, hacher ail et gingembre. Préparer à part chou blanc, graines de cumin.",
+      "apres": "Cuire les nouilles 1 minute de moins que le temps indiqué, les égoutter, les rincer à l’eau froide et les huiler légèrement. Émincer très finement chou et oignon, hacher ail et gingembre. Préparer à part les graines de cumin.",
+      "raison": "carottes et poivron retirés"
+    },
+    {
+      "id": "np-429-chowmein-chou-seul",
+      "etape": 3,
+      "avant": "Chauffer l’huile dans un wok jusqu’à ce qu’elle fume légèrement, faire sauter l’ail, le gingembre et l’oignon 1 minute, ajouter carottes, chou et poivron et les sauter 3 minutes à feu très vif en remuant sans cesse pour qu’ils restent croquants.",
+      "apres": "Chauffer l’huile dans un wok jusqu’à ce qu’elle fume légèrement, faire sauter l’ail, le gingembre et l’oignon 1 minute, ajouter le chou et le sauter 3 minutes à feu très vif en remuant sans cesse pour qu’il reste croquant.",
+      "raison": "carottes et poivron retirés"
+    },
+    {
+      "id": "np-486-taas-riz",
+      "etape": 1,
+      "avant": "Piler l’ail et le gingembre en pâte et la mélanger avec le cumin, le piment, le curcuma, le timur pilé, le sel et une cuillerée d’huile de moutarde. Trancher finement et enrober de cette marinade : viande de chevreau désossée, riz long. Laisser mariner 30 minutes.",
+      "apres": "Piler l’ail et le gingembre en pâte et la mélanger avec le cumin, le piment, le curcuma, le timur pilé, le sel et une cuillerée d’huile de moutarde. Trancher finement la viande de chevreau désossée et l’enrober de cette marinade. Laisser mariner 30 minutes.",
+      "raison": "riz long mariné par erreur avec la viande"
+    },
+    {
+      "id": "np-486-taas-riz",
+      "etape": 4,
+      "avant": "Émincer l’oignon rouge, fendre les piments verts et couper le citron en quartiers; répartir le riz battu dans les assiettes.",
+      "apres": "Émincer l’oignon rouge, fendre les piments verts et couper le citron en quartiers; répartir le riz long cuit dans les assiettes.",
+      "raison": "riz battu retiré"
+    },
+    {
+      "id": "np-486-taas-riz",
+      "etape": 6,
+      "avant": "Dresser le taas au chevreau, servi sur riz bien chaud sur le riz battu, avec l’oignon cru, les piments et le citron, et un bol de bouillon clair à côté comme à Bharatpur.",
+      "apres": "Dresser le taas au chevreau bien chaud sur le riz long, avec l’oignon cru, les piments et le citron, et un bol de bouillon clair à côté comme à Bharatpur.",
+      "raison": "riz battu retiré"
+    },
+    {
+      "id": "np-581-sisnu-semoule-mais",
+      "etape": 1,
+      "avant": "Rincer le riz et le cuire à couvert 15 minutes. Avec des gants, blanchir les orties 2 minutes à l’eau bouillante, les égoutter et les hacher finement; piler l’ail et le gingembre, délayer la farine de maïs dans un verre d’eau froide, puis préparer semoule de maïs.",
+      "apres": "Rincer le riz et le cuire à couvert 15 minutes. Avec des gants, blanchir les orties 2 minutes à l’eau bouillante, les égoutter et les hacher finement; piler l’ail et le gingembre, puis préparer la semoule de maïs.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "np-581-sisnu-semoule-mais",
+      "etape": 4,
+      "avant": "Verser la farine de maïs délayée en fouettant, saler et laisser mijoter 15 minutes à petit feu en remuant souvent, jusqu’à ce que la soupe nappe la cuillère.",
+      "apres": "Verser la semoule de maïs en pluie fine en fouettant, saler et laisser mijoter 15 minutes à petit feu en remuant souvent, jusqu’à ce que la soupe nappe la cuillère.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "np-582-sisnu-sarrasin",
+      "etape": 1,
+      "avant": "Rincer le riz et le cuire à couvert 15 minutes. Avec des gants, blanchir les orties 2 minutes à l’eau bouillante, les égoutter et les hacher finement; piler l’ail et le gingembre, délayer la farine de maïs dans un verre d’eau froide, puis préparer farine de sarrasin.",
+      "apres": "Rincer le riz et le cuire à couvert 15 minutes. Avec des gants, blanchir les orties 2 minutes à l’eau bouillante, les égoutter et les hacher finement; piler l’ail et le gingembre, délayer la farine de sarrasin dans un verre d’eau froide.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "np-582-sisnu-sarrasin",
+      "etape": 4,
+      "avant": "Verser la farine de maïs délayée en fouettant, saler et laisser mijoter 15 minutes à petit feu en remuant souvent, jusqu’à ce que la soupe nappe la cuillère.",
+      "apres": "Verser la farine de sarrasin délayée en fouettant, saler et laisser mijoter 15 minutes à petit feu en remuant souvent, jusqu’à ce que la soupe nappe la cuillère.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "np-590-sisnu-ghee",
+      "etape": 3,
+      "avant": "Chauffer l’huile de moutarde dans une marmite, faire revenir l’ail et le gingembre 2 minutes, ajouter le curcuma et les orties hachées, remuer 3 minutes puis verser l’eau et porter à ébullition.",
+      "apres": "Chauffer le beurre clarifié dans une marmite, faire revenir l’ail et le gingembre 2 minutes, ajouter le curcuma et les orties hachées, remuer 3 minutes puis verser l’eau et porter à ébullition.",
+      "raison": "huile de moutarde retirée"
+    },
+    {
+      "id": "np-601-chatpate-bhuja",
+      "etape": 1,
+      "avant": "Couper les pommes de terre bouillies en petits dés, hacher finement l’oignon, les tomates épépinées, les piments et la coriandre, presser les citrons verts et émietter les nouilles sèches à la main dans leur sachet; préparer aussi riz soufflé.",
+      "apres": "Couper les pommes de terre bouillies en petits dés, hacher finement l’oignon, les tomates épépinées, les piments et la coriandre, presser les citrons verts; préparer aussi le riz soufflé.",
+      "raison": "nouilles retirées"
+    },
+    {
+      "id": "np-601-chatpate-bhuja",
+      "etape": 4,
+      "avant": "Juste avant de servir, ajouter le riz soufflé et les nouilles émiettées, verser le jus de citron vert et secouer le saladier couvert d’une assiette ou mélanger vivement à la cuillère pendant 30 secondes.",
+      "apres": "Juste avant de servir, ajouter le riz soufflé, verser le jus de citron vert et secouer le saladier couvert d’une assiette ou mélanger vivement à la cuillère pendant 30 secondes.",
+      "raison": "nouilles retirées"
+    },
+    {
+      "id": "np-602-chatpate-chau-chau",
+      "etape": 4,
+      "avant": "Juste avant de servir, ajouter le riz soufflé et les nouilles émiettées, verser le jus de citron vert et secouer le saladier couvert d’une assiette ou mélanger vivement à la cuillère pendant 30 secondes.",
+      "apres": "Juste avant de servir, ajouter les nouilles émiettées, verser le jus de citron vert et secouer le saladier couvert d’une assiette ou mélanger vivement à la cuillère pendant 30 secondes.",
+      "raison": "riz soufflé retiré"
+    },
+    {
+      "id": "np-602-chatpate-chau-chau",
+      "etape": 6,
+      "avant": "Servir aussitôt le chatpate aux nouilles seules dans des bols ou des cornets de papier journal, parsemé de coriandre, tant que le riz soufflé croque encore.",
+      "apres": "Servir aussitôt le chatpate aux nouilles seules dans des bols ou des cornets de papier journal, parsemé de coriandre, tant que les nouilles croquent encore.",
+      "raison": "riz soufflé retiré"
+    },
+    {
+      "id": "np-609-chatpate-chiura",
+      "etape": 4,
+      "avant": "Juste avant de servir, ajouter le riz soufflé et les nouilles émiettées, verser le jus de citron vert et secouer le saladier couvert d’une assiette ou mélanger vivement à la cuillère pendant 30 secondes.",
+      "apres": "Juste avant de servir, ajouter le riz battu doré et les nouilles émiettées, verser le jus de citron vert et secouer le saladier couvert d’une assiette ou mélanger vivement à la cuillère pendant 30 secondes.",
+      "raison": "riz soufflé retiré"
+    },
+    {
+      "id": "np-609-chatpate-chiura",
+      "etape": 6,
+      "avant": "Servir aussitôt le chatpate au riz battu dans des bols ou des cornets de papier journal, parsemé de coriandre, tant que le riz soufflé croque encore.",
+      "apres": "Servir aussitôt le chatpate au riz battu dans des bols ou des cornets de papier journal, parsemé de coriandre, tant que le riz battu croque encore.",
+      "raison": "riz soufflé retiré"
+    },
+    {
+      "id": "np-613-samosa-kukhura",
+      "etape": 1,
+      "avant": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; cuire les pommes de terre à l’eau, les écraser grossièrement et préparer blancs de poulet, oignon.",
+      "apres": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; hacher les blancs de poulet et l’oignon.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "np-614-samosa-keema",
+      "etape": 1,
+      "avant": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; cuire les pommes de terre à l’eau, les écraser grossièrement et préparer viande de buffle hachée, oignon, ail.",
+      "apres": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; hacher l’oignon et l’ail et préparer la viande de buffle hachée.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "np-616-samosa-chau-chau",
+      "etape": 1,
+      "avant": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; cuire les pommes de terre à l’eau, les écraser grossièrement et préparer nouilles instantanées sèches, chou blanc, carotte, sauce soja.",
+      "apres": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; préparer les nouilles instantanées sèches, le chou blanc, la carotte et la sauce soja.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "np-617-samosa-daal",
+      "etape": 1,
+      "avant": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; cuire les pommes de terre à l’eau, les écraser grossièrement et préparer lentilles mungo jaunes.",
+      "apres": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; rincer et égoutter les lentilles mungo jaunes.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "np-618-samosa-banda",
+      "etape": 1,
+      "avant": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; cuire les pommes de terre à l’eau, les écraser grossièrement et préparer chou blanc, carotte.",
+      "apres": "Sabler la farine avec l’huile, l’ajowan et une demi-cuillerée de sel, puis pétrir avec l’eau en une pâte ferme et la laisser reposer 30 minutes sous un torchon; préparer le chou blanc et la carotte.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "np-648-chatamari-chini",
+      "etape": 1,
+      "avant": "Fouetter la farine de riz avec l’eau et le sel en une pâte lisse et fluide comme une pâte à crêpes, la laisser reposer 30 minutes; ciseler les oignons verts et la coriandre et préparer la garniture : sucre en poudre, noix de coco râpée.",
+      "apres": "Fouetter la farine de riz avec l’eau et le sel en une pâte lisse et fluide comme une pâte à crêpes, la laisser reposer 30 minutes; préparer la garniture : sucre en poudre, noix de coco râpée.",
+      "raison": "oignons verts et coriandre retirés"
+    },
+    {
+      "id": "np-648-chatamari-chini",
+      "etape": 3,
+      "avant": "Huiler légèrement une poêle épaisse de 20 cm, la chauffer à feu moyen, verser une louche de pâte et l’étaler aussitôt en tournant la poêle pour une crêpe fine; répartir les oignons verts, le cumin et le piment en surface.",
+      "apres": "Huiler légèrement une poêle épaisse de 20 cm, la chauffer à feu moyen, verser une louche de pâte et l’étaler aussitôt en tournant la poêle pour une crêpe fine; répartir le sucre et la noix de coco en surface.",
+      "raison": "oignons verts, cumin et piment retirés"
+    },
+    {
+      "id": "np-648-chatamari-chini",
+      "etape": 6,
+      "avant": "Couper le chatamari sucrée en quatre parts, parsemer de coriandre et servir aussitôt, avec un achar de tomate ou un peu de choila.",
+      "apres": "Couper le chatamari sucrée en quatre parts et servir aussitôt, encore chaude.",
+      "raison": "coriandre retirée, choila (viande) dans une fiche végétalienne"
+    },
+    {
+      "id": "np-656-choila-chyau",
+      "etape": 1,
+      "avant": "Couper la viande en tranches épaisses de 2 cm, la frotter avec la moitié du sel et du curcuma; écraser l’ail et le gingembre en pâte, ciseler les oignons verts et préparer pleurotes.",
+      "apres": "Nettoyer les pleurotes, les frotter avec la moitié du sel et du curcuma; écraser l’ail et le gingembre en pâte et ciseler les oignons verts.",
+      "raison": "viande de buffle retirée (fiche végétalienne)"
+    },
+    {
+      "id": "np-656-choila-chyau",
+      "etape": 3,
+      "avant": "Griller les tranches sur un barbecue, sous le gril très chaud ou dans une poêle en fonte fumante, 3 à 4 minutes par face selon la viande, jusqu’à ce qu’elles soient bien marquées et cuites à cœur; les laisser tiédir puis les couper en dés de 1 cm.",
+      "apres": "Griller les pleurotes sur un barbecue, sous le gril très chaud ou dans une poêle en fonte fumante, 3 à 4 minutes par face, jusqu’à ce qu’ils soient bien marqués et cuits à cœur; les laisser tiédir puis les déchirer en lanières.",
+      "raison": "viande de buffle retirée (fiche végétalienne)"
+    },
+    {
+      "id": "np-656-choila-chyau",
+      "etape": 4,
+      "avant": "Mélanger les dés avec l’ail, le gingembre, le piment, le cumin, le reste du sel et les oignons verts; chauffer l’huile de moutarde jusqu’à ce qu’elle fume, y faire noircir le fenugrec 10 secondes puis verser aussitôt l’huile grésillante sur la viande et mélanger.",
+      "apres": "Mélanger les pleurotes avec l’ail, le gingembre, le piment, le cumin, le reste du sel et les oignons verts; chauffer l’huile de moutarde jusqu’à ce qu’elle fume, y faire noircir le fenugrec 10 secondes puis verser aussitôt l’huile grésillante sur les pleurotes et mélanger.",
+      "raison": "viande de buffle retirée (fiche végétalienne)"
+    },
+    {
+      "id": "np-692-laphing-karpo",
+      "etape": 1,
+      "avant": "Délayer l’amidon dans l’eau froide avec le sel en une crème lisse et la laisser reposer 10 minutes; pour l’huile pimentée, chauffer l’huile jusqu’à ce qu’elle fume, la verser sur le piment en poudre, l’ail écrasé et le timur moulu, puis préparer fécule de haricot mungo.",
+      "apres": "Délayer la fécule dans l’eau froide avec le sel en une crème lisse et la laisser reposer 10 minutes; pour l’huile pimentée, chauffer l’huile jusqu’à ce qu’elle fume, la verser sur le piment en poudre, l’ail écrasé et le timur moulu.",
+      "raison": "amidon de blé retiré"
+    },
+    {
+      "id": "np-692-laphing-karpo",
+      "etape": 3,
+      "avant": "Huiler légèrement une assiette creuse, y verser une fine couche de mélange d’amidon bien remué, cuire 4 à 5 minutes au cuit-vapeur à couvert jusqu’à ce que la feuille devienne translucide, puis plonger l’assiette dans l’eau froide et décoller la feuille; recommencer jusqu’à épuisement.",
+      "apres": "Huiler légèrement une assiette creuse, y verser une fine couche de mélange de fécule bien remué, cuire 4 à 5 minutes au cuit-vapeur à couvert jusqu’à ce que la feuille devienne translucide, puis plonger l’assiette dans l’eau froide et décoller la feuille; recommencer jusqu’à épuisement.",
+      "raison": "amidon de blé retiré, remplacé par la fécule de haricot mungo"
+    },
+    {
+      "id": "np-704-kheer-suji",
+      "etape": 1,
+      "avant": "Laver le riz jusqu’à ce que l’eau soit claire et le laisser égoutter 15 minutes, concasser la cardamome au pilon et préparer à part semoule fine de blé.",
+      "apres": "Concasser la cardamome au pilon et préparer à part semoule fine de blé.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "np-704-kheer-suji",
+      "etape": 3,
+      "avant": "Chauffer le ghee dans une casserole à fond épais, y faire revenir le riz et le tejpat 2 minutes, verser le lait et porter à ébullition, puis cuire à tout petit feu 50 minutes en raclant souvent le fond, jusqu’à ce que les grains soient fondants et le lait réduit d’un tiers.",
+      "apres": "Chauffer le ghee dans une casserole à fond épais, y faire dorer la semoule et le tejpat 3 minutes, verser le lait petit à petit en fouettant et porter à ébullition, puis cuire à tout petit feu 15 minutes en raclant souvent le fond, jusqu’à ce que la semoule soit fondante et le lait épaissi.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "np-704-kheer-suji",
+      "etape": 6,
+      "avant": "Servir le riz au lait népalais à la semoule tiède ou froid dans des bols, à la cuillère.",
+      "apres": "Servir le kheer à la semoule tiède ou froid dans des bols, à la cuillère.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "np-705-kheer-sewai",
+      "etape": 1,
+      "avant": "Laver le riz jusqu’à ce que l’eau soit claire et le laisser égoutter 15 minutes, concasser la cardamome au pilon et préparer à part vermicelles de blé fins.",
+      "apres": "Concasser la cardamome au pilon et préparer à part vermicelles de blé fins.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "np-705-kheer-sewai",
+      "etape": 3,
+      "avant": "Chauffer le ghee dans une casserole à fond épais, y faire revenir le riz et le tejpat 2 minutes, verser le lait et porter à ébullition, puis cuire à tout petit feu 50 minutes en raclant souvent le fond, jusqu’à ce que les grains soient fondants et le lait réduit d’un tiers.",
+      "apres": "Chauffer le ghee dans une casserole à fond épais, y faire dorer les vermicelles et le tejpat jusqu’à une couleur noisette, verser le lait et porter à ébullition, puis cuire à tout petit feu 12 minutes en raclant souvent le fond, jusqu’à ce que les vermicelles soient fondants et le lait réduit.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "np-705-kheer-sewai",
+      "etape": 6,
+      "avant": "Servir le riz au lait népalais aux vermicelles tiède ou froid dans des bols, à la cuillère.",
+      "apres": "Servir le kheer aux vermicelles tiède ou froid dans des bols, à la cuillère.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "np-763-barfi-kaju",
+      "etape": 1,
+      "avant": "Graisser un plat carré de 20 cm avec le beurre clarifié prévu et préparer noix de cajou, eau, cardamome verte; tamiser le lait en poudre pour éviter les grumeaux.",
+      "apres": "Graisser un plat carré de 20 cm avec le beurre clarifié prévu et préparer noix de cajou, eau, cardamome verte.",
+      "raison": "lait en poudre retiré"
+    },
+    {
+      "id": "np-763-barfi-kaju",
+      "etape": 3,
+      "avant": "Faire fondre le ghee à feu doux dans une poêle antiadhésive, ajouter le lait et le sucre puis le lait en poudre en pluie, et cuire 10 à 12 minutes en remuant sans arrêt jusqu’à une pâte qui se détache des parois en une seule masse.",
+      "apres": "Faire fondre le ghee à feu doux dans une poêle antiadhésive, ajouter le sirop et la poudre de cajou, et cuire 6 minutes en remuant sans arrêt jusqu’à une pâte qui se détache des parois en une seule masse.",
+      "raison": "lait et lait en poudre retirés"
+    },
+    {
+      "id": "np-769-barfi-besan",
+      "etape": 1,
+      "avant": "Graisser un plat carré de 20 cm avec le beurre clarifié prévu et préparer farine de pois chiches, eau, cardamome verte; tamiser le lait en poudre pour éviter les grumeaux.",
+      "apres": "Graisser un plat carré de 20 cm avec le beurre clarifié prévu et préparer farine de pois chiches, eau, cardamome verte; tamiser la farine de pois chiches pour éviter les grumeaux.",
+      "raison": "lait en poudre retiré"
+    },
+    {
+      "id": "np-769-barfi-besan",
+      "etape": 3,
+      "avant": "Faire fondre le ghee à feu doux dans une poêle antiadhésive, ajouter le lait et le sucre puis le lait en poudre en pluie, et cuire 10 à 12 minutes en remuant sans arrêt jusqu’à une pâte qui se détache des parois en une seule masse.",
+      "apres": "Faire fondre le ghee à feu doux dans une poêle antiadhésive, y torréfier la farine de pois chiches puis verser le sirop de sucre, et cuire 10 à 12 minutes en remuant sans arrêt jusqu’à une pâte qui se détache des parois en une seule masse.",
+      "raison": "lait et lait en poudre retirés"
+    },
+    {
+      "id": "np-790-gudpak-dudh",
+      "etape": 1,
+      "avant": "Graisser un plateau de 20 × 25 cm, émietter le khuwa, râper le jaggery et préparer lait entier; chauffer la moitié du ghee et y frire la gomme par petites quantités jusqu’à ce qu’elle gonfle, puis l’écraser au pilon.",
+      "apres": "Graisser un plateau de 20 × 25 cm, râper le jaggery et préparer le lait entier; chauffer la moitié du ghee et y frire la gomme par petites quantités jusqu’à ce qu’elle gonfle, puis l’écraser au pilon.",
+      "raison": "khuwa retiré"
+    },
+    {
+      "id": "np-790-gudpak-dudh",
+      "etape": 3,
+      "avant": "Dans le reste du ghee, griller la farine 3 minutes, ajouter le khuwa et le cuire 10 minutes à feu doux jusqu’à une couleur brun clair, puis incorporer le jaggery et remuer sans arrêt jusqu’à ce qu’il fonde et que la masse se détache de la poêle.",
+      "apres": "Dans le reste du ghee, griller la farine 3 minutes, ajouter le lait réduit et le cuire 10 minutes à feu doux jusqu’à une couleur brun clair, puis incorporer le jaggery et remuer sans arrêt jusqu’à ce qu’il fonde et que la masse se détache de la poêle.",
+      "raison": "khuwa retiré"
+    },
+    {
+      "id": "np-794-anarasa-kera",
+      "etape": 1,
+      "avant": "Égoutter le riz trempé en changeant l’eau chaque jour, l’étaler sur un linge 1 heure jusqu’à ce qu’il soit juste humide, puis le moudre finement avec le sucre et le sel; lier au ghee et au lait, ajouter bananes mûres, pétrir et laisser reposer la pâte une nuit, couverte.",
+      "apres": "Égoutter le riz trempé en changeant l’eau chaque jour, l’étaler sur un linge 1 heure jusqu’à ce qu’il soit juste humide, puis le moudre finement avec le sucre et le sel; lier au ghee et aux bananes mûres écrasées, pétrir et laisser reposer la pâte une nuit, couverte.",
+      "raison": "lait retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "np-119-satu-kodo",
+      "raison": "« la farine grillée » désigne le millet éleusine moulu grillé ; l’orge n’est citée que dans l’étape de remplacement"
+    },
+    {
+      "id": "np-303-machha-jhol-truite",
+      "raison": "les étapes parlent du poisson en général, ce que sont les filets de truite"
+    },
+    {
+      "id": "np-546-masaura-soja",
+      "raison": "« les masaura » désigne les masaura de soja ; les lentilles ne sont citées que dans l’étape de remplacement"
+    },
+    {
+      "id": "np-652-choila-kukhura",
+      "raison": "« la viande » désigne le poulet ; le buffle n’est cité que dans l’étape de remplacement"
+    },
+    {
+      "id": "np-654-choila-bangur",
+      "raison": "« la viande » désigne le porc ; le buffle n’est cité que dans l’étape de remplacement"
+    },
+    {
+      "id": "np-662-sukuti-khasi",
+      "raison": "« la viande séchée » désigne le chevreau séché ; le buffle n’est cité que dans l’étape de remplacement"
+    },
+    {
+      "id": "np-663-sukuti-bangur",
+      "raison": "« la viande séchée » désigne le porc séché ; le buffle n’est cité que dans l’étape de remplacement"
+    },
+    {
+      "id": "np-664-sukuti-kukhura",
+      "raison": "« la viande séchée » désigne le poulet séché ; le buffle n’est cité que dans l’étape de remplacement"
+    }
+  ],
+  "relecture": {
+    "modifiees": 2,
+    "ajoutees": 1,
+    "retirees": 0,
+    "note": "np-692 : étape 3 « mélange d’amidon » remplacé par « mélange de fécule » (ajout) et doublon « préparer fécule » retiré de l’étape 1 ; np-429 étape 3 : accord « qu’il reste croquant » après suppression des carottes et du poivron. Autres corrections et les 8 fiches inchangées validées."
+  }
+}

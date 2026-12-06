@@ -1,0 +1,991 @@
+{
+  "pays": "GB",
+  "corrections": [
+    {
+      "id": "gb-001-full-english-vegetarien",
+      "etape": 3,
+      "avant": "Dans une grande poêle huilée, cuire les saucisses prévues 12 à 15 minutes à feu moyen en les retournant souvent, puis le bacon 3 minutes par face; réserver au four et poêler dans la même graisse les tomates côté coupé et les champignons 5 minutes.",
+      "apres": "Dans une grande poêle huilée, cuire les saucisses prévues 12 à 15 minutes à feu moyen en les retournant souvent; réserver au four et poêler dans la même graisse les tomates côté coupé et les champignons 5 minutes.",
+      "raison": "bacon retiré (fiche végétarienne)"
+    },
+    {
+      "id": "gb-011-porridge-golden-syrup",
+      "etape": 6,
+      "avant": "Verser le porridge au golden syrup dans des bols chauds, arroser d’un peu de lait froid et saupoudrer de sucre roux au dernier moment.",
+      "apres": "Verser le porridge au golden syrup dans des bols chauds, arroser d’un peu de lait froid et napper de golden syrup au dernier moment.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "gb-015-porridge-miel",
+      "etape": 6,
+      "avant": "Verser le porridge au miel dans des bols chauds, arroser d’un peu de lait froid et saupoudrer de sucre roux au dernier moment.",
+      "apres": "Verser le porridge au miel dans des bols chauds, arroser d’un peu de lait froid et napper de miel de bruyère au dernier moment.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "gb-016-porridge-whisky-creme",
+      "etape": 6,
+      "avant": "Verser le porridge au whisky et à la crème dans des bols chauds, arroser d’un peu de lait froid et saupoudrer de sucre roux au dernier moment.",
+      "apres": "Verser le porridge au whisky et à la crème dans des bols chauds, arroser du mélange de crème et de whisky et saupoudrer de sucre roux au dernier moment.",
+      "raison": "lait froid de service retiré"
+    },
+    {
+      "id": "gb-019-porridge-confiture",
+      "etape": 6,
+      "avant": "Verser le porridge à la confiture de framboises dans des bols chauds, arroser d’un peu de lait froid et saupoudrer de sucre roux au dernier moment.",
+      "apres": "Verser le porridge à la confiture de framboises dans des bols chauds, arroser d’un peu de lait froid et garnir de confiture de framboises au dernier moment.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "gb-030-beans-on-toast-muffin",
+      "etape": 4,
+      "avant": "Pendant ce temps, griller le pain jusqu’à ce qu’il soit bien doré et croustillant, puis le beurrer aussitôt généreusement jusqu’aux bords.",
+      "apres": "Pendant ce temps, griller les muffins anglais jusqu’à ce qu’ils soient bien dorés et croustillants, puis les beurrer aussitôt généreusement jusqu’aux bords.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-042-boiled-egg-soldiers-asperges",
+      "etape": 4,
+      "avant": "Pendant la cuisson, griller le pain, le beurrer jusqu’aux bords et le couper en bâtonnets de 2 cm de large.",
+      "apres": "Pendant la cuisson, rouler les asperges égouttées dans un peu de beurre fondu pour qu’elles brillent.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-059-bacon-butty-avocat",
+      "etape": 4,
+      "avant": "Ouvrir les petits pains, les beurrer côté mie et, au goût, les passer 30 secondes côté coupé dans la poêle chaude pour qu’ils s’imprègnent du jus.",
+      "apres": "Ouvrir les petits pains et, au goût, les passer 30 secondes côté coupé dans la poêle chaude pour qu’ils s’imprègnent du jus.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "gb-060-bacon-butty-pain-de-mie",
+      "etape": 4,
+      "avant": "Ouvrir les petits pains, les beurrer côté mie et, au goût, les passer 30 secondes côté coupé dans la poêle chaude pour qu’ils s’imprègnent du jus.",
+      "apres": "Au goût, passer les tranches de pain de mie grillées et beurrées 30 secondes dans la poêle chaude pour qu’elles s’imprègnent du jus.",
+      "raison": "petits pains retirés"
+    },
+    {
+      "id": "gb-063-kippers-toast-blanc",
+      "etape": 4,
+      "avant": "Pendant ce temps, griller le pain complet, le beurrer avec le reste du beurre, ciseler le persil et rincer le cresson.",
+      "apres": "Pendant ce temps, griller le pain de mie, le beurrer avec le reste du beurre, ciseler le persil et rincer le cresson.",
+      "raison": "pain complet retiré"
+    },
+    {
+      "id": "gb-118-scotch-pancakes-babeurre",
+      "etape": 1,
+      "avant": "Tamiser la farine, la levure, le sucre et le sel dans un saladier, creuser un puits, y casser les œufs et verser le lait petit à petit en fouettant jusqu’à une pâte épaisse et lisse qui nappe la cuillère; faire fondre le beurre. Préparer à part babeurre, bicarbonate de soude.",
+      "apres": "Tamiser la farine, la levure, le sucre et le sel dans un saladier, creuser un puits, y casser les œufs et verser le babeurre petit à petit en fouettant jusqu’à une pâte épaisse et lisse qui nappe la cuillère; faire fondre le beurre. Préparer à part babeurre, bicarbonate de soude.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gb-124-kedgeree-lentilles",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement dans une sauteuse, y pocher le poisson 8 minutes à feu doux, l’égoutter en gardant le lait puis l’effeuiller sans peau ni arêtes; faire fondre l’oignon 8 minutes dans le beurre, ajouter le curry une minute, puis le riz, 500 ml d’eau et 100 ml du lait de cuisson, couvrir et cuire 12 minutes à feu doux.",
+      "apres": "Faire fondre l’oignon 8 minutes dans le beurre avec le cumin, ajouter le curry une minute, puis le riz, les lentilles rincées et 600 ml de bouillon de légumes chaud, couvrir et cuire 12 minutes à feu doux.",
+      "raison": "haddock et lait retirés (fiche végétarienne)"
+    },
+    {
+      "id": "gb-124-kedgeree-lentilles",
+      "etape": 4,
+      "avant": "Hors du feu, laisser gonfler le riz 5 minutes à couvert, l’égrener à la fourchette puis y mêler délicatement le poisson effeuillé, le persil, le jus de citron, le poivre et les œufs coupés en quartiers.",
+      "apres": "Hors du feu, laisser gonfler le riz 5 minutes à couvert, l’égrener à la fourchette puis y mêler délicatement le persil, le jus de citron, le poivre et les œufs coupés en quartiers.",
+      "raison": "haddock retiré (fiche végétarienne)"
+    },
+    {
+      "id": "gb-125-kedgeree-poulet",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement dans une sauteuse, y pocher le poisson 8 minutes à feu doux, l’égoutter en gardant le lait puis l’effeuiller sans peau ni arêtes; faire fondre l’oignon 8 minutes dans le beurre, ajouter le curry une minute, puis le riz, 500 ml d’eau et 100 ml du lait de cuisson, couvrir et cuire 12 minutes à feu doux.",
+      "apres": "Porter le bouillon de volaille à frémissement dans une sauteuse, y pocher le poulet 15 minutes à feu doux, l’égoutter en gardant le bouillon puis l’effilocher; faire fondre l’oignon 8 minutes dans le beurre, ajouter le curry une minute, puis le riz, 500 ml d’eau et 100 ml du bouillon de cuisson, couvrir et cuire 12 minutes à feu doux.",
+      "raison": "haddock et lait retirés"
+    },
+    {
+      "id": "gb-125-kedgeree-poulet",
+      "etape": 4,
+      "avant": "Hors du feu, laisser gonfler le riz 5 minutes à couvert, l’égrener à la fourchette puis y mêler délicatement le poisson effeuillé, le persil, le jus de citron, le poivre et les œufs coupés en quartiers.",
+      "apres": "Hors du feu, laisser gonfler le riz 5 minutes à couvert, l’égrener à la fourchette puis y mêler délicatement le poulet effiloché, le persil, le jus de citron, le poivre et les œufs coupés en quartiers.",
+      "raison": "haddock retiré"
+    },
+    {
+      "id": "gb-147-eggy-bread-brioche",
+      "etape": 1,
+      "avant": "Battre les œufs avec le lait et le sel dans un plat creux, couper les tranches de pain en deux triangles. Préparer à part brioche tranchée, sucre glace.",
+      "apres": "Battre les œufs avec le lait et le sel dans un plat creux, couper les tranches de brioche en deux triangles. Préparer à part brioche tranchée, sucre glace.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-147-eggy-bread-brioche",
+      "etape": 3,
+      "avant": "Tremper les triangles de pain 20 secondes par face dans les œufs battus pour qu’ils s’imbibent sans se défaire, puis les égoutter brièvement au-dessus du plat.",
+      "apres": "Tremper les triangles de brioche 10 secondes par face dans les œufs battus pour qu’ils s’imbibent sans se défaire, puis les égoutter brièvement au-dessus du plat.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-157-granola-yoghurt-erable",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C et tapisser une plaque de papier cuisson; tiédir le miel avec l’huile, la vanille et le sel, puis y mélanger les flocons d’avoine pour bien les enrober. Préparer à part sirop d’érable, noix de pécan.",
+      "apres": "Préchauffer le four à 160 °C et tapisser une plaque de papier cuisson; tiédir le sirop d’érable avec l’huile, la vanille et le sel, puis y mélanger les flocons d’avoine pour bien les enrober. Préparer à part sirop d’érable, noix de pécan.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "gb-193-bubble-and-squeak-choux-bruxelles",
+      "etape": 1,
+      "avant": "Émincer l’oignon et hacher grossièrement le chou cuit, puis mélanger les pommes de terre écrasées avec le chou, le sel et le poivre dans un saladier. Préparer à part choux de Bruxelles cuits.",
+      "apres": "Émincer l’oignon et émincer finement les choux de Bruxelles cuits, puis mélanger les pommes de terre écrasées avec les choux, le sel et le poivre dans un saladier. Préparer à part choux de Bruxelles cuits.",
+      "raison": "chou vert frisé retiré"
+    },
+    {
+      "id": "gb-202-ploughmans-lunch-stilton",
+      "etape": 3,
+      "avant": "Couper le pain en tranches épaisses, le cheddar en gros bâtonnets et les pommes en quartiers épépinés, en les citronnant à peine si on les prépare à l’avance; égoutter les oignons au vinaigre.",
+      "apres": "Couper le pain en tranches épaisses et les pommes en quartiers épépinés, en les citronnant à peine si on les prépare à l’avance; égoutter les oignons au vinaigre.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "gb-205-ploughmans-lunch-wensleydale",
+      "etape": 3,
+      "avant": "Couper le pain en tranches épaisses, le cheddar en gros bâtonnets et les pommes en quartiers épépinés, en les citronnant à peine si on les prépare à l’avance; égoutter les oignons au vinaigre.",
+      "apres": "Couper le pain en tranches épaisses et les pommes en quartiers épépinés, en les citronnant à peine si on les prépare à l’avance; égoutter les oignons au vinaigre.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "gb-206-ploughmans-lunch-chutney-tomates",
+      "etape": 4,
+      "avant": "Répartir sur quatre grandes planches ou assiettes le pain, le fromage, une cuillerée de pickle, les oignons, les quartiers de pomme, la laitue et les tomates, avec une noix de beurre par assiette.",
+      "apres": "Répartir sur quatre grandes planches ou assiettes le pain, le fromage, une cuillerée de chutney de tomates, les oignons, les quartiers de pomme, la laitue et les tomates, avec une noix de beurre par assiette.",
+      "raison": "pickle retiré"
+    },
+    {
+      "id": "gb-208-ploughmans-lunch-caerphilly",
+      "etape": 3,
+      "avant": "Couper le pain en tranches épaisses, le cheddar en gros bâtonnets et les pommes en quartiers épépinés, en les citronnant à peine si on les prépare à l’avance; égoutter les oignons au vinaigre.",
+      "apres": "Couper le pain en tranches épaisses et les pommes en quartiers épépinés, en les citronnant à peine si on les prépare à l’avance; égoutter les oignons au vinaigre.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "gb-235-welsh-rarebit-caerphilly",
+      "etape": 1,
+      "avant": "Râper le cheddar et allumer le gril du four. Griller légèrement les tranches de pain des deux côtés et les poser sur une plaque. Préparer à part fromage caerphilly, oignons nouveaux.",
+      "apres": "Émietter le caerphilly et allumer le gril du four. Griller légèrement les tranches de pain des deux côtés et les poser sur une plaque. Préparer à part fromage caerphilly, oignons nouveaux.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "gb-235-welsh-rarebit-caerphilly",
+      "etape": 3,
+      "avant": "Faire fondre le beurre dans une casserole, ajouter la farine et cuire 1 minute en remuant, verser la bière petit à petit puis ajouter le cheddar hors du feu vif; remuer jusqu’à obtenir une pâte lisse, assaisonner de moutarde, de Worcestershire et de Cayenne, puis incorporer le jaune d’œuf.",
+      "apres": "Faire fondre le beurre dans une casserole, ajouter la farine et cuire 1 minute en remuant, verser la bière petit à petit puis ajouter le caerphilly hors du feu vif; remuer jusqu’à obtenir une pâte lisse, assaisonner de moutarde, de Worcestershire et de Cayenne, puis incorporer le jaune d’œuf.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "gb-260-scotch-broth-restes-roti",
+      "etape": 3,
+      "avant": "Mettre la viande dans une grande marmite avec l’eau froide, porter doucement à ébullition et écumer soigneusement, ajouter l’orge et cuire 1 heure à petits frémissements; ajouter les légumes et poursuivre 45 minutes.",
+      "apres": "Porter le bouillon de volaille à ébullition dans une grande marmite, ajouter l’orge et cuire 45 minutes à petits frémissements; ajouter les légumes et poursuivre 30 minutes.",
+      "raison": "collet d’agneau et eau froide retirés"
+    },
+    {
+      "id": "gb-260-scotch-broth-restes-roti",
+      "etape": 4,
+      "avant": "Sortir la viande, la détacher des os, la couper en morceaux et la remettre dans la soupe; saler, poivrer et ajouter le persil haché.",
+      "apres": "Couper les restes de gigot en dés et les réchauffer 10 minutes dans la soupe; saler, poivrer et ajouter le persil haché.",
+      "raison": "collet d’agneau retiré"
+    },
+    {
+      "id": "gb-263-cawl-vegetarien",
+      "etape": 3,
+      "avant": "Mettre la viande dans une grande marmite avec l’eau froide, porter à ébullition, écumer et cuire 1 heure à petits frémissements; ajouter rutabaga, carottes, oignon et vert de poireau et cuire 30 minutes, puis les pommes de terre pour 25 minutes.",
+      "apres": "Porter le bouillon de légumes à ébullition dans une grande marmite, ajouter rutabaga, carottes, oignon et vert de poireau et cuire 30 minutes, puis les pommes de terre pour 25 minutes.",
+      "raison": "agneau et eau froide retirés (fiche végétarienne)"
+    },
+    {
+      "id": "gb-263-cawl-vegetarien",
+      "etape": 4,
+      "avant": "Sortir la viande, la détacher des os, la remettre dans la marmite avec le blanc de poireau émincé et cuire encore 10 minutes; saler, poivrer et ajouter le persil haché.",
+      "apres": "Ajouter dans la marmite les haricots blancs et le blanc de poireau émincé et cuire encore 10 minutes; saler, poivrer et ajouter le persil haché.",
+      "raison": "agneau retiré (fiche végétarienne)"
+    },
+    {
+      "id": "gb-290-coronation-chicken-pois-chiches",
+      "etape": 1,
+      "avant": "Effilocher le poulet en retirant la peau et les os, ciseler très finement l’échalote. Préparer à part pois chiches cuits.",
+      "apres": "Égoutter les pois chiches, ciseler très finement l’échalote. Préparer à part pois chiches cuits.",
+      "raison": "poulet retiré (fiche végétarienne)"
+    },
+    {
+      "id": "gb-290-coronation-chicken-pois-chiches",
+      "etape": 4,
+      "avant": "Enrober le poulet de sauce, saler et laisser reposer 10 minutes au frais pour que les saveurs se mêlent.",
+      "apres": "Enrober les pois chiches de sauce, saler et laisser reposer 10 minutes au frais pour que les saveurs se mêlent.",
+      "raison": "poulet retiré (fiche végétarienne)"
+    },
+    {
+      "id": "gb-290-coronation-chicken-pois-chiches",
+      "etape": 6,
+      "avant": "Servir le poulet du couronnement version végétarienne aux pois chiches bien frais, sur des feuilles de laitue.",
+      "apres": "Servir les pois chiches du couronnement bien frais, sur des feuilles de laitue.",
+      "raison": "poulet retiré (fiche végétarienne)"
+    },
+    {
+      "id": "gb-296-fish-finger-sandwich-wrap",
+      "etape": 1,
+      "avant": "Préchauffer le four à 220 °C ou allumer le gril et sortir le beurre pour qu’il soit souple. Préparer à part tortillas de blé, laitue romaine.",
+      "apres": "Préchauffer le four à 220 °C ou allumer le gril. Préparer à part tortillas de blé, laitue romaine.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "gb-296-fish-finger-sandwich-wrap",
+      "etape": 4,
+      "avant": "Beurrer le pain jusqu’aux bords, tartiner quatre tranches de sauce tartare, poser trois bâtonnets chauds par sandwich, ajouter un trait de ketchup et un tour de poivre, puis refermer en pressant légèrement.",
+      "apres": "Tartiner les tortillas de sauce tartare jusqu’aux bords, poser trois bâtonnets chauds par wrap, ajouter un trait de ketchup et un tour de poivre, puis rouler en pressant légèrement.",
+      "raison": "pain de mie et beurre retirés"
+    },
+    {
+      "id": "gb-297-fish-finger-sandwich-mayonnaise-curry",
+      "etape": 4,
+      "avant": "Beurrer le pain jusqu’aux bords, tartiner quatre tranches de sauce tartare, poser trois bâtonnets chauds par sandwich, ajouter un trait de ketchup et un tour de poivre, puis refermer en pressant légèrement.",
+      "apres": "Beurrer le pain jusqu’aux bords, tartiner quatre tranches de mayonnaise au curry, poser trois bâtonnets chauds par sandwich, ajouter un trait de ketchup et un tour de poivre, puis refermer en pressant légèrement.",
+      "raison": "sauce tartare retirée"
+    },
+    {
+      "id": "gb-300-fish-finger-sandwich-bap",
+      "etape": 4,
+      "avant": "Beurrer le pain jusqu’aux bords, tartiner quatre tranches de sauce tartare, poser trois bâtonnets chauds par sandwich, ajouter un trait de ketchup et un tour de poivre, puis refermer en pressant légèrement.",
+      "apres": "Beurrer les petits pains jusqu’aux bords, tartiner les moitiés de sauce tartare, poser trois bâtonnets chauds par petit pain, ajouter un trait de ketchup et un tour de poivre, puis refermer en pressant légèrement.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-312-scotch-eggs-vegetariens",
+      "etape": 1,
+      "avant": "Plonger les œufs 6 minutes et demie dans l’eau bouillante, les refroidir dans de l’eau glacée et les écaler délicatement. Assaisonner la chair à saucisse de thym, de sel et de poivre. Préparer à part saucisses végétales, oignon.",
+      "apres": "Plonger les œufs 6 minutes et demie dans l’eau bouillante, les refroidir dans de l’eau glacée et les écaler délicatement. Assaisonner la chair des saucisses végétales de thym, de sel et de poivre. Préparer à part saucisses végétales, oignon.",
+      "raison": "chair à saucisse de porc retirée (fiche végétarienne)"
+    },
+    {
+      "id": "gb-315-scotch-eggs-poulet",
+      "etape": 1,
+      "avant": "Plonger les œufs 6 minutes et demie dans l’eau bouillante, les refroidir dans de l’eau glacée et les écaler délicatement. Assaisonner la chair à saucisse de thym, de sel et de poivre. Préparer à part cuisses de poulet désossées hachées, zeste de citron.",
+      "apres": "Plonger les œufs 6 minutes et demie dans l’eau bouillante, les refroidir dans de l’eau glacée et les écaler délicatement. Assaisonner le poulet haché de thym, de sel et de poivre. Préparer à part cuisses de poulet désossées hachées, zeste de citron.",
+      "raison": "chair à saucisse de porc retirée"
+    },
+    {
+      "id": "gb-333-pasta-salad-pesto",
+      "etape": 4,
+      "avant": "Mélanger la mayonnaise et le jus de citron, saler, poivrer, puis enrober les pâtes de cette sauce et y mêler les légumes; réfrigérer au moins 30 minutes.",
+      "apres": "Mélanger le pesto et le jus de citron, saler, poivrer, puis enrober les pâtes de cette sauce et y mêler les légumes; réfrigérer au moins 30 minutes.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "gb-375-stovies-vegetariens",
+      "etape": 3,
+      "avant": "Faire fondre la graisse dans une cocotte en fonte, y faire suer les oignons 8 minutes, ajouter les pommes de terre, saler, poivrer, mouiller avec le bouillon, couvrir et étuver 40 minutes à feu très doux en remuant de temps en temps.",
+      "apres": "Faire fondre le beurre dans une cocotte en fonte, y faire suer les oignons 8 minutes, ajouter les pommes de terre, saler, poivrer, mouiller avec le bouillon, couvrir et étuver 40 minutes à feu très doux en remuant de temps en temps.",
+      "raison": "graisse de rôti de bœuf retirée (fiche végétarienne)"
+    },
+    {
+      "id": "gb-382-pasta-bake-poulet-brocoli",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon 5 minutes dans l’huile, ajouter l’ail, les tomates et l’origan et laisser mijoter 15 minutes. Cuire les penne 2 minutes de moins que le temps indiqué, les égoutter et les mélanger à la sauce.",
+      "apres": "Faire revenir l’oignon 5 minutes dans l’huile, ajouter l’ail et l’origan, puis les mêler à la sauce au poulet. Cuire les penne 2 minutes de moins que le temps indiqué, les égoutter et les mélanger à la sauce.",
+      "raison": "tomates concassées retirées"
+    },
+    {
+      "id": "gb-390-pasta-bake-macaroni-cheese",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon 5 minutes dans l’huile, ajouter l’ail, les tomates et l’origan et laisser mijoter 15 minutes. Cuire les penne 2 minutes de moins que le temps indiqué, les égoutter et les mélanger à la sauce.",
+      "apres": "Faire revenir l’oignon 5 minutes dans l’huile, ajouter l’ail 1 minute et l’incorporer à la sauce blanche. Cuire les macaronis 2 minutes de moins que le temps indiqué, les égoutter et les mélanger à la sauce.",
+      "raison": "tomates, origan et penne retirés"
+    },
+    {
+      "id": "gb-404-shepherds-pie-patate-douce",
+      "etape": 1,
+      "avant": "Éplucher l’oignon et les carottes et les couper en petits dés, éplucher les pommes de terre et les tailler en morceaux réguliers, les mettre à cuire 20 minutes à l’eau salée. Préparer à part patates douces.",
+      "apres": "Éplucher l’oignon et les carottes et les couper en petits dés. Préparer à part patates douces.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gb-404-shepherds-pie-patate-douce",
+      "etape": 4,
+      "avant": "Écraser les pommes de terre égouttées avec le beurre et le lait chaud, verser la viande dans un plat à gratin, couvrir de purée, strier la surface à la fourchette et enfourner 25 minutes à 200 °C jusqu’à ce que le dessus soit doré.",
+      "apres": "Écraser les patates douces égouttées avec le beurre et le lait chaud, verser la viande dans un plat à gratin, couvrir de purée, strier la surface à la fourchette et enfourner 25 minutes à 200 °C jusqu’à ce que le dessus soit doré.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gb-416-fish-and-chips-biere",
+      "etape": 3,
+      "avant": "Précuire les frites 6 minutes dans l’huile à 140 °C, les égoutter ; fouetter la farine, la levure et une pincée de sel avec l’eau gazeuse jusqu’à une pâte épaisse, fariner légèrement le poisson, le tremper dans la pâte et le frire 6 à 7 minutes à 180 °C en le retournant.",
+      "apres": "Précuire les frites 6 minutes dans l’huile à 140 °C, les égoutter ; fouetter la farine, la levure et une pincée de sel avec la bière jusqu’à une pâte épaisse, fariner légèrement le poisson, le tremper dans la pâte et le frire 6 à 7 minutes à 180 °C en le retournant.",
+      "raison": "eau gazeuse retirée"
+    },
+    {
+      "id": "gb-417-fish-and-chips-four",
+      "etape": 3,
+      "avant": "Précuire les frites 6 minutes dans l’huile à 140 °C, les égoutter ; fouetter la farine, la levure et une pincée de sel avec l’eau gazeuse jusqu’à une pâte épaisse, fariner légèrement le poisson, le tremper dans la pâte et le frire 6 à 7 minutes à 180 °C en le retournant.",
+      "apres": "Précuire les frites 10 minutes à l’eau bouillante salée, les égoutter et les enrober d’huile d’olive ; fariner légèrement le poisson, le tremper dans l’œuf battu puis dans la chapelure.",
+      "raison": "levure, eau gazeuse et huile de friture retirées"
+    },
+    {
+      "id": "gb-417-fish-and-chips-four",
+      "etape": 4,
+      "avant": "Égoutter le poisson sur une grille, puis replonger les frites 3 minutes à 180 °C pour qu’elles soient dorées et croustillantes, et saler aussitôt.",
+      "apres": "Poser le poisson sur une grille, puis remettre les frites 3 minutes au four pour qu’elles soient dorées et croustillantes, et saler aussitôt.",
+      "raison": "huile de friture retirée"
+    },
+    {
+      "id": "gb-445-lancashire-hotpot-vegetarien",
+      "etape": 1,
+      "avant": "Couper les oignons en demi-lunes et les carottes en rondelles épaisses, éplucher les pommes de terre et les trancher en rondelles de 3 mm ; fariner légèrement l’agneau. Préparer à part lentilles vertes, champignons bruns, bouillon de légumes, sauce soja.",
+      "apres": "Couper les oignons en demi-lunes et les carottes en rondelles épaisses, éplucher les pommes de terre et les trancher en rondelles de 3 mm ; fariner légèrement les champignons. Préparer à part lentilles vertes, champignons bruns, bouillon de légumes, sauce soja.",
+      "raison": "agneau retiré (fiche végétarienne)"
+    },
+    {
+      "id": "gb-445-lancashire-hotpot-vegetarien",
+      "etape": 3,
+      "avant": "Disposer dans une cocotte l’agneau, les oignons et les carottes en couches, glisser le thym et le laurier, assaisonner, puis verser le bouillon mêlé de sauce Worcestershire juste à hauteur.",
+      "apres": "Disposer dans une cocotte les lentilles et les champignons, les oignons et les carottes en couches, glisser le thym et le laurier, assaisonner, puis verser le bouillon mêlé de sauce soja juste à hauteur.",
+      "raison": "agneau et sauce Worcestershire aux anchois retirés (fiche végétarienne)"
+    },
+    {
+      "id": "gb-456-chicken-tikka-masala-coco",
+      "etape": 4,
+      "avant": "Remettre le poulet grillé dans la sauce, ajouter la crème et laisser mijoter 10 minutes ; cuire le riz basmati rincé 12 minutes à l’eau salée.",
+      "apres": "Remettre le poulet grillé dans la sauce, ajouter le lait de coco et laisser mijoter 10 minutes ; cuire le riz basmati rincé 12 minutes à l’eau salée.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "gb-475-steak-and-ale-pie-brisee",
+      "etape": 4,
+      "avant": "Verser la garniture dans un plat à tourte, couvrir de pâte feuilletée en soudant les bords, inciser une cheminée, dorer à l’œuf battu et cuire 30 minutes à 200 °C.",
+      "apres": "Verser la garniture dans un plat à tourte, couvrir de pâte brisée en soudant les bords, inciser une cheminée, dorer à l’œuf battu et cuire 30 minutes à 200 °C.",
+      "raison": "pâte feuilletée retirée"
+    },
+    {
+      "id": "gb-489-fish-pie-feuilletee",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre en morceaux 20 minutes à l’eau salée et les œufs 9 minutes, puis les écaler et les couper en quartiers ; hacher le persil. Préparer à part pâte feuilletée, jaune d’œuf.",
+      "apres": "Cuire les œufs 9 minutes à l’eau bouillante, puis les écaler et les couper en quartiers ; hacher le persil. Préparer à part pâte feuilletée, jaune d’œuf.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gb-489-fish-pie-feuilletee",
+      "etape": 4,
+      "avant": "Verser dans un plat à gratin, couvrir de la purée écrasée avec le reste du beurre et un peu de lait, strier à la fourchette et cuire 30 minutes à 200 °C jusqu’à ce que le dessus soit doré.",
+      "apres": "Verser dans un plat à gratin, laisser refroidir, couvrir de pâte feuilletée en soudant les bords, dorer au jaune d’œuf et cuire 30 minutes à 200 °C jusqu’à ce que le dessus soit doré.",
+      "raison": "pommes de terre (purée) retirées"
+    },
+    {
+      "id": "gb-524-jerk-chicken-wrap",
+      "etape": 4,
+      "avant": "Pendant ce temps, porter à frémissement le lait de coco avec 250 ml d’eau, le reste du thym et une pincée de sel, ajouter le riz rincé et les haricots, couvrir et cuire 18 minutes à feu très doux, puis égrainer à la fourchette.",
+      "apres": "Pendant ce temps, chauffer les tortillas 20 secondes par face dans une poêle sèche et les garder au chaud dans un torchon.",
+      "raison": "riz, haricots rouges et lait de coco retirés"
+    },
+    {
+      "id": "gb-524-jerk-chicken-wrap",
+      "etape": 6,
+      "avant": "Servir le poulet jerk en wrap avec le riz aux haricots, et un quartier de citron vert si on le souhaite.",
+      "apres": "Servir le poulet jerk en wrap avec le reste de salade de chou, et un quartier de citron vert si on le souhaite.",
+      "raison": "riz et haricots rouges retirés"
+    },
+    {
+      "id": "gb-525-jerk-chicken-ailes",
+      "etape": 1,
+      "avant": "Mixer les oignons nouveaux, le piment épépiné (porter des gants), l’ail, le gingembre, le piment de la Jamaïque, les feuilles de la moitié du thym, la cassonade, le jus du citron vert, l’huile et le sel en pâte; entailler les cuisses, les enrober et laisser mariner au moins 4 heures au réfrigérateur. Préparer à part ailes de poulet.",
+      "apres": "Mixer les oignons nouveaux, le piment épépiné (porter des gants), l’ail, le gingembre, le piment de la Jamaïque, les feuilles de la moitié du thym, la cassonade, le jus du citron vert, l’huile et le sel en pâte; entailler les ailes, les enrober et laisser mariner au moins 4 heures au réfrigérateur. Préparer à part ailes de poulet.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "gb-525-jerk-chicken-ailes",
+      "etape": 3,
+      "avant": "Rôtir les cuisses 45 minutes au four à 200 °C sur une grille au-dessus d’une plaque, en les badigeonnant de marinade à mi-cuisson, jusqu’à ce que la peau soit noircie par endroits et le jus clair.",
+      "apres": "Rôtir les ailes 35 minutes au four à 200 °C sur une grille au-dessus d’une plaque, en les badigeonnant de marinade à mi-cuisson, jusqu’à ce que la peau soit noircie par endroits et le jus clair.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "gb-549-liver-and-onions-roties",
+      "etape": 1,
+      "avant": "Émincer finement les oignons, éponger le foie et retirer les éventuelles membranes, peler les pommes de terre et les mettre à cuire 20 minutes à l’eau salée. Préparer à part pommes de terre à rôtir, huile de tournesol pour le four.",
+      "apres": "Émincer finement les oignons, éponger le foie et retirer les éventuelles membranes, peler les pommes de terre. Préparer à part pommes de terre à rôtir, huile de tournesol pour le four.",
+      "raison": "pommes de terre farineuses (purée) retirées"
+    },
+    {
+      "id": "gb-549-liver-and-onions-roties",
+      "etape": 4,
+      "avant": "Remettre les oignons dans la poêle, saupoudrer du reste de farine, mouiller avec le bouillon et réduire 4 minutes en gravy nappant; écraser les pommes de terre avec le reste du beurre et le lait chaud.",
+      "apres": "Remettre les oignons dans la poêle, saupoudrer du reste de farine, mouiller avec le bouillon et réduire 4 minutes en gravy nappant; sortir les pommes de terre rôties du four.",
+      "raison": "purée et lait retirés"
+    },
+    {
+      "id": "gb-549-liver-and-onions-roties",
+      "etape": 6,
+      "avant": "Dresser le foie et oignons aux pommes de terre rôties sur la purée et napper de gravy brûlant.",
+      "apres": "Dresser le foie et oignons aux pommes de terre rôties sur des assiettes chaudes et napper de gravy brûlant.",
+      "raison": "purée retirée (pommes de terre rôties à la place) ; tournure redondante corrigée en relecture"
+    },
+    {
+      "id": "gb-557-glamorgan-sausages-burgers",
+      "etape": 3,
+      "avant": "Façonner 8 saucisses de 10 cm avec les mains mouillées, les passer dans la farine, puis dans le dernier œuf battu et le reste de chapelure; les laisser raffermir 30 minutes au réfrigérateur. Cuire pendant ce temps les pommes de terre 15 à 20 minutes à l’eau salée.",
+      "apres": "Façonner 8 saucisses de 10 cm avec les mains mouillées, les passer dans la farine, puis dans le dernier œuf battu et le reste de chapelure; les laisser raffermir 30 minutes au réfrigérateur. Couper pendant ce temps la tomate en tranches et laver la laitue.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gb-557-glamorgan-sausages-burgers",
+      "etape": 6,
+      "avant": "Servir les saucisses de Glamorgan en burgers bien chaudes avec les pommes de terre ou leur accompagnement.",
+      "apres": "Servir les saucisses de Glamorgan en burgers bien chaudes dans les pains avec la laitue et la tomate.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "gb-565-grilled-mackerel-avoine",
+      "etape": 1,
+      "avant": "Rincer et éponger les maquereaux, les entailler trois fois de chaque côté, les huiler, saler et poivrer; mettre les pommes de terre à cuire 15 à 20 minutes à l’eau salée. Préparer à part filets de maquereau, flocons d’avoine fins.",
+      "apres": "Éponger les filets de maquereau, les saler et les poivrer; mettre les pommes de terre à cuire 15 à 20 minutes à l’eau salée. Préparer à part filets de maquereau, flocons d’avoine fins.",
+      "raison": "maquereaux entiers retirés"
+    },
+    {
+      "id": "gb-565-grilled-mackerel-avoine",
+      "etape": 3,
+      "avant": "Chauffer le gril du four à pleine puissance, poser les maquereaux sur une plaque huilée à 10 cm de la résistance et les griller 4 à 5 minutes par face, jusqu’à ce que la peau cloque et que la chair se détache de l’arête.",
+      "apres": "Chauffer l’huile dans une grande poêle et y dorer les filets en croûte d’avoine 3 minutes par face, côté peau d’abord, jusqu’à ce que la croûte soit dorée et la chair nacrée.",
+      "raison": "maquereaux entiers retirés"
+    },
+    {
+      "id": "gb-569-grilled-mackerel-cresson",
+      "etape": 4,
+      "avant": "Égoutter les pommes de terre, les rouler dans le beurre fondu et le persil ciselé, et assaisonner légèrement la salade d’un filet d’huile.",
+      "apres": "Égoutter les pommes de terre, les rouler dans le beurre fondu et le persil ciselé, et assaisonner légèrement le cresson d’un filet d’huile.",
+      "raison": "salade verte retirée"
+    },
+    {
+      "id": "gb-569-grilled-mackerel-cresson",
+      "etape": 6,
+      "avant": "Servir le maquereau grillé au cresson aussitôt, avec les pommes de terre et la salade.",
+      "apres": "Servir le maquereau grillé au cresson aussitôt, avec les pommes de terre et le cresson.",
+      "raison": "salade verte retirée"
+    },
+    {
+      "id": "gb-578-chilli-con-carne-jacket",
+      "etape": 4,
+      "avant": "Cuire le riz à l’eau bouillante salée 12 minutes, l’égoutter et le laisser gonfler 5 minutes à couvert.",
+      "apres": "Ouvrir les pommes de terre cuites en croix, les écraser légèrement à la fourchette et les garder au chaud.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "gb-578-chilli-con-carne-jacket",
+      "etape": 6,
+      "avant": "Servir le chili con carne sur pomme de terre au four bien chaud sur le riz.",
+      "apres": "Servir le chili con carne sur pomme de terre au four bien chaud dans les pommes de terre ouvertes, parsemé de cheddar râpé.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "gb-588-corned-beef-hash-oignon-rouge",
+      "etape": 1,
+      "avant": "Peler les pommes de terre, les couper en dés de 2 cm et les cuire 8 minutes à l’eau salée, juste tendres; émincer l’oignon, couper le corned-beef froid en dés. Préparer à part oignons rouges.",
+      "apres": "Peler les pommes de terre, les couper en dés de 2 cm et les cuire 8 minutes à l’eau salée, juste tendres; émincer les oignons rouges en quartiers fins, couper le corned-beef froid en dés. Préparer à part oignons rouges.",
+      "raison": "oignon jaune retiré"
+    },
+    {
+      "id": "gb-588-corned-beef-hash-oignon-rouge",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon 5 minutes dans le beurre et l’huile dans une grande poêle, ajouter les pommes de terre égouttées et les dorer 8 minutes en remuant, puis incorporer le corned-beef et poivrer.",
+      "apres": "Faire fondre les oignons rouges 8 minutes dans le beurre et l’huile dans une grande poêle, ajouter les pommes de terre égouttées et les dorer 8 minutes en remuant, puis incorporer le corned-beef et poivrer.",
+      "raison": "oignon jaune retiré"
+    },
+    {
+      "id": "gb-605-scones-babeurre",
+      "etape": 3,
+      "avant": "Battre l’œuf avec le lait et en réserver 2 cuillerées pour la dorure. Verser le reste dans le sablage et rassembler la pâte au couteau sans la pétrir, l’aplatir à la main sur 3 cm d’épaisseur et découper des disques de 6 cm à l’emporte-pièce fariné, sans le tourner.",
+      "apres": "Battre l’œuf avec le babeurre et en réserver 2 cuillerées pour la dorure. Verser le reste dans le sablage et rassembler la pâte au couteau sans la pétrir, l’aplatir à la main sur 3 cm d’épaisseur et découper des disques de 6 cm à l’emporte-pièce fariné, sans le tourner.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gb-611-welsh-cakes-vanille",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les raisins de Corinthe. Préparer à part extrait de vanille.",
+      "apres": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre. Préparer à part extrait de vanille.",
+      "raison": "raisins de Corinthe retirés"
+    },
+    {
+      "id": "gb-612-welsh-cakes-chocolat",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les raisins de Corinthe. Préparer à part pépites de chocolat noir.",
+      "apres": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les pépites de chocolat noir. Préparer à part pépites de chocolat noir.",
+      "raison": "raisins de Corinthe retirés"
+    },
+    {
+      "id": "gb-614-welsh-cakes-canneberges",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les raisins de Corinthe. Préparer à part canneberges séchées.",
+      "apres": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les canneberges séchées hachées. Préparer à part canneberges séchées.",
+      "raison": "raisins de Corinthe retirés"
+    },
+    {
+      "id": "gb-617-welsh-cakes-myrtilles",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les raisins de Corinthe. Préparer à part myrtilles séchées.",
+      "apres": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les myrtilles séchées. Préparer à part myrtilles séchées.",
+      "raison": "raisins de Corinthe retirés"
+    },
+    {
+      "id": "gb-619-welsh-cakes-cerises",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les raisins de Corinthe. Préparer à part cerises confites.",
+      "apres": "Mélanger la farine, la levure chimique et les épices, y sabler le beurre froid en dés du bout des doigts puis ajouter le sucre et les cerises confites hachées. Préparer à part cerises confites.",
+      "raison": "raisins de Corinthe retirés"
+    },
+    {
+      "id": "gb-621-bara-brith-burum",
+      "etape": 3,
+      "avant": "Battre l’œuf et l’ajouter aux fruits avec tout le liquide restant, puis incorporer la farine tamisée avec la levure chimique et les épices jusqu’à une pâte épaisse et homogène.",
+      "apres": "Battre l’œuf et l’ajouter aux fruits avec tout le liquide restant, puis incorporer la farine tamisée avec la levure délayée et les épices jusqu’à une pâte épaisse et homogène.",
+      "raison": "levure chimique retirée"
+    },
+    {
+      "id": "gb-633-sausage-rolls-vegetariens",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C. Râper finement l’oignon et le mélanger à la chair à saucisse, la chapelure, le thym et le poivre. Préparer à part saucisses végétales, cheddar affiné râpé, œuf pour la farce.",
+      "apres": "Préchauffer le four à 200 °C. Râper finement l’oignon et le mélanger à la chair des saucisses végétales, la chapelure, le thym et le poivre. Préparer à part saucisses végétales, cheddar affiné râpé, œuf pour la farce.",
+      "raison": "chair à saucisse de porc retirée (fiche végétarienne)"
+    },
+    {
+      "id": "gb-638-sausage-rolls-poulet",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C. Râper finement l’oignon et le mélanger à la chair à saucisse, la chapelure, le thym et le poivre. Préparer à part hachis de cuisses de poulet, zeste de citron, estragon séché.",
+      "apres": "Préchauffer le four à 200 °C. Râper finement l’oignon et le mélanger au hachis de cuisses de poulet, la chapelure, le thym et le poivre. Préparer à part hachis de cuisses de poulet, zeste de citron, estragon séché.",
+      "raison": "chair à saucisse de porc retirée"
+    },
+    {
+      "id": "gb-668-banana-bread-golden-syrup",
+      "etape": 3,
+      "avant": "Fouetter le beurre fondu avec le sucre roux et les œufs, ajouter la purée de bananes, puis incorporer la farine tamisée avec le bicarbonate, la levure et le sel, en mélangeant juste assez pour ne plus voir de farine.",
+      "apres": "Fouetter le beurre fondu avec le golden syrup et les œufs, ajouter la purée de bananes, puis incorporer la farine tamisée avec le bicarbonate, la levure et le sel, en mélangeant juste assez pour ne plus voir de farine.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "gb-671-victoria-sponge-fraises",
+      "etape": 4,
+      "avant": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de confiture puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "apres": "Poser le second disque sur la garniture en appuyant à peine et décorer le dessus de quelques fraises en tranches.",
+      "raison": "crème au beurre, sucre glace et confiture de framboises retirés"
+    },
+    {
+      "id": "gb-672-victoria-sponge-citron",
+      "etape": 4,
+      "avant": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de confiture puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "apres": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de lemon curd puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-673-victoria-sponge-cafe-noix",
+      "etape": 4,
+      "avant": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de confiture puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "apres": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-674-victoria-sponge-chocolat",
+      "etape": 4,
+      "avant": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de confiture puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "apres": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-675-victoria-sponge-orange",
+      "etape": 3,
+      "avant": "Crémer le beurre mou et le sucre jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un, puis incorporer la farine tamisée avec la levure et le lait. Répartir dans les deux moules et cuire 20 à 25 minutes, jusqu’à ce que les gâteaux reprennent leur forme sous le doigt ; refroidir sur une grille.",
+      "apres": "Crémer le beurre mou et le sucre jusqu’à ce que le mélange soit pâle et mousseux, ajouter les œufs un à un, puis incorporer la farine tamisée avec la levure, le zeste et le jus d’orange. Répartir dans les deux moules et cuire 20 à 25 minutes, jusqu’à ce que les gâteaux reprennent leur forme sous le doigt ; refroidir sur une grille.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "gb-675-victoria-sponge-orange",
+      "etape": 4,
+      "avant": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de confiture puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "apres": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de marmelade d’oranges puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-677-victoria-sponge-rhubarbe",
+      "etape": 4,
+      "avant": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de confiture puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "apres": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de compote de rhubarbe puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-678-victoria-sponge-caramel",
+      "etape": 4,
+      "avant": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de confiture puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "apres": "Fouetter le beurre pour la crème avec le sucre glace jusqu’à une crème au beurre légère, l’étaler sur le premier disque, couvrir de caramel au beurre salé puis poser le second disque et saupoudrer d’un peu de sucre glace.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-681-eccles-cakes-chorley",
+      "etape": 4,
+      "avant": "Entailler le dessus de trois fentes, badigeonner de blanc d’œuf battu, saupoudrer de sucre cristal et cuire 15 à 20 minutes sur une plaque couverte de papier cuisson, jusqu’à ce que la pâte soit dorée et le sucre caramélisé.",
+      "apres": "Entailler le dessus de trois fentes, badigeonner de blanc d’œuf battu et cuire 15 à 20 minutes sur une plaque couverte de papier cuisson, jusqu’à ce que la pâte soit dorée.",
+      "raison": "sucre cristal retiré"
+    },
+    {
+      "id": "gb-690-eccles-cakes-fruits-secs",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C. Mélanger les raisins de Corinthe, le beurre fondu, la cassonade, les écorces confites hachées et les épices. Préparer à part fruits secs mélangés.",
+      "apres": "Préchauffer le four à 200 °C. Mélanger les fruits secs, le beurre fondu, la cassonade, les écorces confites hachées et les épices. Préparer à part fruits secs mélangés.",
+      "raison": "raisins de Corinthe retirés"
+    },
+    {
+      "id": "gb-693-cheese-straws-paprika",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C. Sabler la farine, le sel, la moutarde et le Cayenne avec le beurre froid en dés, puis ajouter le cheddar. Préparer à part paprika fumé.",
+      "apres": "Préchauffer le four à 200 °C. Sabler la farine, le sel, la moutarde et le paprika fumé avec le beurre froid en dés, puis ajouter le cheddar. Préparer à part paprika fumé.",
+      "raison": "poivre de Cayenne retiré"
+    },
+    {
+      "id": "gb-695-cheese-straws-stilton",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C. Sabler la farine, le sel, la moutarde et le Cayenne avec le beurre froid en dés, puis ajouter le cheddar. Préparer à part fromage bleu stilton émietté.",
+      "apres": "Préchauffer le four à 200 °C. Sabler la farine, le sel, la moutarde et le Cayenne avec le beurre froid en dés, puis ajouter le stilton émietté. Préparer à part fromage bleu stilton émietté.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "gb-696-cheese-straws-feuilletes",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C. Sabler la farine, le sel, la moutarde et le Cayenne avec le beurre froid en dés, puis ajouter le cheddar. Préparer à part pâte feuilletée pur beurre.",
+      "apres": "Préchauffer le four à 200 °C. Mélanger le sel, la moutarde et le Cayenne, puis ajouter le cheddar. Préparer à part pâte feuilletée pur beurre.",
+      "raison": "farine et beurre retirés"
+    },
+    {
+      "id": "gb-696-cheese-straws-feuilletes",
+      "etape": 3,
+      "avant": "Lier avec le jaune d’œuf battu avec une cuillerée d’eau froide, rassembler la pâte, la laisser reposer 15 minutes au frais puis l’abaisser sur 5 mm et la tailler en bâtonnets de 1 cm sur 12 cm.",
+      "apres": "Laisser reposer la pâte feuilletée garnie 15 minutes au frais puis l’abaisser sur 5 mm et la tailler en bâtonnets de 1 cm sur 12 cm.",
+      "raison": "pâte maison (farine et beurre) retirée"
+    },
+    {
+      "id": "gb-715-sticky-toffee-pudding-fig",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et beurrer un plat de 20 × 20 cm. Hacher les dattes, les couvrir d’eau bouillante, ajouter le bicarbonate et laisser tremper 10 minutes. Préparer à part figues sèches.",
+      "apres": "Préchauffer le four à 180 °C et beurrer un plat de 20 × 20 cm. Hacher les figues sèches, les couvrir d’eau bouillante, ajouter le bicarbonate et laisser tremper 10 minutes. Préparer à part figues sèches.",
+      "raison": "dattes retirées"
+    },
+    {
+      "id": "gb-715-sticky-toffee-pudding-fig",
+      "etape": 3,
+      "avant": "Battre 75 g de beurre avec 150 g de sucre muscovado, incorporer les œufs un à un et la vanille, puis la farine et la levure, et enfin les dattes avec leur eau; verser la pâte du pudding et aux figues dans le plat et cuire 30 à 35 minutes, jusqu’à ce qu’une lame ressorte sèche.",
+      "apres": "Battre 75 g de beurre avec 150 g de sucre muscovado, incorporer les œufs un à un et la vanille, puis la farine et la levure, et enfin les figues avec leur eau; verser la pâte du pudding et aux figues dans le plat et cuire 30 à 35 minutes, jusqu’à ce qu’une lame ressorte sèche.",
+      "raison": "dattes retirées"
+    },
+    {
+      "id": "gb-725-trifle-lemon",
+      "etape": 1,
+      "avant": "Tartiner les biscuits de confiture et en tapisser le fond d’un saladier en verre de 2 litres. Ramollir la gélatine 5 minutes dans l’eau froide. Préparer à part lemon curd (crème de citron aux œufs), zeste de citron.",
+      "apres": "Tartiner les biscuits de lemon curd et en tapisser le fond d’un saladier en verre de 2 litres. Ramollir la gélatine 5 minutes dans l’eau froide. Préparer à part lemon curd (crème de citron aux œufs), zeste de citron.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-726-trifle-mango",
+      "etape": 3,
+      "avant": "Chauffer le jus de fruits avec 40 g de sucre, y dissoudre la gélatine essorée, répartir les fruits sur les biscuits et verser la gelée tiède dessus; réfrigérer 2 heures jusqu’à ce qu’elle soit prise. Fouetter les jaunes avec 40 g de sucre et la fécule, verser le lait chaud, cuire en remuant jusqu’à un custard épais, puis le laisser refroidir film au contact.",
+      "apres": "Chauffer le jus de mangue avec 40 g de sucre, y dissoudre la gélatine essorée, répartir les dés de mangue sur les biscuits et verser la gelée tiède dessus; réfrigérer 2 heures jusqu’à ce qu’elle soit prise. Fouetter les jaunes avec 40 g de sucre et la fécule, verser le lait chaud, cuire en remuant jusqu’à un custard épais, puis le laisser refroidir film au contact.",
+      "raison": "jus de fruits rouges et salade de fruits au sirop retirés : préciser jus de mangue et dés de mangue"
+    },
+    {
+      "id": "gb-728-trifle-coffee",
+      "etape": 1,
+      "avant": "Tartiner les biscuits de confiture et en tapisser le fond d’un saladier en verre de 2 litres. Ramollir la gélatine 5 minutes dans l’eau froide. Préparer à part café expresso, liqueur de café.",
+      "apres": "Imbiber les biscuits du mélange de café et de liqueur et en tapisser le fond d’un saladier en verre de 2 litres. Ramollir la gélatine 5 minutes dans l’eau froide. Préparer à part café expresso, liqueur de café.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-732-bread-and-butter-pudding-panettone",
+      "etape": 1,
+      "avant": "Beurrer un plat à four de 1,5 litre. Beurrer les tranches de pain sur une face et les couper en triangles. Préparer à part panettone (brioche italienne).",
+      "apres": "Beurrer un plat à four de 1,5 litre. Beurrer légèrement les tranches de panettone sur une face et les couper en triangles. Préparer à part panettone (brioche italienne).",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-732-bread-and-butter-pudding-panettone",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding au panettone et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les triangles de panettone en écailles dans le plat, face beurrée dessus. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le panettone et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "pain de mie et raisins secs retirés"
+    },
+    {
+      "id": "gb-732-bread-and-butter-pudding-panettone",
+      "etape": 4,
+      "avant": "Préchauffer le four à 180 °C, saupoudrer de muscade et de sucre roux, puis cuire 35 à 40 minutes jusqu’à ce que la crème soit prise mais encore tremblotante au centre et que les pointes du pain soient dorées.",
+      "apres": "Préchauffer le four à 180 °C, saupoudrer de muscade et de sucre roux, puis cuire 35 à 40 minutes jusqu’à ce que la crème soit prise mais encore tremblotante au centre et que les pointes du panettone soient dorées.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-733-bread-and-butter-pudding-chocolate",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding au chocolat et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding au chocolat et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "gb-734-bread-and-butter-pudding-brioche",
+      "etape": 1,
+      "avant": "Beurrer un plat à four de 1,5 litre. Beurrer les tranches de pain sur une face et les couper en triangles. Préparer à part brioche.",
+      "apres": "Beurrer un plat à four de 1,5 litre. Beurrer légèrement les tranches de brioche sur une face et les couper en triangles. Préparer à part brioche.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-734-bread-and-butter-pudding-brioche",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding à la brioche et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les triangles de brioche en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur la brioche et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-734-bread-and-butter-pudding-brioche",
+      "etape": 4,
+      "avant": "Préchauffer le four à 180 °C, saupoudrer de muscade et de sucre roux, puis cuire 35 à 40 minutes jusqu’à ce que la crème soit prise mais encore tremblotante au centre et que les pointes du pain soient dorées.",
+      "apres": "Préchauffer le four à 180 °C, saupoudrer de muscade et de sucre roux, puis cuire 35 à 40 minutes jusqu’à ce que la crème soit prise mais encore tremblotante au centre et que les pointes de la brioche soient dorées.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-735-bread-and-butter-pudding-croissant",
+      "etape": 1,
+      "avant": "Beurrer un plat à four de 1,5 litre. Beurrer les tranches de pain sur une face et les couper en triangles. Préparer à part croissants de la veille.",
+      "apres": "Beurrer un plat à four de 1,5 litre. Couper les croissants en deux dans l’épaisseur. Préparer à part croissants de la veille.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-735-bread-and-butter-pudding-croissant",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding aux croissants et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les moitiés de croissant en écailles dans le plat, face coupée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur les croissants et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-735-bread-and-butter-pudding-croissant",
+      "etape": 4,
+      "avant": "Préchauffer le four à 180 °C, saupoudrer de muscade et de sucre roux, puis cuire 35 à 40 minutes jusqu’à ce que la crème soit prise mais encore tremblotante au centre et que les pointes du pain soient dorées.",
+      "apres": "Préchauffer le four à 180 °C, saupoudrer de muscade et de sucre roux, puis cuire 35 à 40 minutes jusqu’à ce que la crème soit prise mais encore tremblotante au centre et que les pointes des croissants soient dorées.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-736-bread-and-butter-pudding-banana",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding à la banane et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les rondelles de banane entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding à la banane et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "gb-737-bread-and-butter-pudding-apricot",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding aux abricots secs et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les lanières d’abricots secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding aux abricots secs et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "gb-739-bread-and-butter-pudding-berry",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding aux fruits rouges et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les fruits rouges surgelés entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding aux fruits rouges et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "gb-740-bread-and-butter-pudding-lemon",
+      "etape": 3,
+      "avant": "Ranger les triangles de pain en écailles dans le plat, face beurrée dessus, en glissant les raisins secs entre les couches. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding au citron et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "apres": "Ranger les triangles de pain tartinés de lemon curd en écailles dans le plat, face beurrée dessus. Fouetter les œufs avec le sucre en poudre, le lait et la crème, verser sur le pain du pudding au citron et laisser imbiber 30 minutes en appuyant de temps en temps.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "gb-741-eton-mess-raspberry",
+      "etape": 1,
+      "avant": "Équeuter et couper les fraises en morceaux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part framboises.",
+      "apres": "Trier délicatement les framboises, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part framboises.",
+      "raison": "fraises retirées"
+    },
+    {
+      "id": "gb-742-eton-mess-rhubarb",
+      "etape": 1,
+      "avant": "Équeuter et couper les fraises en morceaux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part rhubarbe, sucre en poudre.",
+      "apres": "Laver la rhubarbe et retirer les fils; une fois cuite, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part rhubarbe, sucre en poudre.",
+      "raison": "fraises retirées"
+    },
+    {
+      "id": "gb-743-eton-mess-summer-berry",
+      "etape": 1,
+      "avant": "Équeuter et couper les fraises en morceaux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part fruits rouges mélangés.",
+      "apres": "Trier les fruits rouges, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part fruits rouges mélangés.",
+      "raison": "fraises retirées"
+    },
+    {
+      "id": "gb-744-eton-mess-mango",
+      "etape": 1,
+      "avant": "Équeuter et couper les fraises en morceaux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part mangues, citron vert.",
+      "apres": "Peler les mangues et les couper en dés, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part mangues, citron vert.",
+      "raison": "fraises retirées"
+    },
+    {
+      "id": "gb-747-eton-mess-passion",
+      "etape": 1,
+      "avant": "Équeuter et couper les fraises en morceaux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part fruits de la passion, framboises.",
+      "apres": "Recueillir la pulpe des fruits de la passion, écraser un quart des framboises à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part fruits de la passion, framboises.",
+      "raison": "fraises retirées"
+    },
+    {
+      "id": "gb-748-eton-mess-cherry",
+      "etape": 1,
+      "avant": "Équeuter et couper les fraises en morceaux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part cerises.",
+      "apres": "Dénoyauter les cerises et les couper en deux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part cerises.",
+      "raison": "fraises retirées"
+    },
+    {
+      "id": "gb-750-eton-mess-blueberry",
+      "etape": 1,
+      "avant": "Équeuter et couper les fraises en morceaux, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part myrtilles, zeste de citron.",
+      "apres": "Trier et rincer les myrtilles, en écraser un quart à la fourchette avec le sucre glace et le jus de citron pour faire un coulis. Préparer à part myrtilles, zeste de citron.",
+      "raison": "fraises retirées"
+    },
+    {
+      "id": "gb-757-bakewell-tart-lemon",
+      "etape": 3,
+      "avant": "Préchauffer le four à 190 °C, étaler la pâte dans un moule à tarte de 23 cm, la piquer, la couvrir de papier sulfurisé et de légumes secs et la cuire à blanc 15 minutes, puis 5 minutes sans le papier. Étaler la confiture sur le fond précuit de la tarte au citron.",
+      "apres": "Préchauffer le four à 190 °C, étaler la pâte dans un moule à tarte de 23 cm, la piquer, la couvrir de papier sulfurisé et de légumes secs et la cuire à blanc 15 minutes, puis 5 minutes sans le papier. Étaler le lemon curd sur le fond précuit de la tarte au citron.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-757-bakewell-tart-lemon",
+      "etape": 4,
+      "avant": "Battre le reste du beurre mou avec le reste du sucre, incorporer les œufs un à un, la poudre d’amandes et l’extrait d’amande amère, étaler cette frangipane sur la confiture et cuire 25 à 30 minutes à 180 °C jusqu’à ce qu’elle soit dorée et ferme au toucher.",
+      "apres": "Battre le reste du beurre mou avec le reste du sucre, incorporer les œufs un à un, la poudre d’amandes et l’extrait d’amande amère, étaler cette frangipane sur le lemon curd et cuire 25 à 30 minutes à 180 °C jusqu’à ce qu’elle soit dorée et ferme au toucher.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-759-bakewell-tart-rhubarb",
+      "etape": 3,
+      "avant": "Préchauffer le four à 190 °C, étaler la pâte dans un moule à tarte de 23 cm, la piquer, la couvrir de papier sulfurisé et de légumes secs et la cuire à blanc 15 minutes, puis 5 minutes sans le papier. Étaler la confiture sur le fond précuit de la tarte à la rhubarbe.",
+      "apres": "Préchauffer le four à 190 °C, étaler la pâte dans un moule à tarte de 23 cm, la piquer, la couvrir de papier sulfurisé et de légumes secs et la cuire à blanc 15 minutes, puis 5 minutes sans le papier. Étaler la compote de rhubarbe sur le fond précuit de la tarte à la rhubarbe.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-759-bakewell-tart-rhubarb",
+      "etape": 4,
+      "avant": "Battre le reste du beurre mou avec le reste du sucre, incorporer les œufs un à un, la poudre d’amandes et l’extrait d’amande amère, étaler cette frangipane sur la confiture et cuire 25 à 30 minutes à 180 °C jusqu’à ce qu’elle soit dorée et ferme au toucher.",
+      "apres": "Battre le reste du beurre mou avec le reste du sucre, incorporer les œufs un à un, la poudre d’amandes et l’extrait d’amande amère, étaler cette frangipane sur la compote de rhubarbe et cuire 25 à 30 minutes à 180 °C jusqu’à ce qu’elle soit dorée et ferme au toucher.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "gb-763-rice-pudding-cinnamon",
+      "etape": 3,
+      "avant": "Mettre le riz et le sucre dans le plat, verser le lait entier et le lait concentré, saler, mélanger, puis parsemer du reste du beurre en noisettes et de muscade pour le riz au lait à la cannelle.",
+      "apres": "Mettre le riz et le sucre dans le plat, verser le lait entier et le lait concentré, saler, mélanger, puis parsemer du reste du beurre en noisettes et de cannelle moulue pour le riz au lait à la cannelle.",
+      "raison": "muscade retirée"
+    },
+    {
+      "id": "gb-766-rice-pudding-coconut",
+      "etape": 3,
+      "avant": "Mettre le riz et le sucre dans le plat, verser le lait entier et le lait concentré, saler, mélanger, puis parsemer du reste du beurre en noisettes et de muscade pour le riz au lait à la noix de coco.",
+      "apres": "Mettre le riz et le sucre dans le plat, verser le lait entier et le lait de coco, saler, mélanger, puis parsemer du reste du beurre en noisettes et de muscade pour le riz au lait à la noix de coco.",
+      "raison": "lait concentré retiré"
+    },
+    {
+      "id": "gb-767-rice-pudding-cardamom",
+      "etape": 3,
+      "avant": "Mettre le riz et le sucre dans le plat, verser le lait entier et le lait concentré, saler, mélanger, puis parsemer du reste du beurre en noisettes et de muscade pour le riz au lait à la cardamome.",
+      "apres": "Mettre le riz et le sucre dans le plat, verser le lait entier et le lait concentré, saler, mélanger, puis parsemer du reste du beurre en noisettes pour le riz au lait à la cardamome.",
+      "raison": "muscade retirée"
+    },
+    {
+      "id": "gb-781-cranachan-alcohol-free",
+      "etape": 3,
+      "avant": "Fouetter la crème bien froide en chantilly souple, puis incorporer le miel et le whisky en filet en continuant de fouetter doucement, sans la serrer, pour le cranachan sans alcool.",
+      "apres": "Fouetter la crème bien froide en chantilly souple, puis incorporer le miel, la vanille et le jus d’orange en filet en continuant de fouetter doucement, sans la serrer, pour le cranachan sans alcool.",
+      "raison": "whisky retiré"
+    },
+    {
+      "id": "gb-788-cranachan-maple",
+      "etape": 3,
+      "avant": "Fouetter la crème bien froide en chantilly souple, puis incorporer le miel et le whisky en filet en continuant de fouetter doucement, sans la serrer, pour le cranachan au sirop d’érable.",
+      "apres": "Fouetter la crème bien froide en chantilly souple, puis incorporer le sirop d’érable et le whisky en filet en continuant de fouetter doucement, sans la serrer, pour le cranachan au sirop d’érable.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "gb-788-cranachan-maple",
+      "etape": 6,
+      "avant": "Parsemer chaque verre du reste d’avoine et d’un filet de miel, et servir le cranachan au sirop d’érable bien frais.",
+      "apres": "Parsemer chaque verre du reste d’avoine et d’un filet de sirop d’érable, et servir le cranachan au sirop d’érable bien frais.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "gb-790-cranachan-drambuie",
+      "etape": 3,
+      "avant": "Fouetter la crème bien froide en chantilly souple, puis incorporer le miel et le whisky en filet en continuant de fouetter doucement, sans la serrer, pour le cranachan au Drambuie.",
+      "apres": "Fouetter la crème bien froide en chantilly souple, puis incorporer le miel et le Drambuie en filet en continuant de fouetter doucement, sans la serrer, pour le cranachan au Drambuie.",
+      "raison": "whisky retiré"
+    },
+    {
+      "id": "gb-797-summer-pudding-brioche",
+      "etape": 1,
+      "avant": "Retirer la croûte du pain, couper une tranche en disque pour le fond d’un bol de 1 litre et les autres en bandes. Équeuter et égrapper les fruits. Préparer à part brioche.",
+      "apres": "Retirer la croûte de la brioche, couper une tranche en disque pour le fond d’un bol de 1 litre et les autres en bandes. Équeuter et égrapper les fruits. Préparer à part brioche.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-797-summer-pudding-brioche",
+      "etape": 3,
+      "avant": "Chauffer les fruits les plus fermes avec le sucre et l’eau 3 minutes à feu doux jusqu’à ce que le jus coule, ajouter les fruits tendres et retirer du feu. Tremper le pain d’un côté dans le jus et en tapisser le bol, face imbibée contre la paroi, sans laisser de jour.",
+      "apres": "Chauffer les fruits les plus fermes avec le sucre et l’eau 3 minutes à feu doux jusqu’à ce que le jus coule, ajouter les fruits tendres et retirer du feu. Tremper la brioche très brièvement d’un côté dans le jus et en tapisser le bol, face imbibée contre la paroi, sans laisser de jour.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "gb-797-summer-pudding-brioche",
+      "etape": 4,
+      "avant": "Verser les fruits du pudding à la brioche avec presque tout le jus dans le bol, couvrir d’un couvercle de pain, poser une assiette et un poids de 1 kg dessus et réfrigérer une nuit; garder le reste de jus au frais.",
+      "apres": "Verser les fruits du pudding à la brioche avec presque tout le jus dans le bol, couvrir d’un couvercle de brioche, poser une assiette et un poids de 1 kg dessus et réfrigérer une nuit; garder le reste de jus au frais.",
+      "raison": "pain de mie retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "gb-007-full-english-lorne",
+      "raison": "« les saucisses prévues » désigne la lorne sausage ajoutée ; le bacon reste dans la liste."
+    },
+    {
+      "id": "gb-009-full-english-cumberland",
+      "raison": "« les saucisses prévues » désigne la saucisse du Cumberland ajoutée ; le bacon reste dans la liste."
+    },
+    {
+      "id": "gb-361-sunday-roast-boeuf",
+      "raison": "« le bouillon » du gravy est le bouillon de bœuf ajouté."
+    },
+    {
+      "id": "gb-362-sunday-roast-poulet",
+      "raison": "« le bouillon » du gravy est le bouillon de volaille ajouté."
+    },
+    {
+      "id": "gb-365-sunday-roast-dinde",
+      "raison": "« le bouillon » du gravy est le bouillon de volaille ajouté."
+    },
+    {
+      "id": "gb-370-sunday-roast-poulet-citron",
+      "raison": "« le bouillon » du gravy est le bouillon de volaille ajouté."
+    },
+    {
+      "id": "gb-421-bangers-and-mash-cumberland",
+      "raison": "« les saucisses » désignent la saucisse du Cumberland ajoutée ; aucun ingrédient retiré n’est cité."
+    },
+    {
+      "id": "gb-531-tarka-dal-corail",
+      "raison": "« les légumineuses » désignent les lentilles corail ; aucun ingrédient retiré n’est cité."
+    },
+    {
+      "id": "gb-533-tarka-dal-pois-casses",
+      "raison": "« les légumineuses » désignent les pois cassés jaunes ; aucun ingrédient retiré n’est cité."
+    },
+    {
+      "id": "gb-551-glamorgan-sausages-cheddar",
+      "raison": "« le fromage » désigne le cheddar ajouté ; le caerphilly n’est cité que dans l’étape de remplacement."
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 1,
+    "retirees": 0,
+    "note": "gb-549 étape 6 : tournure redondante (« aux pommes de terre rôties avec les pommes de terre ») réécrite. gb-726 passe d’inchangée à corrigée : l’étape 3 citait encore « le jus de fruits » et « les fruits » (jus de fruits rouges et salade de fruits au sirop retirés), précisés en jus de mangue et dés de mangue. Les autres corrections et fiches inchangées ont été validées."
+  }
+}

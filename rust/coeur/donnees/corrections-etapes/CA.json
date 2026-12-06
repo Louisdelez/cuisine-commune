@@ -1,0 +1,1019 @@
+{
+  "pays": "CA",
+  "corrections": [
+    {
+      "id": "ca-003-pancakes-erable-babeurre",
+      "etape": 1,
+      "avant": "Dans un grand bol, mélanger la farine, la levure chimique, le sucre et le sel; dans un autre, fouetter les œufs avec le lait et le beurre fondu tiédi. Verser les liquides sur les ingrédients secs et mélanger à peine à la spatule : quelques grumeaux doivent rester. Préparer à part babeurre, bicarbonate de soude.",
+      "apres": "Dans un grand bol, mélanger la farine, la levure chimique, le sucre et le sel; dans un autre, fouetter les œufs avec le babeurre et le beurre fondu tiédi. Verser les liquides sur les ingrédients secs et mélanger à peine à la spatule : quelques grumeaux doivent rester. Préparer à part babeurre, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-021-pain-dore-brioche",
+      "etape": 3,
+      "avant": "Tremper les tranches de pain 20 secondes par face dans le mélange, les égoutter un instant, puis les dorer dans le beurre mousseux à feu moyen 2 à 3 minutes par face.",
+      "apres": "Tremper les tranches de brioche 10 secondes par face dans le mélange, les égoutter un instant, puis les dorer dans le beurre mousseux à feu moyen 2 à 3 minutes par face.",
+      "raison": "pain de ménage retiré"
+    },
+    {
+      "id": "ca-030-pain-dore-croissant",
+      "etape": 3,
+      "avant": "Tremper les tranches de pain 20 secondes par face dans le mélange, les égoutter un instant, puis les dorer dans le beurre mousseux à feu moyen 2 à 3 minutes par face.",
+      "apres": "Tremper les moitiés de croissant brièvement côté mie dans le mélange, les égoutter un instant, puis les dorer dans le beurre mousseux à feu doux 2 à 3 minutes par face.",
+      "raison": "pain de ménage retiré"
+    },
+    {
+      "id": "ca-031-gaufres-babeurre",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure chimique, le sucre et le sel; fouetter à part les œufs, le lait et le beurre fondu, puis réunir les deux mélanges sans trop travailler la pâte. Préparer à part babeurre, bicarbonate de soude.",
+      "apres": "Mélanger la farine, la levure chimique, le sucre et le sel; fouetter à part les œufs, le babeurre et le beurre fondu, puis réunir les deux mélanges sans trop travailler la pâte. Préparer à part babeurre, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-046-gruau-avoine-concassee",
+      "etape": 1,
+      "avant": "Mesurer les flocons d’avoine, le lait et l’eau, et sortir quatre bols à chauffer. Préparer à part avoine concassée, cassonade.",
+      "apres": "Mesurer l’avoine concassée, le lait et l’eau, et sortir quatre bols à chauffer. Préparer à part avoine concassée, cassonade.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "ca-082-feves-au-lard-vegetariennes",
+      "etape": 1,
+      "avant": "La veille, couvrir les haricots de trois fois leur volume d’eau froide et les laisser tremper toute la nuit; le matin, les égoutter, couper le lard salé en cubes et l’oignon en quartiers. Préparer à part huile de canola, paprika fumé, ail.",
+      "apres": "La veille, couvrir les haricots de trois fois leur volume d’eau froide et les laisser tremper toute la nuit; le matin, les égoutter, hacher l’oignon et l’ail. Préparer à part huile de canola, paprika fumé, ail.",
+      "raison": "lard salé retiré (végétalien)"
+    },
+    {
+      "id": "ca-082-feves-au-lard-vegetariennes",
+      "etape": 3,
+      "avant": "Précuire les haricots 30 minutes dans de l’eau fraîche à petit frémissement, puis les transférer dans un pot en grès ou une cocotte avec le lard, l’oignon, la mélasse, le poivre et assez d’eau de cuisson pour les couvrir.",
+      "apres": "Précuire les haricots 30 minutes dans de l’eau fraîche à petit frémissement, puis les transférer dans un pot en grès ou une cocotte avec l’oignon et l’ail revenus, la mélasse, le poivre et assez d’eau de cuisson pour les couvrir.",
+      "raison": "lard salé retiré (végétalien)"
+    },
+    {
+      "id": "ca-107-muffins-canneberges-orange",
+      "etape": 1,
+      "avant": "Préchauffer le four à 190 °C et chemiser un moule à muffins de douze alvéoles de caissettes en papier. Mélanger dans un grand bol la farine, le sucre, la poudre à pâte, le bicarbonate et le sel; fouetter dans un second bol les œufs, le lait et l’huile. Préparer à part canneberges, zeste d’orange, jus d’orange.",
+      "apres": "Préchauffer le four à 190 °C et chemiser un moule à muffins de douze alvéoles de caissettes en papier. Mélanger dans un grand bol la farine, le sucre, la poudre à pâte, le bicarbonate et le sel; fouetter dans un second bol les œufs, le jus d’orange et l’huile. Préparer à part canneberges, zeste d’orange, jus d’orange.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-107-muffins-canneberges-orange",
+      "etape": 6,
+      "avant": "Servir les muffins aux canneberges et à l’orange tièdes, avec un café ou un verre de lait, ou les glisser dans la boîte à lunch.",
+      "apres": "Servir les muffins aux canneberges et à l’orange tièdes, avec un café, ou les glisser dans la boîte à lunch.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-113-bagel-montreal-oeuf-cheddar",
+      "etape": 1,
+      "avant": "Sortir le fromage à la crème 15 minutes à l’avance, puis le battre à la fourchette avec le jus de citron, le sel et le poivre jusqu’à ce qu’il soit souple et tartinable. Préparer à part œufs, cheddar fort, beurre pour la poêle.",
+      "apres": "Sortir les œufs et le cheddar 15 minutes à l’avance, puis réunir le jus de citron, le sel et le poivre à portée de main. Préparer à part œufs, cheddar fort, beurre pour la poêle.",
+      "raison": "fromage à la crème retiré"
+    },
+    {
+      "id": "ca-113-bagel-montreal-oeuf-cheddar",
+      "etape": 4,
+      "avant": "Tartiner chaque moitié encore tiède d’une couche généreuse de fromage battu en allant bien jusqu’au bord, puis répartir la garniture sur les moitiés inférieures.",
+      "apres": "Arroser chaque moitié encore tiède de quelques gouttes de jus de citron, saler et poivrer, puis répartir la garniture sur les moitiés inférieures.",
+      "raison": "fromage à la crème retiré"
+    },
+    {
+      "id": "ca-116-bagel-montreal-cretons",
+      "etape": 1,
+      "avant": "Sortir le fromage à la crème 15 minutes à l’avance, puis le battre à la fourchette avec le jus de citron, le sel et le poivre jusqu’à ce qu’il soit souple et tartinable. Préparer à part cretons de porc, moutarde jaune, cornichons à l’aneth.",
+      "apres": "Sortir les cretons de porc 15 minutes à l’avance, puis les écraser à la fourchette avec le poivre jusqu’à ce qu’ils soient souples et tartinables. Préparer à part cretons de porc, moutarde jaune, cornichons à l’aneth.",
+      "raison": "fromage à la crème retiré"
+    },
+    {
+      "id": "ca-116-bagel-montreal-cretons",
+      "etape": 4,
+      "avant": "Tartiner chaque moitié encore tiède d’une couche généreuse de fromage battu en allant bien jusqu’au bord, puis répartir la garniture sur les moitiés inférieures.",
+      "apres": "Tartiner chaque moitié encore tiède d’une couche généreuse de cretons en allant bien jusqu’au bord, puis répartir la garniture sur les moitiés inférieures.",
+      "raison": "fromage à la crème retiré"
+    },
+    {
+      "id": "ca-117-bagel-montreal-arachide-banane",
+      "etape": 1,
+      "avant": "Sortir le fromage à la crème 15 minutes à l’avance, puis le battre à la fourchette avec le jus de citron, le sel et le poivre jusqu’à ce qu’il soit souple et tartinable. Préparer à part beurre de cacahuètes, bananes, miel, cannelle moulue.",
+      "apres": "Sortir le beurre de cacahuètes 15 minutes à l’avance, puis le battre à la fourchette avec le sel jusqu’à ce qu’il soit souple et tartinable. Préparer à part beurre de cacahuètes, bananes, miel, cannelle moulue.",
+      "raison": "fromage à la crème, jus de citron et poivre retirés"
+    },
+    {
+      "id": "ca-117-bagel-montreal-arachide-banane",
+      "etape": 4,
+      "avant": "Tartiner chaque moitié encore tiède d’une couche généreuse de fromage battu en allant bien jusqu’au bord, puis répartir la garniture sur les moitiés inférieures.",
+      "apres": "Tartiner chaque moitié encore tiède d’une couche généreuse de beurre d’arachide en allant bien jusqu’au bord, puis répartir la garniture sur les moitiés inférieures.",
+      "raison": "fromage à la crème retiré"
+    },
+    {
+      "id": "ca-130-peameal-bacon-bagel",
+      "etape": 1,
+      "avant": "Couper le bacon de dos en tranches de 5 mm, ouvrir les petits pains en deux et les beurrer légèrement à l’intérieur. Préparer à part pains bagels, fromage à la crème, ciboulette.",
+      "apres": "Couper le bacon de dos en tranches de 5 mm et ouvrir les bagels en deux. Préparer à part pains bagels, fromage à la crème, ciboulette.",
+      "raison": "petits pains et beurre retirés"
+    },
+    {
+      "id": "ca-130-peameal-bacon-bagel",
+      "etape": 4,
+      "avant": "Poser les petits pains côté mie dans la poêle encore chaude 1 minute pour les dorer dans les sucs, puis empiler trois à quatre tranches de bacon dans chaque pain.",
+      "apres": "Poser les bagels côté mie dans la poêle encore chaude 1 minute pour les dorer dans les sucs, puis empiler trois à quatre tranches de bacon dans chaque bagel.",
+      "raison": "petits pains retirés"
+    },
+    {
+      "id": "ca-147-granola-miel",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C et couvrir une plaque de papier parchemin. Mélanger les flocons d’avoine, les graines de tournesol, la cannelle et le sel; tiédir l’huile et le sirop d’érable ensemble. Préparer à part miel, graines de lin.",
+      "apres": "Préchauffer le four à 160 °C et couvrir une plaque de papier parchemin. Mélanger les flocons d’avoine, les graines de tournesol, la cannelle et le sel; tiédir l’huile et le miel ensemble. Préparer à part miel, graines de lin.",
+      "raison": "sirop d’érable retiré"
+    },
+    {
+      "id": "ca-147-granola-miel",
+      "etape": 3,
+      "avant": "Verser le sirop tiède sur les flocons et remuer jusqu’à ce que tout soit enrobé, étaler en couche régulière sur la plaque en tassant légèrement et cuire 25 à 30 minutes en remuant une seule fois à mi-cuisson.",
+      "apres": "Verser le miel tiède sur les flocons et remuer jusqu’à ce que tout soit enrobé, étaler en couche régulière sur la plaque en tassant légèrement et cuire 25 à 30 minutes en remuant une seule fois à mi-cuisson.",
+      "raison": "sirop d’érable retiré"
+    },
+    {
+      "id": "ca-153-parfait-yogourt-erable",
+      "etape": 1,
+      "avant": "Fouetter le yogourt nature avec le miel, la vanille et les graines de lin moulues jusqu’à ce qu’il soit lisse. Préparer à part sirop d’érable, noix de pécan, poires.",
+      "apres": "Fouetter le yogourt nature avec le sirop d’érable, la vanille et les graines de lin moulues jusqu’à ce qu’il soit lisse. Préparer à part sirop d’érable, noix de pécan, poires.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ca-176-sandwich-dejeuner-bagel",
+      "etape": 1,
+      "avant": "Séparer les muffins anglais à la fourchette et les beurrer à l’intérieur; graisser l’intérieur de quatre anneaux de métal ou de couvercles de pots Mason avec un peu de beurre. Préparer à part pains bagels.",
+      "apres": "Couper les bagels en deux et les beurrer à l’intérieur; graisser l’intérieur de quatre anneaux de métal ou de couvercles de pots Mason avec un peu de beurre. Préparer à part pains bagels.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "ca-176-sandwich-dejeuner-bagel",
+      "etape": 4,
+      "avant": "Griller les muffins anglais, démouler les œufs, poser une tranche de cheddar sur chacun pour qu’elle fonde et monter les sandwichs.",
+      "apres": "Griller les bagels, démouler les œufs, poser une tranche de cheddar sur chacun pour qu’elle fonde et monter les sandwichs.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "ca-177-sandwich-dejeuner-tortilla",
+      "etape": 1,
+      "avant": "Séparer les muffins anglais à la fourchette et les beurrer à l’intérieur; graisser l’intérieur de quatre anneaux de métal ou de couvercles de pots Mason avec un peu de beurre. Préparer à part tortillas de blé, salsa.",
+      "apres": "Tiédir les tortillas à sec dans une poêle et les garder sous un linge; graisser l’intérieur de quatre anneaux de métal ou de couvercles de pots Mason avec un peu de beurre. Préparer à part tortillas de blé, salsa.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "ca-177-sandwich-dejeuner-tortilla",
+      "etape": 4,
+      "avant": "Griller les muffins anglais, démouler les œufs, poser une tranche de cheddar sur chacun pour qu’elle fonde et monter les sandwichs.",
+      "apres": "Tiédir les tortillas, démouler les œufs, poser une tranche de cheddar sur chacun pour qu’elle fonde et monter les sandwichs.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "ca-178-sandwich-dejeuner-croissant",
+      "etape": 1,
+      "avant": "Séparer les muffins anglais à la fourchette et les beurrer à l’intérieur; graisser l’intérieur de quatre anneaux de métal ou de couvercles de pots Mason avec un peu de beurre. Préparer à part croissants au beurre.",
+      "apres": "Ouvrir les croissants par le côté; graisser l’intérieur de quatre anneaux de métal ou de couvercles de pots Mason avec un peu de beurre. Préparer à part croissants au beurre.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "ca-178-sandwich-dejeuner-croissant",
+      "etape": 4,
+      "avant": "Griller les muffins anglais, démouler les œufs, poser une tranche de cheddar sur chacun pour qu’elle fonde et monter les sandwichs.",
+      "apres": "Réchauffer les croissants, démouler les œufs, poser une tranche de cheddar sur chacun pour qu’elle fonde et monter les sandwichs.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "ca-183-biscuits-the-babeurre",
+      "etape": 3,
+      "avant": "Verser le lait d’un coup et mélanger à la fourchette juste assez pour que la pâte se tienne, la renverser sur le plan fariné, la plier trois fois sur elle-même et l’abaisser sur 2 cm.",
+      "apres": "Verser le babeurre d’un coup et mélanger à la fourchette juste assez pour que la pâte se tienne, la renverser sur le plan fariné, la plier trois fois sur elle-même et l’abaisser sur 2 cm.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-196-omelette-western-saucisse",
+      "etape": 1,
+      "avant": "Couper le jambon, le poivron et l’oignon en petits dés; battre les œufs avec le lait, le sel et le poivre juste assez pour mêler blancs et jaunes. Préparer à part saucisses de porc à déjeuner.",
+      "apres": "Couper le poivron et l’oignon en petits dés; battre les œufs avec le lait, le sel et le poivre juste assez pour mêler blancs et jaunes. Préparer à part saucisses de porc à déjeuner.",
+      "raison": "jambon retiré"
+    },
+    {
+      "id": "ca-196-omelette-western-saucisse",
+      "etape": 3,
+      "avant": "Faire fondre la moitié du beurre dans une poêle antiadhésive à feu moyen, y faire revenir l’oignon et le poivron 4 minutes, ajouter le jambon 1 minute, puis réserver la garniture.",
+      "apres": "Faire fondre la moitié du beurre dans une poêle antiadhésive à feu moyen, y faire revenir l’oignon et le poivron 4 minutes, ajouter les rondelles de saucisse 1 minute, puis réserver la garniture.",
+      "raison": "jambon retiré"
+    },
+    {
+      "id": "ca-198-omelette-western-vegetarienne",
+      "etape": 1,
+      "avant": "Couper le jambon, le poivron et l’oignon en petits dés; battre les œufs avec le lait, le sel et le poivre juste assez pour mêler blancs et jaunes. Préparer à part poivron rouge, courgette, cheddar doux râpé.",
+      "apres": "Couper le poivron et l’oignon en petits dés; battre les œufs avec le lait, le sel et le poivre juste assez pour mêler blancs et jaunes. Préparer à part poivron rouge, courgette, cheddar doux râpé.",
+      "raison": "jambon retiré (végétarien)"
+    },
+    {
+      "id": "ca-198-omelette-western-vegetarienne",
+      "etape": 3,
+      "avant": "Faire fondre la moitié du beurre dans une poêle antiadhésive à feu moyen, y faire revenir l’oignon et le poivron 4 minutes, ajouter le jambon 1 minute, puis réserver la garniture.",
+      "apres": "Faire fondre la moitié du beurre dans une poêle antiadhésive à feu moyen, y faire revenir l’oignon, le poivron vert, le poivron rouge et la courgette 4 minutes, puis réserver la garniture.",
+      "raison": "jambon retiré (végétarien)"
+    },
+    {
+      "id": "ca-201-soupe-aux-pois-jambon",
+      "etape": 1,
+      "avant": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Couper le lard salé en dés, hacher les oignons et le céleri. Préparer à part jambon fumé en dés.",
+      "apres": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Hacher les oignons et le céleri. Préparer à part jambon fumé en dés.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-201-soupe-aux-pois-jambon",
+      "etape": 3,
+      "avant": "Dans une grande marmite, faire revenir les dés de lard 5 minutes, ajouter oignons et céleri 5 minutes, puis les pois égouttés, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "apres": "Dans une grande marmite, faire revenir les dés de jambon fumé 3 minutes, ajouter oignons et céleri 5 minutes, puis les pois égouttés, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-201-soupe-aux-pois-jambon",
+      "etape": 4,
+      "avant": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le lard est déjà salé.",
+      "apres": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le jambon est déjà salé.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-202-soupe-aux-pois-os-jambon",
+      "etape": 1,
+      "avant": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Couper le lard salé en dés, hacher les oignons et le céleri. Préparer à part os de jambon avec sa viande.",
+      "apres": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Hacher les oignons et le céleri. Préparer à part os de jambon avec sa viande.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-202-soupe-aux-pois-os-jambon",
+      "etape": 3,
+      "avant": "Dans une grande marmite, faire revenir les dés de lard 5 minutes, ajouter oignons et céleri 5 minutes, puis les pois égouttés, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "apres": "Dans une grande marmite, faire suer oignons et céleri 5 minutes, puis ajouter les pois égouttés, l’os de jambon, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-202-soupe-aux-pois-os-jambon",
+      "etape": 4,
+      "avant": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le lard est déjà salé.",
+      "apres": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le jambon est déjà salé.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-203-soupe-aux-pois-vegetarienne",
+      "etape": 1,
+      "avant": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Couper le lard salé en dés, hacher les oignons et le céleri. Préparer à part huile de canola, paprika fumé, cube de bouillon de légumes.",
+      "apres": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Hacher les oignons et le céleri. Préparer à part huile de canola, paprika fumé, cube de bouillon de légumes.",
+      "raison": "lard salé retiré (végétalien)"
+    },
+    {
+      "id": "ca-203-soupe-aux-pois-vegetarienne",
+      "etape": 3,
+      "avant": "Dans une grande marmite, faire revenir les dés de lard 5 minutes, ajouter oignons et céleri 5 minutes, puis les pois égouttés, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "apres": "Dans une grande marmite, chauffer l’huile de canola, y faire revenir oignons et céleri 5 minutes avec le paprika fumé, puis les pois égouttés, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "raison": "lard salé retiré (végétalien)"
+    },
+    {
+      "id": "ca-203-soupe-aux-pois-vegetarienne",
+      "etape": 4,
+      "avant": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le lard est déjà salé.",
+      "apres": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le bouillon de légumes est déjà salé.",
+      "raison": "lard salé retiré (végétalien)"
+    },
+    {
+      "id": "ca-203-soupe-aux-pois-vegetarienne",
+      "etape": 6,
+      "avant": "Servir la soupe aux pois végétarienne bien chaude dans de grands bols, avec du pain de ménage beurré.",
+      "apres": "Servir la soupe aux pois végétarienne bien chaude dans de grands bols, avec du pain de ménage.",
+      "raison": "fiche végétalienne : plus de beurre"
+    },
+    {
+      "id": "ca-207-soupe-aux-pois-jarret-fume",
+      "etape": 1,
+      "avant": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Couper le lard salé en dés, hacher les oignons et le céleri. Préparer à part jarret de porc fumé.",
+      "apres": "La veille, rincer les pois et les couvrir largement d’eau froide pour la nuit; le jour même, les égoutter. Hacher les oignons et le céleri. Préparer à part jarret de porc fumé.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-207-soupe-aux-pois-jarret-fume",
+      "etape": 3,
+      "avant": "Dans une grande marmite, faire revenir les dés de lard 5 minutes, ajouter oignons et céleri 5 minutes, puis les pois égouttés, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "apres": "Dans une grande marmite, faire suer oignons et céleri 5 minutes, puis ajouter les pois égouttés, le jarret, l’eau, le laurier et la sarriette; porter à ébullition, écumer et laisser mijoter à petits frémissements, à demi couvert, environ 2 heures 30, en remuant de temps en temps.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-207-soupe-aux-pois-jarret-fume",
+      "etape": 4,
+      "avant": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le lard est déjà salé.",
+      "apres": "Retirer le laurier, écraser une partie des pois contre la paroi pour épaissir la soupe, poivrer et ne saler qu’à la fin, après avoir goûté, car le jarret fumé est déjà salé.",
+      "raison": "lard salé retiré"
+    },
+    {
+      "id": "ca-221-poutine-italienne",
+      "etape": 3,
+      "avant": "Pour la sauce, cuire le beurre et la farine 3 minutes en remuant jusqu’à un roux brun, fouetter les bouillons et laisser épaissir 10 minutes; poivrer. Frire les frites une première fois 6 minutes à 160 °C, les égoutter, puis les refrire 3 minutes à 190 °C jusqu’à ce qu’elles soient dorées; saler.",
+      "apres": "Pour la sauce, réchauffer la sauce à spaghetti au bœuf haché 10 minutes à feu doux; poivrer. Frire les frites une première fois 6 minutes à 160 °C, les égoutter, puis les refrire 3 minutes à 190 °C jusqu’à ce qu’elles soient dorées; saler.",
+      "raison": "beurre, farine et bouillons retirés"
+    },
+    {
+      "id": "ca-221-poutine-italienne",
+      "etape": 4,
+      "avant": "Répartir les frites chaudes dans des bols, parsemer de fromage en grains et napper aussitôt de sauce brune très chaude.",
+      "apres": "Répartir les frites chaudes dans des bols, parsemer de fromage en grains et napper aussitôt de sauce à spaghetti très chaude.",
+      "raison": "sauce brune remplacée"
+    },
+    {
+      "id": "ca-230-poutine-michigan",
+      "etape": 3,
+      "avant": "Pour la sauce, cuire le beurre et la farine 3 minutes en remuant jusqu’à un roux brun, fouetter les bouillons et laisser épaissir 10 minutes; poivrer. Frire les frites une première fois 6 minutes à 160 °C, les égoutter, puis les refrire 3 minutes à 190 °C jusqu’à ce qu’elles soient dorées; saler.",
+      "apres": "Pour la sauce, cuire le bœuf haché 6 minutes, ajouter la sauce tomate et le piment de Cayenne et laisser mijoter 10 minutes; poivrer. Frire les frites une première fois 6 minutes à 160 °C, les égoutter, puis les refrire 3 minutes à 190 °C jusqu’à ce qu’elles soient dorées; saler.",
+      "raison": "beurre, farine et bouillons retirés"
+    },
+    {
+      "id": "ca-230-poutine-michigan",
+      "etape": 4,
+      "avant": "Répartir les frites chaudes dans des bols, parsemer de fromage en grains et napper aussitôt de sauce brune très chaude.",
+      "apres": "Répartir les frites chaudes dans des bols, parsemer de fromage en grains et napper aussitôt de sauce michigan très chaude.",
+      "raison": "sauce brune remplacée"
+    },
+    {
+      "id": "ca-241-club-sandwich-dinde",
+      "etape": 1,
+      "avant": "Trancher le poulet en fines lamelles, couper les tomates en rondelles et les saler légèrement, laver et essorer la laitue. Préparer à part tranches de dinde rôtie.",
+      "apres": "Séparer les tranches de dinde rôtie, couper les tomates en rondelles et les saler légèrement, laver et essorer la laitue. Préparer à part tranches de dinde rôtie.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "ca-241-club-sandwich-dinde",
+      "etape": 4,
+      "avant": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser poulet et laitue; couvrir d’une deuxième tranche, puis disposer bacon, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "apres": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser dinde et laitue; couvrir d’une deuxième tranche, puis disposer bacon, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "ca-242-club-sandwich-jambon",
+      "etape": 1,
+      "avant": "Trancher le poulet en fines lamelles, couper les tomates en rondelles et les saler légèrement, laver et essorer la laitue. Préparer à part jambon cuit.",
+      "apres": "Plier les tranches de jambon en accordéon, couper les tomates en rondelles et les saler légèrement, laver et essorer la laitue. Préparer à part jambon cuit.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "ca-242-club-sandwich-jambon",
+      "etape": 4,
+      "avant": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser poulet et laitue; couvrir d’une deuxième tranche, puis disposer bacon, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "apres": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser jambon et laitue; couvrir d’une deuxième tranche, puis disposer bacon, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "ca-243-club-sandwich-vegetarien",
+      "etape": 1,
+      "avant": "Trancher le poulet en fines lamelles, couper les tomates en rondelles et les saler légèrement, laver et essorer la laitue. Préparer à part œufs, concombre, cheddar doux.",
+      "apres": "Couper le concombre en fines rondelles, couper les tomates en rondelles et les saler légèrement, laver et essorer la laitue. Préparer à part œufs, concombre, cheddar doux.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "ca-243-club-sandwich-vegetarien",
+      "etape": 3,
+      "avant": "Cuire le bacon à la poêle 6 à 8 minutes jusqu’à ce qu’il soit croustillant et l’égoutter sur du papier absorbant; faire griller le pain.",
+      "apres": "Faire griller le pain et le laisser tiédir sur une grille.",
+      "raison": "bacon retiré (végétarien)"
+    },
+    {
+      "id": "ca-243-club-sandwich-vegetarien",
+      "etape": 4,
+      "avant": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser poulet et laitue; couvrir d’une deuxième tranche, puis disposer bacon, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "apres": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser salade d’œufs, cheddar et laitue; couvrir d’une deuxième tranche, puis disposer concombre, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "raison": "poulet et bacon retirés (végétarien)"
+    },
+    {
+      "id": "ca-246-club-sandwich-wrap",
+      "etape": 2,
+      "avant": "Cuire le bacon à la poêle 6 à 8 minutes jusqu’à ce qu’il soit croustillant et l’égoutter sur du papier absorbant; faire griller le pain.",
+      "apres": "Cuire le bacon à la poêle 6 à 8 minutes jusqu’à ce qu’il soit croustillant et l’égoutter sur du papier absorbant.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "ca-246-club-sandwich-wrap",
+      "etape": 4,
+      "avant": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser poulet et laitue; couvrir d’une deuxième tranche, puis disposer bacon, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "apres": "Vérifier que chaque wrap contient poulet, laitue, bacon et tomate, le piquer de deux cure-dents pour qu’il reste bien roulé et dresser les moitiés sur l’assiette.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "ca-250-club-sandwich-baguette",
+      "etape": 4,
+      "avant": "Tartiner le pain grillé de mayonnaise. Sur une première tranche, poser poulet et laitue; couvrir d’une deuxième tranche, puis disposer bacon, tomate et laitue; refermer avec la troisième tranche, piquer de quatre cure-dents et couper en quatre triangles.",
+      "apres": "Tartiner l’intérieur des baguettes grillées de mayonnaise. Poser d’abord poulet et laitue, puis bacon, tomate et laitue; refermer, piquer de cure-dents et couper chaque tronçon en deux.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "ca-268-smoked-meat-bagel",
+      "etape": 4,
+      "avant": "Tartiner généreusement une face de chaque tranche de pain de seigle de moutarde jaune, empiler la viande chaude sur quatre tranches, la parsemer de poivre et de coriandre concassés et refermer.",
+      "apres": "Tartiner généreusement la face coupée de chaque moitié de bagel de moutarde jaune, empiler la viande chaude sur quatre moitiés, la parsemer de poivre et de coriandre concassés et refermer.",
+      "raison": "pain de seigle retiré"
+    },
+    {
+      "id": "ca-278-salade-macaroni-vinaigrette",
+      "etape": 3,
+      "avant": "Cuire les macaronis 1 minute de plus que l’indication du paquet dans une grande casserole d’eau salée, les égoutter et les rincer à l’eau froide; fouetter la mayonnaise avec le vinaigre, la moutarde, le sucre, le sel et le poivre.",
+      "apres": "Cuire les macaronis 1 minute de plus que l’indication du paquet dans une grande casserole d’eau salée, les égoutter et les rincer à l’eau froide; fouetter l’huile avec le vinaigre, la moutarde, le sucre, le sel et le poivre.",
+      "raison": "mayonnaise retirée (végétalien)"
+    },
+    {
+      "id": "ca-286-grilled-cheese-fromage-grains",
+      "etape": 1,
+      "avant": "Trancher finement le cheddar et hacher l’oignon. Pour la soupe, faire suer l’oignon dans une noix du beurre, ajouter les tomates, le bouillon de légumes et le sucre, mijoter 15 minutes puis mixer. Préparer à part fromage en grains.",
+      "apres": "Émietter le fromage en grains et hacher l’oignon. Pour la soupe, faire suer l’oignon dans une noix du beurre, ajouter les tomates, le bouillon de légumes et le sucre, mijoter 15 minutes puis mixer. Préparer à part fromage en grains.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "ca-286-grilled-cheese-fromage-grains",
+      "etape": 3,
+      "avant": "Beurrer une face de chaque tranche de pain, poser quatre tranches côté beurré en dessous, couvrir de cheddar et refermer avec les autres tranches, côté beurré vers l’extérieur.",
+      "apres": "Beurrer une face de chaque tranche de pain, poser quatre tranches côté beurré en dessous, couvrir de fromage en grains et refermer avec les autres tranches, côté beurré vers l’extérieur.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "ca-288-grilled-cheese-mozzarella",
+      "etape": 1,
+      "avant": "Trancher finement le cheddar et hacher l’oignon. Pour la soupe, faire suer l’oignon dans une noix du beurre, ajouter les tomates, le bouillon de légumes et le sucre, mijoter 15 minutes puis mixer. Préparer à part mozzarella, origan séché.",
+      "apres": "Râper la mozzarella et hacher l’oignon. Pour la soupe, faire suer l’oignon dans une noix du beurre, ajouter les tomates, le bouillon de légumes et le sucre, mijoter 15 minutes puis mixer. Préparer à part mozzarella, origan séché.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "ca-288-grilled-cheese-mozzarella",
+      "etape": 3,
+      "avant": "Beurrer une face de chaque tranche de pain, poser quatre tranches côté beurré en dessous, couvrir de cheddar et refermer avec les autres tranches, côté beurré vers l’extérieur.",
+      "apres": "Beurrer une face de chaque tranche de pain, poser quatre tranches côté beurré en dessous, couvrir de mozzarella et d’une pincée d’origan et refermer avec les autres tranches, côté beurré vers l’extérieur.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "ca-303-chili-poulet-blanc",
+      "etape": 3,
+      "avant": "Chauffer l’huile de canola dans une grande casserole à fond épais, y faire revenir l’oignon et le poivron 5 minutes, ajouter l’ail puis la viande et la défaire à la cuillère de bois 6 minutes jusqu’à ce qu’elle ne soit plus rosée; saupoudrer de poudre de chili et de cumin et remuer 1 minute.",
+      "apres": "Chauffer l’huile de canola dans une grande casserole à fond épais, y faire revenir l’oignon et le poivron 5 minutes, ajouter l’ail puis le poulet en dés et le faire dorer 6 minutes jusqu’à ce qu’il ne soit plus rosé; saupoudrer de poudre de chili et de cumin et remuer 1 minute.",
+      "raison": "bœuf haché retiré"
+    },
+    {
+      "id": "ca-303-chili-poulet-blanc",
+      "etape": 4,
+      "avant": "Ajouter les tomates et les haricots, saler, porter à ébullition puis laisser mijoter 35 minutes à feu doux, à demi couvert, en remuant de temps en temps jusqu’à ce que le chili soit épais.",
+      "apres": "Ajouter le bouillon de volaille, les haricots et les piments verts, saler, porter à ébullition puis laisser mijoter 35 minutes à feu doux, à demi couvert, en remuant de temps en temps jusqu’à ce que le chili soit épais.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "ca-312-perogies-choucroute",
+      "etape": 1,
+      "avant": "Mélanger la farine, l’œuf, la moitié de la crème sure, l’eau tiède et une demi-cuillère de sel, pétrir 5 minutes en pâte souple et laisser reposer 30 minutes sous un linge. Cuire les pommes de terre pelées à l’eau salée, les écraser avec un oignon haché revenu dans un peu de beurre, saler et poivrer. Préparer à part choucroute, beurre pour la farce.",
+      "apres": "Mélanger la farine, l’œuf, la moitié de la crème sure, l’eau tiède et une demi-cuillère de sel, pétrir 5 minutes en pâte souple et laisser reposer 30 minutes sous un linge. Hacher un oignon pour la farce. Préparer à part choucroute, beurre pour la farce.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ca-313-perogies-cottage",
+      "etape": 1,
+      "avant": "Mélanger la farine, l’œuf, la moitié de la crème sure, l’eau tiède et une demi-cuillère de sel, pétrir 5 minutes en pâte souple et laisser reposer 30 minutes sous un linge. Cuire les pommes de terre pelées à l’eau salée, les écraser avec un oignon haché revenu dans un peu de beurre, saler et poivrer. Préparer à part fromage cottage, jaune d’œuf.",
+      "apres": "Mélanger la farine, l’œuf, la moitié de la crème sure, l’eau tiède et une demi-cuillère de sel, pétrir 5 minutes en pâte souple et laisser reposer 30 minutes sous un linge. Faire revenir un oignon haché dans un peu de beurre pour la farce. Préparer à part fromage cottage, jaune d’œuf.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ca-320-perogies-chou",
+      "etape": 1,
+      "avant": "Mélanger la farine, l’œuf, la moitié de la crème sure, l’eau tiède et une demi-cuillère de sel, pétrir 5 minutes en pâte souple et laisser reposer 30 minutes sous un linge. Cuire les pommes de terre pelées à l’eau salée, les écraser avec un oignon haché revenu dans un peu de beurre, saler et poivrer. Préparer à part chou vert, carotte.",
+      "apres": "Mélanger la farine, l’œuf, la moitié de la crème sure, l’eau tiède et une demi-cuillère de sel, pétrir 5 minutes en pâte souple et laisser reposer 30 minutes sous un linge. Hacher un oignon pour la farce. Préparer à part chou vert, carotte.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ca-341-soupe-poulet-nouilles-alphabet",
+      "etape": 4,
+      "avant": "Ajouter les nouilles dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "apres": "Ajouter les pâtes alphabet dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "raison": "nouilles aux œufs retirées"
+    },
+    {
+      "id": "ca-341-soupe-poulet-nouilles-alphabet",
+      "etape": 6,
+      "avant": "Servir la soupe poulet et nouilles aux pâtes alphabet brûlante dans de grands bols, avec des craquelins salés à côté.",
+      "apres": "Servir la soupe au poulet et aux pâtes alphabet brûlante dans de grands bols, avec des craquelins salés à côté.",
+      "raison": "nouilles aux œufs retirées"
+    },
+    {
+      "id": "ca-342-soupe-poulet-nouilles-coquillettes",
+      "etape": 4,
+      "avant": "Ajouter les nouilles dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "apres": "Ajouter les coquillettes dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "raison": "nouilles aux œufs retirées"
+    },
+    {
+      "id": "ca-342-soupe-poulet-nouilles-coquillettes",
+      "etape": 6,
+      "avant": "Servir la soupe poulet et nouilles aux coquillettes brûlante dans de grands bols, avec des craquelins salés à côté.",
+      "apres": "Servir la soupe au poulet et aux coquillettes brûlante dans de grands bols, avec des craquelins salés à côté.",
+      "raison": "nouilles aux œufs retirées"
+    },
+    {
+      "id": "ca-343-soupe-poulet-nouilles-maison",
+      "etape": 4,
+      "avant": "Ajouter les nouilles dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "apres": "Ajouter les nouilles maison dans le bouillon frémissant et les cuire 4 minutes, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "raison": "nouilles aux œufs du commerce retirées"
+    },
+    {
+      "id": "ca-346-soupe-poulet-nouilles-poulet-roti",
+      "etape": 3,
+      "avant": "Mettre le poulet, l’oignon, l’ail, le laurier et le thym dans une grande marmite, couvrir avec le liquide froid, porter à frémissement en écumant puis cuire 45 minutes à petit feu; sortir le poulet, ajouter carottes et céleri et laisser cuire 10 minutes pendant que l’on effiloche la viande sans peau ni os.",
+      "apres": "Mettre l’oignon, l’ail, le laurier et le thym dans une grande marmite, couvrir avec le bouillon de volaille, porter à frémissement, ajouter carottes et céleri et laisser mijoter 20 minutes à petit feu.",
+      "raison": "cuisses de poulet et eau retirées"
+    },
+    {
+      "id": "ca-346-soupe-poulet-nouilles-poulet-roti",
+      "etape": 4,
+      "avant": "Ajouter les nouilles dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "apres": "Ajouter les nouilles dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, ajouter le poulet rôti effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "ca-347-soupe-poulet-nouilles-boulettes",
+      "etape": 3,
+      "avant": "Mettre le poulet, l’oignon, l’ail, le laurier et le thym dans une grande marmite, couvrir avec le liquide froid, porter à frémissement en écumant puis cuire 45 minutes à petit feu; sortir le poulet, ajouter carottes et céleri et laisser cuire 10 minutes pendant que l’on effiloche la viande sans peau ni os.",
+      "apres": "Mettre l’oignon, l’ail, le laurier et le thym dans une grande marmite, couvrir avec le bouillon de volaille, porter à frémissement en écumant, ajouter carottes et céleri et y pocher les boulettes 10 minutes à petit feu.",
+      "raison": "cuisses de poulet et eau retirées"
+    },
+    {
+      "id": "ca-347-soupe-poulet-nouilles-boulettes",
+      "etape": 4,
+      "avant": "Ajouter les nouilles dans le bouillon frémissant et les cuire le temps indiqué sur le paquet, remettre le poulet effiloché, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "apres": "Ajouter les nouilles dans le bouillon frémissant avec les boulettes et les cuire le temps indiqué sur le paquet, retirer le laurier, saler, poivrer et parsemer de persil.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "ca-351-hot-chicken-dinde",
+      "etape": 1,
+      "avant": "Effilocher le poulet sans peau ni os, hacher finement l’oignon, égoutter les petits pois. Préparer à part dinde rôtie effilochée.",
+      "apres": "Effilocher la dinde rôtie sans peau ni os, hacher finement l’oignon, égoutter les petits pois. Préparer à part dinde rôtie effilochée.",
+      "raison": "poulet rôti retiré"
+    },
+    {
+      "id": "ca-351-hot-chicken-dinde",
+      "etape": 4,
+      "avant": "Réchauffer le poulet 3 minutes dans un peu de sauce et les petits pois dans une petite casserole; poser une tranche de pain par assiette, la couvrir de poulet, refermer avec la seconde tranche coupée en deux en triangles.",
+      "apres": "Réchauffer la dinde 3 minutes dans un peu de sauce et les petits pois dans une petite casserole; poser une tranche de pain par assiette, la couvrir de dinde, refermer avec la seconde tranche coupée en deux en triangles.",
+      "raison": "poulet rôti retiré"
+    },
+    {
+      "id": "ca-357-hot-chicken-galvaude",
+      "etape": 4,
+      "avant": "Réchauffer le poulet 3 minutes dans un peu de sauce et les petits pois dans une petite casserole; poser une tranche de pain par assiette, la couvrir de poulet, refermer avec la seconde tranche coupée en deux en triangles.",
+      "apres": "Réchauffer le poulet 3 minutes dans un peu de sauce et les petits pois dans une petite casserole; répartir les frites dans des assiettes creuses et les couvrir de poulet.",
+      "raison": "pain blanc retiré"
+    },
+    {
+      "id": "ca-359-hot-chicken-poulet-grille",
+      "etape": 1,
+      "avant": "Effilocher le poulet sans peau ni os, hacher finement l’oignon, égoutter les petits pois. Préparer à part blancs de poulet, paprika.",
+      "apres": "Parer les blancs de poulet, hacher finement l’oignon, égoutter les petits pois. Préparer à part blancs de poulet, paprika.",
+      "raison": "poulet rôti effiloché retiré"
+    },
+    {
+      "id": "ca-368-sandwich-oeufs-croissant",
+      "etape": 4,
+      "avant": "Beurrer légèrement les tranches de pain, poser une feuille de laitue sur quatre tranches, y étaler la salade d’œufs en couche épaisse et refermer avec les tranches restantes.",
+      "apres": "Poser une feuille de laitue dans chaque croissant ouvert, y étaler la salade d’œufs en couche épaisse et refermer.",
+      "raison": "pain blanc et beurre retirés"
+    },
+    {
+      "id": "ca-380-quiche-sans-croute",
+      "etape": 1,
+      "avant": "Préchauffer le four à 190 °C, foncer une assiette à tarte de 23 cm avec l’abaisse, la piquer et la précuire 12 minutes. Émincer l’oignon et le faire tomber 5 minutes dans une poêle avec un filet d’eau. Préparer à part beurre doux pour le plat, fécule de maïs.",
+      "apres": "Préchauffer le four à 190 °C, beurrer généreusement un plat à gratin de 23 cm. Émincer l’oignon et le faire tomber 5 minutes dans une poêle avec un filet d’eau. Préparer à part beurre doux pour le plat, fécule de maïs.",
+      "raison": "pâte brisée retirée"
+    },
+    {
+      "id": "ca-380-quiche-sans-croute",
+      "etape": 3,
+      "avant": "Fouetter les œufs avec le lait, la crème, le sel, le poivre et la muscade; répartir l’oignon et le fromage sur le fond de tarte puis verser l’appareil.",
+      "apres": "Fouetter les œufs avec le lait, la crème, le sel, le poivre et la muscade; répartir l’oignon et le fromage sur le fond du plat puis verser l’appareil.",
+      "raison": "pâte brisée retirée"
+    },
+    {
+      "id": "ca-391-soupe-gourganes-vegetarienne",
+      "etape": 1,
+      "avant": "Rincer l’orge, couper le lard salé en petits dés et le faire blanchir 2 minutes à l’eau bouillante pour le dessaler; hacher les oignons, couper carottes et céleri en dés. Préparer à part bouillon de légumes, beurre doux.",
+      "apres": "Rincer l’orge; hacher les oignons, couper carottes et céleri en dés. Préparer à part bouillon de légumes, beurre doux.",
+      "raison": "lard salé retiré (végétarien)"
+    },
+    {
+      "id": "ca-391-soupe-gourganes-vegetarienne",
+      "etape": 3,
+      "avant": "Faire revenir le lard salé 5 minutes dans une grande marmite, ajouter les oignons et les faire fondre 5 minutes, puis les carottes et le céleri; verser le liquide, ajouter l’orge et les gourganes et porter à ébullition.",
+      "apres": "Faire fondre le beurre dans une grande marmite, ajouter les oignons et les faire fondre 5 minutes, puis les carottes et le céleri; verser le bouillon de légumes, ajouter l’orge et les gourganes et porter à ébullition.",
+      "raison": "lard salé et eau retirés (végétarien)"
+    },
+    {
+      "id": "ca-406-tourtiere-pommes-de-terre",
+      "etape": 3,
+      "avant": "Cuire la garniture hachée avec l’oignon, l’ail, le bouillon et les épices dans une grande casserole à feu moyen pendant 30 minutes en écrasant à la fourchette, jusqu’à ce que le liquide soit presque évaporé; incorporer la chapelure hors du feu et laisser tiédir la garniture.",
+      "apres": "Cuire la garniture hachée avec l’oignon, l’ail, le bouillon et les épices dans une grande casserole à feu moyen pendant 30 minutes en écrasant à la fourchette, jusqu’à ce que le liquide soit presque évaporé; incorporer les pommes de terre écrasées hors du feu et laisser tiédir la garniture.",
+      "raison": "chapelure retirée"
+    },
+    {
+      "id": "ca-426-ginger-beef-riz-frit",
+      "etape": 1,
+      "avant": "Rincer et cuire le riz, couper le bœuf en lanières de 5 mm contre le grain, râper le gingembre, hacher l’ail et émincer les oignons verts. Préparer à part riz blanc cuit de la veille, œufs pour le riz, petits pois surgelés.",
+      "apres": "Couper le bœuf en lanières de 5 mm contre le grain, râper le gingembre, hacher l’ail et émincer les oignons verts. Préparer à part riz blanc cuit de la veille, œufs pour le riz, petits pois surgelés.",
+      "raison": "riz à grain long retiré"
+    },
+    {
+      "id": "ca-430-ginger-beef-nouilles",
+      "etape": 1,
+      "avant": "Rincer et cuire le riz, couper le bœuf en lanières de 5 mm contre le grain, râper le gingembre, hacher l’ail et émincer les oignons verts. Préparer à part nouilles aux œufs chow mein, chou nappa.",
+      "apres": "Couper le bœuf en lanières de 5 mm contre le grain, râper le gingembre, hacher l’ail et émincer les oignons verts. Préparer à part nouilles aux œufs chow mein, chou nappa.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "ca-430-ginger-beef-nouilles",
+      "etape": 6,
+      "avant": "Servir le bœuf au gingembre sur nouilles chow mein aussitôt sur le riz chaud, tant que l’enrobage est encore croustillant.",
+      "apres": "Servir le bœuf au gingembre sur nouilles chow mein aussitôt sur les nouilles chaudes, tant que l’enrobage est encore croustillant.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "ca-493-rapure-palourdes",
+      "etape": 1,
+      "avant": "Préparer la garniture : la cuire dans le bouillon avec un oignon jusqu’à tendreté, la désosser ou la couper en gros morceaux et garder le bouillon bien chaud; trancher le lard salé en lamelles fines. Préparer à part palourdes hachées, jus de palourdes.",
+      "apres": "Préparer la garniture : égoutter les palourdes hachées, chauffer le jus de palourdes avec un oignon et le garder bien chaud; trancher le lard salé en lamelles fines. Préparer à part palourdes hachées, jus de palourdes.",
+      "raison": "poulet et bouillon de volaille retirés"
+    },
+    {
+      "id": "ca-493-rapure-palourdes",
+      "etape": 3,
+      "avant": "Râper finement les pommes de terre pelées, les presser par petites quantités dans un sac de coton pour retirer le maximum de liquide en mesurant le volume extrait; remettre ensuite dans les pommes de terre un volume égal de bouillon bouillant, petit à petit, en remuant jusqu’à une texture gélatineuse; saler et poivrer.",
+      "apres": "Râper finement les pommes de terre pelées, les presser par petites quantités dans un sac de coton pour retirer le maximum de liquide en mesurant le volume extrait; remettre ensuite dans les pommes de terre un volume égal de jus de palourdes bouillant, petit à petit, en remuant jusqu’à une texture gélatineuse; saler et poivrer.",
+      "raison": "bouillon de volaille retiré"
+    },
+    {
+      "id": "ca-500-rapure-vegetarienne",
+      "etape": 1,
+      "avant": "Préparer la garniture : la cuire dans le bouillon avec un oignon jusqu’à tendreté, la désosser ou la couper en gros morceaux et garder le bouillon bien chaud; trancher le lard salé en lamelles fines. Préparer à part champignons blancs, bouillon de légumes, beurre doux.",
+      "apres": "Préparer la garniture : émincer les champignons et les faire sauter au beurre avec un oignon jusqu’à tendreté; garder le bouillon de légumes bien chaud. Préparer à part champignons blancs, bouillon de légumes, beurre doux.",
+      "raison": "poulet, lard salé et bouillon de volaille retirés (végétarien)"
+    },
+    {
+      "id": "ca-500-rapure-vegetarienne",
+      "etape": 4,
+      "avant": "Tapisser un grand plat beurré de la moitié du lard, étaler la moitié des pommes de terre, puis la garniture et l’oignon haché, couvrir du reste des pommes de terre et du lard; cuire 2 heures 30 à 190 °C jusqu’à une croûte bien brune et croustillante.",
+      "apres": "Beurrer un grand plat, étaler la moitié des pommes de terre, puis la garniture et l’oignon haché, couvrir du reste des pommes de terre et badigeonner de beurre fondu; cuire 2 heures 30 à 190 °C jusqu’à une croûte bien brune et croustillante.",
+      "raison": "lard salé retiré (végétarien)"
+    },
+    {
+      "id": "ca-518-porc-erable-patates-douces",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C. Couper les grelots en deux, les mélanger avec la moitié de l’huile et du sel et les enfourner 30 minutes; parer les filets en retirant la membrane argentée; mélanger le sirop d’érable et le vinaigre de cidre pour le glaçage. Préparer à part patates douces, cannelle moulue.",
+      "apres": "Préchauffer le four à 200 °C. Couper les patates douces en gros cubes, les mélanger avec la moitié de l’huile, du sel et la cannelle et les enfourner 25 minutes; parer les filets en retirant la membrane argentée; mélanger le sirop d’érable et le vinaigre de cidre pour le glaçage. Préparer à part patates douces, cannelle moulue.",
+      "raison": "grelots retirés"
+    },
+    {
+      "id": "ca-518-porc-erable-patates-douces",
+      "etape": 6,
+      "avant": "Trancher le filet de porc à l’érable et aux patates douces en médaillons, napper du jus de cuisson et servir avec les grelots rôtis et les haricots verts.",
+      "apres": "Trancher le filet de porc à l’érable et aux patates douces en médaillons, napper du jus de cuisson et servir avec les patates douces rôties et les haricots verts.",
+      "raison": "grelots retirés"
+    },
+    {
+      "id": "ca-542-pain-de-viande-erable",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et tapisser un moule à pain de papier parchemin. Faire tremper la chapelure dans le lait 5 minutes, hacher finement l’oignon et mélanger le ketchup avec la cassonade pour le glaçage. Préparer à part sirop d’érable, moutarde de Dijon.",
+      "apres": "Préchauffer le four à 180 °C et tapisser un moule à pain de papier parchemin. Faire tremper la chapelure dans le lait 5 minutes, hacher finement l’oignon et mélanger le ketchup avec le sirop d’érable et la moutarde de Dijon pour le glaçage. Préparer à part sirop d’érable, moutarde de Dijon.",
+      "raison": "cassonade retirée"
+    },
+    {
+      "id": "ca-550-pain-de-viande-bbq",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et tapisser un moule à pain de papier parchemin. Faire tremper la chapelure dans le lait 5 minutes, hacher finement l’oignon et mélanger le ketchup avec la cassonade pour le glaçage. Préparer à part sauce barbecue, paprika fumé.",
+      "apres": "Préchauffer le four à 180 °C et tapisser un moule à pain de papier parchemin. Faire tremper la chapelure dans le lait 5 minutes, hacher finement l’oignon et mélanger la sauce barbecue avec la cassonade pour le glaçage. Préparer à part sauce barbecue, paprika fumé.",
+      "raison": "ketchup retiré"
+    },
+    {
+      "id": "ca-560-butter-chicken-doux",
+      "etape": 3,
+      "avant": "Dorer les cubes égouttés 5 minutes à feu vif dans la moitié du beurre et réserver; dans la même cocotte, faire fondre l’oignon haché dans le reste du beurre 8 minutes, ajouter le reste de l’ail, du gingembre, du garam masala et le piment, cuire 1 minute, verser la purée de tomates et mijoter 15 minutes.",
+      "apres": "Dorer les cubes égouttés 5 minutes à feu vif dans la moitié du beurre et réserver; dans la même cocotte, faire fondre l’oignon haché dans le reste du beurre 8 minutes, ajouter le reste de l’ail, du gingembre, du garam masala et le paprika doux, cuire 1 minute, verser la purée de tomates et mijoter 15 minutes.",
+      "raison": "piment de Cachemire retiré"
+    },
+    {
+      "id": "ca-572-friture-dore-perchaude",
+      "etape": 6,
+      "avant": "Servir la friture de doré version perchaude aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "apres": "Servir la friture de perchaude aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "raison": "doré retiré"
+    },
+    {
+      "id": "ca-573-friture-dore-brochet",
+      "etape": 6,
+      "avant": "Servir la friture de doré version brochet aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "apres": "Servir la friture de brochet aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "raison": "doré retiré"
+    },
+    {
+      "id": "ca-574-friture-dore-achigan",
+      "etape": 6,
+      "avant": "Servir la friture de doré version achigan aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "apres": "Servir la friture d’achigan aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "raison": "doré retiré"
+    },
+    {
+      "id": "ca-575-friture-dore-coregone",
+      "etape": 6,
+      "avant": "Servir la friture de doré version corégone aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "apres": "Servir la friture de corégone aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "raison": "doré retiré"
+    },
+    {
+      "id": "ca-576-friture-dore-biscuits-soda",
+      "etape": 3,
+      "avant": "Passer chaque morceau de poisson dans la farine en tapotant l’excédent, puis dans l’œuf battu et la chapelure, ou dans la panure prévue par la version, en pressant légèrement pour qu’elle adhère.",
+      "apres": "Passer chaque morceau de poisson dans la farine en tapotant l’excédent, puis dans l’œuf battu et les biscuits soda émiettés, en pressant légèrement pour qu’ils adhèrent.",
+      "raison": "chapelure retirée"
+    },
+    {
+      "id": "ca-577-friture-dore-biere",
+      "etape": 1,
+      "avant": "Cuire les grelots 15 à 18 minutes à l’eau bouillante salée. Éponger les filets, retirer les arêtes au toucher, les couper en morceaux de la taille de la main, saler et poivrer; battre les œufs dans une assiette creuse. Préparer à part bière blonde, farine de blé, levure chimique, huile de canola.",
+      "apres": "Cuire les grelots 15 à 18 minutes à l’eau bouillante salée. Éponger les filets, retirer les arêtes au toucher, les couper en morceaux de la taille de la main, saler et poivrer. Préparer à part bière blonde, farine de blé, levure chimique, huile de canola.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "ca-577-friture-dore-biere",
+      "etape": 3,
+      "avant": "Passer chaque morceau de poisson dans la farine en tapotant l’excédent, puis dans l’œuf battu et la chapelure, ou dans la panure prévue par la version, en pressant légèrement pour qu’elle adhère.",
+      "apres": "Passer chaque morceau de poisson dans la farine en tapotant l’excédent, puis dans la pâte à la bière, en la laissant s’égoutter un instant.",
+      "raison": "œufs et chapelure retirés"
+    },
+    {
+      "id": "ca-578-friture-dore-mais",
+      "etape": 3,
+      "avant": "Passer chaque morceau de poisson dans la farine en tapotant l’excédent, puis dans l’œuf battu et la chapelure, ou dans la panure prévue par la version, en pressant légèrement pour qu’elle adhère.",
+      "apres": "Passer chaque morceau de poisson dans la farine de maïs en tapotant l’excédent, puis dans l’œuf battu et la semoule de maïs, en pressant légèrement pour qu’elle adhère.",
+      "raison": "farine de blé et chapelure retirées"
+    },
+    {
+      "id": "ca-579-friture-dore-tacos",
+      "etape": 1,
+      "avant": "Cuire les grelots 15 à 18 minutes à l’eau bouillante salée. Éponger les filets, retirer les arêtes au toucher, les couper en morceaux de la taille de la main, saler et poivrer; battre les œufs dans une assiette creuse. Préparer à part tortillas de blé, chou rouge, crème sure, lime.",
+      "apres": "Émincer finement le chou rouge. Éponger les filets, retirer les arêtes au toucher, les couper en morceaux de la taille de la main, saler et poivrer; battre les œufs dans une assiette creuse. Préparer à part tortillas de blé, chou rouge, crème sure, lime.",
+      "raison": "grelots retirés"
+    },
+    {
+      "id": "ca-579-friture-dore-tacos",
+      "etape": 6,
+      "avant": "Servir la friture de doré en tacos aussitôt, avec les grelots et des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "apres": "Servir la friture de doré en tacos aussitôt, avec des quartiers de citron, comme lors d’un repas de pêche au bord du lac.",
+      "raison": "grelots retirés"
+    },
+    {
+      "id": "ca-584-cabbage-rolls-sarrasin",
+      "etape": 1,
+      "avant": "Évider le trognon du chou, le plonger entier dans une grande marmite d’eau bouillante salée et détacher les feuilles à mesure qu’elles s’assouplissent; amincir la côte épaisse au couteau. Rincer le riz et le précuire 10 minutes à l’eau : il finira de cuire dans les rouleaux. Préparer à part sarrasin grillé, tranches de bacon.",
+      "apres": "Évider le trognon du chou, le plonger entier dans une grande marmite d’eau bouillante salée et détacher les feuilles à mesure qu’elles s’assouplissent; amincir la côte épaisse au couteau. Précuire le sarrasin grillé 10 minutes à l’eau : il finira de cuire dans les rouleaux. Préparer à part sarrasin grillé, tranches de bacon.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "ca-584-cabbage-rolls-sarrasin",
+      "etape": 3,
+      "avant": "Faire fondre les oignons hachés dans le beurre 10 minutes, les mélanger au riz et à la farce de la version, saler et poivrer; déposer environ deux cuillerées à soupe de farce à la base de chaque feuille, replier les côtés et rouler serré, puis ranger les rouleaux côte à côte dans une cocotte tapissée des petites feuilles restantes.",
+      "apres": "Faire fondre les oignons hachés dans le beurre 10 minutes, les mélanger au sarrasin et à la farce de la version, saler et poivrer; déposer environ deux cuillerées à soupe de farce à la base de chaque feuille, replier les côtés et rouler serré, puis ranger les rouleaux côte à côte dans une cocotte tapissée des petites feuilles restantes.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "ca-587-cabbage-rolls-sauce-tomate",
+      "etape": 4,
+      "avant": "Verser le jus de tomate ou la sauce de la version jusqu’à mi-hauteur, couvrir et cuire au four à 175 °C pendant 1 h 30, jusqu’à ce que les feuilles soient fondantes à la pointe du couteau.",
+      "apres": "Verser les tomates concassées mélangées à la cassonade jusqu’à mi-hauteur, couvrir et cuire au four à 175 °C pendant 1 h 30, jusqu’à ce que les feuilles soient fondantes à la pointe du couteau.",
+      "raison": "jus de tomate retiré"
+    },
+    {
+      "id": "ca-588-cabbage-rolls-creme-sure",
+      "etape": 4,
+      "avant": "Verser le jus de tomate ou la sauce de la version jusqu’à mi-hauteur, couvrir et cuire au four à 175 °C pendant 1 h 30, jusqu’à ce que les feuilles soient fondantes à la pointe du couteau.",
+      "apres": "Verser le bouillon de légumes mélangé à la moitié de la crème sure jusqu’à mi-hauteur, couvrir et cuire au four à 175 °C pendant 1 h 30, jusqu’à ce que les feuilles soient fondantes à la pointe du couteau.",
+      "raison": "jus de tomate retiré"
+    },
+    {
+      "id": "ca-590-cabbage-rolls-riz-bacon",
+      "etape": 3,
+      "avant": "Faire fondre les oignons hachés dans le beurre 10 minutes, les mélanger au riz et à la farce de la version, saler et poivrer; déposer environ deux cuillerées à soupe de farce à la base de chaque feuille, replier les côtés et rouler serré, puis ranger les rouleaux côte à côte dans une cocotte tapissée des petites feuilles restantes.",
+      "apres": "Faire fondre les oignons hachés dans le gras du bacon 10 minutes, les mélanger au riz et à la farce de la version, saler et poivrer; déposer environ deux cuillerées à soupe de farce à la base de chaque feuille, replier les côtés et rouler serré, puis ranger les rouleaux côte à côte dans une cocotte tapissée des petites feuilles restantes.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "ca-627-galettes-melasse-cafe",
+      "etape": 1,
+      "avant": "Crémer le beurre mou avec le sucre, puis ajouter l’œuf et la mélasse. Dissoudre le bicarbonate dans l’eau bouillante; mélanger la farine, les épices et le sel. Préparer café fort chaud.",
+      "apres": "Crémer le beurre mou avec le sucre, puis ajouter l’œuf et la mélasse. Dissoudre le bicarbonate dans le café fort chaud; mélanger la farine, les épices et le sel. Préparer café fort chaud.",
+      "raison": "eau bouillante retirée"
+    },
+    {
+      "id": "ca-627-galettes-melasse-cafe",
+      "etape": 3,
+      "avant": "Incorporer au mélange de mélasse les ingrédients secs en alternance avec l’eau au bicarbonate, en commençant et en terminant par la farine, jusqu’à une pâte molle; couvrir et réfrigérer 1 heure pour qu’elle se raffermisse.",
+      "apres": "Incorporer au mélange de mélasse les ingrédients secs en alternance avec le café au bicarbonate, en commençant et en terminant par la farine, jusqu’à une pâte molle; couvrir et réfrigérer 1 heure pour qu’elle se raffermisse.",
+      "raison": "eau bouillante retirée"
+    },
+    {
+      "id": "ca-628-galettes-melasse-sans-oeufs",
+      "etape": 1,
+      "avant": "Crémer le beurre mou avec le sucre, puis ajouter l’œuf et la mélasse. Dissoudre le bicarbonate dans l’eau bouillante; mélanger la farine, les épices et le sel. Préparer compote de pommes non sucrée.",
+      "apres": "Crémer le beurre mou avec le sucre, puis ajouter la compote de pommes et la mélasse. Dissoudre le bicarbonate dans l’eau bouillante; mélanger la farine, les épices et le sel. Préparer compote de pommes non sucrée.",
+      "raison": "œuf retiré"
+    },
+    {
+      "id": "ca-630-galettes-melasse-ancienne",
+      "etape": 1,
+      "avant": "Crémer le beurre mou avec le sucre, puis ajouter l’œuf et la mélasse. Dissoudre le bicarbonate dans l’eau bouillante; mélanger la farine, les épices et le sel. Préparer graisse végétale.",
+      "apres": "Crémer la graisse végétale avec le sucre, puis ajouter l’œuf et la mélasse. Dissoudre le bicarbonate dans l’eau bouillante; mélanger la farine, les épices et le sel. Préparer graisse végétale.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "ca-646-beignes-babeurre",
+      "etape": 1,
+      "avant": "Battre les œufs avec le sucre jusqu’à ce qu’ils blanchissent, puis ajouter le beurre fondu et le lait. Mélanger la farine, la poudre à pâte, la muscade et le sel; préparer babeurre, bicarbonate de soude.",
+      "apres": "Battre les œufs avec le sucre jusqu’à ce qu’ils blanchissent, puis ajouter le beurre fondu et le babeurre. Mélanger la farine, la poudre à pâte, la muscade et le sel; préparer babeurre, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-650-beignes-creme-sure",
+      "etape": 1,
+      "avant": "Battre les œufs avec le sucre jusqu’à ce qu’ils blanchissent, puis ajouter le beurre fondu et le lait. Mélanger la farine, la poudre à pâte, la muscade et le sel; préparer crème sure, bicarbonate de soude.",
+      "apres": "Battre les œufs avec le sucre jusqu’à ce qu’ils blanchissent, puis ajouter le beurre fondu et la crème sure. Mélanger la farine, la poudre à pâte, la muscade et le sel; préparer crème sure, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-660-mais-souffle-levure",
+      "etape": 1,
+      "avant": "Faire fondre le beurre doucement et sortir un très grand saladier. Préparer levure alimentaire en flocons, huile d’olive, poudre d’ail.",
+      "apres": "Mesurer l’huile d’olive et sortir un très grand saladier. Préparer levure alimentaire en flocons, huile d’olive, poudre d’ail.",
+      "raison": "beurre retiré (végétalien)"
+    },
+    {
+      "id": "ca-660-mais-souffle-levure",
+      "etape": 3,
+      "avant": "Verser aussitôt le maïs dans le saladier en écartant les grains non éclatés, arroser de beurre fondu en remuant et saler finement.",
+      "apres": "Verser aussitôt le maïs dans le saladier en écartant les grains non éclatés, arroser d’huile d’olive en remuant et saler finement.",
+      "raison": "beurre retiré (végétalien)"
+    },
+    {
+      "id": "ca-665-trempette-houmous",
+      "etape": 3,
+      "avant": "Mélanger la crème sure et la mayonnaise dans un bol, ajouter les éléments de saveur et le sel, couvrir et réfrigérer au moins 1 heure pour que les arômes se développent.",
+      "apres": "Verser le houmous dans un bol, ajouter le sel, couvrir et réfrigérer au moins 1 heure pour que les arômes se développent.",
+      "raison": "crème sure et mayonnaise retirées (végétalien)"
+    },
+    {
+      "id": "ca-666-trempette-tzatziki",
+      "etape": 3,
+      "avant": "Mélanger la crème sure et la mayonnaise dans un bol, ajouter les éléments de saveur et le sel, couvrir et réfrigérer au moins 1 heure pour que les arômes se développent.",
+      "apres": "Verser la trempette au yogourt dans un bol, ajouter le sel, couvrir et réfrigérer au moins 1 heure pour que les arômes se développent.",
+      "raison": "crème sure et mayonnaise retirées"
+    },
+    {
+      "id": "ca-689-pets-de-soeur-sucre-erable",
+      "etape": 3,
+      "avant": "Abaisser la pâte en rectangle de 30 × 40 cm, la tartiner de beurre mou, la couvrir de cassonade puis la rouler serré sur le côté le plus long; couper en 24 tranches de 1,5 cm.",
+      "apres": "Abaisser la pâte en rectangle de 30 × 40 cm, la tartiner de beurre mou, la couvrir de sucre d’érable granulé puis la rouler serré sur le côté le plus long; couper en 24 tranches de 1,5 cm.",
+      "raison": "cassonade retirée"
+    },
+    {
+      "id": "ca-689-pets-de-soeur-sucre-erable",
+      "etape": 4,
+      "avant": "Déposer les tranches à plat, côte à côte, dans un plat de 23 × 33 cm tapissé de papier parchemin et cuire 25 minutes à 190 °C, jusqu’à ce que la pâte soit dorée et la cassonade fondue en caramel au fond.",
+      "apres": "Déposer les tranches à plat, côte à côte, dans un plat de 23 × 33 cm tapissé de papier parchemin et cuire 25 minutes à 190 °C, jusqu’à ce que la pâte soit dorée et le sucre d’érable fondu en caramel au fond.",
+      "raison": "cassonade retirée"
+    },
+    {
+      "id": "ca-690-pets-de-soeur-arachide",
+      "etape": 3,
+      "avant": "Abaisser la pâte en rectangle de 30 × 40 cm, la tartiner de beurre mou, la couvrir de cassonade puis la rouler serré sur le côté le plus long; couper en 24 tranches de 1,5 cm.",
+      "apres": "Abaisser la pâte en rectangle de 30 × 40 cm, la tartiner de beurre de cacahuètes, la couvrir de cassonade puis la rouler serré sur le côté le plus long; couper en 24 tranches de 1,5 cm.",
+      "raison": "beurre retiré (végétalien)"
+    },
+    {
+      "id": "ca-693-sucre-creme-lait-condense",
+      "etape": 3,
+      "avant": "Porter à ébullition la cassonade, la crème, le beurre et le sel dans une casserole à fond épais en remuant, puis cuire sans remuer à feu moyen jusqu’à 113 °C, environ 10 à 12 minutes.",
+      "apres": "Porter à ébullition la cassonade, le lait concentré sucré, le beurre et le sel dans une casserole à fond épais en remuant, puis cuire en remuant sans arrêt à feu moyen-doux jusqu’à 113 °C, environ 10 à 12 minutes.",
+      "raison": "crème 35 % retirée"
+    },
+    {
+      "id": "ca-702-tarte-au-sucre-cabane",
+      "etape": 3,
+      "avant": "Abaisser la pâte sur 3 mm et en foncer une assiette à tarte de 23 cm. Fouetter la cassonade avec la fécule, puis la crème et l’œuf jusqu’à ce que le mélange soit lisse, et le verser dans la croûte.",
+      "apres": "Abaisser la pâte sur 3 mm et en foncer une assiette à tarte de 23 cm. Fouetter le sucre d’érable râpé avec la fécule, puis la crème et l’œuf jusqu’à ce que le mélange soit lisse, et le verser dans la croûte.",
+      "raison": "cassonade retirée"
+    },
+    {
+      "id": "ca-704-tarte-au-sucre-ancienne",
+      "etape": 3,
+      "avant": "Abaisser la pâte sur 3 mm et en foncer une assiette à tarte de 23 cm. Fouetter la cassonade avec la fécule, puis la crème et l’œuf jusqu’à ce que le mélange soit lisse, et le verser dans la croûte.",
+      "apres": "Abaisser la pâte sur 3 mm et en foncer une assiette à tarte de 23 cm. Fouetter la cassonade avec la fécule, puis le lait évaporé, le beurre fondu et l’œuf jusqu’à ce que le mélange soit lisse, et le verser dans la croûte.",
+      "raison": "crème 35 % retirée"
+    },
+    {
+      "id": "ca-704-tarte-au-sucre-ancienne",
+      "etape": 6,
+      "avant": "Servir la tarte au sucre à l’ancienne tiède ou à température ambiante, en pointes minces, avec un peu de crème fouettée ou un verre de lait froid.",
+      "apres": "Servir la tarte au sucre à l’ancienne tiède ou à température ambiante, en pointes minces, avec un verre de lait froid.",
+      "raison": "crème 35 % retirée"
+    },
+    {
+      "id": "ca-705-tarte-au-sucre-lait-condense",
+      "etape": 3,
+      "avant": "Abaisser la pâte sur 3 mm et en foncer une assiette à tarte de 23 cm. Fouetter la cassonade avec la fécule, puis la crème et l’œuf jusqu’à ce que le mélange soit lisse, et le verser dans la croûte.",
+      "apres": "Abaisser la pâte sur 3 mm et en foncer une assiette à tarte de 23 cm. Fouetter la cassonade avec la fécule, puis le lait concentré sucré et l’œuf jusqu’à ce que le mélange soit lisse, et le verser dans la croûte.",
+      "raison": "crème 35 % retirée"
+    },
+    {
+      "id": "ca-705-tarte-au-sucre-lait-condense",
+      "etape": 6,
+      "avant": "Servir la tarte au sucre avec lait concentré sucré tiède ou à température ambiante, en pointes minces, avec un peu de crème fouettée ou un verre de lait froid.",
+      "apres": "Servir la tarte au sucre avec lait concentré sucré tiède ou à température ambiante, en pointes minces, avec un verre de lait froid.",
+      "raison": "crème 35 % retirée"
+    },
+    {
+      "id": "ca-711-pouding-chomeur-erable",
+      "etape": 3,
+      "avant": "Porter la cassonade et l’eau à ébullition 3 minutes dans une casserole pour obtenir un sirop. Étaler la pâte dans le plat, puis verser doucement le sirop bouillant par-dessus, sans mélanger.",
+      "apres": "Porter le sirop d’érable et la crème à ébullition 3 minutes dans une casserole pour obtenir un sirop. Étaler la pâte dans le plat, puis verser doucement le sirop bouillant par-dessus, sans mélanger.",
+      "raison": "cassonade et eau retirées"
+    },
+    {
+      "id": "ca-729-barres-nanaimo-sans-gluten",
+      "etape": 3,
+      "avant": "Au bain-marie, chauffer 115 g de beurre, le sucre, le cacao et l’œuf battu en fouettant jusqu’à épaississement (environ 4 minutes, le mélange doit être bien chaud); hors du feu, ajouter chapelure, noix de coco et noix, presser au fond du moule et réfrigérer 15 minutes. Battre 60 g de beurre avec la crème, la poudre pour crème anglaise et le sucre à glacer, et étaler sur la base.",
+      "apres": "Au bain-marie, chauffer 115 g de beurre, le sucre, le cacao et l’œuf battu en fouettant jusqu’à épaississement (environ 4 minutes, le mélange doit être bien chaud); hors du feu, ajouter poudre d’amandes, noix de coco et noix, presser au fond du moule et réfrigérer 15 minutes. Battre 60 g de beurre avec la crème, la poudre pour crème anglaise et le sucre à glacer, et étaler sur la base.",
+      "raison": "chapelure de biscuits Graham retirée"
+    },
+    {
+      "id": "ca-734-butter-tarts-erable",
+      "etape": 3,
+      "avant": "Abaisser la pâte, y découper 12 ronds de 10 cm et en foncer un moule à muffins. Mélanger à la fourchette, sans fouetter, la cassonade, le beurre fondu, le sirop de maïs, les œufs et la vanille, puis remplir les croûtes aux deux tiers.",
+      "apres": "Abaisser la pâte, y découper 12 ronds de 10 cm et en foncer un moule à muffins. Mélanger à la fourchette, sans fouetter, la cassonade, le beurre fondu, le sirop d’érable, les œufs et la vanille, puis remplir les croûtes aux deux tiers.",
+      "raison": "sirop de maïs retiré"
+    },
+    {
+      "id": "ca-737-butter-tarts-coulantes",
+      "etape": 3,
+      "avant": "Abaisser la pâte, y découper 12 ronds de 10 cm et en foncer un moule à muffins. Mélanger à la fourchette, sans fouetter, la cassonade, le beurre fondu, le sirop de maïs, les œufs et la vanille, puis remplir les croûtes aux deux tiers.",
+      "apres": "Abaisser la pâte, y découper 12 ronds de 10 cm et en foncer un moule à muffins. Mélanger à la fourchette, sans fouetter, la cassonade, le beurre fondu, le sirop de maïs, l’œuf, le jaune, la crème et la vanille, puis remplir les croûtes aux deux tiers.",
+      "raison": "œufs remplacés par un œuf, un jaune et la crème"
+    },
+    {
+      "id": "ca-749-grands-peres-babeurre",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure, le sel et le sucre, y sabler le beurre froid, puis verser le lait et mêler à la fourchette juste assez pour humecter : la pâte doit rester grumeleuse. Préparer à part babeurre, bicarbonate de soude.",
+      "apres": "Mélanger la farine, la levure, le sel et le sucre, y sabler le beurre froid, puis verser le babeurre et mêler à la fourchette juste assez pour humecter : la pâte doit rester grumeleuse. Préparer à part babeurre, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-760-croustade-sans-gluten",
+      "etape": 3,
+      "avant": "Mélanger les flocons d’avoine, la farine et la cassonade, y sabler le beurre froid en dés jusqu’à obtenir des grumeaux, puis répartir cette garniture sur les fruits sans tasser.",
+      "apres": "Mélanger les flocons de quinoa, la farine de riz, la poudre d’amandes et la cassonade, y sabler le beurre froid en dés jusqu’à obtenir des grumeaux, puis répartir cette garniture sur les fruits sans tasser.",
+      "raison": "flocons d’avoine et farine de blé retirés"
+    },
+    {
+      "id": "ca-776-strawberry-shortcake-babeurre",
+      "etape": 3,
+      "avant": "Mélanger la farine, 30 g de sucre, la levure et le sel, y sabler le beurre froid, ajouter le lait et mêler juste assez pour lier. Abaisser sur 2,5 cm, découper 8 biscuits et les cuire 15 minutes au four à 220 °C, puis les laisser tiédir.",
+      "apres": "Mélanger la farine, 30 g de sucre, la levure et le sel, y sabler le beurre froid, ajouter le babeurre et mêler juste assez pour lier. Abaisser sur 2,5 cm, découper 8 biscuits et les cuire 15 minutes au four à 220 °C, puis les laisser tiédir.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ca-799-gateau-carottes-glacage-leger",
+      "etape": 4,
+      "avant": "Battre le fromage à la crème et le beurre ramolli, ajouter le sucre à glacer et la vanille, et étaler ce glaçage sur le gâteau froid.",
+      "apres": "Battre le fromage à la crème avec le zeste de citron, ajouter le sucre à glacer et la vanille, et étaler ce glaçage en couche mince sur le gâteau froid.",
+      "raison": "beurre ramolli retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "ca-114-bagel-montreal-sesame",
+      "raison": "« bagels » désigne les bagels au sésame encore présents ; « Montréal » n’apparaît que dans le nom du plat"
+    },
+    {
+      "id": "ca-115-bagel-montreal-pavot",
+      "raison": "« bagels » désigne les bagels au pavot encore présents ; « Montréal » n’apparaît que dans le nom du plat"
+    },
+    {
+      "id": "ca-372-quiche-brocoli-cheddar",
+      "raison": "« le fromage » de l’étape 3 désigne le cheddar ajouté ; le fromage suisse n’est cité que dans l’étape « à la place de »"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 1,
+    "retirees": 0,
+    "note": "ca-576 étape 3 : accord corrigé (« pour qu’ils adhèrent », la panure n’étant plus nommée). Ajout ca-203 étape 6 : fiche végétalienne, « pain de ménage beurré » → « pain de ménage ». Toutes les autres corrections et les trois fiches inchangées (ca-114, ca-115, ca-372) confirmées."
+  }
+}

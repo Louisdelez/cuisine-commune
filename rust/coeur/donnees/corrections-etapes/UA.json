@@ -1,0 +1,738 @@
+{
+  "pays": "UA",
+  "corrections": [
+    {
+      "id": "ua-003-syrnyky-manka",
+      "etape": 1,
+      "avant": "Écraser le fromage blanc à la fourchette dans un saladier, puis mélanger l’œuf, le sucre, le sel et les deux tiers de la farine jusqu’à une masse souple qui se tient. Préparer à part semoule de blé fine.",
+      "apres": "Écraser le fromage blanc à la fourchette dans un saladier, puis mélanger l’œuf, le sucre, le sel et les deux tiers de la semoule jusqu’à une masse souple qui se tient. Préparer à part semoule de blé fine.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "ua-003-syrnyky-manka",
+      "etape": 3,
+      "avant": "Façonner 12 galettes d’environ 1,5 cm d’épaisseur avec les mains farinées, les rouler dans le reste de farine, puis les cuire 3 à 4 minutes par face dans l’huile chaude à feu moyen, jusqu’à ce qu’elles soient bien dorées.",
+      "apres": "Façonner 12 galettes d’environ 1,5 cm d’épaisseur avec les mains humides, les rouler dans le reste de semoule, puis les cuire 3 à 4 minutes par face dans l’huile chaude à feu moyen, jusqu’à ce qu’elles soient bien dorées.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "ua-010-syrnyky-varennia",
+      "etape": 6,
+      "avant": "Servir les syrnyky à la confiture bien chauds, trois par assiette, avec la crème aigre à part.",
+      "apres": "Servir les syrnyky à la confiture bien chauds, trois par assiette, avec la confiture de cerises à part.",
+      "raison": "crème aigre retirée"
+    },
+    {
+      "id": "ua-026-oladky-drizhdzhi",
+      "etape": 1,
+      "avant": "Tiédir légèrement le kéfir, y fouetter l’œuf, le sucre, le sel et le bicarbonate, puis incorporer la farine sans trop travailler jusqu’à une préparation épaisse qui nappe la cuillère. Préparer à part levure boulangère sèche, eau tiède.",
+      "apres": "Tiédir légèrement le kéfir, y fouetter l’œuf, le sucre et le sel, puis incorporer la farine sans trop travailler jusqu’à une préparation épaisse qui nappe la cuillère. Préparer à part levure boulangère sèche, eau tiède.",
+      "raison": "bicarbonate retiré"
+    },
+    {
+      "id": "ua-030-oladky-medom",
+      "etape": 6,
+      "avant": "Servir les oladky au miel en piles, avec la crème aigre à part.",
+      "apres": "Servir les oladky au miel en piles, nappés de miel tiède.",
+      "raison": "crème aigre retirée"
+    },
+    {
+      "id": "ua-065-pshoniana-kasha-shkvarky",
+      "etape": 2,
+      "avant": "Cuire le millet 10 minutes dans l’eau salée jusqu’à absorption, ajouter le lait chaud et le sucre, puis laisser mijoter 15 à 20 minutes à feu doux en remuant de temps en temps.",
+      "apres": "Cuire le millet 10 minutes dans l’eau salée jusqu’à absorption, ajouter un peu d’eau chaude, puis laisser mijoter 15 à 20 minutes à feu doux en remuant de temps en temps.",
+      "raison": "lait entier et sucre retirés"
+    },
+    {
+      "id": "ua-066-pshoniana-kasha-tsybulia",
+      "etape": 2,
+      "avant": "Cuire le millet 10 minutes dans l’eau salée jusqu’à absorption, ajouter le lait chaud et le sucre, puis laisser mijoter 15 à 20 minutes à feu doux en remuant de temps en temps.",
+      "apres": "Cuire le millet 10 minutes dans l’eau salée jusqu’à absorption, ajouter un peu d’eau chaude, puis laisser mijoter 15 à 20 minutes à feu doux en remuant de temps en temps.",
+      "raison": "lait entier et sucre retirés"
+    },
+    {
+      "id": "ua-103-buterbrody-salo",
+      "etape": 1,
+      "avant": "Laisser le beurre ramollir 10 minutes à température ambiante. Couper le concombre en fines rondelles et ciseler l’aneth. Préparer à part lard de porc salé (salo), ail.",
+      "apres": "Peler les gousses d’ail. Couper le concombre en fines rondelles et ciseler l’aneth. Préparer à part lard de porc salé (salo), ail.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ua-103-buterbrody-salo",
+      "etape": 3,
+      "avant": "Étaler une fine couche de beurre sur chaque tranche de pain de seigle, jusqu’aux bords, pour que la garniture tienne et que le pain ne se détrempe pas.",
+      "apres": "Répartir le salo sur chaque tranche de pain de seigle, jusqu’aux bords, pour que la garniture tienne et que le pain ne se détrempe pas.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ua-136-syrna-zapikanka-ris",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et beurrer un plat à gratin. Écraser le fromage blanc à la fourchette, ajouter les œufs, le sucre, le sucre vanillé, le sel, la semoule et la moitié de la crème aigre; laisser gonfler 15 minutes. Préparer à part riz rond cuit.",
+      "apres": "Préchauffer le four à 180 °C et beurrer un plat à gratin. Écraser le fromage blanc à la fourchette, ajouter les œufs, le sucre, le sucre vanillé, le sel, le riz et la moitié de la crème aigre; laisser reposer 15 minutes. Préparer à part riz rond cuit.",
+      "raison": "semoule retirée"
+    },
+    {
+      "id": "ua-140-syrna-zapikanka-bez-manky",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et beurrer un plat à gratin. Écraser le fromage blanc à la fourchette, ajouter les œufs, le sucre, le sucre vanillé, le sel, la semoule et la moitié de la crème aigre; laisser gonfler 15 minutes. Préparer à part fécule de maïs.",
+      "apres": "Préchauffer le four à 180 °C et beurrer un plat à gratin. Écraser le fromage blanc à la fourchette, ajouter les œufs, le sucre, le sucre vanillé, le sel, la fécule et la moitié de la crème aigre, sans laisser gonfler. Préparer à part fécule de maïs.",
+      "raison": "semoule retirée"
+    },
+    {
+      "id": "ua-180-kabachkovi-oladky-vivsiani",
+      "etape": 1,
+      "avant": "Râper les courgettes, les saler et les laisser dégorger 10 minutes, puis les presser fortement à pleines mains. Ajouter les œufs, le poivre et la farine. Préparer à part flocons d’avoine.",
+      "apres": "Râper les courgettes, les saler et les laisser dégorger 10 minutes, puis les presser fortement à pleines mains. Ajouter les œufs, le poivre et les flocons d’avoine. Préparer à part flocons d’avoine.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "ua-232-kapusniak-rebertsia",
+      "etape": 1,
+      "avant": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte, ciseler l’oignon et couper la poitrine en lardons. Préparer à part côtes de porc fumées.",
+      "apres": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part côtes de porc fumées.",
+      "raison": "poitrine fumée retirée"
+    },
+    {
+      "id": "ua-232-kapusniak-rebertsia",
+      "etape": 3,
+      "avant": "Faire revenir les lardons 5 minutes dans une marmite, ajouter l’huile, l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "apres": "Faire chauffer l’huile dans une marmite, ajouter l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "raison": "poitrine fumée (lardons) retirée"
+    },
+    {
+      "id": "ua-233-kapusniak-vehetarianskyi",
+      "etape": 1,
+      "avant": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte, ciseler l’oignon et couper la poitrine en lardons. Préparer à part bouillon de légumes, paprika doux, oignon supplémentaire.",
+      "apres": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part bouillon de légumes, paprika doux, oignon supplémentaire.",
+      "raison": "poitrine fumée retirée (végétalien)"
+    },
+    {
+      "id": "ua-233-kapusniak-vehetarianskyi",
+      "etape": 3,
+      "avant": "Faire revenir les lardons 5 minutes dans une marmite, ajouter l’huile, l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "apres": "Faire chauffer l’huile dans une marmite, ajouter l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec le bouillon de légumes, ajouter le laurier et laisser frémir 20 minutes.",
+      "raison": "lardons et eau retirés (végétalien)"
+    },
+    {
+      "id": "ua-235-kapusniak-hryby",
+      "etape": 1,
+      "avant": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte, ciseler l’oignon et couper la poitrine en lardons. Préparer à part cèpes séchés, champignons de Paris.",
+      "apres": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part cèpes séchés, champignons de Paris.",
+      "raison": "poitrine fumée retirée (végétalien)"
+    },
+    {
+      "id": "ua-235-kapusniak-hryby",
+      "etape": 3,
+      "avant": "Faire revenir les lardons 5 minutes dans une marmite, ajouter l’huile, l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "apres": "Faire revenir les champignons de Paris 5 minutes dans l’huile, dans une marmite, ajouter l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "raison": "lardons retirés (végétalien)"
+    },
+    {
+      "id": "ua-238-kapusniak-kurka",
+      "etape": 1,
+      "avant": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte, ciseler l’oignon et couper la poitrine en lardons. Préparer à part cuisses de poulet.",
+      "apres": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part cuisses de poulet.",
+      "raison": "poitrine fumée retirée"
+    },
+    {
+      "id": "ua-238-kapusniak-kurka",
+      "etape": 3,
+      "avant": "Faire revenir les lardons 5 minutes dans une marmite, ajouter l’huile, l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "apres": "Faire chauffer l’huile dans une marmite, ajouter l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "raison": "poitrine fumée (lardons) retirée"
+    },
+    {
+      "id": "ua-239-kapusniak-kovbasa",
+      "etape": 1,
+      "avant": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte, ciseler l’oignon et couper la poitrine en lardons. Préparer à part saucisse de porc fumée.",
+      "apres": "Égoutter la choucroute en gardant son jus, la goûter et la rincer une fois si elle est très acide; couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part saucisse de porc fumée.",
+      "raison": "poitrine fumée retirée"
+    },
+    {
+      "id": "ua-239-kapusniak-kovbasa",
+      "etape": 3,
+      "avant": "Faire revenir les lardons 5 minutes dans une marmite, ajouter l’huile, l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "apres": "Faire revenir la saucisse fumée 5 minutes dans une marmite, ajouter l’huile, l’oignon et la carotte et cuire 5 minutes; ajouter la choucroute et le concentré de tomate, étuver 15 minutes à couvert, puis mouiller avec l’eau, ajouter le laurier et laisser frémir 20 minutes.",
+      "raison": "poitrine fumée (lardons) retirée"
+    },
+    {
+      "id": "ua-245-rozsolnyk-rys",
+      "etape": 1,
+      "avant": "Rincer l’orge perlé et le faire tremper 1 heure à l’eau froide; râper grossièrement les cornichons, couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part riz rond.",
+      "apres": "Rincer le riz rond; râper grossièrement les cornichons, couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part riz rond.",
+      "raison": "orge perlé retiré"
+    },
+    {
+      "id": "ua-245-rozsolnyk-rys",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition avec le laurier, y cuire l’orge égoutté 30 minutes, puis ajouter les pommes de terre et cuire 10 minutes. Pendant ce temps, faire revenir l’oignon et la carotte dans l’huile 5 minutes, ajouter les cornichons râpés et les étuver 10 minutes à feu doux.",
+      "apres": "Porter l’eau à ébullition avec le laurier, y cuire le riz 15 minutes, puis ajouter les pommes de terre et cuire 10 minutes. Pendant ce temps, faire revenir l’oignon et la carotte dans l’huile 5 minutes, ajouter les cornichons râpés et les étuver 10 minutes à feu doux.",
+      "raison": "orge perlé retiré"
+    },
+    {
+      "id": "ua-246-rozsolnyk-hrechka",
+      "etape": 1,
+      "avant": "Rincer l’orge perlé et le faire tremper 1 heure à l’eau froide; râper grossièrement les cornichons, couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part sarrasin décortiqué.",
+      "apres": "Trier et rincer le sarrasin; râper grossièrement les cornichons, couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part sarrasin décortiqué.",
+      "raison": "orge perlé retiré"
+    },
+    {
+      "id": "ua-246-rozsolnyk-hrechka",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition avec le laurier, y cuire l’orge égoutté 30 minutes, puis ajouter les pommes de terre et cuire 10 minutes. Pendant ce temps, faire revenir l’oignon et la carotte dans l’huile 5 minutes, ajouter les cornichons râpés et les étuver 10 minutes à feu doux.",
+      "apres": "Porter l’eau à ébullition avec le laurier, y cuire le sarrasin grillé 15 minutes, puis ajouter les pommes de terre et cuire 10 minutes. Pendant ce temps, faire revenir l’oignon et la carotte dans l’huile 5 minutes, ajouter les cornichons râpés et les étuver 10 minutes à feu doux.",
+      "raison": "orge perlé retiré"
+    },
+    {
+      "id": "ua-250-rozsolnyk-pshono",
+      "etape": 1,
+      "avant": "Rincer l’orge perlé et le faire tremper 1 heure à l’eau froide; râper grossièrement les cornichons, couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part millet.",
+      "apres": "Rincer le millet plusieurs fois à l’eau chaude; râper grossièrement les cornichons, couper les pommes de terre en dés, râper la carotte et ciseler l’oignon. Préparer à part millet.",
+      "raison": "orge perlé retiré"
+    },
+    {
+      "id": "ua-250-rozsolnyk-pshono",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition avec le laurier, y cuire l’orge égoutté 30 minutes, puis ajouter les pommes de terre et cuire 10 minutes. Pendant ce temps, faire revenir l’oignon et la carotte dans l’huile 5 minutes, ajouter les cornichons râpés et les étuver 10 minutes à feu doux.",
+      "apres": "Porter l’eau à ébullition avec le laurier, y cuire le millet 15 minutes, puis ajouter les pommes de terre et cuire 10 minutes. Pendant ce temps, faire revenir l’oignon et la carotte dans l’huile 5 minutes, ajouter les cornichons râpés et les étuver 10 minutes à feu doux.",
+      "raison": "orge perlé retiré"
+    },
+    {
+      "id": "ua-261-yushka-karasi",
+      "etape": 1,
+      "avant": "Rincer les têtes en retirant les ouïes, écailler et vider le poisson, le couper en tronçons de 5 cm; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part carassins vidés et écaillés.",
+      "apres": "Rincer les têtes en retirant les ouïes, rincer les carassins; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part carassins vidés et écaillés.",
+      "raison": "poisson en tronçons retiré"
+    },
+    {
+      "id": "ua-261-yushka-karasi",
+      "etape": 4,
+      "avant": "Ajouter les morceaux de poisson et pocher 10 à 12 minutes à petits frémissements sans remuer, saler, puis couper le feu, parsemer d’aneth et de persil et laisser reposer 5 minutes à couvert.",
+      "apres": "Ajouter les carassins entiers et pocher 10 à 12 minutes à petits frémissements sans remuer, saler, puis couper le feu, parsemer d’aneth et de persil et laisser reposer 5 minutes à couvert.",
+      "raison": "poisson en tronçons retiré"
+    },
+    {
+      "id": "ua-263-yushka-sudak",
+      "etape": 1,
+      "avant": "Rincer les têtes en retirant les ouïes, écailler et vider le poisson, le couper en tronçons de 5 cm; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part filets de sandre.",
+      "apres": "Rincer les têtes en retirant les ouïes, rincer les filets de sandre; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part filets de sandre.",
+      "raison": "poisson en tronçons retiré"
+    },
+    {
+      "id": "ua-267-yushka-losos",
+      "etape": 1,
+      "avant": "Rincer les têtes en retirant les ouïes, écailler et vider le poisson, le couper en tronçons de 5 cm; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part pavés de saumon.",
+      "apres": "Rincer les têtes en retirant les ouïes, éponger les pavés de saumon; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part pavés de saumon.",
+      "raison": "poisson en tronçons retiré"
+    },
+    {
+      "id": "ua-270-yushka-triska",
+      "etape": 1,
+      "avant": "Rincer les têtes en retirant les ouïes, écailler et vider le poisson, le couper en tronçons de 5 cm; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part dos de cabillaud.",
+      "apres": "Rincer les têtes en retirant les ouïes, rincer le dos de cabillaud; peler les pommes de terre en gros dés, couper la carotte en rondelles et ciseler les herbes. Préparer à part dos de cabillaud.",
+      "raison": "poisson en tronçons retiré"
+    },
+    {
+      "id": "ua-271-sup-z-frykadelkamy-svynyna",
+      "etape": 1,
+      "avant": "Râper finement un oignon et le mélanger à la viande hachée avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part porc haché.",
+      "apres": "Râper finement un oignon et le mélanger au porc haché avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part porc haché.",
+      "raison": "viande hachée porc-bœuf retirée"
+    },
+    {
+      "id": "ua-272-sup-z-frykadelkamy-kurka",
+      "etape": 1,
+      "avant": "Râper finement un oignon et le mélanger à la viande hachée avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part poulet haché.",
+      "apres": "Râper finement un oignon et le mélanger au poulet haché avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part poulet haché.",
+      "raison": "viande hachée porc-bœuf retirée"
+    },
+    {
+      "id": "ua-273-sup-z-frykadelkamy-yalovychyna",
+      "etape": 1,
+      "avant": "Râper finement un oignon et le mélanger à la viande hachée avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part bœuf haché.",
+      "apres": "Râper finement un oignon et le mélanger au bœuf haché avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part bœuf haché.",
+      "raison": "viande hachée porc-bœuf retirée"
+    },
+    {
+      "id": "ua-280-sup-z-frykadelkamy-ryba",
+      "etape": 1,
+      "avant": "Râper finement un oignon et le mélanger à la viande hachée avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part filets de merlu, pain blanc rassis.",
+      "apres": "Râper finement un oignon et le mélanger au merlu haché avec l’œuf, du sel et du poivre; façonner à mains mouillées des boulettes de la taille d’une noix. Couper les pommes de terre en dés, râper la carotte et ciseler le second oignon. Préparer à part filets de merlu, pain blanc rassis.",
+      "raison": "viande hachée porc-bœuf retirée"
+    },
+    {
+      "id": "ua-285-kulish-pisnyi",
+      "etape": 1,
+      "avant": "Rincer le millet plusieurs fois à l’eau chaude jusqu’à ce qu’elle soit claire; peler les pommes de terre en dés, ciseler les oignons, couper le lard en petits dés et piler l’ail avec l’aneth. Préparer à part huile de tournesol, paprika doux.",
+      "apres": "Rincer le millet plusieurs fois à l’eau chaude jusqu’à ce qu’elle soit claire; peler les pommes de terre en dés, ciseler les oignons et piler l’ail avec l’aneth. Préparer à part huile de tournesol, paprika doux.",
+      "raison": "lard salé retiré (végétalien)"
+    },
+    {
+      "id": "ua-285-kulish-pisnyi",
+      "etape": 4,
+      "avant": "Faire fondre le lard dans une poêle, y dorer les oignons 8 minutes, verser le tout dans la marmite, ajouter l’ail pilé à l’aneth, saler, poivrer et laisser reposer 10 minutes à couvert pour que le kulish épaississe.",
+      "apres": "Chauffer l’huile dans une poêle, y dorer les oignons 8 minutes, verser le tout dans la marmite, ajouter l’ail pilé à l’aneth, saler, poivrer et laisser reposer 10 minutes à couvert pour que le kulish épaississe.",
+      "raison": "lard salé retiré (végétalien)"
+    },
+    {
+      "id": "ua-313-holubtsi-hrechka",
+      "etape": 1,
+      "avant": "Évider le trognon du chou, le plonger dans une grande marmite d’eau bouillante et détacher les feuilles au fur et à mesure qu’elles s’assouplissent, puis amincir leur grosse côte au couteau. Cuire le riz 7 minutes à l’eau, faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer gruau de sarrasin, viande hachée de porc pour la farce.",
+      "apres": "Évider le trognon du chou, le plonger dans une grande marmite d’eau bouillante et détacher les feuilles au fur et à mesure qu’elles s’assouplissent, puis amincir leur grosse côte au couteau. Faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer gruau de sarrasin, viande hachée de porc pour la farce.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-313-holubtsi-hrechka",
+      "etape": 3,
+      "avant": "Mélanger le riz à demi cuit avec la moitié des légumes revenus et la farce de la version choisie, saler et poivrer; déposer deux cuillerées de farce à la base de chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous dans une cocotte tapissée de petites feuilles de chou.",
+      "apres": "Mélanger la farce de la version choisie avec la moitié des légumes revenus, saler et poivrer; déposer deux cuillerées de farce à la base de chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous dans une cocotte tapissée de petites feuilles de chou.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-315-holubtsi-pshono",
+      "etape": 1,
+      "avant": "Évider le trognon du chou, le plonger dans une grande marmite d’eau bouillante et détacher les feuilles au fur et à mesure qu’elles s’assouplissent, puis amincir leur grosse côte au couteau. Cuire le riz 7 minutes à l’eau, faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer millet, lard de porc salé pour la farce.",
+      "apres": "Évider le trognon du chou, le plonger dans une grande marmite d’eau bouillante et détacher les feuilles au fur et à mesure qu’elles s’assouplissent, puis amincir leur grosse côte au couteau. Faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer millet, lard de porc salé pour la farce.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-315-holubtsi-pshono",
+      "etape": 3,
+      "avant": "Mélanger le riz à demi cuit avec la moitié des légumes revenus et la farce de la version choisie, saler et poivrer; déposer deux cuillerées de farce à la base de chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous dans une cocotte tapissée de petites feuilles de chou.",
+      "apres": "Mélanger la farce de la version choisie avec la moitié des légumes revenus, saler et poivrer; déposer deux cuillerées de farce à la base de chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous dans une cocotte tapissée de petites feuilles de chou.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-318-holubtsi-pisni",
+      "etape": 4,
+      "avant": "Couvrir avec le reste des légumes, les tomates concassées, le concentré délayé dans le bouillon et le laurier, porter à frémissement puis laisser mijoter 1 heure à couvert à feu doux; incorporer la crème aigre dans la sauce les 5 dernières minutes.",
+      "apres": "Couvrir avec le reste des légumes, les tomates concassées, le concentré délayé dans le bouillon et le laurier, porter à frémissement puis laisser mijoter 1 heure à couvert à feu doux.",
+      "raison": "crème aigre retirée (végétalien)"
+    },
+    {
+      "id": "ua-319-holubtsi-vynohradne-lystia",
+      "etape": 1,
+      "avant": "Évider le trognon du chou, le plonger dans une grande marmite d’eau bouillante et détacher les feuilles au fur et à mesure qu’elles s’assouplissent, puis amincir leur grosse côte au couteau. Cuire le riz 7 minutes à l’eau, faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer feuilles de vigne en saumure, viande hachée de porc et bœuf, aneth pour la farce.",
+      "apres": "Égoutter les feuilles de vigne, les étaler une à une et couper leur queue au couteau. Cuire le riz 7 minutes à l’eau, faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer feuilles de vigne en saumure, viande hachée de porc et bœuf, aneth pour la farce.",
+      "raison": "chou blanc retiré"
+    },
+    {
+      "id": "ua-319-holubtsi-vynohradne-lystia",
+      "etape": 3,
+      "avant": "Mélanger le riz à demi cuit avec la moitié des légumes revenus et la farce de la version choisie, saler et poivrer; déposer deux cuillerées de farce à la base de chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous dans une cocotte tapissée de petites feuilles de chou.",
+      "apres": "Mélanger le riz à demi cuit avec la moitié des légumes revenus et la farce de la version choisie, saler et poivrer; déposer deux cuillerées de farce à la base de chaque feuille, rabattre les côtés et rouler serré, puis ranger les rouleaux jointure dessous dans une cocotte tapissée de feuilles de vigne.",
+      "raison": "chou blanc retiré"
+    },
+    {
+      "id": "ua-319-holubtsi-vynohradne-lystia",
+      "etape": 6,
+      "avant": "Servir le chou farci en feuilles de vigne à raison de trois rouleaux par assiette, bien nappés de sauce, avec du pain de campagne.",
+      "apres": "Servir les holubtsi en feuilles de vigne à raison de trois rouleaux par assiette, bien nappés de sauce, avec du pain de campagne.",
+      "raison": "chou blanc retiré, nom aligné sur le titre"
+    },
+    {
+      "id": "ua-328-kotlety-kartoplia",
+      "etape": 3,
+      "avant": "Rincer le sarrasin et le cuire 18 minutes à couvert dans deux fois son volume d’eau salée. Mélanger la base des galettes avec le pain pressé, l’oignon, l’ail, l’œuf, le sel et le poivre, battre la masse quelques minutes à la main, puis façonner des galettes ovales avec les mains mouillées et les passer dans la chapelure.",
+      "apres": "Peler les pommes de terre pour la purée et les cuire 18 minutes à couvert à l’eau salée. Mélanger la base des galettes avec le pain pressé, l’oignon, l’ail, l’œuf, le sel et le poivre, battre la masse quelques minutes à la main, puis façonner des galettes ovales avec les mains mouillées et les passer dans la chapelure.",
+      "raison": "sarrasin retiré"
+    },
+    {
+      "id": "ua-328-kotlety-kartoplia",
+      "etape": 4,
+      "avant": "Dorer les galettes dans l’huile chaude 4 minutes de chaque côté, ajouter 3 cuillerées d’eau, couvrir et finir 8 minutes à feu doux; mélanger le beurre au sarrasin chaud.",
+      "apres": "Dorer les galettes dans l’huile chaude 4 minutes de chaque côté, ajouter 3 cuillerées d’eau, couvrir et finir 8 minutes à feu doux; écraser les pommes de terre chaudes avec le beurre et la crème aigre.",
+      "raison": "sarrasin retiré"
+    },
+    {
+      "id": "ua-328-kotlety-kartoplia",
+      "etape": 6,
+      "avant": "Servir les croquettes à la pomme de terre bien dorées sur un lit de sarrasin au beurre, avec cornichons ou salade de chou cru.",
+      "apres": "Servir les croquettes à la pomme de terre bien dorées sur un lit de purée au beurre, avec cornichons ou salade de chou cru.",
+      "raison": "sarrasin retiré"
+    },
+    {
+      "id": "ua-386-vinehret-bez-kapusty",
+      "etape": 3,
+      "avant": "Peler les légumes et les couper en dés de 1 cm, ainsi que les cornichons; arroser d’abord les betteraves d’une cuillerée d’huile pour qu’elles ne teintent pas tout, puis réunir légumes, choucroute pressée et oignon finement haché.",
+      "apres": "Peler les légumes et les couper en dés de 1 cm, ainsi que les cornichons; arroser d’abord les betteraves d’une cuillerée d’huile pour qu’elles ne teintent pas tout, puis réunir légumes et oignon finement haché.",
+      "raison": "choucroute retirée"
+    },
+    {
+      "id": "ua-389-vinehret-zelena-tsybulia",
+      "etape": 3,
+      "avant": "Peler les légumes et les couper en dés de 1 cm, ainsi que les cornichons; arroser d’abord les betteraves d’une cuillerée d’huile pour qu’elles ne teintent pas tout, puis réunir légumes, choucroute pressée et oignon finement haché.",
+      "apres": "Peler les légumes et les couper en dés de 1 cm, ainsi que les cornichons; arroser d’abord les betteraves d’une cuillerée d’huile pour qu’elles ne teintent pas tout, puis réunir légumes, choucroute pressée et oignons verts ciselés.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "ua-390-vinehret-chervona-kapusta",
+      "etape": 3,
+      "avant": "Peler les légumes et les couper en dés de 1 cm, ainsi que les cornichons; arroser d’abord les betteraves d’une cuillerée d’huile pour qu’elles ne teintent pas tout, puis réunir légumes, choucroute pressée et oignon finement haché.",
+      "apres": "Peler les légumes et les couper en dés de 1 cm, ainsi que les cornichons; arroser d’abord les betteraves d’une cuillerée d’huile pour qu’elles ne teintent pas tout, puis réunir légumes, chou rouge froissé et oignon finement haché.",
+      "raison": "choucroute retirée"
+    },
+    {
+      "id": "ua-394-farshyrovani-pertsi-hrechka",
+      "etape": 1,
+      "avant": "Décalotter les poivrons, les épépiner sans les percer, cuire le riz 7 minutes à l’eau salée et faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer gruau de sarrasin, viande hachée de porc pour la farce.",
+      "apres": "Décalotter les poivrons, les épépiner sans les percer et faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer gruau de sarrasin, viande hachée de porc pour la farce.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-394-farshyrovani-pertsi-hrechka",
+      "etape": 3,
+      "avant": "Mélanger le riz avec la moitié des légumes revenus, le persil ciselé et la garniture de la version choisie, saler et poivrer; remplir les poivrons sans trop tasser et les ranger debout, serrés, dans une cocotte.",
+      "apres": "Mélanger la garniture de la version choisie avec la moitié des légumes revenus et le persil ciselé, saler et poivrer; remplir les poivrons sans trop tasser et les ranger debout, serrés, dans une cocotte.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-399-farshyrovani-pertsi-pshono",
+      "etape": 1,
+      "avant": "Décalotter les poivrons, les épépiner sans les percer, cuire le riz 7 minutes à l’eau salée et faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer millet, viande hachée de porc pour la farce.",
+      "apres": "Décalotter les poivrons, les épépiner sans les percer et faire revenir oignons et carottes râpées 10 minutes dans l’huile. Préparer millet, viande hachée de porc pour la farce.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-399-farshyrovani-pertsi-pshono",
+      "etape": 3,
+      "avant": "Mélanger le riz avec la moitié des légumes revenus, le persil ciselé et la garniture de la version choisie, saler et poivrer; remplir les poivrons sans trop tasser et les ranger debout, serrés, dans une cocotte.",
+      "apres": "Mélanger la garniture de la version choisie avec la moitié des légumes revenus et le persil ciselé, saler et poivrer; remplir les poivrons sans trop tasser et les ranger debout, serrés, dans une cocotte.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-413-hrechanyky-vehetarianski",
+      "etape": 3,
+      "avant": "Mélanger le sarrasin tiède, la viande hachée, l’oignon, l’ail et l’œuf, saler et poivrer, pétrir à la main puis former 12 galettes ovales avec les mains mouillées; les rouler dans la farine et les dorer 4 minutes par face dans l’huile chaude à feu moyen.",
+      "apres": "Mélanger le sarrasin tiède, les légumes râpés, l’oignon, l’ail et l’œuf, saler et poivrer, pétrir à la main puis former 12 galettes ovales avec les mains mouillées; les rouler dans la farine et les dorer 4 minutes par face dans l’huile chaude à feu moyen.",
+      "raison": "viande hachée retirée (végétarien)"
+    },
+    {
+      "id": "ua-419-hrechanyky-pechinka",
+      "etape": 3,
+      "avant": "Mélanger le sarrasin tiède, la viande hachée, l’oignon, l’ail et l’œuf, saler et poivrer, pétrir à la main puis former 12 galettes ovales avec les mains mouillées; les rouler dans la farine et les dorer 4 minutes par face dans l’huile chaude à feu moyen.",
+      "apres": "Mélanger le sarrasin tiède, le foie et le lard hachés, l’oignon, l’ail et l’œuf, saler et poivrer, pétrir à la main puis former 12 galettes ovales avec les mains mouillées; les rouler dans la farine et les dorer 4 minutes par face dans l’huile chaude à feu moyen.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "ua-430-smazhena-kartoplia-ohirky",
+      "etape": 1,
+      "avant": "Éplucher les pommes de terre, les couper en bâtonnets de 1 cm, les rincer à l’eau froide puis les sécher soigneusement dans un torchon. Couper les concombres en rondelles. Préparer cornichons saumurés, oignon rouge.",
+      "apres": "Éplucher les pommes de terre, les couper en bâtonnets de 1 cm, les rincer à l’eau froide puis les sécher soigneusement dans un torchon. Préparer cornichons saumurés, oignon rouge.",
+      "raison": "concombres retirés"
+    },
+    {
+      "id": "ua-430-smazhena-kartoplia-ohirky",
+      "etape": 6,
+      "avant": "Servir les pommes de terre sautées aux cornichons directement dans la poêle, avec les rondelles de concombres salées à côté.",
+      "apres": "Servir les pommes de terre sautées aux cornichons directement dans la poêle, avec les rondelles de cornichons et l’oignon rouge à côté.",
+      "raison": "concombres retirés"
+    },
+    {
+      "id": "ua-472-oseledets-z-kartopleiu-marynovana-tsybulia",
+      "etape": 1,
+      "avant": "Éplucher les pommes de terre, les cuire 20 minutes à l’eau salée puis les égoutter. Couper les filets de hareng en tronçons de 2 cm et l’oignon en fines rondelles. Préparer oignons rouges, vinaigre de table, sucre.",
+      "apres": "Éplucher les pommes de terre, les cuire 20 minutes à l’eau salée puis les égoutter. Couper les filets de hareng en tronçons de 2 cm. Préparer oignons rouges, vinaigre de table, sucre.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "ua-472-oseledets-z-kartopleiu-marynovana-tsybulia",
+      "etape": 3,
+      "avant": "Disposer le hareng sur un plat de service, le couvrir de rondelles d’oignon et l’arroser de la moitié de l’huile de tournesol; laisser reposer pendant la cuisson des pommes de terre.",
+      "apres": "Disposer le hareng sur un plat de service, le couvrir d’oignons rouges marinés et l’arroser de la moitié de l’huile de tournesol; laisser reposer pendant la cuisson des pommes de terre.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "ua-493-kartopliana-zapikanka-hryby",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée, les écraser avec le beurre et le lait chaud, puis incorporer les œufs. Faire revenir l’oignon haché et la viande 10 minutes en émiettant, saler et poivrer. Préparer champignons de Paris, crème aigre.",
+      "apres": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée, les écraser avec le beurre et le lait chaud, puis incorporer les œufs. Hacher finement l’oignon. Préparer champignons de Paris, crème aigre.",
+      "raison": "viande hachée retirée (végétarien)"
+    },
+    {
+      "id": "ua-497-kartopliana-zapikanka-ryba",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée, les écraser avec le beurre et le lait chaud, puis incorporer les œufs. Faire revenir l’oignon haché et la viande 10 minutes en émiettant, saler et poivrer. Préparer filets de colin.",
+      "apres": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée, les écraser avec le beurre et le lait chaud, puis incorporer les œufs. Faire revenir l’oignon haché 10 minutes, saler et poivrer. Préparer filets de colin.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "ua-499-kartopliana-zapikanka-sosysky",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée, les écraser avec le beurre et le lait chaud, puis incorporer les œufs. Faire revenir l’oignon haché et la viande 10 minutes en émiettant, saler et poivrer. Préparer saucisses de Francfort.",
+      "apres": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée, les écraser avec le beurre et le lait chaud, puis incorporer les œufs. Hacher finement l’oignon. Préparer saucisses de Francfort.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "ua-507-vidbyvni-plastivtsi",
+      "etape": 3,
+      "avant": "Passer chaque tranche dans la farine, puis dans les œufs battus et enfin dans la chapelure; les cuire 3 à 4 minutes par face dans l’huile chaude à feu moyen, jusqu’à ce qu’elles soient dorées et cuites à cœur.",
+      "apres": "Passer chaque tranche dans la farine, puis dans les œufs battus et enfin dans les flocons de maïs écrasés; les cuire 3 à 4 minutes par face dans l’huile chaude à feu moyen, jusqu’à ce qu’elles soient dorées et cuites à cœur.",
+      "raison": "chapelure retirée"
+    },
+    {
+      "id": "ua-509-vidbyvni-kliar",
+      "etape": 3,
+      "avant": "Passer chaque tranche dans la farine, puis dans les œufs battus et enfin dans la chapelure; les cuire 3 à 4 minutes par face dans l’huile chaude à feu moyen, jusqu’à ce qu’elles soient dorées et cuites à cœur.",
+      "apres": "Passer chaque tranche dans la farine, puis dans la pâte à l’œuf; les cuire 3 à 4 minutes par face dans l’huile chaude à feu moyen, jusqu’à ce qu’elles soient dorées et cuites à cœur.",
+      "raison": "chapelure retirée"
+    },
+    {
+      "id": "ua-515-tefteli-hrechka",
+      "etape": 1,
+      "avant": "Cuire le riz 10 minutes à l’eau, l’égoutter et le laisser tiédir. Hacher finement un oignon, râper les carottes et émincer le second oignon. Préparer viande hachée de porc et bœuf, gruau de sarrasin, puis mélanger la viande (ou le poisson) avec le riz, l’oignon haché, l’œuf, le sel et le poivre.",
+      "apres": "Cuire le sarrasin 15 minutes à l’eau, l’égoutter et le laisser tiédir. Hacher finement un oignon, râper les carottes et émincer le second oignon. Préparer viande hachée de porc et bœuf, gruau de sarrasin, puis mélanger la viande avec le sarrasin, l’oignon haché, l’œuf, le sel et le poivre.",
+      "raison": "riz rond retiré"
+    },
+    {
+      "id": "ua-535-hryby-v-smetani-kartoplia",
+      "etape": 1,
+      "avant": "Rincer le sarrasin et le cuire 15 minutes dans deux fois son volume d’eau salée, à couvert. Émincer les oignons et préparer champignons de Paris, pommes de terre en nettoyant les champignons au pinceau ou rapidement sous l’eau, puis en les coupant en morceaux.",
+      "apres": "Éplucher les pommes de terre et les couper en rondelles. Émincer les oignons et préparer champignons de Paris, pommes de terre en nettoyant les champignons au pinceau ou rapidement sous l’eau, puis en les coupant en morceaux.",
+      "raison": "sarrasin retiré"
+    },
+    {
+      "id": "ua-535-hryby-v-smetani-kartoplia",
+      "etape": 6,
+      "avant": "Servir les champignons à la crème aigre et pommes de terre bien chauds à côté du sarrasin, avec un peu de sauce sur les grains.",
+      "apres": "Servir les champignons à la crème aigre et pommes de terre bien chauds, avec un peu de sauce sur les pommes de terre.",
+      "raison": "sarrasin retiré"
+    },
+    {
+      "id": "ua-537-hryby-v-smetani-horshchyk",
+      "etape": 1,
+      "avant": "Rincer le sarrasin et le cuire 15 minutes dans deux fois son volume d’eau salée, à couvert. Émincer les oignons et préparer champignons de Paris, pommes de terre en nettoyant les champignons au pinceau ou rapidement sous l’eau, puis en les coupant en morceaux.",
+      "apres": "Éplucher les pommes de terre et les couper en dés. Émincer les oignons et préparer champignons de Paris, pommes de terre en nettoyant les champignons au pinceau ou rapidement sous l’eau, puis en les coupant en morceaux.",
+      "raison": "sarrasin retiré"
+    },
+    {
+      "id": "ua-537-hryby-v-smetani-horshchyk",
+      "etape": 6,
+      "avant": "Servir les champignons à la crème aigre en cocotte au four bien chauds à côté du sarrasin, avec un peu de sauce sur les grains.",
+      "apres": "Servir les champignons à la crème aigre en cocotte au four bien chauds dans leurs pots, avec les pommes de terre fondantes.",
+      "raison": "sarrasin retiré"
+    },
+    {
+      "id": "ua-544-machanka-syr",
+      "etape": 2,
+      "avant": "Faire dorer la garniture dans l’huile 8 à 10 minutes dans une cocotte, ajouter les oignons et les faire fondre, puis saupoudrer de farine et remuer 2 minutes.",
+      "apres": "Faire dorer les oignons dans l’huile 8 à 10 minutes dans une cocotte, en remuant, jusqu’à ce qu’ils soient fondants.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "ua-544-machanka-syr",
+      "etape": 3,
+      "avant": "Verser l’eau peu à peu en remuant, ajouter le laurier, couvrir et laisser mijoter 20 minutes; incorporer la crème aigre hors du feu et rectifier en sel et poivre, la sauce doit rester épaisse.",
+      "apres": "Laisser tiédir les oignons hors du feu, les mêler à la crème aigre et rectifier en sel et poivre, la sauce doit rester épaisse.",
+      "raison": "eau et laurier retirés"
+    },
+    {
+      "id": "ua-560-ovochevyi-salat-tsybulia",
+      "etape": 1,
+      "avant": "Laver les légumes, couper les concombres en demi-rondelles, les tomates en quartiers et l’oignon rouge en fines lamelles. Préparer oignons verts, ail.",
+      "apres": "Laver les légumes, couper les concombres en demi-rondelles et les tomates en quartiers. Préparer oignons verts, ail.",
+      "raison": "oignon rouge retiré"
+    },
+    {
+      "id": "ua-560-ovochevyi-salat-tsybulia",
+      "etape": 3,
+      "avant": "Réunir concombres, oignon et garniture dans un grand saladier, saler et poivrer, puis ajouter les tomates en dernier pour qu’elles ne s’écrasent pas.",
+      "apres": "Réunir concombres et garniture dans un grand saladier, saler et poivrer, puis ajouter les tomates en dernier pour qu’elles ne s’écrasent pas.",
+      "raison": "oignon rouge retiré"
+    },
+    {
+      "id": "ua-614-chebureky-syr",
+      "etape": 1,
+      "avant": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec fromage suluguni râpé, feta (brynza), aneth frais, les oignons râpés, le poivre et l’eau glacée, jusqu’à une farce très souple.",
+      "apres": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec fromage suluguni râpé, feta (brynza), aneth frais et le poivre, jusqu’à une farce homogène.",
+      "raison": "oignons et eau glacée retirés"
+    },
+    {
+      "id": "ua-615-chebureky-kartoplia",
+      "etape": 1,
+      "avant": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec pommes de terre, beurre doux, les oignons râpés, le poivre et l’eau glacée, jusqu’à une farce très souple.",
+      "apres": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec pommes de terre, beurre doux, les oignons râpés et le poivre, jusqu’à une farce très souple.",
+      "raison": "eau glacée retirée"
+    },
+    {
+      "id": "ua-616-chebureky-hryby",
+      "etape": 1,
+      "avant": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec champignons de Paris, crème aigre, les oignons râpés, le poivre et l’eau glacée, jusqu’à une farce très souple.",
+      "apres": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec champignons de Paris, crème aigre, les oignons râpés et le poivre, jusqu’à une farce très souple.",
+      "raison": "eau glacée retirée"
+    },
+    {
+      "id": "ua-617-chebureky-kapusta",
+      "etape": 1,
+      "avant": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec chou blanc, carottes, les oignons râpés, le poivre et l’eau glacée, jusqu’à une farce très souple.",
+      "apres": "Porter l’eau à ébullition avec le sel et l’huile, la verser sur la moitié de la farine, mélanger puis ajouter le reste et pétrir 5 minutes; envelopper et laisser reposer 30 minutes. Préparer la farce avec chou blanc, carottes, les oignons râpés et le poivre, jusqu’à une farce très souple.",
+      "raison": "eau glacée retirée"
+    },
+    {
+      "id": "ua-646-verhuny-med",
+      "etape": 3,
+      "avant": "Égoutter les verhuny sur du papier absorbant et les saupoudrer de sucre glace dès qu’ils ont tiédi.",
+      "apres": "Égoutter les verhuny sur du papier absorbant et les laisser tiédir.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "ua-661-kabachkova-ikra-pomidory",
+      "etape": 4,
+      "avant": "Ajouter le concentré de tomate, le sucre, le sel et le poivre, cuire encore 10 minutes, mixer en purée épaisse et laisser refroidir complètement.",
+      "apres": "Ajouter le sucre, le sel et le poivre, cuire encore 10 minutes, mixer en purée épaisse et laisser refroidir complètement.",
+      "raison": "concentré de tomate retiré"
+    },
+    {
+      "id": "ua-686-rohalyky-smetana",
+      "etape": 1,
+      "avant": "Sabler la farine avec le beurre froid en dés, la levure, le sucre et le sel, puis lier avec l’œuf et le lait; diviser la pâte en 4 boules et les réfrigérer 30 minutes. Préparer la garniture avec crème aigre, confiture de cerises.",
+      "apres": "Sabler la farine avec le beurre froid en dés, la levure, le sucre et le sel, puis lier avec l’œuf et la crème aigre; diviser la pâte en 4 boules et les réfrigérer 30 minutes. Préparer la garniture avec crème aigre, confiture de cerises.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ua-699-vatrushky-soloni",
+      "etape": 1,
+      "avant": "Pétrir la farine, le lait tiède, la levure, le sucre, l’œuf, le sel et le beurre mou jusqu’à une pâte souple et la laisser lever 1 heure. Écraser le fromage blanc avec un jaune d’œuf et le sucre de la garniture, puis y ajouter aneth frais, oignons verts, ail, poivre noir moulu.",
+      "apres": "Pétrir la farine, le lait tiède, la levure, le sucre, l’œuf, le sel et le beurre mou jusqu’à une pâte souple et la laisser lever 1 heure. Écraser le fromage blanc avec un jaune d’œuf, puis y ajouter aneth frais, oignons verts, ail, poivre noir moulu.",
+      "raison": "sucre de la garniture retiré"
+    },
+    {
+      "id": "ua-702-medivnyk-zghushchenka",
+      "etape": 4,
+      "avant": "Recouper les disques encore chauds au gabarit d’une assiette et émietter les chutes. Fouetter la crème aigre bien froide avec le sucre glace, monter le gâteau en tartinant généreusement chaque disque, couvrir le dessus et les côtés de crème puis de miettes, et réfrigérer toute une nuit.",
+      "apres": "Recouper les disques encore chauds au gabarit d’une assiette et émietter les chutes. Monter le gâteau en tartinant généreusement chaque disque de crème au beurre, couvrir le dessus et les côtés de crème puis de miettes, et réfrigérer toute une nuit.",
+      "raison": "crème aigre et sucre glace retirés"
+    },
+    {
+      "id": "ua-717-napoleon-maskarpone",
+      "etape": 3,
+      "avant": "Pour la crème, chauffer le lait; fouetter les œufs avec le sucre, le sucre vanillé et la fécule, verser le lait chaud dessus puis cuire à feu moyen sans cesser de fouetter jusqu’à épaississement; filmer au contact et laisser refroidir. Étaler chaque boule très finement en disque de 24 cm, piquer à la fourchette et cuire 8 à 10 minutes à 200 °C jusqu’à ce qu’il soit doré, pour le Napoléon à la crème mascarpone.",
+      "apres": "Garder la crème au mascarpone au frais jusqu’au montage. Étaler chaque boule très finement en disque de 24 cm, piquer à la fourchette et cuire 8 à 10 minutes à 200 °C jusqu’à ce qu’il soit doré, pour le Napoléon à la crème mascarpone.",
+      "raison": "lait, œufs et fécule retirés"
+    },
+    {
+      "id": "ua-718-napoleon-hotove-tisto",
+      "etape": 1,
+      "avant": "Râper le beurre froid sur la farine et sabler du bout des doigts; ajouter l’œuf battu avec l’eau froide et le vinaigre, rassembler la pâte sans la travailler, la partager en huit boules et réserver 1 heure au froid. Préparer à part pâte feuilletée, farine de blé pour le plan de travail.",
+      "apres": "Laisser décongeler la pâte feuilletée 1 heure au réfrigérateur. Préparer à part pâte feuilletée, farine de blé pour le plan de travail.",
+      "raison": "pâte maison (farine, beurre, eau, vinaigre, œuf) retirée"
+    },
+    {
+      "id": "ua-718-napoleon-hotove-tisto",
+      "etape": 3,
+      "avant": "Pour la crème, chauffer le lait; fouetter les œufs avec le sucre, le sucre vanillé et la fécule, verser le lait chaud dessus puis cuire à feu moyen sans cesser de fouetter jusqu’à épaississement; filmer au contact et laisser refroidir. Étaler chaque boule très finement en disque de 24 cm, piquer à la fourchette et cuire 8 à 10 minutes à 200 °C jusqu’à ce qu’il soit doré, pour le Napoléon à la pâte feuilletée du commerce.",
+      "apres": "Pour la crème, chauffer le lait; fouetter les œufs avec le sucre, le sucre vanillé et la fécule, verser le lait chaud dessus puis cuire à feu moyen sans cesser de fouetter jusqu’à épaississement; filmer au contact et laisser refroidir. Étaler chaque morceau de pâte feuilletée très finement en disque de 24 cm, piquer à la fourchette et cuire 8 à 10 minutes à 200 °C jusqu’à ce qu’il soit doré, pour le Napoléon à la pâte feuilletée du commerce.",
+      "raison": "pâte maison retirée"
+    },
+    {
+      "id": "ua-740-makivnyk-bez-drizhdzhiv",
+      "etape": 1,
+      "avant": "Couvrir les graines de pavot d’eau bouillante 30 minutes, les égoutter puis les moudre deux fois au moulin à café avec 100 g de sucre. Délayer la levure dans le lait tiède avec une cuillerée de sucre. Préparer à part crème aigre, bicarbonate de soude.",
+      "apres": "Couvrir les graines de pavot d’eau bouillante 30 minutes, les égoutter puis les moudre deux fois au moulin à café avec 100 g de sucre. Tiédir le lait avec une cuillerée de sucre. Préparer à part crème aigre, bicarbonate de soude.",
+      "raison": "levure retirée"
+    },
+    {
+      "id": "ua-740-makivnyk-bez-drizhdzhiv",
+      "etape": 3,
+      "avant": "Pétrir la farine, le lait levuré, le reste du sucre, un œuf, le beurre fondu et le sel 10 minutes jusqu’à une pâte souple, et la laisser doubler 1 heure; mélanger le pavot avec l’autre œuf battu, étaler la pâte en rectangle de 30 × 40 cm, la couvrir de farce en laissant 2 cm au bord et rouler serré pour le roulé au pavot sans levure.",
+      "apres": "Pétrir brièvement la farine, le lait tiède, la crème aigre, le bicarbonate, le reste du sucre, un œuf, le beurre fondu et le sel jusqu’à une pâte souple, et la laisser reposer 20 minutes au frais; mélanger le pavot avec l’autre œuf battu, étaler la pâte en rectangle de 30 × 40 cm, la couvrir de farce en laissant 2 cm au bord et rouler serré pour le roulé au pavot sans levure.",
+      "raison": "levure retirée"
+    },
+    {
+      "id": "ua-740-makivnyk-bez-drizhdzhiv",
+      "etape": 4,
+      "avant": "Poser le roulé soudure dessous sur une plaque chemisée, laisser lever 30 minutes, piquer le dessus et cuire 35 à 40 minutes à 180 °C jusqu’à ce qu’il soit bien doré; laisser refroidir sur une grille.",
+      "apres": "Poser le roulé soudure dessous sur une plaque chemisée, piquer le dessus et cuire 35 à 40 minutes à 180 °C jusqu’à ce qu’il soit bien doré; laisser refroidir sur une grille.",
+      "raison": "levure retirée (pas de levée)"
+    },
+    {
+      "id": "ua-749-lvivskyi-syrnyk-bez-hlazuri",
+      "etape": 4,
+      "avant": "Faire fondre le chocolat noir avec la crème aigre au bain-marie, napper le gâteau refroidi et le laisser prendre au moins 6 heures au réfrigérateur.",
+      "apres": "Ne pas napper le gâteau refroidi : le laisser prendre au moins 6 heures au réfrigérateur, puis le saupoudrer de sucre glace.",
+      "raison": "chocolat noir et crème aigre retirés"
+    },
+    {
+      "id": "ua-778-kysil-molochnyi",
+      "etape": 1,
+      "avant": "Préparer les fruits : les rincer, les équeuter ou les dénoyauter selon le cas. Délayer la fécule dans 2 dl d’eau froide. Préparer à part lait entier, sucre vanillé, framboises, cannelle moulue.",
+      "apres": "Préparer les fruits : les rincer, les équeuter ou les dénoyauter selon le cas. Délayer la fécule dans 2 dl de lait froid. Préparer à part lait entier, sucre vanillé, framboises, cannelle moulue.",
+      "raison": "eau retirée"
+    },
+    {
+      "id": "ua-778-kysil-molochnyi",
+      "etape": 3,
+      "avant": "Porter le reste de l’eau à ébullition avec le sucre et le zeste, y cuire les fruits 5 à 10 minutes, les écraser légèrement puis filtrer ou non selon le goût; remettre sur le feu et verser la fécule délayée en filet en remuant jusqu’au premier bouillon pour le kissel lacté à la vanille.",
+      "apres": "Chauffer le reste du lait avec le sucre et le sucre vanillé sans le faire bouillir, puis verser la fécule délayée en filet en remuant jusqu’à épaississement pour le kissel lacté à la vanille.",
+      "raison": "eau et zeste de citron retirés"
+    },
+    {
+      "id": "ua-778-kysil-molochnyi",
+      "etape": 4,
+      "avant": "Retirer du feu dès que le kissel épaissit et devient brillant, ajouter le jus de citron et saupoudrer la surface d’un peu de sucre pour éviter qu’une peau se forme.",
+      "apres": "Retirer du feu dès que le kissel épaissit et devient brillant, puis saupoudrer la surface d’un peu de sucre pour éviter qu’une peau se forme.",
+      "raison": "jus de citron retiré"
+    },
+    {
+      "id": "ua-788-tort-murashnyk-bez-vypikannia",
+      "etape": 1,
+      "avant": "Sabler la farine, le sucre et le bicarbonate avec le beurre froid, ajouter la crème aigre, rassembler la pâte, la filmer et la congeler 30 minutes. Préparer à part biscuits secs (type Marie), cerneaux de noix, cacao en poudre non sucré, graines de pavot.",
+      "apres": "Casser les biscuits en morceaux et concasser grossièrement les noix. Préparer à part biscuits secs (type Marie), cerneaux de noix, cacao en poudre non sucré, graines de pavot.",
+      "raison": "pâte (farine, sucre, bicarbonate, beurre, crème aigre) retirée"
+    },
+    {
+      "id": "ua-788-tort-murashnyk-bez-vypikannia",
+      "etape": 3,
+      "avant": "Préchauffer le four à 180 °C, passer la pâte au hachoir à viande ou la râper grossièrement sur deux plaques et cuire 20 à 25 minutes jusqu’à ce qu’elle soit dorée et croquante; la laisser refroidir puis l’émietter à la main en morceaux irréguliers pour le gâteau fourmilière sans cuisson aux biscuits.",
+      "apres": "Mélanger dans un saladier les morceaux de biscuits, les noix concassées et le cacao, sans cuisson, pour le gâteau fourmilière sans cuisson aux biscuits.",
+      "raison": "pâte cuite retirée"
+    },
+    {
+      "id": "ua-788-tort-murashnyk-bez-vypikannia",
+      "etape": 4,
+      "avant": "Battre le beurre mou avec le lait concentré sucré cuit jusqu’à une crème lisse, y mélanger les miettes de pâte, former un dôme sur le plat de service avec les mains mouillées et réfrigérer au moins 4 heures.",
+      "apres": "Battre le beurre mou avec le lait concentré sucré cuit jusqu’à une crème lisse, y mélanger les biscuits aux noix et au cacao, former un dôme sur le plat de service avec les mains mouillées et réfrigérer au moins 4 heures.",
+      "raison": "pâte retirée"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "ua-221-kuriachyi-sup-z-lokshynoiu-domashnii",
+      "raison": "les nouilles citées sont les nouilles maison faites à l’étape 2 avec la farine et les œufs"
+    },
+    {
+      "id": "ua-227-kuriachyi-sup-z-lokshynoiu-domashnia-kurka",
+      "raison": "les étapes parlent de « la volaille », qui désigne la poule fermière ; « au lieu des cuisses » est l’étape de substitution"
+    },
+    {
+      "id": "ua-281-kulish-kopchene-salo",
+      "raison": "« le lard » désigne le lard fumé, toujours présent ; « remplacer le lard salé » est l’étape de substitution"
+    },
+    {
+      "id": "ua-451-ryba-pid-marynadom-khek",
+      "raison": "« le poisson » désigne les filets de la variante, toujours présents ; « poisson sous marinade » est le nom du plat"
+    },
+    {
+      "id": "ua-452-ryba-pid-marynadom-mintai",
+      "raison": "« le poisson » désigne les filets de la variante, toujours présents ; « poisson sous marinade » est le nom du plat"
+    },
+    {
+      "id": "ua-453-ryba-pid-marynadom-okun",
+      "raison": "« le poisson » désigne les filets de la variante, toujours présents ; « poisson sous marinade » est le nom du plat"
+    },
+    {
+      "id": "ua-454-ryba-pid-marynadom-triska",
+      "raison": "« le poisson » désigne les filets de la variante, toujours présents ; « poisson sous marinade » est le nom du plat"
+    },
+    {
+      "id": "ua-456-ryba-pid-marynadom-skumbriia",
+      "raison": "« le poisson » désigne les filets de la variante, toujours présents ; « poisson sous marinade » est le nom du plat"
+    }
+  ],
+  "relecture": {
+    "modifiees": 2,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "Relecture des 74 fiches : corrections du premier agent jugées justes. ua-103 étape 3 reformulée pour ne plus répéter « couvrir de salo » de l’étape 2 ; ua-560 étape 1 : énumération corrigée (« et les tomates en quartiers »). Les 8 fiches inchangées le sont à raison (nouilles maison, volaille = poule fermière, lard = lard fumé, « le poisson » = filets ajoutés)."
+  }
+}

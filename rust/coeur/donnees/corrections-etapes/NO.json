@@ -1,0 +1,485 @@
+{
+  "pays": "NO",
+  "corrections": [
+    {
+      "id": "no-011-rundstykker-melk",
+      "etape": 1,
+      "avant": "Tiédir l’eau et le lait, y délayer la levure et le sucre, ajouter le beurre fondu, la farine et le sel, puis incorporer lait entier. Pétrir 10 minutes jusqu’à obtenir une pâte lisse.",
+      "apres": "Tiédir le lait, y délayer la levure et le sucre, ajouter le beurre fondu, la farine et le sel, puis incorporer le reste du lait entier. Pétrir 10 minutes jusqu’à obtenir une pâte lisse.",
+      "raison": "eau tiède retirée"
+    },
+    {
+      "id": "no-019-rundstykker-yoghurt",
+      "etape": 1,
+      "avant": "Tiédir l’eau et le lait, y délayer la levure et le sucre, ajouter le beurre fondu, la farine et le sel, puis incorporer yaourt nature. Pétrir 10 minutes jusqu’à obtenir une pâte lisse.",
+      "apres": "Tiédir l’eau, y délayer la levure et le sucre, ajouter le beurre fondu, la farine et le sel, puis incorporer le yaourt nature. Pétrir 10 minutes jusqu’à obtenir une pâte lisse.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "no-046-brunost-skive-knekkebrod",
+      "etape": 3,
+      "avant": "Beurrer finement les tranches de pain, puis lever au rabot à fromage des lamelles très fines de fromage brun et en couvrir chaque tranche sans les superposer.",
+      "apres": "Beurrer finement les knekkebrød, puis lever au rabot à fromage des lamelles très fines de fromage brun et en couvrir chacun sans les superposer.",
+      "raison": "pain complet retiré"
+    },
+    {
+      "id": "no-047-brunost-skive-vaffel",
+      "etape": 3,
+      "avant": "Beurrer finement les tranches de pain, puis lever au rabot à fromage des lamelles très fines de fromage brun et en couvrir chaque tranche sans les superposer.",
+      "apres": "Beurrer finement les gaufres, puis lever au rabot à fromage des lamelles très fines de fromage brun et en couvrir chaque gaufre sans les superposer.",
+      "raison": "pain complet retiré"
+    },
+    {
+      "id": "no-049-brunost-skive-prim",
+      "etape": 3,
+      "avant": "Beurrer finement les tranches de pain, puis lever au rabot à fromage des lamelles très fines de fromage brun et en couvrir chaque tranche sans les superposer.",
+      "apres": "Beurrer finement les tranches de pain, puis étaler au couteau une couche fine de prim et en couvrir chaque tranche jusqu’aux bords.",
+      "raison": "brunost en bloc retiré (prim tartinable)"
+    },
+    {
+      "id": "no-085-lapper-kefir",
+      "etape": 1,
+      "avant": "Fouetter les œufs avec le sucre et le lait, ajouter la farine, la levure et le sel, puis incorporer kéfir; laisser reposer la pâte 15 minutes.",
+      "apres": "Fouetter les œufs avec le sucre, ajouter la farine, la levure et le sel, puis incorporer le kéfir; laisser reposer la pâte 15 minutes.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "no-085-lapper-kefir",
+      "etape": 6,
+      "avant": "Servir les petites crêpes épaisses au kéfir tièdes, empilées, avec la confiture de fraises et un verre de lait.",
+      "apres": "Servir les petites crêpes épaisses au kéfir tièdes, empilées, avec la confiture de fraises.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "no-100-knekkebrod-glutenfri",
+      "etape": 1,
+      "avant": "Mélanger dans un saladier la farine, les flocons d’avoine et le sel avec farine de sarrasin, flocons de sarrasin, graines de tournesol, puis verser l’huile et l’eau bouillante et remuer jusqu’à obtenir une pâte humide; laisser gonfler 10 minutes.",
+      "apres": "Mélanger dans un saladier la farine de sarrasin, les flocons de sarrasin, les graines de tournesol et le sel, puis verser l’huile et l’eau bouillante et remuer jusqu’à obtenir une pâte humide; laisser gonfler 10 minutes.",
+      "raison": "farine de blé complète et flocons d’avoine retirés"
+    },
+    {
+      "id": "no-101-granola-honning-mandler",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C et tapisser une grande plaque de papier cuisson. Mélanger dans un saladier les flocons d’avoine, les graines de tournesol, le sucre roux et le sel, puis verser l’huile de colza et remuer jusqu’à ce que tout soit enrobé. Préparer à part miel, amandes.",
+      "apres": "Préchauffer le four à 160 °C et tapisser une grande plaque de papier cuisson. Mélanger dans un saladier les flocons d’avoine, les graines de tournesol et le sel, puis verser l’huile de colza et remuer jusqu’à ce que tout soit enrobé. Préparer à part miel, amandes.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "no-110-granola-lonnesirup",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C et tapisser une grande plaque de papier cuisson. Mélanger dans un saladier les flocons d’avoine, les graines de tournesol, le sucre roux et le sel, puis verser l’huile de colza et remuer jusqu’à ce que tout soit enrobé. Préparer à part sirop d’érable.",
+      "apres": "Préchauffer le four à 160 °C et tapisser une grande plaque de papier cuisson. Mélanger dans un saladier les flocons d’avoine, les graines de tournesol et le sel, puis verser l’huile de colza et remuer jusqu’à ce que tout soit enrobé. Préparer à part sirop d’érable.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "no-120-kesam-med-baer-granola",
+      "etape": 3,
+      "avant": "Répartir le fromage blanc fouetté dans quatre bols, parsemer de flocons d’avoine et de graines de lin, puis disposer la garniture par-dessus.",
+      "apres": "Répartir le fromage blanc fouetté dans quatre bols, parsemer de graines de lin, puis disposer la garniture par-dessus.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "no-120-kesam-med-baer-granola",
+      "etape": 4,
+      "avant": "Laisser reposer 2 minutes pour que les flocons s’humidifient légèrement, sans attendre davantage afin de garder le croquant.",
+      "apres": "Laisser reposer 2 minutes pour que les graines de lin s’humidifient légèrement, sans attendre davantage afin de garder le croquant.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "no-157-leverpostei-kyllinglever",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C et beurrer un moule à cake de 1,5 litre avec une partie du beurre. Hacher finement le foie de porc, le lard gras et l’oignon au hachoir ou au mixeur jusqu’à une purée lisse. Préparer à part foies de poulet.",
+      "apres": "Préchauffer le four à 175 °C et beurrer un moule à cake de 1,5 litre avec une partie du beurre. Hacher finement le lard gras et l’oignon au hachoir ou au mixeur jusqu’à une purée lisse. Préparer à part foies de poulet.",
+      "raison": "foie de porc retiré (foies de poulet hachés à l’étape suivante)"
+    },
+    {
+      "id": "no-159-leverpostei-lett",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C et beurrer un moule à cake de 1,5 litre avec une partie du beurre. Hacher finement le foie de porc, le lard gras et l’oignon au hachoir ou au mixeur jusqu’à une purée lisse. Préparer à part filet de porc, lait demi-écrémé.",
+      "apres": "Préchauffer le four à 175 °C et beurrer un moule à cake de 1,5 litre avec une partie du beurre. Hacher finement le foie de porc, le filet de porc et l’oignon au hachoir ou au mixeur jusqu’à une purée lisse. Préparer à part lait demi-écrémé.",
+      "raison": "lard gras retiré"
+    },
+    {
+      "id": "no-165-rokelaks-skive-kremost",
+      "etape": 3,
+      "avant": "Beurrer finement les tranches de pain, poser une feuille de laitue sur chacune puis plier les tranches de saumon fumé en vagues par-dessus.",
+      "apres": "Tartiner les tranches de pain de fromage frais, puis plier les tranches de saumon fumé en vagues par-dessus.",
+      "raison": "beurre retiré (fromage frais à la place du beurre et de la laitue)"
+    },
+    {
+      "id": "no-199-tunfisksalat-yoghurt",
+      "etape": 3,
+      "avant": "Ajouter au thon la mayonnaise, la crème aigre et le jus de citron, puis mélanger jusqu’à une préparation homogène qui se tient sur la cuillère.",
+      "apres": "Ajouter au thon le yaourt grec, la crème aigre et le jus de citron, puis mélanger jusqu’à une préparation homogène qui se tient sur la cuillère.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "no-265-risengrynsgrot-havremelk",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition dans une casserole à fond épais, y verser le riz et cuire 10 minutes jusqu’à absorption; ajouter le lait, porter à frémissement en remuant puis cuire 50 minutes à tout petit feu, à couvert, en remuant souvent.",
+      "apres": "Porter l’eau à ébullition dans une casserole à fond épais, y verser le riz et cuire 10 minutes jusqu’à absorption; ajouter le lait d’avoine, porter à frémissement en remuant puis cuire 50 minutes à tout petit feu, à couvert, en remuant souvent.",
+      "raison": "lait entier retiré (végétalien)"
+    },
+    {
+      "id": "no-265-risengrynsgrot-havremelk",
+      "etape": 4,
+      "avant": "Saler la bouillie en fin de cuisson et vérifier sa consistance : elle doit être épaisse mais encore coulante; ajouter un peu de lait si elle a trop épaissi.",
+      "apres": "Saler la bouillie en fin de cuisson et vérifier sa consistance : elle doit être épaisse mais encore coulante; ajouter un peu de lait d’avoine si elle a trop épaissi.",
+      "raison": "lait entier retiré (végétalien)"
+    },
+    {
+      "id": "no-265-risengrynsgrot-havremelk",
+      "etape": 6,
+      "avant": "Servir la bouillie de riz du samedi au lait d’avoine bien chaude dans des assiettes creuses, avec une noix de beurre au centre et le sucre à la cannelle saupoudré par-dessus.",
+      "apres": "Servir la bouillie de riz du samedi au lait d’avoine bien chaude dans des assiettes creuses, avec une noix de margarine végétale au centre et le sucre à la cannelle saupoudré par-dessus.",
+      "raison": "beurre retiré (végétalien)"
+    },
+    {
+      "id": "no-310-wrap-houmous",
+      "etape": 4,
+      "avant": "Étaler 2 cuillerées de crème aigre au centre de chaque tortilla, répartir la laitue, les légumes, le maïs et la garniture en bande, saler, poivrer, replier le bas puis rouler bien serré.",
+      "apres": "Étaler 2 cuillerées de houmous au centre de chaque tortilla, répartir la laitue, les légumes, le maïs et la garniture en bande, saler, poivrer, replier le bas puis rouler bien serré.",
+      "raison": "crème aigre retirée (végétalien)"
+    },
+    {
+      "id": "no-343-betasuppe-mouton-sale",
+      "etape": 3,
+      "avant": "Mettre la viande et les pois cassés dans l’eau froide salée, porter à frémissement en écumant, puis cuire 1 heure 15 à feu doux à couvert jusqu’à ce que la viande soit tendre.",
+      "apres": "Mettre la viande et les pois cassés dans l’eau froide, porter à frémissement en écumant, puis cuire 1 heure 15 à feu doux à couvert jusqu’à ce que la viande soit tendre.",
+      "raison": "sel fin retiré (mouton salé)"
+    },
+    {
+      "id": "no-348-betasuppe-orge",
+      "etape": 1,
+      "avant": "Rincer les pois cassés, éplucher et couper en dés de 1,5 cm les carottes, le rutabaga, le céleri-rave et les pommes de terre, émincer le poireau. Préparer à part orge perlé.",
+      "apres": "Éplucher et couper en dés de 1,5 cm les carottes, le rutabaga, le céleri-rave et les pommes de terre, émincer le poireau. Préparer à part orge perlé.",
+      "raison": "pois cassés retirés"
+    },
+    {
+      "id": "no-348-betasuppe-orge",
+      "etape": 2,
+      "avant": "Mettre la viande et les pois cassés dans l’eau froide salée, porter à frémissement en écumant, puis cuire 1 heure 15 à feu doux à couvert jusqu’à ce que la viande soit tendre.",
+      "apres": "Mettre la viande dans l’eau froide salée, porter à frémissement en écumant, puis cuire 1 heure 15 à feu doux à couvert jusqu’à ce que la viande soit tendre.",
+      "raison": "pois cassés retirés"
+    },
+    {
+      "id": "no-361-spekematfat-spekeskinke",
+      "etape": 4,
+      "avant": "Trancher la viande séchée très finement, la disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "apres": "Trancher le jambon sec très finement, le disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "raison": "viande séchée assortie retirée"
+    },
+    {
+      "id": "no-362-spekematfat-fenalar",
+      "etape": 4,
+      "avant": "Trancher la viande séchée très finement, la disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "apres": "Trancher le fenalår très finement, le disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "raison": "viande séchée assortie retirée"
+    },
+    {
+      "id": "no-363-spekematfat-morr",
+      "etape": 4,
+      "avant": "Trancher la viande séchée très finement, la disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "apres": "Trancher la saucisse sèche très finement, la disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "raison": "viande séchée assortie retirée"
+    },
+    {
+      "id": "no-365-spekematfat-elan",
+      "etape": 4,
+      "avant": "Trancher la viande séchée très finement, la disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "apres": "Trancher la saucisse sèche d’élan très finement, la disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "raison": "viande séchée assortie retirée"
+    },
+    {
+      "id": "no-366-spekematfat-lefse",
+      "etape": 3,
+      "avant": "Trancher la viande séchée très finement, la disposer en rosaces sur un grand plateau, beurrer légèrement le flatbrød et le casser en morceaux.",
+      "apres": "Trancher la viande séchée très finement et la disposer en rosaces sur un grand plateau.",
+      "raison": "flatbrød retiré (lefse beurrées à l’étape suivante)"
+    },
+    {
+      "id": "no-378-pita-yaourt",
+      "etape": 1,
+      "avant": "Mélanger la crème aigre avec l’ail râpé, du sel et du poivre pour la sauce; émincer la laitue et l’oignon rouge, couper tomates et concombre en dés. Préparer à part yaourt grec, menthe fraîche, pois chiches cuits.",
+      "apres": "Mélanger le yaourt grec avec l’ail râpé, du sel et du poivre pour la sauce; émincer la laitue et l’oignon rouge, couper tomates et concombre en dés. Préparer à part menthe fraîche, pois chiches cuits.",
+      "raison": "crème aigre retirée"
+    },
+    {
+      "id": "no-382-kjottsuppe-mouton-sale",
+      "etape": 3,
+      "avant": "Mettre la viande dans l’eau froide salée avec le laurier et le poivre en grains, porter à frémissement en écumant soigneusement, puis cuire 2 heures à petit feu à demi couvert.",
+      "apres": "Mettre la viande dans l’eau froide avec le laurier et le poivre en grains, porter à frémissement en écumant soigneusement, puis cuire 2 heures à petit feu à demi couvert.",
+      "raison": "sel fin retiré (mouton salé)"
+    },
+    {
+      "id": "no-485-fredagstaco-salat",
+      "etape": 3,
+      "avant": "Réchauffer les tortillas 30 secondes par face dans une poêle sèche ou 5 minutes au four à 150 °C enveloppées dans du papier aluminium.",
+      "apres": "Réchauffer les chips de maïs 5 minutes au four à 150 °C pour qu’elles soient bien croustillantes.",
+      "raison": "tortillas retirées"
+    },
+    {
+      "id": "no-486-fredagstaco-lompe",
+      "etape": 4,
+      "avant": "Réchauffer les tortillas 30 secondes par face dans une poêle sèche ou 5 minutes au four à 150 °C enveloppées dans du papier aluminium.",
+      "apres": "Réchauffer les lomper 20 secondes par face dans une poêle sèche ou 5 minutes au four à 150 °C enveloppées dans du papier aluminium.",
+      "raison": "tortillas retirées"
+    },
+    {
+      "id": "no-487-fredagstaco-skjell",
+      "etape": 4,
+      "avant": "Réchauffer les tortillas 30 secondes par face dans une poêle sèche ou 5 minutes au four à 150 °C enveloppées dans du papier aluminium.",
+      "apres": "Garder les coquilles à tacos au chaud dans le four éteint jusqu’au moment de passer à table.",
+      "raison": "tortillas retirées"
+    },
+    {
+      "id": "no-519-kylling-i-ovn-sotpotet",
+      "etape": 1,
+      "avant": "Préchauffer le four à 220 °C. Couper les pommes de terre en quartiers, les carottes en tronçons et les oignons rouges en huit; préparer patates douces, cumin moulu.",
+      "apres": "Préchauffer le four à 220 °C. Couper les carottes en tronçons et les oignons rouges en huit; préparer patates douces, cumin moulu.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "no-528-pannekaker-ovn",
+      "etape": 3,
+      "avant": "Chauffer une grande poêle avec une noix de beurre, verser une louche de pâte en inclinant la poêle pour la répartir finement et cuire chaque crêpe environ 1 minute par face jusqu’à ce qu’elle soit dorée.",
+      "apres": "Laisser reposer la grande crêpe 2 minutes hors du four, puis la découper en parts directement dans le plat.",
+      "raison": "beurre pour la poêle retiré (cuisson au four)"
+    },
+    {
+      "id": "no-549-fiskeboller-ris",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée. Égoutter les boulettes en réservant 2 dl de leur bouillon, les couper en deux si elles sont grosses et préparer riz long.",
+      "apres": "Égoutter les boulettes en réservant 2 dl de leur bouillon, les couper en deux si elles sont grosses et préparer riz long.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "no-549-fiskeboller-ris",
+      "etape": 6,
+      "avant": "Servir les quenelles de poisson sauce blanche au riz sur les pommes de terre, avec des carottes râpées en salade à côté.",
+      "apres": "Servir les quenelles de poisson sauce blanche sur le riz, avec des carottes râpées en salade à côté.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "no-550-fiskeboller-hjemmelaget",
+      "etape": 1,
+      "avant": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée. Égoutter les boulettes en réservant 2 dl de leur bouillon, les couper en deux si elles sont grosses et préparer filets de cabillaud, fécule de pomme de terre, crème liquide, bouillon de poisson.",
+      "apres": "Cuire les pommes de terre épluchées 20 minutes à l’eau salée et préparer filets de cabillaud, fécule de pomme de terre, crème liquide, bouillon de poisson.",
+      "raison": "boulettes en conserve retirées"
+    },
+    {
+      "id": "no-581-bacalao-klassisk",
+      "etape": 1,
+      "avant": "Couper la morue dessalée en morceaux en retirant peau et arêtes, émincer les oignons, trancher les pommes de terre en rondelles épaisses et préparer morue salée-séchée à dessaler (klippfisk).",
+      "apres": "Couper la morue, une fois dessalée, en morceaux en retirant peau et arêtes, émincer les oignons et trancher les pommes de terre en rondelles épaisses.",
+      "raison": "morue déjà dessalée retirée (à dessaler soi-même)"
+    },
+    {
+      "id": "no-582-bacalao-torsk",
+      "etape": 1,
+      "avant": "Couper la morue dessalée en morceaux en retirant peau et arêtes, émincer les oignons, trancher les pommes de terre en rondelles épaisses et préparer filets de cabillaud, gros sel.",
+      "apres": "Couper le cabillaud en morceaux en retirant peau et arêtes, émincer les oignons, trancher les pommes de terre en rondelles épaisses et préparer le gros sel.",
+      "raison": "morue séchée retirée"
+    },
+    {
+      "id": "no-582-bacalao-torsk",
+      "etape": 3,
+      "avant": "Huiler le fond d’une cocotte et y ranger en couches pommes de terre, oignons, morue, ail et tomates concassées en émiettant le piment; arroser d’huile d’olive et d’1 dl d’eau, puis cuire 45 minutes à couvert à feu doux sans remuer.",
+      "apres": "Huiler le fond d’une cocotte et y ranger en couches pommes de terre, oignons, ail et tomates concassées en émiettant le piment; arroser d’huile d’olive et d’1 dl d’eau, puis cuire 45 minutes à couvert à feu doux sans remuer.",
+      "raison": "morue séchée retirée (cabillaud ajouté en fin de cuisson)"
+    },
+    {
+      "id": "no-597-polsegryte-poteter",
+      "etape": 4,
+      "avant": "Pendant ce temps, cuire le riz long 12 minutes à couvert dans 4,5 dl d’eau salée, puis le laisser gonfler 5 minutes hors du feu.",
+      "apres": "Pendant ce temps, éplucher les pommes de terre et les couper en cubes de 2 cm, puis les ajouter avec les tomates concassées et laisser mijoter jusqu’à ce qu’elles soient tendres.",
+      "raison": "riz long retiré"
+    },
+    {
+      "id": "no-597-polsegryte-poteter",
+      "etape": 6,
+      "avant": "Servir le mijoté de saucisses aux pommes de terre bien chaud sur le riz, avec du concombre ou des carottes râpées pour la fraîcheur.",
+      "apres": "Servir le mijoté de saucisses aux pommes de terre bien chaud, avec du concombre ou des carottes râpées pour la fraîcheur.",
+      "raison": "riz long retiré"
+    },
+    {
+      "id": "no-598-polsegryte-makaroni",
+      "etape": 4,
+      "avant": "Pendant ce temps, cuire le riz long 12 minutes à couvert dans 4,5 dl d’eau salée, puis le laisser gonfler 5 minutes hors du feu.",
+      "apres": "Pendant ce temps, cuire les macaronis 2 minutes de moins qu’indiqué dans de l’eau salée, puis les égoutter.",
+      "raison": "riz long retiré"
+    },
+    {
+      "id": "no-598-polsegryte-makaroni",
+      "etape": 6,
+      "avant": "Servir le mijoté de saucisses aux macaronis bien chaud sur le riz, avec du concombre ou des carottes râpées pour la fraîcheur.",
+      "apres": "Servir le mijoté de saucisses aux macaronis bien chaud, avec du concombre ou des carottes râpées pour la fraîcheur.",
+      "raison": "riz long retiré"
+    },
+    {
+      "id": "no-625-skolebrod-sitron",
+      "etape": 4,
+      "avant": "Laisser refroidir complètement les brioches, mélanger le sucre glace avec l’eau chaude, glacer le pourtour en laissant la crème visible et tremper aussitôt dans la noix de coco râpée.",
+      "apres": "Laisser refroidir complètement les brioches, mélanger le sucre glace avec le jus des citrons, glacer le pourtour en laissant la crème visible et tremper aussitôt dans la noix de coco râpée.",
+      "raison": "eau chaude retirée"
+    },
+    {
+      "id": "no-639-sveler-kefir",
+      "etape": 1,
+      "avant": "Fouetter les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter le lait ribot, puis la farine mélangée au bicarbonate, à la levure et au sel, le beurre fondu et lait fermenté (kéfir). La pâte doit être épaisse mais coulante.",
+      "apres": "Fouetter les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter le kéfir, puis la farine mélangée au bicarbonate, à la levure et au sel, et le beurre fondu. La pâte doit être épaisse mais coulante.",
+      "raison": "lait ribot retiré"
+    },
+    {
+      "id": "no-661-smultringer-hjortetakk",
+      "etape": 1,
+      "avant": "Fouetter les œufs et le sucre en mousse, ajouter le lait et le beurre fondu, puis la farine tamisée avec la levure et la cardamome et sel de corne de cerf (hjortetakksalt). Mélanger juste assez pour obtenir une pâte souple et non collante.",
+      "apres": "Fouetter les œufs et le sucre en mousse, ajouter le lait et le beurre fondu, puis la farine tamisée avec la cardamome et le sel de corne de cerf (hjortetakksalt). Mélanger juste assez pour obtenir une pâte souple et non collante.",
+      "raison": "levure chimique retirée"
+    },
+    {
+      "id": "no-681-sjokoladekake-langpanne-klassisk",
+      "etape": 3,
+      "avant": "Laisser refroidir le gâteau dans la plaque, puis mélanger le beurre fondu, le sucre glace, le cacao et l’eau chaude en glaçage lisse et l’étaler en couche régulière.",
+      "apres": "Laisser refroidir le gâteau dans la plaque, puis mélanger le beurre fondu, le sucre glace, le cacao et le lait en glaçage lisse et l’étaler en couche régulière.",
+      "raison": "eau chaude retirée"
+    },
+    {
+      "id": "no-686-sjokoladekake-langpanne-appelsin",
+      "etape": 4,
+      "avant": "Laisser refroidir le gâteau dans la plaque, puis mélanger le beurre fondu, le sucre glace, le cacao et l’eau chaude en glaçage lisse et l’étaler en couche régulière.",
+      "apres": "Laisser refroidir le gâteau dans la plaque, puis mélanger le beurre fondu, le sucre glace, le cacao et le jus des oranges en glaçage lisse et l’étaler en couche régulière.",
+      "raison": "eau chaude retirée"
+    },
+    {
+      "id": "no-687-sjokoladekake-langpanne-kaffe",
+      "etape": 4,
+      "avant": "Laisser refroidir le gâteau dans la plaque, puis mélanger le beurre fondu, le sucre glace, le cacao et l’eau chaude en glaçage lisse et l’étaler en couche régulière.",
+      "apres": "Laisser refroidir le gâteau dans la plaque, puis mélanger le beurre fondu, le sucre glace, le cacao et le café en glaçage lisse et l’étaler en couche régulière.",
+      "raison": "eau chaude retirée"
+    },
+    {
+      "id": "no-693-pizzasnurrer-pesto",
+      "etape": 3,
+      "avant": "Laisser lever la pâte 45 minutes, l’abaisser en rectangle de 30 × 45 cm, la tartiner de sauce tomate, parsemer d’origan, de la garniture et du fromage, rouler serré du côté long, couper en 20 tranches et les laisser lever 15 minutes sur la plaque avant de cuire 12 à 15 minutes à 220 °C.",
+      "apres": "Laisser lever la pâte 45 minutes, l’abaisser en rectangle de 30 × 45 cm, la tartiner de pesto, parsemer d’origan, de la garniture et du fromage, rouler serré du côté long, couper en 20 tranches et les laisser lever 15 minutes sur la plaque avant de cuire 12 à 15 minutes à 220 °C.",
+      "raison": "sauce tomate retirée"
+    },
+    {
+      "id": "no-711-karamellpudding-gamlematen",
+      "etape": 1,
+      "avant": "Cuire le sucre et l’eau en caramel ambré, le verser aussitôt dans un moule à cake d’1,5 l et l’incliner pour en napper le fond et les côtés. Chauffer le lait et la crème sans bouillir et préparer lait entier.",
+      "apres": "Cuire le sucre et l’eau en caramel ambré, le verser aussitôt dans un moule à cake d’1,5 l et l’incliner pour en napper le fond et les côtés. Chauffer le lait entier sans bouillir.",
+      "raison": "crème liquide retirée"
+    },
+    {
+      "id": "no-727-tilslorte-bondepiker-pepperkaker",
+      "etape": 3,
+      "avant": "Faire fondre le beurre dans une poêle, y dorer la chapelure avec le sucre 5 à 7 minutes en remuant sans cesse jusqu’à ce qu’elle soit croustillante, puis l’étaler sur une assiette pour qu’elle refroidisse.",
+      "apres": "Faire fondre le beurre dans une poêle, y dorer les biscuits écrasés avec le sucre 2 minutes en remuant sans cesse jusqu’à ce qu’ils soient croustillants, puis les étaler sur une assiette pour qu’ils refroidissent.",
+      "raison": "chapelure retirée"
+    },
+    {
+      "id": "no-727-tilslorte-bondepiker-pepperkaker",
+      "etape": 4,
+      "avant": "Fouetter la crème avec le sucre vanillé en chantilly souple, puis monter dans un saladier en verre des couches de compote, de chapelure et de crème, en terminant par la crème.",
+      "apres": "Fouetter la crème avec le sucre vanillé en chantilly souple, puis monter dans un saladier en verre des couches de compote, de biscuits écrasés et de crème, en terminant par la crème.",
+      "raison": "chapelure retirée"
+    },
+    {
+      "id": "no-727-tilslorte-bondepiker-pepperkaker",
+      "etape": 6,
+      "avant": "Servir les paysannes voilées aux biscuits épicés bien fraîches, en parsemant un peu de chapelure caramélisée sur la crème au dernier moment.",
+      "apres": "Servir les paysannes voilées aux biscuits épicés bien fraîches, en parsemant un peu de biscuits écrasés caramélisés sur la crème au dernier moment.",
+      "raison": "chapelure retirée"
+    },
+    {
+      "id": "no-747-rabarbragrot-krem",
+      "etape": 6,
+      "avant": "Servir la compote épaisse de rhubarbe à la crème fouettée froide dans des assiettes creuses, avec le lait bien froid versé autour.",
+      "apres": "Servir la compote épaisse de rhubarbe à la crème fouettée froide dans des assiettes creuses, sous sa cuillerée de crème fouettée.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "no-750-rabarbragrot-yoghurt",
+      "etape": 6,
+      "avant": "Servir la compote épaisse de rhubarbe au yaourt froide dans des assiettes creuses, avec le lait bien froid versé autour.",
+      "apres": "Servir la compote épaisse de rhubarbe au yaourt froide dans des verres, sur la couche de yaourt bien froid.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "no-766-verdens-beste-kokos",
+      "etape": 3,
+      "avant": "Battre le beurre et le reste du sucre, ajouter les 5 jaunes, la farine, la levure et 1 dl de lait, étaler en couche fine sur une plaque chemisée; couvrir de la meringue faite des blancs fouettés avec leur sucre et parsemer d’amandes.",
+      "apres": "Battre le beurre et le reste du sucre, ajouter les 5 jaunes, la farine, la levure et 1 dl de lait, étaler en couche fine sur une plaque chemisée; couvrir de la meringue faite des blancs fouettés avec leur sucre et parsemer de noix de coco râpée.",
+      "raison": "amandes effilées retirées"
+    },
+    {
+      "id": "no-769-verdens-beste-hasselnotter",
+      "etape": 3,
+      "avant": "Battre le beurre et le reste du sucre, ajouter les 5 jaunes, la farine, la levure et 1 dl de lait, étaler en couche fine sur une plaque chemisée; couvrir de la meringue faite des blancs fouettés avec leur sucre et parsemer d’amandes.",
+      "apres": "Battre le beurre et le reste du sucre, ajouter les 5 jaunes, la farine, la levure et 1 dl de lait, étaler en couche fine sur une plaque chemisée; couvrir de la meringue faite des blancs fouettés avec leur sucre et parsemer de noisettes hachées.",
+      "raison": "amandes effilées retirées"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "no-041-brunost-skive-gudbrandsdalsost",
+      "raison": "« fromage brun » désigne le gudbrandsdalsost ajouté ; « tartine au brunost » est le nom du plat"
+    },
+    {
+      "id": "no-042-brunost-skive-geitost",
+      "raison": "« fromage brun » désigne l’ekte geitost ajouté ; « tartine au brunost » est le nom du plat"
+    },
+    {
+      "id": "no-043-brunost-skive-flotemysost",
+      "raison": "« fromage brun » désigne le fløtemysost ajouté ; « tartine au brunost » est le nom du plat"
+    },
+    {
+      "id": "no-218-rekesmorbrod-majones",
+      "raison": "la mayonnaise citée est la mayonnaise maison préparée à l’étape 2 avec les ingrédients ajoutés"
+    },
+    {
+      "id": "no-341-betasuppe-collier-agneau",
+      "raison": "« la viande » désigne le collier d’agneau ; aucune étape ne cite l’épaule"
+    },
+    {
+      "id": "no-342-betasuppe-boeuf",
+      "raison": "« la viande » désigne le paleron ; aucune étape ne cite l’épaule d’agneau hors remplacement"
+    },
+    {
+      "id": "no-344-betasuppe-jarret",
+      "raison": "« la viande » désigne le jarret de bœuf ; seule l’étape de remplacement cite l’agneau"
+    },
+    {
+      "id": "no-381-kjottsuppe-hoyrygg",
+      "raison": "« la viande » désigne le plat de côtes ; seule l’étape de remplacement cite le jarret"
+    },
+    {
+      "id": "no-388-kjottsuppe-poulet",
+      "raison": "« la viande » désigne les cuisses de poulet ; seule l’étape de remplacement cite le bœuf"
+    },
+    {
+      "id": "no-401-farikal-bryst",
+      "raison": "« la viande » désigne la poitrine de mouton ; « ragoût de mouton au chou » est le nom du plat"
+    },
+    {
+      "id": "no-402-farikal-lam",
+      "raison": "« la viande » désigne l’épaule d’agneau ; « ragoût de mouton au chou » est le nom du plat"
+    },
+    {
+      "id": "no-403-farikal-nakke",
+      "raison": "« la viande » désigne le collier de mouton ; « ragoût de mouton au chou » est le nom du plat"
+    },
+    {
+      "id": "no-410-farikal-storfe",
+      "raison": "« la viande » désigne le paleron ; « ragoût de mouton au chou » est le nom du plat"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "Corrections et fiches inchangées jugées justes ; seule la dernière étape de no-727 est reformulée (« un peu de biscuits écrasés caramélisés ») pour reprendre le terme des étapes 3 et 4. Laissés volontairement : noms de plat (« ragoût de mouton au chou », « ragoût de morue séchée », « tartine au brunost »), mentions d’ingrédients jamais retirés (lait du granola, sauce au yaourt, carottes râpées)."
+  }
+}

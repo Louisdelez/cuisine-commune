@@ -1,0 +1,553 @@
+{
+  "pays": "BE",
+  "corrections": [
+    {
+      "id": "be-014-cramique-pepites-chocolat",
+      "etape": 1,
+      "avant": "Faire tremper les raisins secs 20 minutes dans de l’eau tiède puis les égoutter. Délayer la levure boulangère fraîche dans le lait entier tiède, ajouter la farine de blé, le sucre, les œufs et le sel, pétrir 8 minutes puis incorporer le beurre doux mou par morceaux. Préparer à part pépites de chocolat noir.",
+      "apres": "Délayer la levure boulangère fraîche dans le lait entier tiède, ajouter la farine de blé, le sucre, les œufs et le sel, pétrir 8 minutes puis incorporer le beurre doux mou par morceaux. Préparer à part pépites de chocolat noir.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "be-014-cramique-pepites-chocolat",
+      "etape": 3,
+      "avant": "Incorporer les raisins égouttés en fin de pétrissage, laisser lever 1 h 30 sous un linge, puis dégazer, façonner un boudin et le déposer dans un moule à cake beurré; laisser encore lever 45 minutes.",
+      "apres": "Incorporer les pépites de chocolat noir en fin de pétrissage, laisser lever 1 h 30 sous un linge, puis dégazer, façonner un boudin et le déposer dans un moule à cake beurré; laisser encore lever 45 minutes.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "be-015-cramique-canneberges",
+      "etape": 1,
+      "avant": "Faire tremper les raisins secs 20 minutes dans de l’eau tiède puis les égoutter. Délayer la levure boulangère fraîche dans le lait entier tiède, ajouter la farine de blé, le sucre, les œufs et le sel, pétrir 8 minutes puis incorporer le beurre doux mou par morceaux. Préparer à part canneberges séchées.",
+      "apres": "Faire tremper les canneberges séchées 10 minutes dans de l’eau tiède puis les égoutter. Délayer la levure boulangère fraîche dans le lait entier tiède, ajouter la farine de blé, le sucre, les œufs et le sel, pétrir 8 minutes puis incorporer le beurre doux mou par morceaux. Préparer à part canneberges séchées.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "be-015-cramique-canneberges",
+      "etape": 3,
+      "avant": "Incorporer les raisins égouttés en fin de pétrissage, laisser lever 1 h 30 sous un linge, puis dégazer, façonner un boudin et le déposer dans un moule à cake beurré; laisser encore lever 45 minutes.",
+      "apres": "Incorporer les canneberges égouttées en fin de pétrissage, laisser lever 1 h 30 sous un linge, puis dégazer, façonner un boudin et le déposer dans un moule à cake beurré; laisser encore lever 45 minutes.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "be-034-pain-de-menage-epeautre",
+      "etape": 1,
+      "avant": "Délayer la levure boulangère fraîche et le sucre dans l’eau tiède, ajouter la farine de blé, le sel et le beurre doux fondu, puis pétrir 10 minutes jusqu’à une pâte lisse; laisser lever 1 heure. Préparer à part farine d’épeautre.",
+      "apres": "Délayer la levure boulangère fraîche et le sucre dans l’eau tiède, ajouter la farine d’épeautre, le sel et le beurre doux fondu, puis pétrir 10 minutes jusqu’à une pâte lisse; laisser lever 1 heure.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "be-037-pain-de-menage-lait",
+      "etape": 1,
+      "avant": "Délayer la levure boulangère fraîche et le sucre dans l’eau tiède, ajouter la farine de blé, le sel et le beurre doux fondu, puis pétrir 10 minutes jusqu’à une pâte lisse; laisser lever 1 heure. Préparer à part lait entier.",
+      "apres": "Délayer la levure boulangère fraîche et le sucre dans le lait entier tiède, ajouter la farine de blé, le sel et le beurre doux fondu, puis pétrir 10 minutes jusqu’à une pâte lisse; laisser lever 1 heure.",
+      "raison": "eau tiède retirée"
+    },
+    {
+      "id": "be-051-ontbijtkoek-honing",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C et graisser le moule à cake. Mélanger les farines, la cassonade brune, les épices, le bicarbonate et le sel, puis verser le lait entier en fouettant jusqu’à une pâte lisse et épaisse. Préparer à part miel.",
+      "apres": "Préchauffer le four à 160 °C et graisser le moule à cake. Mélanger les farines, les épices, le bicarbonate et le sel, puis verser le lait entier et le miel tiédi en fouettant jusqu’à une pâte lisse et épaisse.",
+      "raison": "cassonade brune retirée"
+    },
+    {
+      "id": "be-052-ontbijtkoek-kandijsiroop",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C et graisser le moule à cake. Mélanger les farines, la cassonade brune, les épices, le bicarbonate et le sel, puis verser le lait entier en fouettant jusqu’à une pâte lisse et épaisse. Préparer à part sirop de candi.",
+      "apres": "Préchauffer le four à 160 °C et graisser le moule à cake. Mélanger les farines, les épices, le bicarbonate et le sel, puis verser le lait entier et le sirop de candi tiédi en fouettant jusqu’à une pâte lisse et épaisse.",
+      "raison": "cassonade brune retirée"
+    },
+    {
+      "id": "be-073-kaasboterham-herve",
+      "etape": 1,
+      "avant": "Préparer le café filtre et sortir le beurre doux à l’avance. Laver les tomates et les couper en fines rondelles, puis préparer fromage de Herve, sirop de Liège.",
+      "apres": "Préparer le café filtre et sortir le beurre doux à l’avance. Préparer à part fromage de Herve, sirop de Liège.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "be-073-kaasboterham-herve",
+      "etape": 4,
+      "avant": "Ajouter quelques rondelles de tomate, donner un tour de moulin à poivre et couper chaque tartine en deux en diagonale.",
+      "apres": "Donner un tour de moulin à poivre et couper chaque tartine en deux en diagonale.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "be-076-kaasboterham-radijsjes",
+      "etape": 1,
+      "avant": "Préparer le café filtre et sortir le beurre doux à l’avance. Laver les tomates et les couper en fines rondelles, puis préparer radis, gouda mi-vieux.",
+      "apres": "Préparer le café filtre et sortir le beurre doux à l’avance. Laver les radis et les couper en fines rondelles, puis préparer gouda mi-vieux.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "be-076-kaasboterham-radijsjes",
+      "etape": 4,
+      "avant": "Ajouter quelques rondelles de tomate, donner un tour de moulin à poivre et couper chaque tartine en deux en diagonale.",
+      "apres": "Ajouter quelques rondelles de radis, donner un tour de moulin à poivre et couper chaque tartine en deux en diagonale.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "be-077-kaasboterham-selder",
+      "etape": 1,
+      "avant": "Préparer le café filtre et sortir le beurre doux à l’avance. Laver les tomates et les couper en fines rondelles, puis préparer céleri-branche, gouda mi-vieux.",
+      "apres": "Préparer le café filtre et sortir le beurre doux à l’avance. Laver le céleri-branche et l’émincer très finement, puis préparer gouda mi-vieux.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "be-077-kaasboterham-selder",
+      "etape": 4,
+      "avant": "Ajouter quelques rondelles de tomate, donner un tour de moulin à poivre et couper chaque tartine en deux en diagonale.",
+      "apres": "Ajouter le céleri-branche émincé, donner un tour de moulin à poivre et couper chaque tartine en deux en diagonale.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "be-092-choco-maison-melk",
+      "etape": 1,
+      "avant": "Hacher le chocolat noir pâtissier et le mettre dans un saladier avec le beurre doux en morceaux, le sucre glace et le sel. Préparer à part chocolat au lait.",
+      "apres": "Hacher le chocolat au lait et le mettre dans un saladier avec le beurre doux en morceaux, le sucre glace et le sel.",
+      "raison": "chocolat noir retiré"
+    },
+    {
+      "id": "be-094-choco-maison-wit",
+      "etape": 1,
+      "avant": "Hacher le chocolat noir pâtissier et le mettre dans un saladier avec le beurre doux en morceaux, le sucre glace et le sel. Préparer à part chocolat blanc, extrait de vanille.",
+      "apres": "Hacher le chocolat blanc et le mettre dans un saladier avec le beurre doux en morceaux et le sel. Préparer à part extrait de vanille.",
+      "raison": "chocolat noir et sucre glace retirés"
+    },
+    {
+      "id": "be-096-choco-maison-karamel",
+      "etape": 1,
+      "avant": "Hacher le chocolat noir pâtissier et le mettre dans un saladier avec le beurre doux en morceaux, le sucre glace et le sel. Préparer à part caramel au beurre salé.",
+      "apres": "Hacher le chocolat noir pâtissier et le mettre dans un saladier avec le beurre doux en morceaux et le sel. Préparer à part caramel au beurre salé.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "be-150-spek-met-eieren-boterham",
+      "etape": 6,
+      "avant": "Apporter les œufs au lard sur tartine dans la poêle au milieu de la table, avec le pain gris pour saucer les jaunes.",
+      "apres": "Apporter les œufs au lard sur tartine dans la poêle au milieu de la table, avec le pain de campagne pour saucer les jaunes.",
+      "raison": "pain gris retiré"
+    },
+    {
+      "id": "be-170-boerenomelet-grijze-garnalen",
+      "etape": 2,
+      "avant": "Faire griller les lardons fumés 4 minutes dans une grande poêle, ajouter le beurre, l’oignon et les pommes de terre et les faire rissoler 8 minutes à feu moyen en remuant jusqu’à ce qu’ils soient dorés.",
+      "apres": "Faire fondre le beurre dans une grande poêle, ajouter l’oignon et les pommes de terre et les faire rissoler 8 minutes à feu moyen en remuant jusqu’à ce qu’ils soient dorés.",
+      "raison": "lardons fumés retirés (pescétarien)"
+    },
+    {
+      "id": "be-174-havermoutpap-luikse-siroop",
+      "etape": 3,
+      "avant": "Retirer du feu, ajouter la cassonade blonde et laisser reposer 2 minutes à couvert pour que les flocons finissent de gonfler.",
+      "apres": "Retirer du feu et laisser reposer 2 minutes à couvert pour que les flocons finissent de gonfler.",
+      "raison": "cassonade blonde retirée"
+    },
+    {
+      "id": "be-180-havermoutpap-honing",
+      "etape": 4,
+      "avant": "Retirer du feu, ajouter la cassonade blonde et laisser reposer 2 minutes à couvert pour que les flocons finissent de gonfler.",
+      "apres": "Retirer du feu, ajouter le miel de fleurs et la cannelle et laisser reposer 2 minutes à couvert pour que les flocons finissent de gonfler.",
+      "raison": "cassonade blonde retirée"
+    },
+    {
+      "id": "be-183-yoghurt-met-fruit-granola",
+      "etape": 4,
+      "avant": "Parsemer chaque bol de muesli et de graines de lin juste avant de servir pour qu’ils restent croquants.",
+      "apres": "Parsemer chaque bol de granola maison et de graines de lin juste avant de servir pour qu’ils restent croquants.",
+      "raison": "muesli retiré"
+    },
+    {
+      "id": "be-185-yoghurt-met-fruit-honing-noten",
+      "etape": 1,
+      "avant": "Mélanger le yaourt avec la cassonade blonde et le sucre vanillé jusqu’à ce qu’ils soient dissous. Préparer à part miel de fleurs, cerneaux de noix.",
+      "apres": "Mélanger le yaourt avec le sucre vanillé jusqu’à ce qu’il soit dissous. Préparer à part miel de fleurs, cerneaux de noix.",
+      "raison": "cassonade blonde retirée"
+    },
+    {
+      "id": "be-189-yoghurt-met-fruit-havervlokken",
+      "etape": 4,
+      "avant": "Parsemer chaque bol de muesli et de graines de lin juste avant de servir pour qu’ils restent croquants.",
+      "apres": "Parsemer chaque bol de graines de lin juste avant de servir pour qu’elles restent croquantes.",
+      "raison": "muesli retiré"
+    },
+    {
+      "id": "be-253-croque-monsieur-bolognaise",
+      "etape": 3,
+      "avant": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, d’une tranche de jambon et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "apres": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, de sauce bolognaise et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "raison": "jambon cuit retiré"
+    },
+    {
+      "id": "be-254-croque-monsieur-poulet",
+      "etape": 3,
+      "avant": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, d’une tranche de jambon et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "apres": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, de poulet effiloché et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "raison": "jambon cuit retiré"
+    },
+    {
+      "id": "be-257-croque-monsieur-vegetarien",
+      "etape": 3,
+      "avant": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, d’une tranche de jambon et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "apres": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, de rondelles de tomates et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "raison": "jambon cuit retiré (végétarien)"
+    },
+    {
+      "id": "be-258-croque-monsieur-saumon",
+      "etape": 3,
+      "avant": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, d’une tranche de jambon et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "apres": "Poser quatre tranches côté beurré vers le bas, couvrir d’une tranche de fromage, d’une tranche de saumon fumé et d’une seconde tranche de fromage, puis refermer avec le pain, face beurrée à l’extérieur.",
+      "raison": "jambon cuit retiré"
+    },
+    {
+      "id": "be-278-tomaat-garnaal-aardappelen",
+      "etape": 6,
+      "avant": "Dresser deux tomate-crevettes aux pommes de terre par personne sur un lit de laitue, avec le pain gris beurré.",
+      "apres": "Dresser deux tomate-crevettes aux pommes de terre par personne sur un lit de laitue, avec les grenailles à la ciboulette.",
+      "raison": "pain gris et beurre retirés"
+    },
+    {
+      "id": "be-295-salade-liegeoise-jambon",
+      "etape": 3,
+      "avant": "Faire rissoler les lardons dans le beurre 6 minutes jusqu’à ce qu’ils soient dorés, puis verser le vinaigre dans la poêle brûlante et gratter les sucs 30 secondes.",
+      "apres": "Saisir les lanières de jambon d’Ardenne 1 minute dans l’huile de colza, puis verser le vinaigre dans la poêle brûlante et gratter les sucs 30 secondes.",
+      "raison": "lardons fumés retirés"
+    },
+    {
+      "id": "be-295-salade-liegeoise-jambon",
+      "etape": 4,
+      "avant": "Mélanger dans un plat les haricots et les pommes de terre égouttés encore chauds, arroser de lardons et de leur jus vinaigré, poivrer généreusement et mélanger délicatement.",
+      "apres": "Mélanger dans un plat les haricots et les pommes de terre égouttés encore chauds, arroser de jambon d’Ardenne et de son jus vinaigré, poivrer généreusement et mélanger délicatement.",
+      "raison": "lardons fumés retirés"
+    },
+    {
+      "id": "be-304-pastasalade-pesto",
+      "etape": 4,
+      "avant": "Délayer la mayonnaise avec le vinaigre, le sel et le poivre dans un grand saladier, ajouter les pâtes froides et les légumes, mélanger délicatement puis laisser reposer 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "apres": "Délayer le pesto avec le vinaigre, le sel et le poivre dans un grand saladier, ajouter les pâtes froides et les légumes, mélanger délicatement puis laisser reposer 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "be-306-pastasalade-feta",
+      "etape": 4,
+      "avant": "Délayer la mayonnaise avec le vinaigre, le sel et le poivre dans un grand saladier, ajouter les pâtes froides et les légumes, mélanger délicatement puis laisser reposer 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "apres": "Mélanger l’huile d’olive et l’origan avec le vinaigre, le sel et le poivre dans un grand saladier, ajouter les pâtes froides et les légumes, mélanger délicatement puis laisser reposer 30 minutes au réfrigérateur pour que les saveurs se mêlent.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "be-320-witloofsalade-mayonnaise",
+      "etape": 3,
+      "avant": "Fouetter la moutarde avec le vinaigre, le sel et le poivre dans un grand saladier, puis verser l’huile de colza en filet en fouettant jusqu’à obtenir une vinaigrette émulsionnée.",
+      "apres": "Fouetter la moutarde avec le vinaigre, le sel et le poivre dans un grand saladier, puis incorporer la mayonnaise et la moutarde à l’ancienne en fouettant jusqu’à obtenir une sauce émulsionnée.",
+      "raison": "huile de colza retirée"
+    },
+    {
+      "id": "be-320-witloofsalade-mayonnaise",
+      "etape": 4,
+      "avant": "Ajouter les chicons émincés dans le saladier juste avant de passer à table, les retourner dans la vinaigrette et parsemer de persil ciselé : ils restent ainsi croquants et ne rendent pas d’eau.",
+      "apres": "Ajouter les chicons émincés dans le saladier juste avant de passer à table, les retourner dans la sauce et parsemer de persil ciselé : ils restent ainsi croquants et ne rendent pas d’eau.",
+      "raison": "la vinaigrette à l’huile de colza (retirée) est remplacée par la sauce à la mayonnaise"
+    },
+    {
+      "id": "be-346-balletjes-in-tomatensaus-poulet",
+      "etape": 1,
+      "avant": "Hacher finement un oignon et émincer l’autre; malaxer la viande avec la chapelure, l’œuf, le lait, l’oignon haché, le sel et le poivre, puis façonner une vingtaine de boulettes de 3 cm. Préparer à part haché de poulet, bouillon de volaille.",
+      "apres": "Hacher finement un oignon et émincer l’autre; malaxer le haché de poulet avec la chapelure, l’œuf, le lait, l’oignon haché, le sel et le poivre, puis façonner une vingtaine de boulettes de 3 cm. Préparer à part bouillon de volaille.",
+      "raison": "viande hachée de porc et bœuf retirée"
+    },
+    {
+      "id": "be-351-koninginnehapje-poulet-seul",
+      "etape": 1,
+      "avant": "Rouler la viande hachée de veau en petites boulettes de 2 cm, couper les champignons en quartiers et porter le bouillon de volaille à frémissement. Préparer à part cuisses de poulet désossées.",
+      "apres": "Couper les champignons en quartiers et porter le bouillon de volaille à frémissement. Préparer à part cuisses de poulet désossées.",
+      "raison": "viande hachée de veau retirée"
+    },
+    {
+      "id": "be-351-koninginnehapje-poulet-seul",
+      "etape": 3,
+      "avant": "Pocher les blancs de poulet 15 minutes dans le bouillon frémissant, puis les boulettes 5 minutes; les retirer, couper le poulet en dés et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "apres": "Pocher les blancs et les cuisses de poulet 15 minutes dans le bouillon frémissant; les retirer, couper le poulet en dés et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "raison": "viande hachée de veau retirée"
+    },
+    {
+      "id": "be-352-koninginnehapje-ris-de-veau",
+      "etape": 1,
+      "avant": "Rouler la viande hachée de veau en petites boulettes de 2 cm, couper les champignons en quartiers et porter le bouillon de volaille à frémissement. Préparer à part ris de veau, beurre pour les ris.",
+      "apres": "Couper les champignons en quartiers et porter le bouillon de volaille à frémissement. Préparer à part ris de veau, beurre pour les ris.",
+      "raison": "viande hachée de veau retirée"
+    },
+    {
+      "id": "be-352-koninginnehapje-ris-de-veau",
+      "etape": 3,
+      "avant": "Pocher les blancs de poulet 15 minutes dans le bouillon frémissant, puis les boulettes 5 minutes; les retirer, couper le poulet en dés et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "apres": "Pocher les blancs de poulet 15 minutes dans le bouillon frémissant; les retirer, couper le poulet en dés et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "raison": "viande hachée de veau retirée"
+    },
+    {
+      "id": "be-358-koninginnehapje-dinde",
+      "etape": 3,
+      "avant": "Pocher les blancs de poulet 15 minutes dans le bouillon frémissant, puis les boulettes 5 minutes; les retirer, couper le poulet en dés et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "apres": "Pocher les blancs de dinde 18 minutes dans le bouillon frémissant, puis les boulettes 5 minutes; les retirer, couper la dinde en dés et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "raison": "blancs de poulet retirés"
+    },
+    {
+      "id": "be-360-koninginnehapje-soepkip",
+      "etape": 1,
+      "avant": "Rouler la viande hachée de veau en petites boulettes de 2 cm, couper les champignons en quartiers et porter le bouillon de volaille à frémissement. Préparer à part poule à bouillir, eau, poireau, céleri-branche.",
+      "apres": "Rouler la viande hachée de veau en petites boulettes de 2 cm, couper les champignons en quartiers. Préparer à part poule à bouillir, eau, poireau, céleri-branche.",
+      "raison": "bouillon de volaille retiré"
+    },
+    {
+      "id": "be-360-koninginnehapje-soepkip",
+      "etape": 3,
+      "avant": "Pocher les blancs de poulet 15 minutes dans le bouillon frémissant, puis les boulettes 5 minutes; les retirer, couper le poulet en dés et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "apres": "Pocher les boulettes 5 minutes dans le bouillon frémissant de la poule; les retirer et filtrer le bouillon. Faire revenir les champignons 5 minutes dans 10 g de beurre, puis préparer un roux avec le reste du beurre et la farine, mouiller avec 6 dl de bouillon chaud en fouettant et cuire 10 minutes à feu doux.",
+      "raison": "blancs de poulet et bouillon de volaille retirés"
+    },
+    {
+      "id": "be-378-kip-curry-coco",
+      "etape": 4,
+      "avant": "Remettre le poulet dans la sauce, ajouter la crème fraîche et laisser mijoter 12 minutes à feu doux; pendant ce temps, cuire le riz 12 minutes à l’eau bouillante salée et l’égoutter.",
+      "apres": "Remettre le poulet dans la sauce, ajouter le lait de coco et laisser mijoter 12 minutes à feu doux; pendant ce temps, cuire le riz 12 minutes à l’eau bouillante salée et l’égoutter.",
+      "raison": "crème fraîche retirée"
+    },
+    {
+      "id": "be-389-asperges-op-vlaamse-wijze-ciboulette",
+      "etape": 4,
+      "avant": "Faire fondre le beurre doucement, écraser les œufs durs à la fourchette, ajouter le persil ciselé, la muscade, le sel et le poivre, puis verser le tout dans le beurre chaud en mélangeant juste pour lier.",
+      "apres": "Faire fondre le beurre doucement, écraser les œufs durs à la fourchette, ajouter la ciboulette ciselée, la muscade, le sel et le poivre, puis verser le tout dans le beurre chaud en mélangeant juste pour lier.",
+      "raison": "persil plat retiré"
+    },
+    {
+      "id": "be-407-stoofvlees-stroop",
+      "etape": 3,
+      "avant": "Saisir la viande en deux fois dans le beurre chaud d’une cocotte, ajouter les oignons et les laisser blondir 10 minutes, verser la bière, ajouter le thym, le laurier, la cassonade et le vinaigre, poser le pain d’épices moutardé sur le dessus puis couvrir et laisser mijoter 2 heures 30 à feu très doux en remuant de temps en temps.",
+      "apres": "Saisir la viande en deux fois dans le beurre chaud d’une cocotte, ajouter les oignons et les laisser blondir 10 minutes, verser la bière, ajouter le thym, le laurier, le sirop de Liège et le vinaigre, poser le pain d’épices moutardé sur le dessus puis couvrir et laisser mijoter 2 heures 30 à feu très doux en remuant de temps en temps.",
+      "raison": "cassonade brune retirée"
+    },
+    {
+      "id": "be-411-gentse-waterzooi-vis",
+      "etape": 2,
+      "avant": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter la viande et le bouillon, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "apres": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter le fumet de poisson, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "raison": "poulet et bouillon de volaille retirés"
+    },
+    {
+      "id": "be-411-gentse-waterzooi-vis",
+      "etape": 6,
+      "avant": "Servir le waterzooi au poisson en assiettes creuses, viande, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "apres": "Servir le waterzooi au poisson en assiettes creuses, poisson, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "be-412-gentse-waterzooi-kabeljauw",
+      "etape": 2,
+      "avant": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter la viande et le bouillon, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "apres": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter le fumet de poisson, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "raison": "poulet et bouillon de volaille retirés"
+    },
+    {
+      "id": "be-412-gentse-waterzooi-kabeljauw",
+      "etape": 6,
+      "avant": "Servir le waterzooi au cabillaud en assiettes creuses, viande, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "apres": "Servir le waterzooi au cabillaud en assiettes creuses, cabillaud, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "be-413-gentse-waterzooi-zalm",
+      "etape": 2,
+      "avant": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter la viande et le bouillon, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "apres": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter le fumet de poisson, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "raison": "poulet et bouillon de volaille retirés"
+    },
+    {
+      "id": "be-413-gentse-waterzooi-zalm",
+      "etape": 6,
+      "avant": "Servir le waterzooi au saumon en assiettes creuses, viande, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "apres": "Servir le waterzooi au saumon en assiettes creuses, saumon, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "be-414-gentse-waterzooi-garnalen",
+      "etape": 2,
+      "avant": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter la viande et le bouillon, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "apres": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter le fumet de poisson, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "raison": "poulet et bouillon de volaille retirés"
+    },
+    {
+      "id": "be-414-gentse-waterzooi-garnalen",
+      "etape": 6,
+      "avant": "Servir le waterzooi aux crevettes grises en assiettes creuses, viande, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "apres": "Servir le waterzooi aux crevettes grises en assiettes creuses, poisson, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "be-419-gentse-waterzooi-mosselen",
+      "etape": 2,
+      "avant": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter la viande et le bouillon, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "apres": "Faire suer les légumes 8 minutes dans le beurre d’une grande casserole sans les colorer, ajouter le fumet de poisson, porter à frémissement puis cuire 35 minutes à feu doux; ajouter les pommes de terre pour les 20 dernières minutes.",
+      "raison": "poulet et bouillon de volaille retirés"
+    },
+    {
+      "id": "be-419-gentse-waterzooi-mosselen",
+      "etape": 6,
+      "avant": "Servir le waterzooi aux moules en assiettes creuses, viande, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "apres": "Servir le waterzooi aux moules en assiettes creuses, poisson, légumes et bouillon ensemble, parsemé de persil ciselé, avec du pain gris à côté si l’on veut.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "be-441-konijn-met-pruimen-geuze",
+      "etape": 3,
+      "avant": "Dorer le lapin en deux fois dans le beurre d’une cocotte, ajouter les oignons et les faire blondir, verser la bière en grattant les sucs, ajouter le thym, le laurier, la cassonade et le vinaigre puis couvrir et laisser mijoter 1 heure à feu doux.",
+      "apres": "Dorer le lapin en deux fois dans le beurre d’une cocotte, ajouter les oignons et les faire blondir, verser la bière en grattant les sucs, ajouter le thym, le laurier et la cassonade puis couvrir et laisser mijoter 1 heure à feu doux.",
+      "raison": "vinaigre de cidre retiré"
+    },
+    {
+      "id": "be-445-konijn-met-pruimen-kriek",
+      "etape": 3,
+      "avant": "Dorer le lapin en deux fois dans le beurre d’une cocotte, ajouter les oignons et les faire blondir, verser la bière en grattant les sucs, ajouter le thym, le laurier, la cassonade et le vinaigre puis couvrir et laisser mijoter 1 heure à feu doux.",
+      "apres": "Dorer le lapin en deux fois dans le beurre d’une cocotte, ajouter les oignons et les faire blondir, verser la bière en grattant les sucs, ajouter le thym, le laurier et le vinaigre puis couvrir et laisser mijoter 1 heure à feu doux.",
+      "raison": "cassonade brune retirée"
+    },
+    {
+      "id": "be-448-konijn-met-pruimen-wijn",
+      "etape": 3,
+      "avant": "Dorer le lapin en deux fois dans le beurre d’une cocotte, ajouter les oignons et les faire blondir, verser la bière en grattant les sucs, ajouter le thym, le laurier, la cassonade et le vinaigre puis couvrir et laisser mijoter 1 heure à feu doux.",
+      "apres": "Dorer le lapin en deux fois dans le beurre d’une cocotte, ajouter les oignons et les faire blondir, verser le vin blanc en grattant les sucs, ajouter le thym, le laurier, la cassonade et le vinaigre puis couvrir et laisser mijoter 1 heure à feu doux.",
+      "raison": "bière brune retirée"
+    },
+    {
+      "id": "be-451-kip-met-appelmoes-dragon",
+      "etape": 2,
+      "avant": "Glisser l’ail et le thym dans le poulet, l’enduire de beurre et le rôtir 1 heure 15 au four à 200 °C en l’arrosant toutes les 20 minutes de son jus, jusqu’à ce que le jus de la cuisse coule clair.",
+      "apres": "Glisser l’ail et l’estragon dans le poulet, l’enduire de beurre et le rôtir 1 heure 15 au four à 200 °C en l’arrosant toutes les 20 minutes de son jus, jusqu’à ce que le jus de la cuisse coule clair.",
+      "raison": "thym retiré"
+    },
+    {
+      "id": "be-457-kip-met-appelmoes-appeltjes",
+      "etape": 4,
+      "avant": "Pendant la cuisson, cuire les pommes 15 minutes à couvert avec le sucre, la cannelle et un fond d’eau puis les écraser; frire les frites 6 minutes à 150 °C, les égoutter et les refrire 2 à 3 minutes à 180 °C au moment de servir.",
+      "apres": "Pendant la cuisson, frire les frites 6 minutes à 150 °C, les égoutter et les refrire 2 à 3 minutes à 180 °C au moment de servir.",
+      "raison": "pommes Boskoop, sucre et cannelle retirés"
+    },
+    {
+      "id": "be-457-kip-met-appelmoes-appeltjes",
+      "etape": 6,
+      "avant": "Découper le poulet-compote aux pommes rôties et le servir avec son jus de cuisson, les frites bien chaudes et la compote tiède dans un bol à part.",
+      "apres": "Découper le poulet-compote aux pommes rôties et le servir avec son jus de cuisson, les frites bien chaudes et les pommes rôties autour.",
+      "raison": "compote de pommes Boskoop retirée"
+    },
+    {
+      "id": "be-459-kip-met-appelmoes-gepaneerd",
+      "etape": 1,
+      "avant": "Sortir le poulet du réfrigérateur 30 minutes avant, le saler et le poivrer à l’intérieur et à l’extérieur. Éplucher les pommes et les couper en morceaux. Préparer filets de poulet, farine de blé, œufs, chapelure.",
+      "apres": "Sortir les filets de poulet du réfrigérateur 30 minutes avant, les saler et les poivrer des deux côtés. Éplucher les pommes et les couper en morceaux. Préparer filets de poulet, farine de blé, œufs, chapelure.",
+      "raison": "poulet fermier retiré"
+    },
+    {
+      "id": "be-459-kip-met-appelmoes-gepaneerd",
+      "etape": 3,
+      "avant": "Glisser l’ail et le thym dans le poulet, l’enduire de beurre et le rôtir 1 heure 15 au four à 200 °C en l’arrosant toutes les 20 minutes de son jus, jusqu’à ce que le jus de la cuisse coule clair.",
+      "apres": "Parsemer les filets panés de thym effeuillé, les arroser de leur beurre de cuisson et les garder au chaud au four à 90 °C le temps de finir la compote et les frites.",
+      "raison": "poulet fermier et ail retirés"
+    },
+    {
+      "id": "be-461-oiseaux-sans-tete-boeuf",
+      "etape": 1,
+      "avant": "Étaler les escalopes, les saler et les poivrer, déposer une boule de chair à saucisse au centre, les rouler en serrant et les ficeler. Émincer les oignons. Préparer tranches fines de bœuf.",
+      "apres": "Étaler les tranches fines de bœuf, les saler et les poivrer, déposer une boule de chair à saucisse au centre, les rouler en serrant et les ficeler. Émincer les oignons.",
+      "raison": "escalopes de veau retirées"
+    },
+    {
+      "id": "be-492-truite-ardennaise-jambon",
+      "etape": 2,
+      "avant": "Faire rissoler les lardons à sec et les réserver; chauffer l’huile et la moitié du beurre dans une grande poêle et y cuire les truites 5 à 6 minutes de chaque côté à feu moyen, jusqu’à ce que la peau soit dorée et la chair se détache de l’arête.",
+      "apres": "Chauffer l’huile et la moitié du beurre dans une grande poêle et y cuire les truites 5 à 6 minutes de chaque côté à feu moyen, jusqu’à ce que la peau soit dorée et la chair se détache de l’arête.",
+      "raison": "lardons fumés retirés"
+    },
+    {
+      "id": "be-492-truite-ardennaise-jambon",
+      "etape": 4,
+      "avant": "Faire sauter les grenailles coupées en deux dans le reste du beurre jusqu’à ce qu’elles soient dorées, puis réchauffer les lardons 1 minute dans la poêle des truites.",
+      "apres": "Faire sauter les grenailles coupées en deux dans le reste du beurre jusqu’à ce qu’elles soient dorées, puis saisir le jambon d’Ardenne 30 secondes dans la poêle des truites.",
+      "raison": "lardons fumés retirés"
+    },
+    {
+      "id": "be-492-truite-ardennaise-jambon",
+      "etape": 6,
+      "avant": "Servir la truite à l’ardennaise au jambon d’Ardenne sur assiette chaude, couverte de lardons et de persil ciselé, avec les grenailles et une salade verte.",
+      "apres": "Servir la truite à l’ardennaise au jambon d’Ardenne sur assiette chaude, couverte de lanières de jambon et de persil ciselé, avec les grenailles et une salade verte.",
+      "raison": "lardons fumés retirés"
+    },
+    {
+      "id": "be-500-truite-ardennaise-papillote",
+      "etape": 1,
+      "avant": "Rincer et éponger les truites, les saler et les poivrer à l’intérieur, puis les fariner légèrement. Cuire les grenailles 15 minutes à l’eau salée. Préparer tomates cerises, vin blanc sec, papier sulfurisé.",
+      "apres": "Rincer et éponger les truites, les saler et les poivrer à l’intérieur. Cuire les grenailles 15 minutes à l’eau salée. Préparer tomates cerises, vin blanc sec, papier sulfurisé.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "be-600-witte-bonen-in-tomatensaus-puree",
+      "etape": 6,
+      "avant": "Servir les haricots blancs à la tomate avec purée dans des assiettes creuses, avec les tranches de pain gris pour saucer.",
+      "apres": "Servir les haricots blancs à la tomate avec purée dans des assiettes creuses, avec la purée bien chaude à côté.",
+      "raison": "pain gris retiré"
+    },
+    {
+      "id": "be-652-tarte-au-sucre-vergeoise",
+      "etape": 3,
+      "avant": "Étaler la pâte sur 5 mm dans un moule à tarte beurré de 28 cm, la laisser lever 15 minutes, puis la couvrir de cassonade, parsemer de noisettes de beurre et verser le mélange œuf-crème.",
+      "apres": "Étaler la pâte sur 5 mm dans un moule à tarte beurré de 28 cm, la laisser lever 15 minutes, puis la couvrir de vergeoise brune, parsemer de noisettes de beurre et verser le mélange œuf-crème.",
+      "raison": "cassonade blonde retirée"
+    },
+    {
+      "id": "be-662-saucijzenbroodje-kip",
+      "etape": 1,
+      "avant": "Hacher finement l’oignon et le mélanger à la viande avec l’œuf, la chapelure, la muscade, le sel et le poivre; préparer haché de poulet, persil plat.",
+      "apres": "Hacher finement l’oignon et le mélanger au haché de poulet avec l’œuf, la chapelure, la muscade, le sel et le poivre; préparer persil plat.",
+      "raison": "chair à saucisse de porc retirée"
+    },
+    {
+      "id": "be-669-saucijzenbroodje-vegetarisch",
+      "etape": 1,
+      "avant": "Hacher finement l’oignon et le mélanger à la viande avec l’œuf, la chapelure, la muscade, le sel et le poivre; préparer saucisses végétales.",
+      "apres": "Hacher finement l’oignon et le mélanger à la chair émiettée des saucisses végétales avec l’œuf, la chapelure, la muscade, le sel et le poivre.",
+      "raison": "chair à saucisse retirée (végétarien)"
+    },
+    {
+      "id": "be-764-vanillepudding-griesmeel",
+      "etape": 1,
+      "avant": "Porter 80 cl de lait à frémissement avec la gousse de vanille fendue et grattée et le sel. Dans un bol, fouetter le reste du lait froid avec la fécule, le sucre et les jaunes jusqu’à un mélange lisse. Préparer à part semoule de blé fine.",
+      "apres": "Porter 80 cl de lait à frémissement avec la gousse de vanille fendue et grattée et le sel. Dans un bol, fouetter le reste du lait froid avec le sucre et les jaunes jusqu’à un mélange lisse. Préparer à part semoule de blé fine.",
+      "raison": "fécule de maïs retirée"
+    },
+    {
+      "id": "be-764-vanillepudding-griesmeel",
+      "etape": 3,
+      "avant": "Retirer la gousse, verser le mélange à la fécule dans le lait chaud en fouettant sans arrêt et cuire 2 à 3 minutes à feu moyen, toujours en fouettant, jusqu’à ce que le pudding épaississe et fasse quelques bulles; incorporer le beurre hors du feu.",
+      "apres": "Retirer la gousse, verser le mélange aux jaunes dans le lait chaud en fouettant sans arrêt et cuire 2 à 3 minutes à feu moyen, toujours en fouettant, jusqu’à ce que le pudding épaississe et fasse quelques bulles; incorporer le beurre hors du feu.",
+      "raison": "fécule de maïs retirée"
+    },
+    {
+      "id": "be-785-bavarois-speculoos",
+      "etape": 1,
+      "avant": "Tapisser le fond d’un moule à charnière de 24 cm de papier cuisson et des biscuits à la cuillère. Faire tremper les feuilles de gélatine 10 minutes dans l’eau froide. Préparer à part biscuits spéculoos, pâte de spéculoos.",
+      "apres": "Tapisser le fond d’un moule à charnière de 24 cm de papier cuisson et des biscuits spéculoos. Faire tremper les feuilles de gélatine 10 minutes dans l’eau froide. Préparer à part biscuits spéculoos, pâte de spéculoos.",
+      "raison": "biscuits à la cuillère retirés"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "be-422-hutsepot-varken",
+      "raison": "« les viandes » désigne la poitrine et l’échine de porc ; « tout porc » est le nom du plat"
+    },
+    {
+      "id": "be-423-hutsepot-ossenstaart",
+      "raison": "« les viandes » désigne la poitrine de porc et la queue de bœuf ; aucune étape ne cite le plat de côtes hors de l’étape de remplacement"
+    }
+  ],
+  "relecture": {
+    "modifiees": 2,
+    "ajoutees": 1,
+    "retirees": 0,
+    "note": "be-360 étape 3 : ordre des mots corrigé (« bouillon frémissant de la poule ») ; be-600 étape 6 : « la purée … pour saucer » reformulé ; be-320 étape 4 ajoutée : « la vinaigrette » (à l’huile de colza retirée) devient « la sauce ». Les autres corrections et les deux fiches inchangées (hochepots) sont validées ; « bouillon » des waterzooi au poisson désigne le bouillon de cuisson au fumet."
+  }
+}

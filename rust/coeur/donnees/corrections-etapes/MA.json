@@ -1,0 +1,583 @@
+{
+  "pays": "MA",
+  "corrections": [
+    {
+      "id": "ma-008-msemen-smida",
+      "etape": 1,
+      "avant": "Mélanger la farine, la semoule, le sel et le sucre, verser l’eau tiède petit à petit et pétrir 10 minutes jusqu’à obtenir une pâte lisse et très souple; la diviser en 12 boules huilées et les laisser reposer 15 minutes sous un torchon. Préparer à part semoule fine de blé.",
+      "apres": "Mélanger la semoule, le sel et le sucre, verser l’eau tiède petit à petit et pétrir 10 minutes jusqu’à obtenir une pâte lisse et très souple; la diviser en 12 boules huilées et les laisser reposer 15 minutes sous un torchon. Préparer à part semoule fine de blé.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "ma-012-baghrir-amlou",
+      "etape": 3,
+      "avant": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux avec le miel.",
+      "apres": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-012-baghrir-amlou",
+      "etape": 6,
+      "avant": "Napper le baghrir à l’amlou du mélange de beurre et de miel tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "apres": "Napper le baghrir à l’amlou du beurre fondu tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-013-baghrir-orgeat",
+      "etape": 3,
+      "avant": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux avec le miel.",
+      "apres": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-013-baghrir-orgeat",
+      "etape": 6,
+      "avant": "Napper le baghrir au sirop d’orgeat du mélange de beurre et de miel tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "apres": "Napper le baghrir au sirop d’orgeat du mélange de beurre et de sirop d’orgeat tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-019-baghrir-chocolat",
+      "etape": 3,
+      "avant": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux avec le miel.",
+      "apres": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-019-baghrir-chocolat",
+      "etape": 6,
+      "avant": "Napper le baghrir nappé de pâte à tartiner chocolatée du mélange de beurre et de miel tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "apres": "Napper le baghrir nappé de pâte à tartiner chocolatée du beurre fondu tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-020-baghrir-tmar",
+      "etape": 3,
+      "avant": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux avec le miel.",
+      "apres": "Déposer chaque baghrir côté trous vers le haut sur un torchon propre, sans les superposer tant qu’ils sont chauds, puis faire fondre le beurre doux.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-020-baghrir-tmar",
+      "etape": 6,
+      "avant": "Napper le baghrir aux dattes du mélange de beurre et de miel tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "apres": "Napper le baghrir aux dattes de la purée de dattes au beurre tiède, le plier en quatre et le servir avec un thé à la menthe.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-071-khobz-beyda",
+      "etape": 1,
+      "avant": "Mélanger les farines, la levure, le sel et le sucre, ajouter 2 cuillerées d’huile d’olive et l’eau tiède petit à petit, puis pétrir 10 minutes jusqu’à ce que la pâte soit lisse et ferme. Préparer à part farine de blé.",
+      "apres": "Mélanger la farine, la levure, le sel et le sucre, ajouter 2 cuillerées d’huile d’olive et l’eau tiède petit à petit, puis pétrir 10 minutes jusqu’à ce que la pâte soit lisse et ferme. Préparer à part farine de blé.",
+      "raison": "semoule fine retirée"
+    },
+    {
+      "id": "ma-071-khobz-beyda",
+      "etape": 3,
+      "avant": "Diviser la pâte en deux, former deux boules, les aplatir en disques de 2 cm d’épaisseur sur une plaque saupoudrée de semoule, couvrir d’un torchon et laisser lever 1 heure.",
+      "apres": "Diviser la pâte en deux, former deux boules, les aplatir en disques de 2 cm d’épaisseur sur une plaque saupoudrée de farine, couvrir d’un torchon et laisser lever 1 heure.",
+      "raison": "semoule fine retirée"
+    },
+    {
+      "id": "ma-072-khobz-smida",
+      "etape": 1,
+      "avant": "Mélanger les farines, la levure, le sel et le sucre, ajouter 2 cuillerées d’huile d’olive et l’eau tiède petit à petit, puis pétrir 10 minutes jusqu’à ce que la pâte soit lisse et ferme. Préparer à part semoule fine de blé.",
+      "apres": "Mélanger la semoule, la levure, le sel et le sucre, ajouter 2 cuillerées d’huile d’olive et l’eau tiède petit à petit, puis pétrir 10 minutes jusqu’à ce que la pâte soit lisse et ferme. Préparer à part semoule fine de blé.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "ma-075-khobz-dra",
+      "etape": 3,
+      "avant": "Diviser la pâte en deux, former deux boules, les aplatir en disques de 2 cm d’épaisseur sur une plaque saupoudrée de semoule, couvrir d’un torchon et laisser lever 1 heure.",
+      "apres": "Diviser la pâte en deux, former deux boules, les aplatir en disques de 2 cm d’épaisseur sur une plaque saupoudrée de farine de maïs, couvrir d’un torchon et laisser lever 1 heure.",
+      "raison": "semoule fine retirée"
+    },
+    {
+      "id": "ma-086-bouchiar-amlou",
+      "etape": 3,
+      "avant": "Empiler les bouchiars sur un torchon, faire fondre le beurre doux avec le miel et badigeonner chaque crêpe de ce mélange.",
+      "apres": "Empiler les bouchiars sur un torchon, faire fondre le beurre doux et en badigeonner chaque crêpe.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-087-bouchiar-argan",
+      "etape": 3,
+      "avant": "Empiler les bouchiars sur un torchon, faire fondre le beurre doux avec le miel et badigeonner chaque crêpe de ce mélange.",
+      "apres": "Empiler les bouchiars sur un torchon, tiédir l’huile d’argan avec le miel et badigeonner chaque crêpe de ce mélange.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-090-bouchiar-confiture",
+      "etape": 3,
+      "avant": "Empiler les bouchiars sur un torchon, faire fondre le beurre doux avec le miel et badigeonner chaque crêpe de ce mélange.",
+      "apres": "Empiler les bouchiars sur un torchon, faire fondre le beurre doux et en badigeonner chaque crêpe.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-092-bissara-jelbana",
+      "etape": 1,
+      "avant": "Faire tremper les fèves une nuit dans l’eau froide, les rincer, puis les mettre dans une marmite avec l’ail et les 2 litres d’eau. Préparer à part pois cassés.",
+      "apres": "Rincer les pois cassés, puis les mettre dans une marmite avec l’ail et les 2 litres d’eau. Préparer à part pois cassés.",
+      "raison": "fèves retirées"
+    },
+    {
+      "id": "ma-092-bissara-jelbana",
+      "etape": 3,
+      "avant": "Porter à ébullition, écumer et laisser cuire 1 heure à feu doux, à demi couvert, jusqu’à ce que les fèves s’écrasent à la cuillère, puis mixer finement avec la moitié de l’huile, le sel et la moitié du cumin.",
+      "apres": "Porter à ébullition, écumer et laisser cuire 1 heure à feu doux, à demi couvert, jusqu’à ce que les pois cassés s’écrasent à la cuillère, puis mixer finement avec la moitié de l’huile, le sel et la moitié du cumin.",
+      "raison": "fèves retirées"
+    },
+    {
+      "id": "ma-110-hssoua-zit",
+      "etape": 3,
+      "avant": "Ajouter le lait petit à petit et poursuivre la cuisson 10 minutes en remuant pour obtenir une soupe fluide et nappante, puis incorporer le beurre hors du feu.",
+      "apres": "Ajouter le lait petit à petit et poursuivre la cuisson 10 minutes en remuant pour obtenir une soupe fluide et nappante, puis retirer du feu.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-114-assida-argan",
+      "etape": 1,
+      "avant": "Porter l’eau et le lait à ébullition avec le sel dans une casserole à fond épais, faire fondre le beurre dans un petit bol et préparer huile d’argan.",
+      "apres": "Porter l’eau et le lait à ébullition avec le sel dans une casserole à fond épais et verser l’huile d’argan dans un petit bol.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-114-assida-argan",
+      "etape": 4,
+      "avant": "Dresser l’assida en dôme dans un plat creux, creuser un puits au centre avec le dos d’une louche et y verser le beurre fondu, l’huile d’argan et le miel.",
+      "apres": "Dresser l’assida en dôme dans un plat creux, creuser un puits au centre avec le dos d’une louche et y verser l’huile d’argan et le miel.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-142-amlou-kawkaw",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C, étaler les amandes sur une plaque et préparer cacahuètes grillées non salées.",
+      "apres": "Peser les cacahuètes grillées non salées et préparer le mixeur.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-142-amlou-kawkaw",
+      "etape": 3,
+      "avant": "Griller les amandes 12 minutes en les remuant à mi-cuisson jusqu’à ce qu’elles soient dorées à cœur, les laisser refroidir puis les mixer longuement, par impulsions, jusqu’à ce qu’elles rendent leur huile et forment une pâte.",
+      "apres": "Mixer longuement les cacahuètes, par impulsions, jusqu’à ce qu’elles rendent leur huile et forment une pâte.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-144-amlou-zitoun",
+      "etape": 4,
+      "avant": "Sans arrêter le mixeur, verser l’huile d’argan en filet, puis ajouter le miel, le sucre glace et le sel jusqu’à obtenir une pâte lisse et coulante; mettre en pot.",
+      "apres": "Sans arrêter le mixeur, verser l’huile d’olive en filet, puis ajouter le miel, le sucre glace et le sel jusqu’à obtenir une pâte lisse et coulante; mettre en pot.",
+      "raison": "huile d’argan retirée"
+    },
+    {
+      "id": "ma-149-amlou-sukkar",
+      "etape": 4,
+      "avant": "Sans arrêter le mixeur, verser l’huile d’argan en filet, puis ajouter le miel, le sucre glace et le sel jusqu’à obtenir une pâte lisse et coulante; mettre en pot.",
+      "apres": "Sans arrêter le mixeur, verser l’huile d’argan en filet, puis ajouter le sucre glace, l’eau de fleur d’oranger et le sel jusqu’à obtenir une pâte lisse et coulante; mettre en pot.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-154-jben-asal",
+      "etape": 2,
+      "avant": "Couper le jben en tranches épaisses ou en gros cubes et les disposer dans une assiette creuse, avec les tomates coupées en quartiers autour.",
+      "apres": "Couper le jben en tranches épaisses ou en gros cubes et les disposer dans une assiette creuse.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "ma-316-rfissa-trid",
+      "etape": 4,
+      "avant": "Retirer le bouquet de coriandre et laisser réduire le bouillon 10 minutes à découvert. Pendant ce temps, effilocher les msemen en lanières et les réchauffer 10 minutes à la vapeur au-dessus du bouillon.",
+      "apres": "Retirer le bouquet de coriandre et laisser réduire le bouillon 10 minutes à découvert. Pendant ce temps, effilocher les feuilles de trid en lanières et les réchauffer 10 minutes à la vapeur au-dessus du bouillon.",
+      "raison": "msemen retirés"
+    },
+    {
+      "id": "ma-317-rfissa-boeuf",
+      "etape": 3,
+      "avant": "Dans une grande marmite, mettre le poulet, les oignons, l’huile, le smen, les épices, le fenugrec égoutté, le sel et le bouquet de coriandre; faire revenir 10 minutes à feu moyen en remuant, couvrir d’1,5 litre d’eau et cuire 50 minutes à couvert jusqu’à ce que la viande se détache.",
+      "apres": "Dans une grande marmite, mettre le jarret de bœuf, les oignons, l’huile, le smen, les épices, le fenugrec égoutté, le sel et le bouquet de coriandre; faire revenir 10 minutes à feu moyen en remuant, couvrir d’1,5 litre d’eau et cuire 50 minutes à couvert jusqu’à ce que la viande se détache.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "ma-319-rfissa-pain-rassis",
+      "etape": 4,
+      "avant": "Retirer le bouquet de coriandre et laisser réduire le bouillon 10 minutes à découvert. Pendant ce temps, effilocher les msemen en lanières et les réchauffer 10 minutes à la vapeur au-dessus du bouillon.",
+      "apres": "Retirer le bouquet de coriandre et laisser réduire le bouillon 10 minutes à découvert. Pendant ce temps, couper le pain rassis en lamelles et les sécher 10 minutes au four.",
+      "raison": "msemen retirés"
+    },
+    {
+      "id": "ma-320-rfissa-agneau",
+      "etape": 3,
+      "avant": "Dans une grande marmite, mettre le poulet, les oignons, l’huile, le smen, les épices, le fenugrec égoutté, le sel et le bouquet de coriandre; faire revenir 10 minutes à feu moyen en remuant, couvrir d’1,5 litre d’eau et cuire 50 minutes à couvert jusqu’à ce que la viande se détache.",
+      "apres": "Dans une grande marmite, mettre l’épaule d’agneau, les oignons, l’huile, le smen, les épices, le fenugrec égoutté, le sel et le bouquet de coriandre; faire revenir 10 minutes à feu moyen en remuant, couvrir d’1,5 litre d’eau et cuire 50 minutes à couvert jusqu’à ce que la viande se détache.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "ma-363-zaalouk-courgettes",
+      "etape": 1,
+      "avant": "Peler les aubergines en zébrures et les couper en dés, peler et concasser les tomates, écraser l’ail, ciseler les herbes. Préparer à part courgettes.",
+      "apres": "Couper les courgettes en dés, peler et concasser les tomates, écraser l’ail, ciseler les herbes. Préparer à part courgettes.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "ma-363-zaalouk-courgettes",
+      "etape": 3,
+      "avant": "Cuire les dés d’aubergine 15 minutes à la vapeur, puis les verser dans une sauteuse avec l’huile, les tomates, l’ail, les épices et le sel; cuire 20 minutes à feu moyen en écrasant régulièrement à la fourchette.",
+      "apres": "Cuire les dés de courgette 15 minutes à la vapeur, puis les verser dans une sauteuse avec l’huile, les tomates, l’ail, les épices et le sel; cuire 20 minutes à feu moyen en écrasant régulièrement à la fourchette.",
+      "raison": "aubergines retirées"
+    },
+    {
+      "id": "ma-395-hergma-agneau",
+      "etape": 1,
+      "avant": "Flamber et gratter les morceaux de pied de veau, les blanchir 10 minutes à l’eau bouillante puis les rincer. Émincer les oignons et écraser l’ail. Préparer à part pieds d’agneau.",
+      "apres": "Flamber et gratter les pieds d’agneau, les blanchir 10 minutes à l’eau bouillante puis les rincer. Émincer les oignons et écraser l’ail. Préparer à part pieds d’agneau.",
+      "raison": "pied de veau retiré"
+    },
+    {
+      "id": "ma-419-chorba-poireaux",
+      "etape": 1,
+      "avant": "Éplucher et couper en dés de 1 cm les carottes, les pommes de terre et la courgette, hacher l’oignon et le céleri, râper les tomates en jetant la peau, ciseler la coriandre. Préparer à part poireaux.",
+      "apres": "Éplucher et couper en dés de 1 cm les carottes, les pommes de terre et la courgette, hacher l’oignon, râper les tomates en jetant la peau, ciseler la coriandre. Préparer à part poireaux.",
+      "raison": "céleri-branche retiré"
+    },
+    {
+      "id": "ma-419-chorba-poireaux",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon et le céleri 4 minutes dans l’huile avec le curcuma et le poivre, ajouter les tomates râpées et cuire 3 minutes, puis les légumes en dés et les pois chiches; mouiller avec l’eau, saler et laisser frémir 30 minutes à couvert jusqu’à ce que les légumes s’écrasent sous la cuillère.",
+      "apres": "Faire revenir l’oignon et les poireaux 4 minutes dans l’huile avec le curcuma et le poivre, ajouter les tomates râpées et cuire 3 minutes, puis les légumes en dés et les pois chiches; mouiller avec l’eau, saler et laisser frémir 30 minutes à couvert jusqu’à ce que les légumes s’écrasent sous la cuillère.",
+      "raison": "céleri-branche retiré"
+    },
+    {
+      "id": "ma-436-berkoukes-potiron",
+      "etape": 1,
+      "avant": "Éplucher et couper en dés de 1 cm les carottes, la courgette et le navet, hacher l’oignon, râper les tomates, ciseler la coriandre; frotter le berkoukes avec une cuillerée d’huile pour séparer les grains. Préparer à part potiron, cannelle moulue.",
+      "apres": "Éplucher et couper en dés de 1 cm les carottes et le navet, hacher l’oignon, râper les tomates, ciseler la coriandre; frotter le berkoukes avec une cuillerée d’huile pour séparer les grains. Préparer à part potiron, cannelle moulue.",
+      "raison": "courgette retirée"
+    },
+    {
+      "id": "ma-442-seffa-couscous",
+      "etape": 1,
+      "avant": "Faire frire les amandes 4 minutes dans l’huile jusqu’à ce qu’elles soient blondes, les égoutter et en concasser la moitié; arroser les vermicelles d’une cuillerée de cette huile et les frotter entre les mains. Préparer à part couscous fin de blé.",
+      "apres": "Faire frire les amandes 4 minutes dans l’huile jusqu’à ce qu’elles soient blondes, les égoutter et en concasser la moitié; arroser le couscous d’une cuillerée de cette huile et le frotter entre les mains. Préparer à part couscous fin de blé.",
+      "raison": "vermicelles retirés"
+    },
+    {
+      "id": "ma-442-seffa-couscous",
+      "etape": 3,
+      "avant": "Cuire les vermicelles 10 minutes à la vapeur dans le haut du couscoussier, les verser dans un grand plat, les arroser de 10 cl d’eau salée en les aérant à la fourchette, puis répéter deux fois cette cuisson à la vapeur jusqu’à ce qu’ils soient tendres et bien séparés.",
+      "apres": "Cuire le couscous 10 minutes à la vapeur dans le haut du couscoussier, le verser dans un grand plat, l’arroser de 10 cl d’eau salée en l’aérant à la fourchette, puis répéter deux fois cette cuisson à la vapeur jusqu’à ce que les grains soient tendres et bien séparés.",
+      "raison": "vermicelles retirés"
+    },
+    {
+      "id": "ma-442-seffa-couscous",
+      "etape": 4,
+      "avant": "Mélanger les vermicelles chauds avec le beurre en morceaux et l’eau de fleur d’oranger, les dresser en dôme sur le plat de service, puis tracer des rayons de cannelle et de sucre glace et parsemer d’amandes concassées et entières.",
+      "apres": "Mélanger le couscous chaud avec le beurre en morceaux et l’eau de fleur d’oranger, le dresser en dôme sur le plat de service, puis tracer des rayons de cannelle et de sucre glace et parsemer d’amandes concassées et entières.",
+      "raison": "vermicelles retirés"
+    },
+    {
+      "id": "ma-455-saykouk-raib",
+      "etape": 4,
+      "avant": "Incorporer le beurre au couscous brûlant en l’égrenant, l’étaler dans le plat pour qu’il refroidisse vite, puis le couvrir et le placer 1 heure au réfrigérateur avec le lben.",
+      "apres": "Incorporer le beurre au couscous brûlant en l’égrenant, l’étaler dans le plat pour qu’il refroidisse vite, puis le couvrir et le placer 1 heure au réfrigérateur avec le raïb.",
+      "raison": "lben retiré"
+    },
+    {
+      "id": "ma-455-saykouk-raib",
+      "etape": 6,
+      "avant": "Répartir le couscous froid dans des bols et servir le couscous au lben arrosé de raïb en l’arrosant de lben bien frais au dernier moment.",
+      "apres": "Répartir le couscous froid dans des bols et servir le couscous au lben arrosé de raïb en l’arrosant de raïb bien frais au dernier moment.",
+      "raison": "lben retiré"
+    },
+    {
+      "id": "ma-556-kebda-mchermla-citron",
+      "etape": 1,
+      "avant": "Retirer la peau fine et les nerfs du foie et le couper en dés de 2 cm; hacher l’ail, le persil et la coriandre et râper les tomates. Préparer à part foies de volaille, citron.",
+      "apres": "Parer les foies de volaille et les couper en deux; hacher l’ail, le persil et la coriandre et râper les tomates. Préparer à part foies de volaille, citron.",
+      "raison": "foie de veau retiré"
+    },
+    {
+      "id": "ma-556-kebda-mchermla-citron",
+      "etape": 3,
+      "avant": "Saisir les dés de foie 2 minutes à feu vif dans la moitié de l’huile, sans saler, et les réserver. Dans la même poêle, faire revenir l’ail et les herbes 1 minute avec le reste de l’huile, le paprika et le cumin, ajouter les tomates et cuire 10 minutes en sauce.",
+      "apres": "Saisir les foies de volaille 2 minutes à feu vif dans la moitié de l’huile, sans saler, et les réserver. Dans la même poêle, faire revenir l’ail et les herbes 1 minute avec le reste de l’huile, le paprika et le cumin, ajouter les tomates et cuire 10 minutes en sauce.",
+      "raison": "foie de veau retiré"
+    },
+    {
+      "id": "ma-556-kebda-mchermla-citron",
+      "etape": 4,
+      "avant": "Remettre le foie dans la sauce, saler et laisser mijoter 5 minutes à couvert, pas davantage, pour qu’il reste rosé et fondant.",
+      "apres": "Remettre les foies dans la sauce, saler et laisser mijoter 5 minutes à couvert, pas davantage, pour qu’ils restent rosés et fondants.",
+      "raison": "foie de veau retiré"
+    },
+    {
+      "id": "ma-575-mloukhia-vegetarienne",
+      "etape": 3,
+      "avant": "Faire revenir la viande 5 minutes dans l’huile avec l’oignon, l’ail et les épices, ajouter les tomates, couvrir d’eau à hauteur et laisser mijoter 1 heure 15 à couvert jusqu’à ce que la viande soit tendre.",
+      "apres": "Faire revenir l’oignon, l’ail et les épices 5 minutes dans l’huile, ajouter les tomates, les pois chiches et les courgettes, couvrir d’eau à hauteur et laisser mijoter 15 minutes à couvert jusqu’à ce que les légumes soient tendres.",
+      "raison": "viande retirée (fiche végétalienne)"
+    },
+    {
+      "id": "ma-575-mloukhia-vegetarienne",
+      "etape": 4,
+      "avant": "Égoutter les gombos, les ranger sur la viande sans remuer, ajouter la coriandre et cuire encore 25 minutes à couvert jusqu’à ce qu’ils soient fondants et la sauce épaissie.",
+      "apres": "Égoutter les gombos, les ranger sur les légumes sans remuer, ajouter la coriandre et cuire encore 25 minutes à couvert jusqu’à ce qu’ils soient fondants et la sauce épaissie.",
+      "raison": "viande retirée (fiche végétalienne)"
+    },
+    {
+      "id": "ma-589-trid-msemen",
+      "etape": 1,
+      "avant": "Pétrir la farine, la semoule, une pincée de sel et l’eau tiède 10 minutes jusqu’à une pâte très souple, la diviser en boules huilées et la laisser reposer 20 minutes; émincer les oignons. Préparer à part msemen (crêpes feuilletées de blé), cuisses de poulet.",
+      "apres": "Émincer les oignons. Préparer à part msemen (crêpes feuilletées de blé), cuisses de poulet.",
+      "raison": "farine, semoule et eau de la pâte retirées"
+    },
+    {
+      "id": "ma-589-trid-msemen",
+      "etape": 3,
+      "avant": "Faire revenir les oignons avec le smen, les épices et le safran 5 minutes, mouiller avec l’eau du bouillon, saler et laisser mijoter 50 minutes à couvert avec la garniture. Pendant ce temps, étirer chaque boule huilée jusqu’à la rendre translucide et la cuire 1 minute sur une poêle retournée ou bombée bien chaude, sans coloration.",
+      "apres": "Faire revenir les oignons avec le smen, les épices et le safran 5 minutes, mouiller avec l’eau du bouillon, saler et laisser mijoter 50 minutes à couvert avec la garniture.",
+      "raison": "pâte maison retirée"
+    },
+    {
+      "id": "ma-589-trid-msemen",
+      "etape": 4,
+      "avant": "Réchauffer les feuilles 10 minutes à la vapeur au-dessus du bouillon, les déchirer en morceaux dans un grand plat creux et les arroser généreusement de bouillon avec la coriandre ciselée.",
+      "apres": "Réchauffer les msemen 10 minutes à la vapeur au-dessus du bouillon, les déchirer en morceaux dans un grand plat creux et les arroser généreusement de bouillon avec la coriandre ciselée.",
+      "raison": "pâte maison retirée"
+    },
+    {
+      "id": "ma-602-sellou-gergaa",
+      "etape": 1,
+      "avant": "Griller la farine à sec dans une grande poêle à feu doux 25 à 30 minutes en remuant sans cesse jusqu’à ce qu’elle soit d’un blond doré et sente le biscuit, puis la tamiser. Torréfier le sésame à sec et faire dorer les amandes. Préparer à part cerneaux de noix.",
+      "apres": "Griller la farine à sec dans une grande poêle à feu doux 25 à 30 minutes en remuant sans cesse jusqu’à ce qu’elle soit d’un blond doré et sente le biscuit, puis la tamiser. Torréfier le sésame à sec. Préparer à part cerneaux de noix.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-602-sellou-gergaa",
+      "etape": 3,
+      "avant": "Moudre finement les amandes et les deux tiers du sésame avec la gomme arabique pilée et le sucre glace, puis mélanger avec la farine grillée, la cannelle et le reste du sésame.",
+      "apres": "Moudre finement les cerneaux de noix et les deux tiers du sésame avec la gomme arabique pilée et le sucre glace, puis mélanger avec la farine grillée, la cannelle et le reste du sésame.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-603-sellou-kawkaw",
+      "etape": 1,
+      "avant": "Griller la farine à sec dans une grande poêle à feu doux 25 à 30 minutes en remuant sans cesse jusqu’à ce qu’elle soit d’un blond doré et sente le biscuit, puis la tamiser. Torréfier le sésame à sec et faire dorer les amandes. Préparer à part cacahuètes grillées non salées.",
+      "apres": "Griller la farine à sec dans une grande poêle à feu doux 25 à 30 minutes en remuant sans cesse jusqu’à ce qu’elle soit d’un blond doré et sente le biscuit, puis la tamiser. Torréfier le sésame à sec. Préparer à part cacahuètes grillées non salées.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-603-sellou-kawkaw",
+      "etape": 3,
+      "avant": "Moudre finement les amandes et les deux tiers du sésame avec la gomme arabique pilée et le sucre glace, puis mélanger avec la farine grillée, la cannelle et le reste du sésame.",
+      "apres": "Moudre finement les cacahuètes et les deux tiers du sésame avec la gomme arabique pilée et le sucre glace, puis mélanger avec la farine grillée, la cannelle et le reste du sésame.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-604-sellou-zit",
+      "etape": 4,
+      "avant": "Faire fondre le beurre doux avec le miel, verser sur le mélange et travailler du bout des doigts jusqu’à ce que la poudre se tienne lorsqu’on la presse dans la main.",
+      "apres": "Tiédir l’huile de tournesol avec le miel, verser sur le mélange et travailler du bout des doigts jusqu’à ce que la poudre se tienne lorsqu’on la presse dans la main.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-606-sellou-tmar",
+      "etape": 4,
+      "avant": "Faire fondre le beurre doux avec le miel, verser sur le mélange et travailler du bout des doigts jusqu’à ce que la poudre se tienne lorsqu’on la presse dans la main.",
+      "apres": "Faire fondre le beurre doux avec la pâte de dattes, verser sur le mélange et travailler du bout des doigts jusqu’à ce que la poudre se tienne lorsqu’on la presse dans la main.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ma-617-chebakia-bla-bid",
+      "etape": 1,
+      "avant": "Torréfier le sésame à sec, en moudre les deux tiers et garder le reste pour le décor. Mélanger la farine, le sésame moulu, la cannelle, le beurre doux fondu, l’œuf et le vinaigre. Préparer à part levure chimique, eau tiède.",
+      "apres": "Torréfier le sésame à sec, en moudre les deux tiers et garder le reste pour le décor. Mélanger la farine, le sésame moulu, la cannelle, le beurre doux fondu et le vinaigre. Préparer à part levure chimique, eau tiède.",
+      "raison": "œuf retiré"
+    },
+    {
+      "id": "ma-630-ghriba-zit",
+      "etape": 1,
+      "avant": "Fouetter les œufs avec le sucre jusqu’à ce que le mélange blanchisse, ajouter le beurre doux fondu tiède, puis la farine tamisée avec la levure chimique. Incorporer huile de tournesol, semoule fine de blé.",
+      "apres": "Fouetter les œufs avec le sucre jusqu’à ce que le mélange blanchisse, puis ajouter la farine tamisée avec la levure chimique. Incorporer huile de tournesol, semoule fine de blé.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-646-kaak-zit",
+      "etape": 1,
+      "avant": "Délayer la levure dans l’eau tiède, mélanger la farine, le sucre, le sel et le beurre doux fondu, puis verser l’eau levurée. Ajouter huile d’olive.",
+      "apres": "Délayer la levure dans l’eau tiède, mélanger la farine, le sucre et le sel, puis verser l’eau levurée. Ajouter huile d’olive.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-684-kaab-ghzal-kawkaw",
+      "etape": 1,
+      "avant": "Mixer finement les amandes mondées avec le sucre et la gomme arabique, puis ajouter la moitié de l’eau de fleur d’oranger et 30 g de beurre fondu pour obtenir une farce malléable. Préparer cacahuètes grillées.",
+      "apres": "Mixer finement les cacahuètes grillées avec le sucre et la gomme arabique, puis ajouter la moitié de l’eau de fleur d’oranger et 30 g de beurre fondu pour obtenir une farce malléable. Préparer cacahuètes grillées.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-685-kaab-ghzal-coco",
+      "etape": 1,
+      "avant": "Mixer finement les amandes mondées avec le sucre et la gomme arabique, puis ajouter la moitié de l’eau de fleur d’oranger et 30 g de beurre fondu pour obtenir une farce malléable. Préparer noix de coco râpée, lait concentré sucré.",
+      "apres": "Mélanger la noix de coco râpée avec le sucre et la gomme arabique, puis ajouter la moitié de l’eau de fleur d’oranger et 30 g de beurre fondu pour obtenir une farce malléable. Préparer noix de coco râpée, lait concentré sucré.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-687-kaab-ghzal-gergaa",
+      "etape": 1,
+      "avant": "Mixer finement les amandes mondées avec le sucre et la gomme arabique, puis ajouter la moitié de l’eau de fleur d’oranger et 30 g de beurre fondu pour obtenir une farce malléable. Préparer cerneaux de noix.",
+      "apres": "Mixer finement les cerneaux de noix avec le sucre et la gomme arabique, puis ajouter la moitié de l’eau de fleur d’oranger et 30 g de beurre fondu pour obtenir une farce malléable. Préparer cerneaux de noix.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-702-mhancha-noix",
+      "etape": 1,
+      "avant": "Ébouillanter puis sécher les amandes émondées, les mixer finement avec le sucre glace et la cannelle, ajouter 40 g de beurre fondu et la fleur d’oranger, puis malaxer jusqu’à une pâte souple que l’on roule en boudins de 2 cm de diamètre. Préparer à part cerneaux de noix.",
+      "apres": "Mixer finement les cerneaux de noix avec le sucre glace et la cannelle, ajouter 40 g de beurre fondu et la fleur d’oranger, puis malaxer jusqu’à une pâte souple que l’on roule en boudins de 2 cm de diamètre. Préparer à part cerneaux de noix.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-703-mhancha-cacahuetes",
+      "etape": 1,
+      "avant": "Ébouillanter puis sécher les amandes émondées, les mixer finement avec le sucre glace et la cannelle, ajouter 40 g de beurre fondu et la fleur d’oranger, puis malaxer jusqu’à une pâte souple que l’on roule en boudins de 2 cm de diamètre. Préparer à part cacahuètes grillées non salées.",
+      "apres": "Mixer finement les cacahuètes grillées non salées avec le sucre glace et la cannelle, ajouter 40 g de beurre fondu et la fleur d’oranger, puis malaxer jusqu’à une pâte souple que l’on roule en boudins de 2 cm de diamètre. Préparer à part cacahuètes grillées non salées.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-720-pastilla-lait-noix",
+      "etape": 3,
+      "avant": "Découper les feuilles de brick en disques, les badigeonner de beurre fondu et les cuire à plat sur des plaques 6 à 8 minutes à 180 °C jusqu’à ce qu’elles soient dorées et cassantes; faire dorer les amandes à sec à la poêle puis les concasser grossièrement.",
+      "apres": "Découper les feuilles de brick en disques, les badigeonner de beurre fondu et les cuire à plat sur des plaques 6 à 8 minutes à 180 °C jusqu’à ce qu’elles soient dorées et cassantes; faire dorer les cerneaux de noix à sec à la poêle puis les concasser grossièrement.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-720-pastilla-lait-noix",
+      "etape": 4,
+      "avant": "Au moment de servir seulement, poser un disque croustillant sur le plat, le napper de crème et d’amandes, recommencer trois fois et terminer par un disque, pour que les feuilles ne ramollissent pas.",
+      "apres": "Au moment de servir seulement, poser un disque croustillant sur le plat, le napper de crème et de noix, recommencer trois fois et terminer par un disque, pour que les feuilles ne ramollissent pas.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-724-salade-oranges-miel",
+      "etape": 3,
+      "avant": "Mélanger le jus recueilli avec la fleur d’oranger, le sucre glace et le jus de citron, puis disposer les rondelles en rosace sur un plat de service et les arroser de ce sirop léger.",
+      "apres": "Mélanger le jus recueilli avec la fleur d’oranger, le miel et le jus de citron, puis disposer les rondelles en rosace sur un plat de service et les arroser de ce sirop léger.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "ma-750-mhalbi-rose",
+      "etape": 3,
+      "avant": "Chauffer le reste du lait avec le sucre, verser la fécule délayée en fouettant et cuire à feu doux 5 à 7 minutes sans cesser de remuer jusqu’à ce que la crème nappe la cuillère; ajouter la gomme pilée et la fleur d’oranger hors du feu.",
+      "apres": "Chauffer le reste du lait avec le sucre, verser la fécule délayée en fouettant et cuire à feu doux 5 à 7 minutes sans cesser de remuer jusqu’à ce que la crème nappe la cuillère; ajouter la gomme pilée et l’eau de rose hors du feu.",
+      "raison": "eau de fleur d’oranger retirée"
+    },
+    {
+      "id": "ma-765-tarte-fruits-citron",
+      "etape": 1,
+      "avant": "Sabler la farine avec le beurre froid, ajouter le sucre glace et un œuf, former une boule sans trop travailler et la réfrigérer 30 minutes. Cuire la crème avec le lait, les deux autres œufs, le sucre, la fécule et le sucre vanillé, puis la filmer au contact. Préparer à part citrons jaunes, œufs, beurre doux pour la crème au citron.",
+      "apres": "Sabler la farine avec le beurre froid, ajouter le sucre glace et un œuf, former une boule sans trop travailler et la réfrigérer 30 minutes. Cuire la crème avec le jus et le zeste des citrons, les deux autres œufs, le sucre et la fécule, puis la filmer au contact. Préparer à part citrons jaunes, œufs, beurre doux pour la crème au citron.",
+      "raison": "lait entier et sucre vanillé retirés"
+    },
+    {
+      "id": "ma-765-tarte-fruits-citron",
+      "etape": 4,
+      "avant": "Lisser la crème pâtissière refroidie dans le fond de tarte, puis réfrigérer 1 heure pour que l’ensemble se tienne avant de découper.",
+      "apres": "Lisser la crème de citron refroidie dans le fond de tarte, puis réfrigérer 1 heure pour que l’ensemble se tienne avant de découper.",
+      "raison": "lait entier retiré (crème de citron)"
+    },
+    {
+      "id": "ma-783-tamina-noix",
+      "etape": 1,
+      "avant": "Griller la semoule à sec avec le sel dans une grande poêle à feu moyen 15 à 20 minutes en remuant sans arrêt jusqu’à une couleur noisette et une odeur de pain grillé, puis la tamiser. Faire dorer les amandes et en mixer la moitié. Préparer à part cerneaux de noix.",
+      "apres": "Griller la semoule à sec avec le sel dans une grande poêle à feu moyen 15 à 20 minutes en remuant sans arrêt jusqu’à une couleur noisette et une odeur de pain grillé, puis la tamiser. Faire dorer les cerneaux de noix et en mixer la moitié. Préparer à part cerneaux de noix.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-783-tamina-noix",
+      "etape": 3,
+      "avant": "Faire fondre le beurre avec le miel à feu doux, verser sur la semoule tiède avec les amandes mixées et mélanger jusqu’à ce que la préparation se tienne quand on la presse entre les doigts.",
+      "apres": "Faire fondre le beurre avec le miel à feu doux, verser sur la semoule tiède avec les noix mixées et mélanger jusqu’à ce que la préparation se tienne quand on la presse entre les doigts.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-783-tamina-noix",
+      "etape": 4,
+      "avant": "Tasser la tamina dans un plat de service, lisser au dos d’une cuillère, poudrer de sucre glace et décorer des amandes entières en rosace, puis laisser reposer 1 heure.",
+      "apres": "Tasser la tamina dans un plat de service, lisser au dos d’une cuillère, poudrer de sucre glace et décorer des cerneaux de noix en rosace, puis laisser reposer 1 heure.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ma-787-tamina-argan",
+      "etape": 3,
+      "avant": "Faire fondre le beurre avec le miel à feu doux, verser sur la semoule tiède avec les amandes mixées et mélanger jusqu’à ce que la préparation se tienne quand on la presse entre les doigts.",
+      "apres": "Tiédir l’huile d’argan avec le miel à feu doux, verser sur la semoule tiède avec les amandes mixées et mélanger jusqu’à ce que la préparation se tienne quand on la presse entre les doigts.",
+      "raison": "beurre doux retiré"
+    },
+    {
+      "id": "ma-793-basboussa-yaourt",
+      "etape": 1,
+      "avant": "Préparer le sirop en faisant bouillir 5 minutes le sucre avec 25 cl d’eau et le jus de citron, puis le laisser refroidir. Mélanger la semoule, le sucre, la levure, les œufs, le beurre fondu et le lait, puis laisser gonfler 15 minutes. Préparer à part yaourt nature.",
+      "apres": "Préparer le sirop en faisant bouillir 5 minutes le sucre avec 25 cl d’eau et le jus de citron, puis le laisser refroidir. Mélanger la semoule, le sucre, la levure, les œufs, le beurre fondu et le yaourt, puis laisser gonfler 15 minutes. Préparer à part yaourt nature.",
+      "raison": "lait entier retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "ma-022-harcha-hlib",
+      "raison": "eau tiède remplacée par le lait ; les étapes parlent seulement « des liquides » et l’étape 2 est la substitution"
+    },
+    {
+      "id": "ma-241-tajine-poisson-merlan",
+      "raison": "« le poisson » désigne les filets de merlan présents ; l’étape 2 est la substitution"
+    },
+    {
+      "id": "ma-242-tajine-poisson-dorade",
+      "raison": "« le poisson » désigne la dorade présente ; aucune darne citée hors substitution"
+    },
+    {
+      "id": "ma-244-tajine-poisson-sardine",
+      "raison": "« le poisson » désigne les sardines présentes"
+    },
+    {
+      "id": "ma-250-tajine-poisson-colin",
+      "raison": "« le poisson » désigne les darnes de colin présentes"
+    },
+    {
+      "id": "ma-414-chorba-courgettes",
+      "raison": "« la courgette » désigne les courgettes toujours présentes"
+    },
+    {
+      "id": "ma-421-soupe-poisson-merlan",
+      "raison": "« le poisson » désigne les filets de merlan présents"
+    },
+    {
+      "id": "ma-522-riz-legumes-poulet",
+      "raison": "« le bouillon » désigne le bouillon de volaille ; l’étape 2 dit « au lieu du bouillon de légumes »"
+    },
+    {
+      "id": "ma-562-kebab-maghdour-agneau",
+      "raison": "« la viande » désigne l’épaule d’agneau présente"
+    },
+    {
+      "id": "ma-565-kebab-maghdour-poulet",
+      "raison": "« la viande » désigne le poulet présent"
+    },
+    {
+      "id": "ma-571-mloukhia-jarret-boeuf",
+      "raison": "« la viande » désigne le jarret de bœuf présent"
+    },
+    {
+      "id": "ma-572-mloukhia-agneau",
+      "raison": "« la viande » désigne l’épaule d’agneau présente"
+    },
+    {
+      "id": "ma-573-mloukhia-poulet",
+      "raison": "« la viande » désigne les cuisses de poulet présentes"
+    }
+  ],
+  "relecture": {
+    "modifiees": 0,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "Toutes les corrections relues et validées (ingrédients retirés supprimés ou remplacés par l’ajout équivalent, aucun ingrédient hors liste, fiche végétalienne ma-575 sans viande). Les 13 fiches inchangées le sont à raison (« le poisson », « la viande », « le bouillon », « la courgette » désignent l’ingrédient ajouté encore présent)."
+  }
+}

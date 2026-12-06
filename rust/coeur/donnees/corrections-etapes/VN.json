@@ -1,0 +1,838 @@
+{
+  "pays": "VN",
+  "corrections": [
+    {
+      "id": "vn-027-bun-bo-hue-it-cay",
+      "etape": 2,
+      "avant": "Remettre os et gîte dans 4 l d’eau avec l’oignon et la citronnelle écrasée, frémir 2 heures en écumant et retirer le gîte dès qu’il est tendre ; faire infuser le rocou dans l’huile neutre, y revenir l’ail, la citronnelle hachée et le piment, verser dans le bouillon avec l’eau claire des crevettes fermentées, puis assaisonner avec la sauce de poisson et le sucre.",
+      "apres": "Remettre os et gîte dans 4 l d’eau avec l’oignon et la citronnelle écrasée, frémir 2 heures en écumant et retirer le gîte dès qu’il est tendre ; faire infuser le rocou dans l’huile neutre, y revenir l’ail, la citronnelle hachée et le paprika doux, verser dans le bouillon avec l’eau claire des crevettes fermentées, puis assaisonner avec la sauce de poisson et le sucre.",
+      "raison": "piment en poudre retiré"
+    },
+    {
+      "id": "vn-040-hu-tieu-chay",
+      "etape": 1,
+      "avant": "Blanchir les os de porc 5 minutes et les rincer, sauf pour la version végétarienne ; éplucher le radis blanc et le couper en gros tronçons ; hacher l’ail et le dorer dans l’huile neutre pour obtenir de l’ail frit. Préparer à part tofu frit, sauce soja claire, champignons shiitake séchés, carottes.",
+      "apres": "Éplucher le radis blanc et le couper en gros tronçons ; hacher l’ail et le dorer dans l’huile neutre pour obtenir de l’ail frit. Préparer à part tofu frit, sauce soja claire, champignons shiitake séchés, carottes.",
+      "raison": "os de porc retirés"
+    },
+    {
+      "id": "vn-040-hu-tieu-chay",
+      "etape": 3,
+      "avant": "Couvrir les os, ou les légumes de la version végétarienne, de 3,5 l d’eau avec le radis blanc et les oignons grillés à sec, frémir 2 heures à couvert entrouvert en écumant soigneusement pour garder un bouillon limpide, filtrer puis assaisonner avec la sauce de poisson, le sucre candi et le sel.",
+      "apres": "Couvrir les carottes et les shiitake réhydratés de 3,5 l d’eau avec le radis blanc et les oignons grillés à sec, frémir 2 heures à couvert entrouvert en écumant soigneusement pour garder un bouillon limpide, filtrer puis assaisonner avec la sauce soja claire, le sucre candi et le sel.",
+      "raison": "os de porc et sauce de poisson retirés"
+    },
+    {
+      "id": "vn-068-chao-dau-xanh",
+      "etape": 3,
+      "avant": "Porter le riz à ébullition dans 2 l d’eau ou du liquide de cuisson de la garniture, puis cuire 50 minutes à feu doux en remuant souvent jusqu’à ce que les grains éclatent et que la soupe nappe la cuillère ; assaisonner avec la sauce de poisson et le sel.",
+      "apres": "Porter le riz à ébullition dans 2 l d’eau ou du liquide de cuisson de la garniture, puis cuire 50 minutes à feu doux en remuant souvent jusqu’à ce que les grains éclatent et que la soupe nappe la cuillère ; assaisonner avec la sauce soja claire et le sel.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-071-banh-cuon-thanh-tri",
+      "etape": 1,
+      "avant": "Délayer la farine de riz, la fécule de tapioca et le sel dans l’eau et laisser reposer 30 minutes ; préparer la farce prévue par la version, en faisant revenir la viande ou le tofu hachés avec les champignons noirs réhydratés et hachés, deux échalotes et une cuillerée de sauce ; dorer le reste des échalotes dans l’huile. Préparer à part ciboule, saucisson de porc (giò lụa).",
+      "apres": "Délayer la farine de riz, la fécule de tapioca et le sel dans l’eau et laisser reposer 30 minutes ; dorer les échalotes dans l’huile. Préparer à part ciboule, saucisson de porc (giò lụa).",
+      "raison": "porc haché et champignons noirs retirés"
+    },
+    {
+      "id": "vn-080-banh-cuon-chay",
+      "etape": 1,
+      "avant": "Délayer la farine de riz, la fécule de tapioca et le sel dans l’eau et laisser reposer 30 minutes ; préparer la farce prévue par la version, en faisant revenir la viande ou le tofu hachés avec les champignons noirs réhydratés et hachés, deux échalotes et une cuillerée de sauce ; dorer le reste des échalotes dans l’huile. Préparer à part tofu ferme, sauce soja claire, carottes.",
+      "apres": "Délayer la farine de riz, la fécule de tapioca et le sel dans l’eau et laisser reposer 30 minutes ; préparer la farce prévue par la version, en faisant revenir le tofu haché avec les champignons noirs réhydratés et hachés, deux échalotes et une cuillerée de sauce soja claire ; dorer le reste des échalotes dans l’huile. Préparer à part tofu ferme, sauce soja claire, carottes.",
+      "raison": "porc haché retiré (fiche végétalienne)"
+    },
+    {
+      "id": "vn-080-banh-cuon-chay",
+      "etape": 4,
+      "avant": "Mélanger le reste de sauce de poisson avec le sucre, le jus du citron vert, 15 cl d’eau tiède et le piment émincé pour obtenir le nước chấm.",
+      "apres": "Mélanger le reste de sauce soja claire avec le sucre, le jus du citron vert, 15 cl d’eau tiède et le piment émincé pour obtenir le nước chấm.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-087-bun-rieu-dong-lo",
+      "etape": 1,
+      "avant": "Blanchir les os de porc et les faire frémir 1 h 30 dans 3 l d’eau ; nettoyer les crabes en réservant le corail, les piler avec une pincée de sel, délayer dans 1 l d’eau et filtrer (la version express utilise directement la chair en bocal) ; couper les tomates en quartiers. Préparer à part chair de crabe en bocal, œufs.",
+      "apres": "Blanchir les os de porc et les faire frémir 1 h 30 dans 3 l d’eau ; couper les tomates en quartiers. Préparer à part chair de crabe en bocal, œufs.",
+      "raison": "crabes d’eau douce retirés"
+    },
+    {
+      "id": "vn-087-bun-rieu-dong-lo",
+      "etape": 3,
+      "avant": "Verser l’eau de crabe dans le bouillon d’os filtré et chauffer doucement sans remuer jusqu’à ce que la mousse de crabe remonte et prenne ; faire revenir échalotes, corail et tomates dans l’huile neutre, les ajouter au bouillon avec le tamarin délayé et assaisonner avec la sauce de poisson.",
+      "apres": "Filtrer le bouillon d’os et le maintenir à petit frémissement ; faire revenir échalotes et tomates dans l’huile neutre, les ajouter au bouillon avec le tamarin délayé et assaisonner avec la sauce de poisson.",
+      "raison": "crabes d’eau douce (eau de crabe, corail) retirés"
+    },
+    {
+      "id": "vn-099-mi-quang-chay",
+      "etape": 1,
+      "avant": "Blanchir les os de porc et les faire frémir 1 heure dans 1,5 l d’eau, ou utiliser de l’eau pour la version au tofu ; hacher échalotes et ail ; laver la laitue et la menthe. Préparer à part tofu ferme, sauce soja claire, champignons shiitake.",
+      "apres": "Réserver 1,5 l d’eau pour le bouillon ; hacher échalotes et ail ; laver la laitue et la menthe. Préparer à part tofu ferme, sauce soja claire, champignons shiitake.",
+      "raison": "os de porc retirés"
+    },
+    {
+      "id": "vn-099-mi-quang-chay",
+      "etape": 3,
+      "avant": "Faire revenir échalotes, ail et curcuma dans l’huile neutre, y saisir la garniture, mouiller avec le bouillon filtré juste à hauteur et laisser réduire 20 minutes ; assaisonner avec la sauce de poisson et le sucre pour obtenir un bouillon court, coloré et concentré.",
+      "apres": "Faire revenir échalotes, ail et curcuma dans l’huile neutre, y saisir la garniture, mouiller avec le bouillon filtré juste à hauteur et laisser réduire 20 minutes ; assaisonner avec la sauce soja claire et le sucre pour obtenir un bouillon court, coloré et concentré.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-120-com-tam-chay",
+      "etape": 4,
+      "avant": "Préparer la sauce en dissolvant le reste du sucre dans 6 cuillerées d’eau tiède, puis ajouter l’élément salé de la version (sauce de poisson ou sauce soja), le jus du citron vert, l’ail haché et le piment émincé.",
+      "apres": "Préparer la sauce en dissolvant le reste du sucre dans 6 cuillerées d’eau tiède, puis ajouter la sauce soja claire, le jus du citron vert, l’ail haché et le piment émincé.",
+      "raison": "sauce de poisson retirée (fiche végétalienne)"
+    },
+    {
+      "id": "vn-140-banh-canh-chay",
+      "etape": 2,
+      "avant": "Faire dorer les échalotes dans l’huile au fond d’une grande casserole, verser le bouillon, porter à frémissement et assaisonner en goûtant avec l’élément salé de la version (sauce de poisson ou sauce soja).",
+      "apres": "Faire dorer les échalotes dans l’huile au fond d’une grande casserole, verser le bouillon, porter à frémissement et assaisonner en goûtant avec la sauce soja claire.",
+      "raison": "sauce de poisson retirée (fiche végétalienne)"
+    },
+    {
+      "id": "vn-150-banh-gio-chay",
+      "etape": 3,
+      "avant": "Faire revenir les échalotes dans l’huile, ajouter les éléments de la farce et les champignons, cuire 5 minutes en assaisonnant (sauce de poisson ou sauce soja selon la version) et en poivrant; dans une autre casserole, cuire la pâte à feu doux en remuant sans cesse 8 à 10 minutes jusqu’à ce qu’elle soit épaisse et à moitié translucide.",
+      "apres": "Faire revenir les échalotes dans l’huile, ajouter les éléments de la farce et les champignons, cuire 5 minutes en assaisonnant à la sauce soja claire et en poivrant; dans une autre casserole, cuire la pâte à feu doux en remuant sans cesse 8 à 10 minutes jusqu’à ce qu’elle soit épaisse et à moitié translucide.",
+      "raison": "sauce de poisson retirée (fiche végétalienne)"
+    },
+    {
+      "id": "vn-160-mien-chay",
+      "etape": 2,
+      "avant": "Faire dorer la moitié des échalotes dans l’huile et les réserver pour la finition, puis porter le bouillon à frémissement avec le reste des échalotes et l’assaisonner en goûtant (sauce de poisson ou sauce soja selon la version).",
+      "apres": "Faire dorer la moitié des échalotes dans l’huile et les réserver pour la finition, puis porter le bouillon à frémissement avec le reste des échalotes et l’assaisonner en goûtant avec la sauce soja claire.",
+      "raison": "sauce de poisson retirée (fiche végétalienne)"
+    },
+    {
+      "id": "vn-170-banh-hoi-chay",
+      "etape": 1,
+      "avant": "Laver la laitue et la menthe, trancher le concombre. Préparer la sauce en dissolvant le sucre dans 6 cuillerées d’eau tiède, puis en ajoutant l’élément salé de la version (sauce de poisson ou sauce soja), le jus de citron vert, l’ail et le piment hachés. Préparer à part tofu ferme, sauce soja claire, champignons de Paris.",
+      "apres": "Laver la laitue et la menthe, trancher le concombre. Préparer la sauce en dissolvant le sucre dans 6 cuillerées d’eau tiède, puis en ajoutant la sauce soja claire, le jus de citron vert, l’ail et le piment hachés. Préparer à part tofu ferme, sauce soja claire, champignons de Paris.",
+      "raison": "sauce de poisson retirée (fiche végétalienne)"
+    },
+    {
+      "id": "vn-207-thit-kho-trung-gio-heo",
+      "etape": 1,
+      "avant": "Couper la poitrine en cubes de 4 cm, la blanchir 3 minutes à l’eau bouillante puis la rincer. Cuire les œufs 9 minutes, les refroidir et les écaler. Hacher finement échalotes et ail, et faire mariner le porc 20 minutes avec la moitié de la sauce de poisson, l’ail, les échalotes et le poivre. Préparer à part jarret de porc.",
+      "apres": "Couper le jarret en tronçons de 4 cm, le blanchir 3 minutes à l’eau bouillante puis le rincer. Cuire les œufs 9 minutes, les refroidir et les écaler. Hacher finement échalotes et ail, et faire mariner le porc 20 minutes avec la moitié de la sauce de poisson, l’ail, les échalotes et le poivre. Préparer à part jarret de porc.",
+      "raison": "poitrine de porc retirée"
+    },
+    {
+      "id": "vn-209-thit-kho-trung-thit-bam",
+      "etape": 1,
+      "avant": "Couper la poitrine en cubes de 4 cm, la blanchir 3 minutes à l’eau bouillante puis la rincer. Cuire les œufs 9 minutes, les refroidir et les écaler. Hacher finement échalotes et ail, et faire mariner le porc 20 minutes avec la moitié de la sauce de poisson, l’ail, les échalotes et le poivre. Préparer à part porc haché.",
+      "apres": "Cuire les œufs 9 minutes, les refroidir et les écaler. Hacher finement échalotes et ail, et faire mariner le porc haché 20 minutes avec la moitié de la sauce de poisson, l’ail, les échalotes et le poivre. Préparer à part porc haché.",
+      "raison": "poitrine de porc retirée"
+    },
+    {
+      "id": "vn-230-canh-chua-chay",
+      "etape": 3,
+      "avant": "Porter l’eau à ébullition avec le jus de tamarin, la sauce de poisson et le sucre, ajouter l’ananas et les tomates et laisser frémir 5 minutes, puis cuire l’élément principal dans le bouillon en écumant soigneusement pour garder un bouillon limpide.",
+      "apres": "Porter l’eau à ébullition avec le jus de tamarin, la sauce soja et le sucre, ajouter l’ananas et les tomates et laisser frémir 5 minutes, puis cuire l’élément principal dans le bouillon en écumant soigneusement pour garder un bouillon limpide.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-241-bun-cha-cha-vien",
+      "etape": 1,
+      "avant": "Hacher ail et échalotes. Mariner séparément le porc haché et la poitrine 30 minutes avec 2 cuillerées de sauce de poisson, 1 de sucre, la moitié de l’ail et des échalotes, le poivre et l’huile; façonner le porc haché en petites galettes aplaties. Préparer à part porc haché. Pour la sauce, chauffer l’eau avec le reste de sauce de poisson, de sucre et le vinaigre, puis ajouter l’ail restant et le jus de citron vert.",
+      "apres": "Hacher ail et échalotes. Mariner le porc haché 30 minutes avec 2 cuillerées de sauce de poisson, 1 de sucre, la moitié de l’ail et des échalotes, le poivre et l’huile; façonner le porc haché en petites galettes aplaties. Préparer à part porc haché. Pour la sauce, chauffer l’eau avec le reste de sauce de poisson, de sucre et le vinaigre, puis ajouter l’ail restant et le jus de citron vert.",
+      "raison": "poitrine de porc retirée"
+    },
+    {
+      "id": "vn-241-bun-cha-cha-vien",
+      "etape": 3,
+      "avant": "Griller les galettes et les tranches de poitrine sur un barbecue au charbon ou sous le gril du four, 4 à 5 minutes par face, jusqu’à ce qu’elles soient bien dorées et légèrement noircies sur les bords.",
+      "apres": "Griller les galettes sur un barbecue au charbon ou sous le gril du four, 4 à 5 minutes par face, jusqu’à ce qu’elles soient bien dorées et légèrement noircies sur les bords.",
+      "raison": "poitrine de porc retirée"
+    },
+    {
+      "id": "vn-270-rau-muong-xao-chay",
+      "etape": 4,
+      "avant": "Assaisonner de sauce de poisson et de sucre en fin de cuisson, remuer encore 30 secondes et arrêter le feu dès que les tiges sont tendres mais encore croquantes et bien vertes.",
+      "apres": "Assaisonner de sauce soja et de sucre en fin de cuisson, remuer encore 30 secondes et arrêter le feu dès que les tiges sont tendres mais encore croquantes et bien vertes.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-279-dau-phu-sot-ca-chua-chay",
+      "etape": 4,
+      "avant": "Assaisonner la sauce de sauce de poisson, de sucre et d’un demi-verre d’eau, remettre le tofu et laisser mijoter 5 minutes en l’arrosant pour qu’il s’imprègne, puis parsemer du vert de ciboule et de poivre.",
+      "apres": "Assaisonner la sauce de sauce soja, de sucre et d’un demi-verre d’eau, remettre le tofu et laisser mijoter 5 minutes en l’arrosant pour qu’il s’imprègne, puis parsemer du vert de ciboule et de poivre.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-312-suon-xao-chua-ngot-me",
+      "etape": 1,
+      "avant": "Blanchir les travers 3 minutes dans l’eau bouillante salée, les égoutter et les sécher. Hacher ail et échalotes, peler et concasser les tomates. Cuire le riz jasmin. Préparer à part pulpe de tamarin.",
+      "apres": "Blanchir les travers 3 minutes dans l’eau bouillante salée, les égoutter et les sécher. Hacher ail et échalotes. Cuire le riz jasmin. Préparer à part pulpe de tamarin.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "vn-312-suon-xao-chua-ngot-me",
+      "etape": 3,
+      "avant": "Faire dorer les travers dans l’huile chaude 8 à 10 minutes en les retournant jusqu’à ce qu’ils soient bien colorés, puis les réserver et retirer l’excédent de graisse. Faire revenir l’ail et les échalotes, ajouter les tomates, le sucre, la sauce de poisson et 15 cl d’eau.",
+      "apres": "Faire dorer les travers dans l’huile chaude 8 à 10 minutes en les retournant jusqu’à ce qu’ils soient bien colorés, puis les réserver et retirer l’excédent de graisse. Faire revenir l’ail et les échalotes, ajouter le sucre, la sauce de poisson et le jus de tamarin.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "vn-315-suon-xao-chua-ngot-ram-man",
+      "etape": 1,
+      "avant": "Blanchir les travers 3 minutes dans l’eau bouillante salée, les égoutter et les sécher. Hacher ail et échalotes, peler et concasser les tomates. Cuire le riz jasmin. Préparer à part sucre pour le caramel, poivre noir.",
+      "apres": "Blanchir les travers 3 minutes dans l’eau bouillante salée, les égoutter et les sécher. Hacher ail et échalotes. Cuire le riz jasmin. Préparer à part sucre pour le caramel, poivre noir.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "vn-315-suon-xao-chua-ngot-ram-man",
+      "etape": 3,
+      "avant": "Faire dorer les travers dans l’huile chaude 8 à 10 minutes en les retournant jusqu’à ce qu’ils soient bien colorés, puis les réserver et retirer l’excédent de graisse. Faire revenir l’ail et les échalotes, ajouter les tomates, le sucre, la sauce de poisson et 15 cl d’eau.",
+      "apres": "Faire dorer les travers dans l’huile chaude 8 à 10 minutes en les retournant jusqu’à ce qu’ils soient bien colorés, puis les réserver et retirer l’excédent de graisse. Faire revenir l’ail et les échalotes, ajouter le sucre, la sauce de poisson et 15 cl d’eau.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "vn-346-mi-xao-pho-xao",
+      "etape": 1,
+      "avant": "Ébouillanter les nouilles 2 minutes, les égoutter et les huiler légèrement. Couper le bok choy en deux, la carotte en julienne, l’oignon en lamelles et hacher l’ail. Mélanger sauce d’huître, sauce soja et 4 c. à soupe d’eau. Préparer à part bánh phở frais (larges vermicelles de riz), bavette de bœuf.",
+      "apres": "Séparer les bánh phở à la main et les huiler légèrement. Couper le bok choy en deux, la carotte en julienne, l’oignon en lamelles et hacher l’ail. Mélanger sauce d’huître, sauce soja et 4 c. à soupe d’eau. Préparer à part bánh phở frais (larges vermicelles de riz), bavette de bœuf.",
+      "raison": "nouilles aux œufs retirées"
+    },
+    {
+      "id": "vn-347-mi-xao-hu-tieu",
+      "etape": 1,
+      "avant": "Ébouillanter les nouilles 2 minutes, les égoutter et les huiler légèrement. Couper le bok choy en deux, la carotte en julienne, l’oignon en lamelles et hacher l’ail. Mélanger sauce d’huître, sauce soja et 4 c. à soupe d’eau. Préparer à part vermicelles de riz secs (hủ tiếu), pousses de haricot mungo.",
+      "apres": "Couper le bok choy en deux, la carotte en julienne, l’oignon en lamelles et hacher l’ail. Mélanger sauce d’huître, sauce soja et 4 c. à soupe d’eau. Préparer à part vermicelles de riz secs (hủ tiếu), pousses de haricot mungo.",
+      "raison": "nouilles aux œufs retirées"
+    },
+    {
+      "id": "vn-350-mi-xao-chay",
+      "etape": 1,
+      "avant": "Ébouillanter les nouilles 2 minutes, les égoutter et les huiler légèrement. Couper le bok choy en deux, la carotte en julienne, l’oignon en lamelles et hacher l’ail. Mélanger sauce d’huître, sauce soja et 4 c. à soupe d’eau. Préparer à part tofu ferme, sauce végétarienne aux champignons.",
+      "apres": "Ébouillanter les nouilles 2 minutes, les égoutter et les huiler légèrement. Couper le bok choy en deux, la carotte en julienne, l’oignon en lamelles et hacher l’ail. Mélanger sauce végétarienne aux champignons, sauce soja et 4 c. à soupe d’eau. Préparer à part tofu ferme, sauce végétarienne aux champignons.",
+      "raison": "sauce d’huître retirée"
+    },
+    {
+      "id": "vn-366-tom-rim-tom-dong",
+      "etape": 1,
+      "avant": "Couper les antennes et les pattes des crevettes, les inciser sur le dos pour retirer la veine noire en gardant la carapace. Hacher ail et échalotes, ciseler la ciboule. Cuire le riz jasmin. Préparer à part petites crevettes d’eau douce.",
+      "apres": "Rincer les crevettes et les égoutter. Hacher ail et échalotes, ciseler la ciboule. Cuire le riz jasmin. Préparer à part petites crevettes d’eau douce.",
+      "raison": "crevettes crues avec carapace retirées"
+    },
+    {
+      "id": "vn-367-tom-rim-boc-vo",
+      "etape": 1,
+      "avant": "Couper les antennes et les pattes des crevettes, les inciser sur le dos pour retirer la veine noire en gardant la carapace. Hacher ail et échalotes, ciseler la ciboule. Cuire le riz jasmin. Préparer à part crevettes crues décortiquées.",
+      "apres": "Inciser les crevettes sur le dos pour retirer la veine noire. Hacher ail et échalotes, ciseler la ciboule. Cuire le riz jasmin. Préparer à part crevettes crues décortiquées.",
+      "raison": "crevettes avec carapace retirées"
+    },
+    {
+      "id": "vn-368-tom-rim-nuoc-tuong",
+      "etape": 3,
+      "avant": "Faire revenir l’ail et les échalotes dans l’huile, ajouter les crevettes et les saisir 2 minutes jusqu’à ce qu’elles rougissent, puis ajouter le sucre, la sauce de poisson et 5 cl d’eau.",
+      "apres": "Faire revenir l’ail et les échalotes dans l’huile, ajouter les crevettes et les saisir 2 minutes jusqu’à ce qu’elles rougissent, puis ajouter le sucre, la sauce soja et 5 cl d’eau.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-400-goi-dau-hu",
+      "etape": 1,
+      "avant": "Mélanger la sauce de poisson, le jus des citrons verts, le sucre, l’ail et le piment hachés avec 3 c. à soupe d’eau jusqu’à dissolution du sucre. Râper les carottes en fine julienne, effeuiller la menthe, concasser les cacahuètes. Préparer à part tofu ferme, sauce soja, galettes de riz grillées au sésame.",
+      "apres": "Mélanger la sauce soja, le jus des citrons verts, le sucre, l’ail et le piment hachés avec 3 c. à soupe d’eau jusqu’à dissolution du sucre. Râper les carottes en fine julienne, effeuiller la menthe, concasser les cacahuètes. Préparer à part tofu ferme, sauce soja, galettes de riz grillées au sésame.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-400-goi-dau-hu",
+      "etape": 6,
+      "avant": "Dresser la salade vietnamienne au tofu en dôme sur un grand plat, avec les chips de crevettes autour pour la piocher, et servir le reste de sauce à part.",
+      "apres": "Dresser la salade vietnamienne au tofu en dôme sur un grand plat, avec les galettes de riz grillées au sésame autour pour la piocher, et servir le reste de sauce à part.",
+      "raison": "chips de crevettes retirées"
+    },
+    {
+      "id": "vn-410-lau-nam",
+      "etape": 1,
+      "avant": "Blanchir les os 5 minutes à l’eau bouillante, les rincer, puis les couvrir de 3 litres d’eau froide avec les échalotes grillées à sec. Couper les tomates en quartiers et l’ananas en tranches, laver et tronçonner les liserons d’eau et le chou chinois, cuire les vermicelles et préparer à part bouillon de légumes, champignons variés, tofu ferme, sauce soja, maïs doux en épi.",
+      "apres": "Verser le bouillon de légumes dans une marmite avec les échalotes grillées à sec. Couper les tomates en quartiers et l’ananas en tranches, laver et tronçonner les liserons d’eau et le chou chinois, cuire les vermicelles et préparer à part bouillon de légumes, champignons variés, tofu ferme, sauce soja, maïs doux en épi.",
+      "raison": "os de porc retirés"
+    },
+    {
+      "id": "vn-410-lau-nam",
+      "etape": 3,
+      "avant": "Laisser frémir le bouillon 1 h 30 à couvert entrouvert en écumant régulièrement, puis ajouter les tomates et l’ananas, assaisonner avec la sauce de poisson, le sucre et le sel et cuire encore 10 minutes jusqu’à un bouillon légèrement aigre-doux.",
+      "apres": "Laisser frémir le bouillon 1 h 30 à couvert entrouvert en écumant régulièrement, puis ajouter les tomates et l’ananas, assaisonner avec la sauce soja, le sucre et le sel et cuire encore 10 minutes jusqu’à un bouillon légèrement aigre-doux.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-410-lau-nam",
+      "etape": 6,
+      "avant": "Servir la fondue vietnamienne aux champignons : chacun plonge viande, poisson et légumes quelques instants dans le bouillon, puis les mange dans un bol avec des vermicelles et une louche de bouillon.",
+      "apres": "Servir la fondue vietnamienne aux champignons : chacun plonge champignons, tofu et légumes quelques instants dans le bouillon, puis les mange dans un bol avec des vermicelles et une louche de bouillon.",
+      "raison": "fiche végétalienne : ni viande ni poisson"
+    },
+    {
+      "id": "vn-416-cha-gio-ga",
+      "etape": 1,
+      "avant": "Réhydrater les fils de haricot mungo et les champignons noirs 15 minutes à l’eau tiède, les égoutter et les couper aux ciseaux; râper la carotte, hacher finement l’oignon et mélanger le tout au porc haché avec l’œuf, 1 cuillerée de sauce de poisson et le poivre. Préparer à part cuisses de poulet hachées.",
+      "apres": "Réhydrater les fils de haricot mungo et les champignons noirs 15 minutes à l’eau tiède, les égoutter et les couper aux ciseaux; râper la carotte, hacher finement l’oignon et mélanger le tout aux cuisses de poulet hachées avec l’œuf, 1 cuillerée de sauce de poisson et le poivre. Préparer à part cuisses de poulet hachées.",
+      "raison": "porc haché retiré"
+    },
+    {
+      "id": "vn-417-cha-gio-chay",
+      "etape": 1,
+      "avant": "Réhydrater les fils de haricot mungo et les champignons noirs 15 minutes à l’eau tiède, les égoutter et les couper aux ciseaux; râper la carotte, hacher finement l’oignon et mélanger le tout au porc haché avec l’œuf, 1 cuillerée de sauce de poisson et le poivre. Préparer à part tofu ferme, champignons shiitake frais, sauce soja.",
+      "apres": "Réhydrater les fils de haricot mungo et les champignons noirs 15 minutes à l’eau tiède, les égoutter et les couper aux ciseaux; râper la carotte, hacher finement l’oignon et mélanger le tout au tofu émietté et aux shiitake hachés avec l’œuf, 1 cuillerée de sauce soja et le poivre. Préparer à part tofu ferme, champignons shiitake frais, sauce soja.",
+      "raison": "porc haché et sauce de poisson retirés"
+    },
+    {
+      "id": "vn-417-cha-gio-chay",
+      "etape": 4,
+      "avant": "Cuire les nems dans l’huile de friture à 160 °C par petites fournées 8 minutes, les égoutter puis les refrire 2 minutes à 180 °C pour un croustillant durable (pour la version au four, suivre l’étape précédente à la place). Mélanger le reste de sauce de poisson avec le sucre, le jus du citron vert, l’ail pilé et 8 cl d’eau tiède pour le nước chấm.",
+      "apres": "Cuire les nems dans l’huile de friture à 160 °C par petites fournées 8 minutes, les égoutter puis les refrire 2 minutes à 180 °C pour un croustillant durable (pour la version au four, suivre l’étape précédente à la place). Mélanger le reste de sauce soja avec le sucre, le jus du citron vert, l’ail pilé et 8 cl d’eau tiède pour le nước chấm.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-419-cha-gio-ca",
+      "etape": 1,
+      "avant": "Réhydrater les fils de haricot mungo et les champignons noirs 15 minutes à l’eau tiède, les égoutter et les couper aux ciseaux; râper la carotte, hacher finement l’oignon et mélanger le tout au porc haché avec l’œuf, 1 cuillerée de sauce de poisson et le poivre. Préparer à part chair de poisson-couteau, aneth.",
+      "apres": "Réhydrater les fils de haricot mungo et les champignons noirs 15 minutes à l’eau tiède, les égoutter et les couper aux ciseaux; râper la carotte, hacher finement l’oignon et mélanger le tout à la chair de poisson-couteau avec l’œuf, 1 cuillerée de sauce de poisson et le poivre. Préparer à part chair de poisson-couteau, aneth.",
+      "raison": "porc haché retiré"
+    },
+    {
+      "id": "vn-423-bo-luc-lac-khoai-tay",
+      "etape": 1,
+      "avant": "Couper le bœuf en cubes de 2,5 cm, le mariner 30 minutes avec la sauce soja, la sauce de poisson, le sucre, la moitié de l’ail haché, le poivre et 1 cuillerée d’huile. Cuire le riz, couper l’oignon et les poivrons en carrés et préparer à part pommes de terre, huile de friture.",
+      "apres": "Couper le bœuf en cubes de 2,5 cm, le mariner 30 minutes avec la sauce soja, la sauce de poisson, le sucre, la moitié de l’ail haché, le poivre et 1 cuillerée d’huile. Couper l’oignon et les poivrons en carrés et préparer à part pommes de terre, huile de friture.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-423-bo-luc-lac-khoai-tay",
+      "etape": 6,
+      "avant": "Dresser le bœuf sauté en dés aux frites bien chaud avec le riz jasmin, et prévoir pour chacun une coupelle de sel, poivre et quelques gouttes de jus de citron vert à mélanger.",
+      "apres": "Dresser le bœuf sauté en dés aux frites bien chaud, et prévoir pour chacun une coupelle de sel, poivre et quelques gouttes de jus de citron vert à mélanger.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-430-bo-luc-lac-banh-mi",
+      "etape": 1,
+      "avant": "Couper le bœuf en cubes de 2,5 cm, le mariner 30 minutes avec la sauce soja, la sauce de poisson, le sucre, la moitié de l’ail haché, le poivre et 1 cuillerée d’huile. Cuire le riz, couper l’oignon et les poivrons en carrés et préparer à part baguettes vietnamiennes.",
+      "apres": "Couper le bœuf en cubes de 2,5 cm, le mariner 30 minutes avec la sauce soja, la sauce de poisson, le sucre, la moitié de l’ail haché, le poivre et 1 cuillerée d’huile. Couper l’oignon et les poivrons en carrés et préparer à part baguettes vietnamiennes.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-430-bo-luc-lac-banh-mi",
+      "etape": 6,
+      "avant": "Dresser le bœuf sauté en dés avec pain bien chaud avec le riz jasmin, et prévoir pour chacun une coupelle de sel, poivre et quelques gouttes de jus de citron vert à mélanger.",
+      "apres": "Dresser le bœuf sauté en dés avec pain bien chaud avec les baguettes vietnamiennes, et prévoir pour chacun une coupelle de sel, poivre et quelques gouttes de jus de citron vert à mélanger.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-434-thit-luoc-mam-tom",
+      "etape": 4,
+      "avant": "Trancher la viande très finement à contre-fil avec un couteau bien aiguisé; mélanger la sauce de poisson avec le sucre, le jus du citron vert, l’ail pilé, les piments émincés et 6 cl d’eau pour la sauce.",
+      "apres": "Trancher la viande très finement à contre-fil avec un couteau bien aiguisé; mélanger la sauce de crevettes fermentées avec le sucre, le jus du citron vert, l’ail pilé, les piments émincés et 6 cl d’eau pour la sauce.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-435-thit-luoc-mam-nem",
+      "etape": 4,
+      "avant": "Trancher la viande très finement à contre-fil avec un couteau bien aiguisé; mélanger la sauce de poisson avec le sucre, le jus du citron vert, l’ail pilé, les piments émincés et 6 cl d’eau pour la sauce.",
+      "apres": "Trancher la viande très finement à contre-fil avec un couteau bien aiguisé; mélanger la sauce d’anchois fermentés avec le sucre, le jus du citron vert, l’ail pilé, les piments émincés et 6 cl d’eau pour la sauce.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-436-thit-luoc-cuon",
+      "etape": 1,
+      "avant": "Gratter et rincer la viande, écraser les échalotes et le gingembre, laver les herbes et couper le concombre en bâtonnets; cuire le riz jasmin. Préparer à part galettes de riz, vermicelles de riz, laitue.",
+      "apres": "Gratter et rincer la viande, écraser les échalotes et le gingembre, laver les herbes et couper le concombre en bâtonnets; cuire les vermicelles de riz. Préparer à part galettes de riz, vermicelles de riz, laitue.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-436-thit-luoc-cuon",
+      "etape": 6,
+      "avant": "Disposer le porc bouilli roulé en galette de riz en éventail sur un plat, avec le riz, les herbes, le concombre et un bol de sauce au centre de la table, comme dans un repas de famille.",
+      "apres": "Disposer le porc bouilli roulé en galette de riz en éventail sur un plat, avec les galettes, les vermicelles, la laitue, les herbes, le concombre et un bol de sauce au centre de la table, comme dans un repas de famille.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-440-thit-luoc-goi",
+      "etape": 1,
+      "avant": "Gratter et rincer la viande, écraser les échalotes et le gingembre, laver les herbes et couper le concombre en bâtonnets; cuire le riz jasmin. Préparer à part chou blanc, oignon rouge, cacahuètes grillées, carotte.",
+      "apres": "Gratter et rincer la viande, écraser les échalotes et le gingembre, laver les herbes et couper le concombre en bâtonnets. Préparer à part chou blanc, oignon rouge, cacahuètes grillées, carotte.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-440-thit-luoc-goi",
+      "etape": 6,
+      "avant": "Disposer le porc bouilli en salade en éventail sur un plat, avec le riz, les herbes, le concombre et un bol de sauce au centre de la table, comme dans un repas de famille.",
+      "apres": "Disposer le porc bouilli en salade en éventail sur un plat, avec les herbes, le concombre et un bol de sauce au centre de la table, comme dans un repas de famille.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "vn-459-canh-ga-chien-nuoc-mam-dui-ga",
+      "etape": 1,
+      "avant": "Couper les ailes en deux à l’articulation, les mariner 20 minutes avec 1 cuillerée de sauce de poisson et le poivre, puis les sécher et les rouler dans la fécule. Cuire le riz, hacher l’ail et préparer à part pilons de poulet.",
+      "apres": "Mariner les pilons 20 minutes avec 1 cuillerée de sauce de poisson et le poivre, puis les sécher et les rouler dans la fécule. Cuire le riz, hacher l’ail et préparer à part pilons de poulet.",
+      "raison": "ailes de poulet retirées"
+    },
+    {
+      "id": "vn-459-canh-ga-chien-nuoc-mam-dui-ga",
+      "etape": 3,
+      "avant": "Frire les ailes dans l’huile à 170 °C par fournées 10 à 12 minutes jusqu’à ce qu’elles soient dorées et cuites à cœur, puis les égoutter sur une grille (pour la version au four, l’étape précédente remplace la friture).",
+      "apres": "Frire les pilons dans l’huile à 170 °C par fournées 10 à 12 minutes jusqu’à ce qu’ils soient dorés et cuits à cœur, puis les égoutter sur une grille (pour la version au four, l’étape précédente remplace la friture).",
+      "raison": "ailes de poulet retirées"
+    },
+    {
+      "id": "vn-459-canh-ga-chien-nuoc-mam-dui-ga",
+      "etape": 4,
+      "avant": "Dans un wok, faire dorer l’ail avec 1 cuillerée d’huile, ajouter le reste de sauce de poisson, le sucre et 3 cuillerées d’eau, réduire 2 minutes jusqu’à un sirop qui nappe, puis y rouler les ailes à feu vif 1 minute pour bien les laquer.",
+      "apres": "Dans un wok, faire dorer l’ail avec 1 cuillerée d’huile, ajouter le reste de sauce de poisson, le sucre et 3 cuillerées d’eau, réduire 2 minutes jusqu’à un sirop qui nappe, puis y rouler les pilons à feu vif 1 minute pour bien les laquer.",
+      "raison": "ailes de poulet retirées"
+    },
+    {
+      "id": "vn-460-canh-ga-chien-nuoc-mam-lo-nuong",
+      "etape": 3,
+      "avant": "Frire les ailes dans l’huile à 170 °C par fournées 10 à 12 minutes jusqu’à ce qu’elles soient dorées et cuites à cœur, puis les égoutter sur une grille (pour la version au four, l’étape précédente remplace la friture).",
+      "apres": "Sortir les ailes du four quand elles sont dorées et cuites à cœur, puis les laisser reposer sur la grille.",
+      "raison": "huile de friture retirée (cuisson au four)"
+    },
+    {
+      "id": "vn-470-canh-kho-qua-chay",
+      "etape": 1,
+      "avant": "Préparer le bouillon avec la base prévue par la version (os blanchis frémissant 1 heure dans 2 litres d’eau, ou bouillon de légumes); couper les margoses en tronçons de 4 cm, retirer les graines à la cuillère et les blanchir 1 minute. Réhydrater et couper les vermicelles, hacher les échalotes et préparer à part tofu ferme, champignons shiitake frais, bouillon de légumes, sauce soja.",
+      "apres": "Chauffer le bouillon de légumes; couper les margoses en tronçons de 4 cm, retirer les graines à la cuillère et les blanchir 1 minute. Réhydrater et couper les vermicelles, hacher les échalotes et préparer à part tofu ferme, champignons shiitake frais, bouillon de légumes, sauce soja.",
+      "raison": "os de porc retirés"
+    },
+    {
+      "id": "vn-470-canh-kho-qua-chay",
+      "etape": 3,
+      "avant": "Mélanger la farce avec les vermicelles, les échalotes, 1 cuillerée de sauce de poisson, le sucre, le poivre et la ciboule hachée, en garnir fermement les tronçons de margose et plonger ceux-ci dans le bouillon frémissant.",
+      "apres": "Mélanger la farce avec les vermicelles, les échalotes, 1 cuillerée de sauce soja, le sucre, le poivre et la ciboule hachée, en garnir fermement les tronçons de margose et plonger ceux-ci dans le bouillon frémissant.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-470-canh-kho-qua-chay",
+      "etape": 4,
+      "avant": "Laisser mijoter 25 minutes à petit feu jusqu’à ce que les margoses soient tendres et translucides, puis assaisonner avec le reste de sauce de poisson.",
+      "apres": "Laisser mijoter 25 minutes à petit feu jusqu’à ce que les margoses soient tendres et translucides, puis assaisonner avec le reste de sauce soja.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-470-canh-kho-qua-chay",
+      "etape": 6,
+      "avant": "Servir la soupe de margose farcie végétarienne brûlante, parsemée de coriandre et de poivre, avec le riz jasmin et une coupelle de sauce de poisson pimentée.",
+      "apres": "Servir la soupe de margose farcie végétarienne brûlante, parsemée de coriandre et de poivre, avec le riz jasmin et une coupelle de sauce soja pimentée.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-480-ca-ri-ga-chay",
+      "etape": 1,
+      "avant": "Mariner la viande 30 minutes avec la moitié de la poudre de curry, la sauce de poisson, le sucre, l’ail et les échalotes hachés. Écraser et tronçonner la citronnelle, émincer l’oignon et préparer à part tofu frit, pleurotes, sauce soja, patates douces.",
+      "apres": "Mariner le tofu frit et les pleurotes 30 minutes avec la moitié de la poudre de curry, la sauce soja, le sucre, l’ail et les échalotes hachés. Écraser et tronçonner la citronnelle, émincer l’oignon et préparer à part tofu frit, pleurotes, sauce soja, patates douces.",
+      "raison": "poulet et sauce de poisson retirés"
+    },
+    {
+      "id": "vn-480-ca-ri-ga-chay",
+      "etape": 3,
+      "avant": "Chauffer l’huile avec les graines de rocou pour la colorer, retirer les graines, puis y faire revenir la citronnelle, l’oignon et le reste de curry; ajouter la viande et la dorer 8 minutes, verser l’eau de coco et mijoter 25 minutes à couvert.",
+      "apres": "Chauffer l’huile avec les graines de rocou pour la colorer, retirer les graines, puis y faire revenir la citronnelle, l’oignon et le reste de curry; ajouter le tofu et les pleurotes et les dorer 8 minutes, verser l’eau de coco et mijoter 25 minutes à couvert.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "vn-480-ca-ri-ga-chay",
+      "etape": 4,
+      "avant": "Ajouter le lait de coco, laisser frémir à découvert 10 minutes sans bouillir fort jusqu’à ce que la sauce nappe légèrement, et rectifier avec un peu de sauce de poisson.",
+      "apres": "Ajouter le lait de coco, laisser frémir à découvert 10 minutes sans bouillir fort jusqu’à ce que la sauce nappe légèrement, et rectifier avec un peu de sauce soja.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-480-ca-ri-ga-chay",
+      "etape": 6,
+      "avant": "Servir le curry de poulet vietnamien végétarien dans des bols creux, avec une coupelle de sel, poivre et citron vert pour tremper la viande.",
+      "apres": "Servir le curry vietnamien végétarien au faux poulet dans des bols creux, avec une coupelle de sel, poivre et citron vert pour tremper le tofu.",
+      "raison": "fiche végétalienne : plus de viande"
+    },
+    {
+      "id": "vn-520-rau-luoc-dau-phu-xi-dau",
+      "etape": 1,
+      "avant": "Cuire le riz jasmin. Laver les légumes à grande eau, retirer les tiges dures et les couper en tronçons de 10 cm. Mélanger la sauce de poisson avec 2 c. à soupe d’eau, le sucre, l’ail haché, le piment émincé et un filet de citron vert. Préparer à part tofu ferme, sauce soja, huile végétale.",
+      "apres": "Cuire le riz jasmin. Laver les légumes à grande eau, retirer les tiges dures et les couper en tronçons de 10 cm. Mélanger la sauce soja avec 2 c. à soupe d’eau, le sucre, l’ail haché, le piment émincé et un filet de citron vert. Préparer à part tofu ferme, sauce soja, huile végétale.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-529-canh-cua-cua-xay-san",
+      "etape": 1,
+      "avant": "Cuire le riz jasmin. Rincer les crabes, retirer la carapace et réserver le corail; piler les corps au mortier, délayer dans l’eau froide, filtrer et presser deux fois pour recueillir tout le jus. Préparer à part crabe d’eau douce pilé surgelé, feuilles de jute, épinards de Malabar.",
+      "apres": "Cuire le riz jasmin. Laisser décongeler le crabe pilé au réfrigérateur. Préparer à part crabe d’eau douce pilé surgelé, feuilles de jute, épinards de Malabar.",
+      "raison": "crabes d’eau douce retirés"
+    },
+    {
+      "id": "vn-529-canh-cua-cua-xay-san",
+      "etape": 4,
+      "avant": "Faire revenir les échalotes hachées et le corail réservé dans un peu d’huile, les verser sur la soupe, assaisonner avec la sauce de poisson et retirer du feu.",
+      "apres": "Faire revenir les échalotes hachées dans un peu d’huile, les verser sur la soupe, assaisonner avec la sauce de poisson et retirer du feu.",
+      "raison": "corail des crabes retirés"
+    },
+    {
+      "id": "vn-533-banh-xeo-muc",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part encornets.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part encornets.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-533-banh-xeo-muc",
+      "etape": 3,
+      "avant": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des crevettes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "apres": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, d’encornet et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-534-banh-xeo-nam",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part champignons de paille.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part champignons de paille.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-534-banh-xeo-nam",
+      "etape": 3,
+      "avant": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des crevettes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "apres": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des champignons de paille et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-535-banh-xeo-vit",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part filets de canard.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper les filets de canard en fines lamelles, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part filets de canard.",
+      "raison": "porc et crevettes retirés"
+    },
+    {
+      "id": "vn-535-banh-xeo-vit",
+      "etape": 3,
+      "avant": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des crevettes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "apres": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de canard et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "raison": "porc et crevettes retirés"
+    },
+    {
+      "id": "vn-536-banh-xeo-hue",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part œufs, sauce aux haricots de soja fermentés, cacahuètes concassées.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part œufs, sauce aux haricots de soja fermentés, cacahuètes concassées.",
+      "raison": "lait de coco retiré"
+    },
+    {
+      "id": "vn-537-banh-xeo-mien-trung",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part crevettes, carambole, eau.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part crevettes, carambole, eau.",
+      "raison": "lait de coco retiré"
+    },
+    {
+      "id": "vn-538-banh-xeo-dau-hu",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part tofu ferme.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le tofu en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part tofu ferme.",
+      "raison": "poitrine de porc retirée"
+    },
+    {
+      "id": "vn-538-banh-xeo-dau-hu",
+      "etape": 3,
+      "avant": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des crevettes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "apres": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de tofu, des crevettes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "raison": "poitrine de porc retirée"
+    },
+    {
+      "id": "vn-539-banh-xeo-hen",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part petites palourdes d’eau douce décortiquées, piments oiseaux.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part petites palourdes d’eau douce décortiquées, piments oiseaux.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-539-banh-xeo-hen",
+      "etape": 3,
+      "avant": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des crevettes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "apres": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des palourdes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-540-banh-xeo-chay",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le porc en fines lamelles, décortiquer les crevettes, émincer l’oignon. Préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part tofu ferme, champignons de paille, sauce soja.",
+      "apres": "Mélanger la farine de riz, le curcuma, une pincée de sel, le lait de coco et l’eau en une pâte très fluide, ajouter la ciboule ciselée et laisser reposer 30 minutes. Couper le tofu en fines lamelles, émincer l’oignon. Préparer la sauce avec la sauce soja, le sucre, le jus de citron vert, l’ail haché et 8 c. à soupe d’eau. Préparer à part tofu ferme, champignons de paille, sauce soja.",
+      "raison": "porc, crevettes et sauce de poisson retirés"
+    },
+    {
+      "id": "vn-540-banh-xeo-chay",
+      "etape": 3,
+      "avant": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de porc, des crevettes et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "apres": "Chauffer une poêle de 26 cm avec 1 c. à soupe d’huile, y saisir quelques lamelles de tofu, de champignons de paille et d’oignon 1 minute, verser une louche de pâte en tournant la poêle pour qu’elle couvre le fond en couche fine, poser une poignée de germes de haricot mungo, couvrir 2 minutes puis découvrir et cuire 3 minutes à feu moyen jusqu’à ce que le dessous soit doré et croustillant.",
+      "raison": "porc et crevettes retirés"
+    },
+    {
+      "id": "vn-547-thit-rang-xi-dau",
+      "etape": 4,
+      "avant": "Ajouter la sauce de poisson et le sucre, sauter 3 à 4 minutes à feu vif jusqu’à ce que le jus caramélise et enrobe la viande, puis poivrer et parsemer de ciboule.",
+      "apres": "Ajouter la sauce soja et le sucre, sauter 3 à 4 minutes à feu vif jusqu’à ce que le jus caramélise et enrobe la viande, puis poivrer et parsemer de ciboule.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-549-thit-rang-thit-bam",
+      "etape": 1,
+      "avant": "Cuire le riz jasmin. Blanchir la poitrine 2 minutes à l’eau bouillante, la rincer et la couper en tranches de 3 mm. Émincer les échalotes, ciseler la ciboule. Préparer à part porc haché.",
+      "apres": "Cuire le riz jasmin. Émincer les échalotes, ciseler la ciboule. Préparer à part porc haché.",
+      "raison": "poitrine de porc retirée"
+    },
+    {
+      "id": "vn-570-ca-tim-nuong-chay",
+      "etape": 1,
+      "avant": "Cuire le riz jasmin. Laver les aubergines et les piquer à la fourchette; ciseler la ciboule; préparer la sauce avec la sauce de poisson, le sucre, le jus de citron vert, l’ail haché et 4 c. à soupe d’eau. Préparer à part sauce soja, champignons shiitake.",
+      "apres": "Cuire le riz jasmin. Laver les aubergines et les piquer à la fourchette; ciseler la ciboule; préparer la sauce avec la sauce soja, le sucre, le jus de citron vert, l’ail haché et 4 c. à soupe d’eau. Préparer à part sauce soja, champignons shiitake.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-580-nem-nuong-bun",
+      "etape": 3,
+      "avant": "Retirer les saucisses des brochettes, les poser sur un plat, et mouiller légèrement les galettes de riz une à une au moment de rouler pour les assouplir.",
+      "apres": "Retirer les saucisses des brochettes et les poser sur un plat.",
+      "raison": "galettes de riz retirées"
+    },
+    {
+      "id": "vn-580-nem-nuong-bun",
+      "etape": 6,
+      "avant": "Servir les brochettes de porc grillé en bol de vermicelles au centre de la table avec galettes, salade, herbes, concombre et légumes marinés : chacun roule sa galette et la trempe dans la sauce.",
+      "apres": "Servir les brochettes de porc grillé en bol de vermicelles au centre de la table avec vermicelles, salade, herbes, concombre et légumes marinés : chacun garnit son bol et l’arrose de sauce.",
+      "raison": "galettes de riz retirées"
+    },
+    {
+      "id": "vn-583-hoanh-thanh-chien",
+      "etape": 3,
+      "avant": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Chauffer en parallèle le bouillon de porc assaisonné du reste de sauce de poisson et y blanchir le chou chinois 2 minutes.",
+      "apres": "Chauffer l’huile végétale à 170 °C, y frire les raviolis par fournées de dix 3 minutes, jusqu’à ce qu’ils soient dorés et croustillants; les égoutter. Blanchir en parallèle le chou chinois 2 minutes à l’eau bouillante.",
+      "raison": "bouillon de porc retiré (raviolis frits)"
+    },
+    {
+      "id": "vn-583-hoanh-thanh-chien",
+      "etape": 4,
+      "avant": "Répartir les raviolis et le chou dans les bols, verser le bouillon bouillant et parsemer du reste de ciboule et des échalotes frites.",
+      "apres": "Répartir les raviolis et le chou dans les assiettes, ajouter la sauce aigre-douce et parsemer du reste de ciboule et des échalotes frites.",
+      "raison": "bouillon de porc retiré"
+    },
+    {
+      "id": "vn-585-hoanh-thanh-thit",
+      "etape": 1,
+      "avant": "Hacher grossièrement les crevettes décortiquées et les mélanger au porc haché avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce de poisson, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part porc haché.",
+      "apres": "Mélanger le porc haché avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce de poisson, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part porc haché.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-586-hoanh-thanh-ga",
+      "etape": 1,
+      "avant": "Hacher grossièrement les crevettes décortiquées et les mélanger au porc haché avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce de poisson, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part poulet haché, bouillon de volaille.",
+      "apres": "Hacher grossièrement les crevettes décortiquées et les mélanger au poulet haché avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce de poisson, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part poulet haché, bouillon de volaille.",
+      "raison": "porc haché retiré"
+    },
+    {
+      "id": "vn-586-hoanh-thanh-ga",
+      "etape": 3,
+      "avant": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Chauffer en parallèle le bouillon de porc assaisonné du reste de sauce de poisson et y blanchir le chou chinois 2 minutes.",
+      "apres": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Chauffer en parallèle le bouillon de volaille assaisonné du reste de sauce de poisson et y blanchir le chou chinois 2 minutes.",
+      "raison": "bouillon de porc retiré"
+    },
+    {
+      "id": "vn-587-hoanh-thanh-xao",
+      "etape": 2,
+      "avant": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Chauffer en parallèle le bouillon de porc assaisonné du reste de sauce de poisson et y blanchir le chou chinois 2 minutes.",
+      "apres": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Blanchir en parallèle le chou chinois 2 minutes à l’eau bouillante.",
+      "raison": "bouillon de porc retiré"
+    },
+    {
+      "id": "vn-587-hoanh-thanh-xao",
+      "etape": 4,
+      "avant": "Répartir les raviolis et le chou dans les bols, verser le bouillon bouillant et parsemer du reste de ciboule et des échalotes frites.",
+      "apres": "Répartir les raviolis et le chou dans les assiettes et parsemer du reste de ciboule et des échalotes frites.",
+      "raison": "bouillon de porc retiré"
+    },
+    {
+      "id": "vn-588-hoanh-thanh-rau-cu",
+      "etape": 1,
+      "avant": "Hacher grossièrement les crevettes décortiquées et les mélanger au porc haché avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce de poisson, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part carottes, champignons noirs séchés, chayotte.",
+      "apres": "Hacher les champignons noirs réhydratés avec la carotte et la chayotte râpées et les mélanger au porc haché avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce de poisson, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part carottes, champignons noirs séchés, chayotte.",
+      "raison": "crevettes retirées"
+    },
+    {
+      "id": "vn-589-hoanh-thanh-sot-cay",
+      "etape": 2,
+      "avant": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Chauffer en parallèle le bouillon de porc assaisonné du reste de sauce de poisson et y blanchir le chou chinois 2 minutes.",
+      "apres": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Blanchir en parallèle le chou chinois 2 minutes à l’eau bouillante.",
+      "raison": "bouillon de porc retiré"
+    },
+    {
+      "id": "vn-589-hoanh-thanh-sot-cay",
+      "etape": 4,
+      "avant": "Répartir les raviolis et le chou dans les bols, verser le bouillon bouillant et parsemer du reste de ciboule et des échalotes frites.",
+      "apres": "Répartir les raviolis et le chou dans les bols et parsemer du reste de ciboule et des échalotes frites.",
+      "raison": "bouillon de porc retiré"
+    },
+    {
+      "id": "vn-590-hoanh-thanh-chay",
+      "etape": 1,
+      "avant": "Hacher grossièrement les crevettes décortiquées et les mélanger au porc haché avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce de poisson, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part tofu ferme, champignons shiitake, bouillon de légumes, sauce soja.",
+      "apres": "Écraser le tofu, hacher les shiitake et les mélanger avec la moitié de la ciboule ciselée, 1 c. à soupe de sauce soja, le poivre blanc et l’huile de sésame. Poser une cuillerée à café de farce au centre de chaque feuille, mouiller les bords et refermer en bourse. Préparer à part tofu ferme, champignons shiitake, bouillon de légumes, sauce soja.",
+      "raison": "porc, crevettes et sauce de poisson retirés"
+    },
+    {
+      "id": "vn-590-hoanh-thanh-chay",
+      "etape": 3,
+      "avant": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Chauffer en parallèle le bouillon de porc assaisonné du reste de sauce de poisson et y blanchir le chou chinois 2 minutes.",
+      "apres": "Porter une grande casserole d’eau à ébullition, y pocher les raviolis par fournées de dix 3 à 4 minutes, jusqu’à ce qu’ils remontent et que la pâte devienne translucide; les égoutter. Chauffer en parallèle le bouillon de légumes assaisonné du reste de sauce soja et y blanchir le chou chinois 2 minutes.",
+      "raison": "bouillon de porc et sauce de poisson retirés"
+    },
+    {
+      "id": "vn-610-banh-khot-chay",
+      "etape": 1,
+      "avant": "Mélanger la farine de riz, la fécule de tapioca, le curcuma et le sel, délayer avec l’eau froide puis le lait de coco et laisser reposer la pâte 30 minutes ; ajouter la ciboule ciselée. Râper la carotte et la mariner avec le vinaigre de riz et 1 c. à soupe de sucre ; mélanger la sauce de poisson, le reste du sucre, 6 c. à soupe d’eau, le jus des citrons verts, l’ail et les piments hachés. Préparer à part tofu ferme, champignons de paille, sauce soja claire.",
+      "apres": "Mélanger la farine de riz, la fécule de tapioca, le curcuma et le sel, délayer avec l’eau froide puis le lait de coco et laisser reposer la pâte 30 minutes ; ajouter la ciboule ciselée. Râper la carotte et la mariner avec le vinaigre de riz et 1 c. à soupe de sucre ; mélanger la sauce soja claire, le reste du sucre, 6 c. à soupe d’eau, le jus des citrons verts, l’ail et les piments hachés. Préparer à part tofu ferme, champignons de paille, sauce soja claire.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-621-banh-trang-tron-truyen-thong",
+      "etape": 3,
+      "avant": "Dans un grand saladier, humecter les lanières de galettes avec 2 c. à soupe d’eau et le jus des citrons verts, puis ajouter la sauce sa tế, l’huile de ciboule, le sucre et le sel de crevette ; mélanger à la main avec des gants jusqu’à ce que les lanières soient souples et bien enrobées.",
+      "apres": "Dans un grand saladier, humecter les lanières de galettes avec 2 c. à soupe d’eau et le jus des calamondins, puis ajouter la sauce sa tế, l’huile de ciboule, le sucre et le sel de crevette ; mélanger à la main avec des gants jusqu’à ce que les lanières soient souples et bien enrobées.",
+      "raison": "citrons verts retirés"
+    },
+    {
+      "id": "vn-640-banh-bot-loc-chay",
+      "etape": 1,
+      "avant": "Préparer la farce : faire revenir les échalotes émincées dans 1 c. à soupe d’huile neutre, puis cuire tofu ferme, champignons shiitake séchés, sauce soja claire avec 1 c. à soupe de sauce de poisson, 1 c. à soupe de sucre et le poivre jusqu’à ce que la farce soit sèche et caramélisée. Mélanger le reste de sauce de poisson et de sucre avec 4 c. à soupe d’eau, l’ail et les piments hachés.",
+      "apres": "Préparer la farce : faire revenir les échalotes émincées dans 1 c. à soupe d’huile neutre, puis cuire le tofu ferme et les champignons shiitake séchés avec 1 c. à soupe de sauce soja claire, 1 c. à soupe de sucre et le poivre jusqu’à ce que la farce soit sèche et caramélisée. Mélanger le reste de sauce soja claire et de sucre avec 4 c. à soupe d’eau, l’ail et les piments hachés.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-640-banh-bot-loc-chay",
+      "etape": 6,
+      "avant": "Servir les raviolis translucides de tapioca végétariens tièdes, nappés d’huile de ciboule, avec la sauce de poisson pimentée à part, en petites assiettes comme sur les marchés de Huế.",
+      "apres": "Servir les raviolis translucides de tapioca végétariens tièdes, nappés d’huile de ciboule, avec la sauce soja pimentée à part, en petites assiettes comme sur les marchés de Huế.",
+      "raison": "sauce de poisson retirée"
+    },
+    {
+      "id": "vn-649-banh-ran-khoai-lang",
+      "etape": 1,
+      "avant": "Mélanger les deux farines, le sucre, la levure chimique et le sel, puis ajouter l’eau tiède petit à petit et pétrir jusqu’à une pâte souple qui ne colle plus ; laisser reposer 30 minutes sous un linge. Préparer à part la garniture avec patates douces.",
+      "apres": "Mélanger les deux farines, le sucre, la levure chimique et le sel, puis ajouter la purée de patates douces petit à petit et pétrir jusqu’à une pâte souple qui ne colle plus ; laisser reposer 30 minutes sous un linge. Préparer à part la garniture avec patates douces.",
+      "raison": "eau tiède retirée"
+    },
+    {
+      "id": "vn-660-bap-xao-chay",
+      "etape": 3,
+      "avant": "Faire fondre le beurre doux dans une grande poêle ou un wok à feu vif, y jeter les grains de maïs et les sauter 5 à 6 minutes en remuant, jusqu’à ce qu’ils soient brillants et légèrement grillés par endroits.",
+      "apres": "Chauffer l’huile de coco dans une grande poêle ou un wok à feu vif, y jeter les grains de maïs et les sauter 5 à 6 minutes en remuant, jusqu’à ce qu’ils soient brillants et légèrement grillés par endroits.",
+      "raison": "beurre doux retiré (fiche végétalienne)"
+    },
+    {
+      "id": "vn-672-banh-bo-com-ruou",
+      "etape": 1,
+      "avant": "Dissoudre la moitié du sucre dans l’eau tiède avec la levure et laisser mousser 10 minutes ; mélanger la farine de riz, la fécule de tapioca et le sel, ajouter le lait de coco chauffé avec le reste du sucre puis l’eau levurée et fouetter jusqu’à une pâte fluide et lisse. Incorporer riz gluant fermenté sucré.",
+      "apres": "Dissoudre la moitié du sucre dans l’eau tiède avec le jus du riz gluant fermenté et laisser reposer 10 minutes ; mélanger la farine de riz, la fécule de tapioca et le sel, ajouter le lait de coco chauffé avec le reste du sucre puis ce mélange et fouetter jusqu’à une pâte fluide et lisse. Incorporer riz gluant fermenté sucré.",
+      "raison": "levure boulangère retirée"
+    },
+    {
+      "id": "vn-680-banh-bo-sua",
+      "etape": 1,
+      "avant": "Dissoudre la moitié du sucre dans l’eau tiède avec la levure et laisser mousser 10 minutes ; mélanger la farine de riz, la fécule de tapioca et le sel, ajouter le lait de coco chauffé avec le reste du sucre puis l’eau levurée et fouetter jusqu’à une pâte fluide et lisse. Incorporer lait entier.",
+      "apres": "Dissoudre la moitié du sucre dans le lait entier tiède avec la levure et laisser mousser 10 minutes ; mélanger la farine de riz, la fécule de tapioca et le sel, ajouter le lait de coco chauffé avec le reste du sucre puis le lait levuré et fouetter jusqu’à une pâte fluide et lisse.",
+      "raison": "eau tiède retirée"
+    },
+    {
+      "id": "vn-687-banh-tieu-sua",
+      "etape": 1,
+      "avant": "Délayer la levure dans l’eau tiède avec 1 c. à café de sucre, puis mélanger avec la farine de blé, le reste du sucre, la levure chimique et le sel ; pétrir 10 minutes jusqu’à une pâte souple et incorporer lait entier. Couvrir et laisser lever 1 heure 30.",
+      "apres": "Délayer la levure dans le lait entier tiède avec 1 c. à café de sucre, puis mélanger avec la farine de blé, le reste du sucre, la levure chimique et le sel ; pétrir 10 minutes jusqu’à une pâte souple. Couvrir et laisser lever 1 heure 30.",
+      "raison": "eau tiède retirée"
+    },
+    {
+      "id": "vn-717-banh-flan-sua-tuoi",
+      "etape": 1,
+      "avant": "Graisser huit ramequins. Cuire le sucre avec l’eau pour le caramel jusqu’à une couleur ambrée et en tapisser aussitôt le fond des ramequins. Préparer lait frais entier, sucre de canne blond. Fouetter doucement les œufs sans faire mousser, ajouter le lait concentré puis le lait tiédi.",
+      "apres": "Graisser huit ramequins. Cuire le sucre avec l’eau pour le caramel jusqu’à une couleur ambrée et en tapisser aussitôt le fond des ramequins. Préparer lait frais entier, sucre de canne blond. Fouetter doucement les œufs sans faire mousser, ajouter le sucre de canne blond puis le lait frais tiédi.",
+      "raison": "lait concentré et lait entier retirés"
+    },
+    {
+      "id": "vn-751-tao-pho-duong-phen",
+      "etape": 4,
+      "avant": "Pendant ce temps, cuire le sucre roux avec le reste de l’eau et le gingembre écrasé 10 minutes jusqu’à un sirop léger, puis le filtrer et ajouter la julienne.",
+      "apres": "Pendant ce temps, cuire le sucre candi avec le reste de l’eau et le gingembre écrasé 10 minutes jusqu’à un sirop léger, puis le filtrer et ajouter la julienne.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "vn-755-tao-pho-thot-not",
+      "etape": 4,
+      "avant": "Pendant ce temps, cuire le sucre roux avec le reste de l’eau et le gingembre écrasé 10 minutes jusqu’à un sirop léger, puis le filtrer et ajouter la julienne.",
+      "apres": "Pendant ce temps, cuire le sucre de palme avec le reste de l’eau et le gingembre écrasé 10 minutes jusqu’à un sirop léger, puis le filtrer et ajouter la julienne.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "vn-800-banh-bong-lan-cam",
+      "etape": 1,
+      "avant": "Séparer les blancs des jaunes. Préchauffer le four à 160 °C et chemiser un moule à manqué de 20 cm de papier cuisson. Préparer oranges. Fouetter les jaunes avec l’huile et le lait, puis incorporer la farine tamisée.",
+      "apres": "Séparer les blancs des jaunes. Préchauffer le four à 160 °C et chemiser un moule à manqué de 20 cm de papier cuisson. Préparer oranges. Fouetter les jaunes avec l’huile et le jus d’orange, puis incorporer la farine tamisée.",
+      "raison": "lait entier retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "vn-336-ca-chien-ca-tre",
+      "raison": "« le poisson » désigne le silure, toujours présent"
+    },
+    {
+      "id": "vn-337-ca-chien-ca-nuc",
+      "raison": "« le poisson » désigne les maquereaux, toujours présents"
+    },
+    {
+      "id": "vn-338-ca-chien-ca-ro-phi",
+      "raison": "« le poisson » désigne le tilapia, toujours présent"
+    },
+    {
+      "id": "vn-339-ca-chien-ca-chep",
+      "raison": "« le poisson » désigne la carpe, toujours présente"
+    },
+    {
+      "id": "vn-340-ca-chien-ca-loc",
+      "raison": "« le poisson » désigne le poisson-serpent, toujours présent"
+    },
+    {
+      "id": "vn-474-ca-ri-ga-vit",
+      "raison": "« la viande » désigne le canard ; « curry de poulet » est le nom du plat décliné"
+    },
+    {
+      "id": "vn-475-ca-ri-ga-de",
+      "raison": "« la viande » désigne le cabri ; « curry de poulet » est le nom du plat décliné"
+    },
+    {
+      "id": "vn-476-ca-ri-ga-bo",
+      "raison": "« la viande » désigne le bœuf ; « curry de poulet » est le nom du plat décliné"
+    },
+    {
+      "id": "vn-482-bo-la-lot-heo",
+      "raison": "« la viande » désigne le porc haché ; « bœuf grillé » est le nom du plat décliné"
+    },
+    {
+      "id": "vn-591-mam-chung-ca-loc",
+      "raison": "« le poisson fermenté » désigne le mắm cá lóc, toujours présent"
+    },
+    {
+      "id": "vn-592-mam-chung-ca-sac",
+      "raison": "« le poisson fermenté » désigne le mắm cá sặc, toujours présent"
+    },
+    {
+      "id": "vn-600-mam-chung-it-man",
+      "raison": "« le poisson fermenté » désigne le poisson fermenté dessalé, toujours présent"
+    }
+  ],
+  "relecture": {
+    "modifiees": 2,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "86 fiches relues étape par étape. vn-423 étape 6 : suppression de la redite « aux frites … avec les frites ». vn-580 étape 3 : virgule fautive avant « et » retirée. Les 109 autres corrections et les 12 fiches inchangées (poisson, viande ou poisson fermenté désignant l’ingrédient ajouté ; nom du plat décliné) sont jugées justes."
+  }
+}

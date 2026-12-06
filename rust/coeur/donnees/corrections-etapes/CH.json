@@ -1,0 +1,707 @@
+{
+  "pays": "CH",
+  "corrections": [
+    {
+      "id": "ch-001-birchermuesli-original",
+      "etape": 3,
+      "avant": "Au moment de servir, laver les pommes, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec le yogourt et le miel.",
+      "apres": "Au moment de servir, laver les pommes, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec le lait condensé sucré.",
+      "raison": "yogourt et miel retirés"
+    },
+    {
+      "id": "ch-003-birchermuesli-poire",
+      "etape": 3,
+      "avant": "Au moment de servir, laver les pommes, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec le yogourt et le miel.",
+      "apres": "Au moment de servir, laver les poires, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec le yogourt et le miel.",
+      "raison": "pommes retirées"
+    },
+    {
+      "id": "ch-007-birchermuesli-sere",
+      "etape": 3,
+      "avant": "Au moment de servir, laver les pommes, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec le yogourt et le miel.",
+      "apres": "Au moment de servir, laver les pommes, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec le séré et le miel.",
+      "raison": "yogourt retiré"
+    },
+    {
+      "id": "ch-008-birchermuesli-vegan",
+      "etape": 1,
+      "avant": "La veille au soir ou au moins une heure avant, mélanger les flocons d’avoine avec le lait dans un saladier, couvrir et laisser tremper au réfrigérateur. Presser le demi-citron et préparer lait d’avoine, spécialité de soja nature façon yogourt, sirop d’érable.",
+      "apres": "La veille au soir ou au moins une heure avant, mélanger les flocons d’avoine avec le lait d’avoine dans un saladier, couvrir et laisser tremper au réfrigérateur. Presser le demi-citron et préparer lait d’avoine, spécialité de soja nature façon yogourt, sirop d’érable.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "ch-008-birchermuesli-vegan",
+      "etape": 3,
+      "avant": "Au moment de servir, laver les pommes, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec le yogourt et le miel.",
+      "apres": "Au moment de servir, laver les pommes, les râper avec la peau à la râpe à bircher directement dans le jus de citron pour qu’elles ne noircissent pas, puis les incorporer aux flocons avec la spécialité de soja et le sirop d’érable.",
+      "raison": "yogourt et miel retirés"
+    },
+    {
+      "id": "ch-022-gipfeli-lauge",
+      "etape": 4,
+      "avant": "Poser les Gipfeli sur une plaque chemisée, pointe dessous, dorer à l’œuf et laisser lever 1 heure à température ambiante; dorer de nouveau et cuire 16 à 18 minutes à 200 °C jusqu’à une belle couleur ambrée.",
+      "apres": "Poser les Gipfeli sur une plaque chemisée, pointe dessous, et laisser lever 1 heure à température ambiante; après le bain, cuire 16 à 18 minutes à 200 °C jusqu’à une belle couleur ambrée.",
+      "raison": "œuf de dorure retiré"
+    },
+    {
+      "id": "ch-054-cafe-complet-cuchaule",
+      "etape": 1,
+      "avant": "Sortir le beurre et les fromages du réfrigérateur 30 minutes à l’avance pour qu’ils retrouvent leur goût, couper le pain en tranches épaisses et préparer cuchaule (brioche au safran).",
+      "apres": "Sortir le beurre et les fromages du réfrigérateur 30 minutes à l’avance pour qu’ils retrouvent leur goût et couper la cuchaule (brioche au safran) en tranches épaisses.",
+      "raison": "pain mi-blanc retiré"
+    },
+    {
+      "id": "ch-060-cafe-complet-raisinee",
+      "etape": 4,
+      "avant": "Couper le fromage en tranches ou en bâtonnets sur une planche, poser beurre et confiture dans des raviers et verser le café et le lait chaud dans de grands bols, à parts égales.",
+      "apres": "Couper le fromage en tranches ou en bâtonnets sur une planche, poser beurre et raisinée dans des raviers et verser le café et le lait chaud dans de grands bols, à parts égales.",
+      "raison": "confiture retirée"
+    },
+    {
+      "id": "ch-064-fotzelschnitten-tresse",
+      "etape": 1,
+      "avant": "Battre les œufs avec le lait, le sucre et le sel dans un plat creux, couper le pain en tranches de 1,5 cm si nécessaire et préparer tresse au beurre rassise.",
+      "apres": "Battre les œufs avec le lait, le sucre et le sel dans un plat creux, couper la tresse au beurre rassise en tranches de 1,5 cm si nécessaire.",
+      "raison": "pain blanc retiré"
+    },
+    {
+      "id": "ch-064-fotzelschnitten-tresse",
+      "etape": 3,
+      "avant": "Tremper les tranches de pain dans l’appareil 20 secondes de chaque côté, jusqu’à ce qu’elles soient imbibées sans se défaire, et les laisser égoutter sur une grille.",
+      "apres": "Tremper les tranches de tresse dans l’appareil 10 secondes de chaque côté, jusqu’à ce qu’elles soient imbibées sans se défaire, et les laisser égoutter sur une grille.",
+      "raison": "pain blanc retiré"
+    },
+    {
+      "id": "ch-099-ruehrei-creme",
+      "etape": 1,
+      "avant": "Battre les œufs à la fourchette avec le lait, le sel et le poivre, sans les faire mousser; préparer crème entière.",
+      "apres": "Battre les œufs à la fourchette avec la crème, le sel et le poivre, sans les faire mousser; préparer crème entière.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "ch-105-hirsebrei-noisettes-miel",
+      "etape": 3,
+      "avant": "Retirer le zeste, incorporer hors du feu le sucre brut et le beurre, couvrir et laisser gonfler 5 minutes : la bouillie doit rester crémeuse, la détendre d’un peu d’eau chaude si elle a trop épaissi.",
+      "apres": "Retirer le zeste, incorporer hors du feu le beurre, couvrir et laisser gonfler 5 minutes : la bouillie doit rester crémeuse, la détendre d’un peu d’eau chaude si elle a trop épaissi.",
+      "raison": "sucre brut retiré"
+    },
+    {
+      "id": "ch-109-hirsebrei-poires-vanille",
+      "etape": 1,
+      "avant": "Rincer rapidement les flocons de millet à l’eau chaude dans une passoire fine pour ôter leur légère amertume, prélever le zeste de citron en un ruban et préparer poires mûres, gousse de vanille.",
+      "apres": "Rincer rapidement les flocons de millet à l’eau chaude dans une passoire fine pour ôter leur légère amertume et préparer poires mûres, gousse de vanille.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "ch-109-hirsebrei-poires-vanille",
+      "etape": 3,
+      "avant": "Porter le lait, l’eau, le sel et le zeste de citron à frémissement dans une casserole à fond épais, verser les flocons de millet en pluie en fouettant, puis cuire 8 à 10 minutes à feu doux en remuant souvent, jusqu’à ce que la bouillie épaississe.",
+      "apres": "Porter le lait, l’eau, le sel et la gousse de vanille à frémissement dans une casserole à fond épais, verser les flocons de millet en pluie en fouettant, puis cuire 8 à 10 minutes à feu doux en remuant souvent, jusqu’à ce que la bouillie épaississe.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "ch-109-hirsebrei-poires-vanille",
+      "etape": 4,
+      "avant": "Retirer le zeste, incorporer hors du feu le sucre brut et le beurre, couvrir et laisser gonfler 5 minutes : la bouillie doit rester crémeuse, la détendre d’un peu d’eau chaude si elle a trop épaissi.",
+      "apres": "Retirer la gousse de vanille, incorporer hors du feu le sucre brut et le beurre, couvrir et laisser gonfler 5 minutes : la bouillie doit rester crémeuse, la détendre d’un peu d’eau chaude si elle a trop épaissi.",
+      "raison": "zeste de citron retiré"
+    },
+    {
+      "id": "ch-188-knuspermuesli-epeautre-noix",
+      "etape": 3,
+      "avant": "Tiédir l’huile, le miel, le sucre brun et le sel dans une petite casserole, verser sur les flocons d’avoine et les graines de tournesol et mélanger jusqu’à ce que tout soit bien enrobé; étaler en couche fine sur la plaque en tassant légèrement.",
+      "apres": "Tiédir l’huile, le miel, le sucre brun et le sel dans une petite casserole, verser sur les flocons d’épeautre et les graines de tournesol et mélanger jusqu’à ce que tout soit bien enrobé; étaler en couche fine sur la plaque en tassant légèrement.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "ch-190-knuspermuesli-birnel",
+      "etape": 3,
+      "avant": "Tiédir l’huile, le miel, le sucre brun et le sel dans une petite casserole, verser sur les flocons d’avoine et les graines de tournesol et mélanger jusqu’à ce que tout soit bien enrobé; étaler en couche fine sur la plaque en tassant légèrement.",
+      "apres": "Tiédir l’huile, le concentré de jus de poire, le sucre brun et le sel dans une petite casserole, verser sur les flocons d’avoine et les graines de tournesol et mélanger jusqu’à ce que tout soit bien enrobé; étaler en couche fine sur la plaque en tassant légèrement.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "ch-214-aelplermagronen-uri",
+      "etape": 1,
+      "avant": "Peler les pommes de terre et les couper en dés de 1,5 cm, émincer les oignons en fines rondelles, râper le fromage. Préparer à part macaronis, beurre doux.",
+      "apres": "Émincer les oignons en fines rondelles, râper le fromage. Préparer à part macaronis, beurre doux.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ch-214-aelplermagronen-uri",
+      "etape": 3,
+      "avant": "Porter 3 litres d’eau salée à ébullition, y plonger les dés de pommes de terre 5 minutes, ajouter les macaronis et cuire ensemble le temps indiqué sur le paquet; égoutter, remettre dans la casserole, verser la crème et le lait chauds, ajouter le fromage, poivre et muscade, et mélanger à feu doux jusqu’à ce que la sauce file et nappe les pâtes.",
+      "apres": "Porter 3 litres d’eau salée à ébullition, y plonger les macaronis et les cuire le temps indiqué sur le paquet; égoutter, remettre dans la casserole, verser la crème et le lait chauds, ajouter le fromage, poivre et muscade, et mélanger à feu doux jusqu’à ce que la sauce file et nappe les pâtes.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ch-221-geschnetzeltes-rosti",
+      "etape": 4,
+      "avant": "Déglacer avec le vin blanc, réduire de moitié, ajouter le bouillon et la crème et laisser épaissir 5 minutes; remettre la viande et son jus juste pour la réchauffer sans bouillir, saler, poivrer, relever de jus de citron et parsemer de persil. Cuire les nouilles à l’eau salée pendant ce temps.",
+      "apres": "Déglacer avec le vin blanc, réduire de moitié, ajouter le bouillon et la crème et laisser épaissir 5 minutes; remettre la viande et son jus juste pour la réchauffer sans bouillir, saler, poivrer, relever de jus de citron et parsemer de persil. Rissoler le rösti pendant ce temps.",
+      "raison": "nouilles retirées"
+    },
+    {
+      "id": "ch-228-geschnetzeltes-spaetzli",
+      "etape": 4,
+      "avant": "Déglacer avec le vin blanc, réduire de moitié, ajouter le bouillon et la crème et laisser épaissir 5 minutes; remettre la viande et son jus juste pour la réchauffer sans bouillir, saler, poivrer, relever de jus de citron et parsemer de persil. Cuire les nouilles à l’eau salée pendant ce temps.",
+      "apres": "Déglacer avec le vin blanc, réduire de moitié, ajouter le bouillon et la crème et laisser épaissir 5 minutes; remettre la viande et son jus juste pour la réchauffer sans bouillir, saler, poivrer, relever de jus de citron et parsemer de persil. Faire revenir les spätzli pendant ce temps.",
+      "raison": "nouilles retirées"
+    },
+    {
+      "id": "ch-235-ghackets-hoernli-lentilles",
+      "etape": 3,
+      "avant": "Chauffer l’huile dans une sauteuse, y faire revenir la viande hachée 6 minutes à feu vif en l’émiettant jusqu’à ce qu’elle soit bien dorée, ajouter oignon, ail et carotte 3 minutes, puis le concentré de tomate et la farine 1 minute; mouiller avec le bouillon et laisser mijoter 15 minutes à feu doux.",
+      "apres": "Chauffer l’huile dans une sauteuse, y réchauffer les lentilles cuites 3 minutes, puis ajouter le concentré de tomate et la farine 1 minute; mouiller avec le bouillon de légumes et laisser mijoter 15 minutes à feu doux.",
+      "raison": "viande hachée et bouillon de bœuf retirés"
+    },
+    {
+      "id": "ch-235-ghackets-hoernli-lentilles",
+      "etape": 6,
+      "avant": "Servir les cornettes façon végétarienne, aux lentilles en assiette creuse, la viande hachée versée sur les pâtes.",
+      "apres": "Servir les cornettes façon végétarienne, aux lentilles en assiette creuse, les lentilles versées sur les pâtes.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "ch-256-croute-fromage-valaisanne",
+      "etape": 1,
+      "avant": "Préchauffer le four à 220 °C, beurrer un grand plat, râper le Gruyère et le mélanger au lait, au poivre et à la muscade en une pâte épaisse; peler la gousse d’ail. Préparer à part fromage à raclette du Valais AOP, tomates.",
+      "apres": "Préchauffer le four à 220 °C, beurrer un grand plat, assaisonner le lait de poivre et de muscade; peler la gousse d’ail. Préparer à part fromage à raclette du Valais AOP, tomates.",
+      "raison": "Gruyère retiré"
+    },
+    {
+      "id": "ch-256-croute-fromage-valaisanne",
+      "etape": 3,
+      "avant": "Frotter les tranches de pain avec l’ail, les ranger côte à côte dans le plat et les arroser de vin blanc jusqu’à ce qu’elles soient bien imbibées sans se défaire, puis les couvrir généreusement du mélange au fromage jusqu’aux bords.",
+      "apres": "Frotter les tranches de pain avec l’ail, les ranger côte à côte dans le plat et les arroser de vin blanc jusqu’à ce qu’elles soient bien imbibées sans se défaire, puis les couvrir de rondelles de tomate et de tranches de fromage à raclette jusqu’aux bords.",
+      "raison": "Gruyère retiré"
+    },
+    {
+      "id": "ch-257-croute-fromage-lait",
+      "etape": 3,
+      "avant": "Frotter les tranches de pain avec l’ail, les ranger côte à côte dans le plat et les arroser de vin blanc jusqu’à ce qu’elles soient bien imbibées sans se défaire, puis les couvrir généreusement du mélange au fromage jusqu’aux bords.",
+      "apres": "Frotter les tranches de pain avec l’ail, les ranger côte à côte dans le plat et les arroser de lait chaud jusqu’à ce qu’elles soient bien imbibées sans se défaire, puis les couvrir généreusement du mélange au fromage jusqu’aux bords.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "ch-271-capuns-charn-crua",
+      "etape": 1,
+      "avant": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; couper le salsiz en petits dés et ciseler les herbes. Préparer à part viande séchée des Grisons.",
+      "apres": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; ciseler les herbes. Préparer à part viande séchée des Grisons.",
+      "raison": "salsiz retiré"
+    },
+    {
+      "id": "ch-273-capuns-lard",
+      "etape": 1,
+      "avant": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; couper le salsiz en petits dés et ciseler les herbes. Préparer à part lard paysan fumé.",
+      "apres": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; ciseler les herbes. Préparer à part lard paysan fumé.",
+      "raison": "salsiz retiré"
+    },
+    {
+      "id": "ch-274-capuns-vegetarians",
+      "etape": 1,
+      "avant": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; couper le salsiz en petits dés et ciseler les herbes. Préparer à part épinards frais, fromage de montagne des Grisons râpé.",
+      "apres": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; ciseler les herbes. Préparer à part épinards frais, fromage de montagne des Grisons râpé.",
+      "raison": "salsiz retiré"
+    },
+    {
+      "id": "ch-274-capuns-vegetarians",
+      "etape": 3,
+      "avant": "Incorporer les dés et les herbes à la pâte. Blanchir les feuilles de blettes 20 secondes à l’eau bouillante, les rafraîchir et les étaler; déposer une cuillère à soupe de pâte sur chacune, rabattre les côtés et rouler en petits paquets bien fermés.",
+      "apres": "Incorporer les herbes à la pâte. Blanchir les feuilles de blettes 20 secondes à l’eau bouillante, les rafraîchir et les étaler; déposer une cuillère à soupe de pâte sur chacune, rabattre les côtés et rouler en petits paquets bien fermés.",
+      "raison": "salsiz retiré (plus de dés)"
+    },
+    {
+      "id": "ch-277-capuns-liongia",
+      "etape": 1,
+      "avant": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; couper le salsiz en petits dés et ciseler les herbes. Préparer à part saucisse de porc engadinoise (liongia).",
+      "apres": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; ciseler les herbes. Préparer à part saucisse de porc engadinoise (liongia).",
+      "raison": "salsiz retiré"
+    },
+    {
+      "id": "ch-277-capuns-liongia",
+      "etape": 3,
+      "avant": "Incorporer les dés et les herbes à la pâte. Blanchir les feuilles de blettes 20 secondes à l’eau bouillante, les rafraîchir et les étaler; déposer une cuillère à soupe de pâte sur chacune, rabattre les côtés et rouler en petits paquets bien fermés.",
+      "apres": "Incorporer les herbes à la pâte. Blanchir les feuilles de blettes 20 secondes à l’eau bouillante, les rafraîchir et les étaler; déposer une cuillère à soupe de pâte sur chacune, rabattre les côtés et rouler en petits paquets bien fermés.",
+      "raison": "salsiz retiré (liongia émiettée, pas de dés)"
+    },
+    {
+      "id": "ch-280-capuns-schambun",
+      "etape": 1,
+      "avant": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; couper le salsiz en petits dés et ciseler les herbes. Préparer à part jambon cuit.",
+      "apres": "Mélanger la farine, les œufs, 1 dl de lait et le sel en une pâte épaisse et lisse, la battre 2 minutes puis la laisser reposer 30 minutes; ciseler les herbes. Préparer à part jambon cuit.",
+      "raison": "salsiz retiré"
+    },
+    {
+      "id": "ch-293-cordon-bleu-poulet",
+      "etape": 1,
+      "avant": "Aplatir légèrement les escalopes entre deux feuilles de papier cuisson, cuire les pommes de terre en robe des champs 20 minutes, les peler et les couper en quartiers; battre les œufs dans une assiette creuse. Préparer à part blancs de poulet.",
+      "apres": "Cuire les pommes de terre en robe des champs 20 minutes, les peler et les couper en quartiers; battre les œufs dans une assiette creuse. Préparer à part blancs de poulet.",
+      "raison": "escalopes de veau retirées"
+    },
+    {
+      "id": "ch-293-cordon-bleu-poulet",
+      "etape": 3,
+      "avant": "Saler et poivrer l’intérieur des escalopes, garnir une moitié d’une tranche de jambon et d’une tranche de fromage pliées, rabattre l’autre moitié et presser les bords; passer chaque cordon-bleu dans la farine, puis l’œuf, puis la chapelure en appuyant bien.",
+      "apres": "Saler et poivrer l’intérieur des blancs de poulet, glisser dans la poche une tranche de jambon et une tranche de fromage pliées et presser les bords; passer chaque cordon-bleu dans la farine, puis l’œuf, puis la chapelure en appuyant bien.",
+      "raison": "escalopes de veau retirées"
+    },
+    {
+      "id": "ch-297-cordon-bleu-celeri",
+      "etape": 1,
+      "avant": "Aplatir légèrement les escalopes entre deux feuilles de papier cuisson, cuire les pommes de terre en robe des champs 20 minutes, les peler et les couper en quartiers; battre les œufs dans une assiette creuse. Préparer à part céleri-rave, noix de muscade râpée.",
+      "apres": "Cuire les pommes de terre en robe des champs 20 minutes, les peler et les couper en quartiers; battre les œufs dans une assiette creuse. Préparer à part céleri-rave, noix de muscade râpée.",
+      "raison": "escalopes de veau retirées"
+    },
+    {
+      "id": "ch-297-cordon-bleu-celeri",
+      "etape": 3,
+      "avant": "Saler et poivrer l’intérieur des escalopes, garnir une moitié d’une tranche de jambon et d’une tranche de fromage pliées, rabattre l’autre moitié et presser les bords; passer chaque cordon-bleu dans la farine, puis l’œuf, puis la chapelure en appuyant bien.",
+      "apres": "Saler et poivrer les tranches de céleri, en garnir une d’une tranche de fromage pliée, couvrir d’une autre tranche et presser les bords; passer chaque cordon-bleu dans la farine, puis l’œuf, puis la chapelure en appuyant bien.",
+      "raison": "veau et jambon retirés"
+    },
+    {
+      "id": "ch-343-riz-casimir-champignons-pois-chiches",
+      "etape": 3,
+      "avant": "Dorer l’émincé ou la garniture principale en deux fois, 2 minutes à feu vif dans le beurre à rôtir, saler et réserver; dans la même poêle, faire suer l’oignon, saupoudrer de curry et de farine, mouiller avec le bouillon puis la crème et laisser épaissir 5 minutes à feu doux.",
+      "apres": "Dorer la garniture principale en deux fois, 2 minutes à feu vif dans le beurre à rôtir, saler et réserver; dans la même poêle, faire suer l’oignon, saupoudrer de curry et de farine, mouiller avec le bouillon puis la crème et laisser épaissir 5 minutes à feu doux.",
+      "raison": "émincé de porc retiré"
+    },
+    {
+      "id": "ch-346-riz-casimir-mangue",
+      "etape": 1,
+      "avant": "Cuire le riz 15 minutes à l’eau salée et le garder au chaud, hacher l’oignon, couper l’ananas en morceaux et la banane en rondelles épaisses. Préparer à part mangue mûre.",
+      "apres": "Cuire le riz 15 minutes à l’eau salée et le garder au chaud, hacher l’oignon, couper la banane en rondelles épaisses. Préparer à part mangue mûre.",
+      "raison": "ananas retiré"
+    },
+    {
+      "id": "ch-347-riz-casimir-coco",
+      "etape": 3,
+      "avant": "Dorer l’émincé ou la garniture principale en deux fois, 2 minutes à feu vif dans le beurre à rôtir, saler et réserver; dans la même poêle, faire suer l’oignon, saupoudrer de curry et de farine, mouiller avec le bouillon puis la crème et laisser épaissir 5 minutes à feu doux.",
+      "apres": "Dorer l’émincé ou la garniture principale en deux fois, 2 minutes à feu vif dans le beurre à rôtir, saler et réserver; dans la même poêle, faire suer l’oignon, saupoudrer de curry et de farine, mouiller avec le bouillon puis le lait de coco et laisser épaissir 5 minutes à feu doux.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "ch-349-riz-casimir-tofu",
+      "etape": 3,
+      "avant": "Dorer l’émincé ou la garniture principale en deux fois, 2 minutes à feu vif dans le beurre à rôtir, saler et réserver; dans la même poêle, faire suer l’oignon, saupoudrer de curry et de farine, mouiller avec le bouillon puis la crème et laisser épaissir 5 minutes à feu doux.",
+      "apres": "Dorer la garniture principale en deux fois, 2 minutes à feu vif dans le beurre à rôtir, saler et réserver; dans la même poêle, faire suer l’oignon, saupoudrer de curry et de farine, mouiller avec le bouillon puis la crème et laisser épaissir 5 minutes à feu doux.",
+      "raison": "émincé de porc retiré"
+    },
+    {
+      "id": "ch-384-polenta-brasato-funghi",
+      "etape": 3,
+      "avant": "Saisir la garniture principale de tous côtés dans l’huile d’olive bien chaude, ajouter les légumes hachés 5 minutes, puis le concentré de tomate; mouiller avec le Merlot, laisser réduire de moitié, ajouter le bouillon, le romarin et le laurier, couvrir et braiser à feu très doux ou au four à 160 °C (2 h 30 pour le bœuf, moins pour les autres versions).",
+      "apres": "Saisir la garniture principale de tous côtés dans l’huile d’olive bien chaude, ajouter les légumes hachés 5 minutes, puis le concentré de tomate; mouiller avec le Merlot, laisser réduire de moitié, ajouter le bouillon de légumes, le romarin et le laurier, couvrir et braiser à feu très doux ou au four à 160 °C (25 minutes pour les champignons).",
+      "raison": "bœuf et bouillon de bœuf retirés"
+    },
+    {
+      "id": "ch-396-schnitzel-celeri",
+      "etape": 1,
+      "avant": "Aplatir les escalopes entre deux feuilles de papier cuisson jusqu’à 5 mm d’épaisseur, les saler et les poivrer; préparer trois assiettes avec la farine, les œufs battus et la chapelure. Préparer à part céleri-rave, jus de citron.",
+      "apres": "Préparer trois assiettes avec la farine, les œufs battus et la chapelure. Préparer à part céleri-rave, jus de citron.",
+      "raison": "escalopes de porc retirées"
+    },
+    {
+      "id": "ch-396-schnitzel-celeri",
+      "etape": 3,
+      "avant": "Passer chaque escalope dans la farine, puis dans l’œuf et enfin dans la chapelure sans trop presser; les dorer dans le beurre à rôtir bien chaud, 2 à 3 minutes par face, en arrosant la panure de matière grasse pour qu’elle gonfle.",
+      "apres": "Passer chaque tranche de céleri dans la farine, puis dans l’œuf et enfin dans la chapelure sans trop presser; les dorer dans le beurre à rôtir bien chaud, 2 à 3 minutes par face, en arrosant la panure de matière grasse pour qu’elle gonfle.",
+      "raison": "escalopes de porc retirées"
+    },
+    {
+      "id": "ch-396-schnitzel-celeri",
+      "etape": 4,
+      "avant": "Égoutter les escalopes sur du papier absorbant quelques secondes et couper le citron en quartiers.",
+      "apres": "Égoutter les tranches de céleri sur du papier absorbant quelques secondes et couper le citron en quartiers.",
+      "raison": "escalopes de porc retirées"
+    },
+    {
+      "id": "ch-405-fondue-tomates",
+      "etape": 1,
+      "avant": "Couper le pain en cubes de 2 à 3 cm en laissant à chacun un côté de croûte, peler la gousse d’ail et la couper en deux, délayer la fécule dans le kirsch. Râper grossièrement ou couper en petits dés mélange fromage à fondue moitié-moitié, tomates pelées concassées, oignon, pommes de terre à chair ferme.",
+      "apres": "Peler la gousse d’ail et la couper en deux, délayer la fécule dans le kirsch. Râper grossièrement ou couper en petits dés mélange fromage à fondue moitié-moitié, tomates pelées concassées, oignon, pommes de terre à chair ferme.",
+      "raison": "pain retiré"
+    },
+    {
+      "id": "ch-405-fondue-tomates",
+      "etape": 6,
+      "avant": "Poser le caquelon sur le réchaud réglé à feu doux et servir la fondue aux tomates aussitôt avec le pain ou les accompagnements prévus; chacun remue en trempant sa fourchette pour éviter que le fromage ne se sépare.",
+      "apres": "Poser le caquelon sur le réchaud réglé à feu doux et servir la fondue aux tomates aussitôt avec les pommes de terre; chacun remue en trempant sa fourchette pour éviter que le fromage ne se sépare.",
+      "raison": "pain retiré"
+    },
+    {
+      "id": "ch-408-fondue-sans-alcool",
+      "etape": 1,
+      "avant": "Couper le pain en cubes de 2 à 3 cm en laissant à chacun un côté de croûte, peler la gousse d’ail et la couper en deux, délayer la fécule dans le kirsch. Râper grossièrement ou couper en petits dés mélange fromage à fondue moitié-moitié, jus de raisin blanc, jus de citron, eau chaude.",
+      "apres": "Couper le pain en cubes de 2 à 3 cm en laissant à chacun un côté de croûte, peler la gousse d’ail et la couper en deux, délayer la fécule dans un peu d’eau froide. Râper grossièrement ou couper en petits dés mélange fromage à fondue moitié-moitié, jus de raisin blanc, jus de citron, eau chaude.",
+      "raison": "kirsch retiré"
+    },
+    {
+      "id": "ch-408-fondue-sans-alcool",
+      "etape": 4,
+      "avant": "Verser le kirsch à la fécule en remuant, laisser épaissir une minute à petits frémissements jusqu’à ce que la fondue nappe la cuillère, puis assaisonner de poivre et de muscade.",
+      "apres": "Verser la fécule délayée en remuant, laisser épaissir une minute à petits frémissements jusqu’à ce que la fondue nappe la cuillère, puis assaisonner de poivre et de muscade.",
+      "raison": "kirsch retiré"
+    },
+    {
+      "id": "ch-410-fondue-pommes-de-terre-poires",
+      "etape": 1,
+      "avant": "Couper le pain en cubes de 2 à 3 cm en laissant à chacun un côté de croûte, peler la gousse d’ail et la couper en deux, délayer la fécule dans le kirsch. Râper grossièrement ou couper en petits dés mélange fromage à fondue moitié-moitié, petites pommes de terre fermes, poires.",
+      "apres": "Peler la gousse d’ail et la couper en deux, délayer la fécule dans le kirsch. Râper grossièrement ou couper en petits dés mélange fromage à fondue moitié-moitié, petites pommes de terre fermes, poires.",
+      "raison": "pain retiré"
+    },
+    {
+      "id": "ch-410-fondue-pommes-de-terre-poires",
+      "etape": 6,
+      "avant": "Poser le caquelon sur le réchaud réglé à feu doux et servir la fondue avec pommes de terre et poires aussitôt avec le pain ou les accompagnements prévus; chacun remue en trempant sa fourchette pour éviter que le fromage ne se sépare.",
+      "apres": "Poser le caquelon sur le réchaud réglé à feu doux et servir la fondue avec pommes de terre et poires aussitôt avec les accompagnements prévus; chacun remue en trempant sa fourchette pour éviter que le fromage ne se sépare.",
+      "raison": "pain retiré"
+    },
+    {
+      "id": "ch-465-minestrone-legumes-hiver",
+      "etape": 1,
+      "avant": "Peler et tailler oignon, carottes, céleri, pommes de terre et courgette en dés de 1 cm, émincer le poireau. Préparer chou de Milan, courge.",
+      "apres": "Peler et tailler oignon, carottes, céleri et pommes de terre en dés de 1 cm, émincer le poireau. Préparer chou de Milan, courge.",
+      "raison": "courgette retirée"
+    },
+    {
+      "id": "ch-465-minestrone-legumes-hiver",
+      "etape": 3,
+      "avant": "Faire suer l’oignon, le poireau, les carottes et le céleri 10 minutes dans l’huile d’olive à feu doux, ajouter les pommes de terre et les tomates, mouiller avec le bouillon et laisser mijoter à couvert 30 minutes; ajouter la courgette et poursuivre 15 minutes.",
+      "apres": "Faire suer l’oignon, le poireau, les carottes et le céleri 10 minutes dans l’huile d’olive à feu doux, ajouter les pommes de terre, la courge, le chou et les tomates, mouiller avec le bouillon et laisser mijoter à couvert 45 minutes.",
+      "raison": "courgette retirée"
+    },
+    {
+      "id": "ch-468-minestrone-chataignes",
+      "etape": 1,
+      "avant": "Peler et tailler oignon, carottes, céleri, pommes de terre et courgette en dés de 1 cm, émincer le poireau. Préparer châtaignes cuites épluchées, romarin.",
+      "apres": "Peler et tailler oignon, carottes, céleri et pommes de terre en dés de 1 cm, émincer le poireau. Préparer châtaignes cuites épluchées, romarin.",
+      "raison": "courgette retirée"
+    },
+    {
+      "id": "ch-468-minestrone-chataignes",
+      "etape": 3,
+      "avant": "Faire suer l’oignon, le poireau, les carottes et le céleri 10 minutes dans l’huile d’olive à feu doux, ajouter les pommes de terre et les tomates, mouiller avec le bouillon et laisser mijoter à couvert 30 minutes; ajouter la courgette et poursuivre 15 minutes.",
+      "apres": "Faire suer l’oignon, le poireau, les carottes et le céleri 10 minutes dans l’huile d’olive à feu doux, ajouter les pommes de terre, les châtaignes, le romarin et les tomates, mouiller avec le bouillon et laisser mijoter à couvert 45 minutes.",
+      "raison": "courgette retirée"
+    },
+    {
+      "id": "ch-474-soupe-chalet-vacherin",
+      "etape": 6,
+      "avant": "Mettre le Gruyère râpé au fond des assiettes creuses, verser la soupe de chalet au Vacherin brûlante par-dessus et servir avec du pain.",
+      "apres": "Mettre les dés de Vacherin au fond des assiettes creuses, verser la soupe de chalet au Vacherin brûlante par-dessus et servir avec du pain.",
+      "raison": "Gruyère retiré"
+    },
+    {
+      "id": "ch-477-soupe-chalet-courge",
+      "etape": 1,
+      "avant": "Émincer l’oignon et le poireau, peler et couper les carottes en rondelles et les pommes de terre en dés de 1,5 cm. Préparer courge (butternut ou potiron).",
+      "apres": "Émincer l’oignon et le poireau, couper les pommes de terre en dés de 1,5 cm. Préparer courge (butternut ou potiron).",
+      "raison": "carottes retirées"
+    },
+    {
+      "id": "ch-477-soupe-chalet-courge",
+      "etape": 3,
+      "avant": "Faire suer l’oignon et le poireau 5 minutes dans le beurre, ajouter carottes et pommes de terre, mouiller avec l’eau salée et cuire 15 minutes à couvert; verser le lait et poursuivre 10 minutes à feu doux sans laisser bouillir.",
+      "apres": "Faire suer l’oignon et le poireau 5 minutes dans le beurre, ajouter courge et pommes de terre, mouiller avec l’eau salée et cuire 15 minutes à couvert; verser le lait et poursuivre 10 minutes à feu doux sans laisser bouillir.",
+      "raison": "carottes retirées"
+    },
+    {
+      "id": "ch-528-gratin-cardons-vacherin",
+      "etape": 4,
+      "avant": "Préparer une béchamel avec le beurre, la farine de blé et le lait, cuire 5 minutes en fouettant, assaisonner de muscade, sel et poivre; ranger les cardons dans un plat beurré, napper de béchamel, parsemer de Gruyère et gratiner 25 minutes au four à 200 °C.",
+      "apres": "Préparer une béchamel avec le beurre, la farine de blé et le lait, cuire 5 minutes en fouettant, assaisonner de muscade, sel et poivre; ranger les cardons dans un plat beurré, napper de béchamel, couvrir de Vacherin et gratiner 25 minutes au four à 200 °C.",
+      "raison": "Gruyère retiré"
+    },
+    {
+      "id": "ch-536-wurstsalat-kartoffeln",
+      "etape": 6,
+      "avant": "Servir la salade de cervelas aux pommes de terre bien fraîche, avec des tranches de pain bis et, en été, un verre de cidre ou de bière.",
+      "apres": "Servir la salade de cervelas aux pommes de terre bien fraîche, avec, en été, un verre de cidre ou de bière.",
+      "raison": "pain bis retiré"
+    },
+    {
+      "id": "ch-560-nuesslisalat-kartoffeln",
+      "etape": 3,
+      "avant": "Fouetter le vinaigre de cidre, la moutarde, l’échalote, le sel et le poivre, puis l’huile de colza en filet; griller le pain bis en tranches 4 minutes au grille-pain ou au four.",
+      "apres": "Fouetter le vinaigre de cidre, la moutarde, l’échalote, le sel et le poivre, puis l’huile de colza en filet.",
+      "raison": "pain bis retiré"
+    },
+    {
+      "id": "ch-560-nuesslisalat-kartoffeln",
+      "etape": 6,
+      "avant": "Servir la salade de doucette aux pommes de terre tièdes aussitôt, avec le pain bis grillé, en souper léger d’hiver.",
+      "apres": "Servir la salade de doucette aux pommes de terre tièdes aussitôt, en souper léger d’hiver.",
+      "raison": "pain bis retiré"
+    },
+    {
+      "id": "ch-568-felchen-reis",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C, peler les pommes de terre et les couper en morceaux réguliers, ciseler les échalotes et le persil, vérifier les filets du bout des doigts pour retirer les arêtes. Préparer riz long, ciboulette.",
+      "apres": "Préchauffer le four à 200 °C, ciseler les échalotes et le persil, vérifier les filets du bout des doigts pour retirer les arêtes. Préparer riz long, ciboulette.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ch-568-felchen-reis",
+      "etape": 3,
+      "avant": "Cuire les pommes de terre 20 minutes à la vapeur ou à l’eau salée. Beurrer un plat à four avec la moitié du beurre, y répartir les échalotes, poser les filets côté peau dessous, saler, poivrer, arroser de Chasselas et du jus d’un demi-citron, parsemer du reste du beurre en noisettes et enfourner 10 à 12 minutes.",
+      "apres": "Beurrer un plat à four avec la moitié du beurre, y répartir les échalotes, poser les filets côté peau dessous, saler, poivrer, arroser de Chasselas et du jus d’un demi-citron, parsemer du reste du beurre en noisettes et enfourner 10 à 12 minutes.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ch-568-felchen-reis",
+      "etape": 4,
+      "avant": "Vérifier que la chair se détache en lamelles nacrées, arroser les filets de leur jus de cuisson et parsemer de persil ciselé; rouler les pommes de terre dans le persil restant.",
+      "apres": "Vérifier que la chair se détache en lamelles nacrées, arroser les filets de leur jus de cuisson et parsemer de persil ciselé; parsemer le riz du persil restant.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ch-568-felchen-reis",
+      "etape": 6,
+      "avant": "Servir la féra du lac au four avec riz aux herbes aussitôt, avec les pommes de terre persillées et des quartiers de citron.",
+      "apres": "Servir la féra du lac au four avec riz aux herbes aussitôt, avec des quartiers de citron.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "ch-576-kartoffelgratin-raclette",
+      "etape": 4,
+      "avant": "Parsemer de Gruyère et cuire 50 minutes au four jusqu’à ce que la pointe d’un couteau traverse les pommes de terre sans résistance et que le dessus soit bien doré.",
+      "apres": "Enfourner et cuire 50 minutes au four jusqu’à ce que la pointe d’un couteau traverse les pommes de terre sans résistance et que le dessus soit bien doré.",
+      "raison": "Gruyère retiré"
+    },
+    {
+      "id": "ch-613-laeckerli-noisettes",
+      "etape": 1,
+      "avant": "Chauffer le miel avec le sucre sans faire bouillir jusqu’à dissolution, retirer du feu et ajouter les amandes, les écorces confites hachées et les épices. Préparer noisettes hachées.",
+      "apres": "Chauffer le miel avec le sucre sans faire bouillir jusqu’à dissolution, retirer du feu et ajouter les écorces confites hachées et les épices. Préparer noisettes hachées.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ch-614-laeckerli-jus-pomme",
+      "etape": 3,
+      "avant": "Incorporer le kirsch, puis la farine tamisée avec la levure, et pétrir rapidement une pâte ferme et collante; l’abaisser sur 8 mm sur une plaque couverte de papier cuisson et laisser reposer la pâte des Leckerli au jus de pomme une nuit à couvert, au frais.",
+      "apres": "Incorporer le jus de pomme, puis la farine tamisée avec la levure, et pétrir rapidement une pâte ferme et collante; l’abaisser sur 8 mm sur une plaque couverte de papier cuisson et laisser reposer la pâte des Leckerli au jus de pomme une nuit à couvert, au frais.",
+      "raison": "kirsch retiré"
+    },
+    {
+      "id": "ch-620-laeckerli-noix",
+      "etape": 1,
+      "avant": "Chauffer le miel avec le sucre sans faire bouillir jusqu’à dissolution, retirer du feu et ajouter les amandes, les écorces confites hachées et les épices. Préparer cerneaux de noix hachés.",
+      "apres": "Chauffer le miel avec le sucre sans faire bouillir jusqu’à dissolution, retirer du feu et ajouter les écorces confites hachées et les épices. Préparer cerneaux de noix hachés.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ch-621-mailaenderli-orange",
+      "etape": 1,
+      "avant": "Travailler le beurre mou avec le sucre et le sel jusqu’à ce que le mélange blanchisse, ajouter les œufs un à un puis le zeste du citron. Préparer orange non traitée.",
+      "apres": "Travailler le beurre mou avec le sucre et le sel jusqu’à ce que le mélange blanchisse, ajouter les œufs un à un puis le zeste de l’orange. Préparer orange non traitée.",
+      "raison": "citron retiré"
+    },
+    {
+      "id": "ch-641-rueblitorte-noisettes",
+      "etape": 3,
+      "avant": "Fouetter les jaunes avec le sucre et le zeste de citron jusqu’à ce qu’ils blanchissent, ajouter un peu de jus de citron, les carottes, les amandes, puis la farine et la levure; incorporer délicatement les blancs montés en neige ferme et verser la pâte du gâteau aux carottes aux noisettes dans le moule.",
+      "apres": "Fouetter les jaunes avec le sucre et le zeste de citron jusqu’à ce qu’ils blanchissent, ajouter un peu de jus de citron, les carottes, les noisettes, puis la farine et la levure; incorporer délicatement les blancs montés en neige ferme et verser la pâte du gâteau aux carottes aux noisettes dans le moule.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "ch-642-rueblitorte-sans-gluten",
+      "etape": 3,
+      "avant": "Fouetter les jaunes avec le sucre et le zeste de citron jusqu’à ce qu’ils blanchissent, ajouter un peu de jus de citron, les carottes, les amandes, puis la farine et la levure; incorporer délicatement les blancs montés en neige ferme et verser la pâte du gâteau aux carottes sans gluten dans le moule.",
+      "apres": "Fouetter les jaunes avec le sucre et le zeste de citron jusqu’à ce qu’ils blanchissent, ajouter un peu de jus de citron, les carottes, les amandes, puis la fécule de maïs et la levure; incorporer délicatement les blancs montés en neige ferme et verser la pâte du gâteau aux carottes sans gluten dans le moule.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "ch-646-rueblitorte-orange",
+      "etape": 3,
+      "avant": "Fouetter les jaunes avec le sucre et le zeste de citron jusqu’à ce qu’ils blanchissent, ajouter un peu de jus de citron, les carottes, les amandes, puis la farine et la levure; incorporer délicatement les blancs montés en neige ferme et verser la pâte du gâteau aux carottes à l’orange dans le moule.",
+      "apres": "Fouetter les jaunes avec le sucre et le zeste d’orange jusqu’à ce qu’ils blanchissent, ajouter un peu de jus d’orange, les carottes, les amandes, puis la farine et la levure; incorporer délicatement les blancs montés en neige ferme et verser la pâte du gâteau aux carottes à l’orange dans le moule.",
+      "raison": "citron retiré"
+    },
+    {
+      "id": "ch-650-rueblitorte-chocolat",
+      "etape": 4,
+      "avant": "Cuire quarante-cinq à cinquante minutes à 180 °C, puis laisser refroidir complètement; délayer le sucre glace avec le liquide prévu pour obtenir un glaçage épais, en napper le dessus et poser les carottes en massepain.",
+      "apres": "Cuire quarante-cinq à cinquante minutes à 180 °C, puis laisser refroidir complètement; napper le dessus de la ganache et poser les carottes en massepain.",
+      "raison": "sucre glace et kirsch retirés"
+    },
+    {
+      "id": "ch-650-rueblitorte-chocolat",
+      "etape": 6,
+      "avant": "Laisser prendre le glaçage une heure, puis couper le gâteau aux carottes argovien nappé de chocolat en douze parts pour le goûter ou l’anniversaire.",
+      "apres": "Laisser prendre la ganache une heure, puis couper le gâteau aux carottes argovien nappé de chocolat en douze parts pour le goûter ou l’anniversaire.",
+      "raison": "glaçage au sucre glace retiré"
+    },
+    {
+      "id": "ch-654-apfelkuechlein-sucre-vanille",
+      "etape": 4,
+      "avant": "Égoutter les beignets sur du papier absorbant et les rouler aussitôt dans le sucre restant, mélangé à la cannelle ou au parfum prévu.",
+      "apres": "Égoutter les beignets sur du papier absorbant et les rouler aussitôt dans le sucre restant, mélangé au sucre vanillé.",
+      "raison": "cannelle retirée"
+    },
+    {
+      "id": "ch-687-amaretti-amaretto",
+      "etape": 1,
+      "avant": "Mélanger les amandes moulues avec le sucre. Battre les blancs avec le sel jusqu’à ce qu’ils moussent sans être fermes, ajouter l’arôme d’amande amère. Préparer liqueur d’amaretto.",
+      "apres": "Mélanger les amandes moulues avec le sucre. Battre les blancs avec le sel jusqu’à ce qu’ils moussent sans être fermes, ajouter la liqueur d’amaretto. Préparer liqueur d’amaretto.",
+      "raison": "arôme d’amande amère retiré"
+    },
+    {
+      "id": "ch-692-linzertorte-groseilles",
+      "etape": 4,
+      "avant": "Cuire quarante à quarante-cinq minutes à 180 °C dans le bas du four, jusqu’à ce que le treillis soit bien doré et que la confiture bouillonne sur les bords.",
+      "apres": "Cuire quarante à quarante-cinq minutes à 180 °C dans le bas du four, jusqu’à ce que le treillis soit bien doré et que la gelée bouillonne sur les bords.",
+      "raison": "confiture de framboises retirée"
+    },
+    {
+      "id": "ch-716-vermicelles-sans-alcool",
+      "etape": 2,
+      "avant": "Cuire les marrons à couvert 25 minutes à feu doux en remuant de temps en temps, jusqu’à ce qu’ils s’écrasent facilement et aient absorbé presque tout le lait. Les mixer finement avec le sucre et le beurre, passer la purée au tamis pour qu’elle soit parfaitement lisse, incorporer le kirsch et laisser refroidir 30 minutes.",
+      "apres": "Cuire les marrons à couvert 25 minutes à feu doux en remuant de temps en temps, jusqu’à ce qu’ils s’écrasent facilement et aient absorbé presque tout le lait. Les mixer finement avec le sucre et le beurre, passer la purée au tamis pour qu’elle soit parfaitement lisse, incorporer le jus d’orange et laisser refroidir 30 minutes.",
+      "raison": "kirsch retiré"
+    },
+    {
+      "id": "ch-722-zuger-kirschtorte-sans-alcool",
+      "etape": 3,
+      "avant": "Japonais : monter les blancs en neige ferme avec 150 g de sucre, incorporer les amandes moulues, étaler en deux disques et cuire 30 minutes à 150 °C. Biscuit : fouetter les œufs avec 80 g de sucre jusqu’à ce qu’ils blanchissent et triplent de volume, incorporer farine et fécule tamisées, cuire dans une forme de 24 cm 20 minutes à 180 °C. Sirop : faire bouillir l’eau avec 30 g de sucre, laisser refroidir et ajouter 1 dl de kirsch (ou son remplaçant).",
+      "apres": "Japonais : monter les blancs en neige ferme avec 150 g de sucre, incorporer les amandes moulues, étaler en deux disques et cuire 30 minutes à 150 °C. Biscuit : fouetter les œufs avec 80 g de sucre jusqu’à ce qu’ils blanchissent et triplent de volume, incorporer farine et fécule tamisées, cuire dans une forme de 24 cm 20 minutes à 180 °C. Sirop : faire bouillir l’eau avec 30 g de sucre, laisser refroidir et ajouter 1 dl de sirop de cerises relevé de jus de citron.",
+      "raison": "kirsch retiré"
+    },
+    {
+      "id": "ch-722-zuger-kirschtorte-sans-alcool",
+      "etape": 4,
+      "avant": "Battre le beurre mou avec le sucre glace (en garder 2 cuillerées) et les jaunes jusqu’à une crème mousseuse, parfumée avec le reste du kirsch. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les amandes grillées sur le bord et réfrigérer 3 heures.",
+      "apres": "Battre le beurre mou avec le sucre glace (en garder 2 cuillerées) et les jaunes jusqu’à une crème mousseuse, parfumée avec le reste du sirop de cerises. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les amandes grillées sur le bord et réfrigérer 3 heures.",
+      "raison": "kirsch retiré"
+    },
+    {
+      "id": "ch-725-zuger-kirschtorte-noisettes",
+      "etape": 1,
+      "avant": "Sortir le beurre 1 heure à l’avance, préchauffer le four à 150 °C et tracer deux cercles de 24 cm sur deux papiers cuisson posés sur plaques. Griller les amandes effilées à sec jusqu’à ce qu’elles soient dorées. Préparer à part noisettes moulues, noisettes hachées.",
+      "apres": "Sortir le beurre 1 heure à l’avance, préchauffer le four à 150 °C et tracer deux cercles de 24 cm sur deux papiers cuisson posés sur plaques. Griller les noisettes hachées à sec jusqu’à ce qu’elles soient dorées. Préparer à part noisettes moulues, noisettes hachées.",
+      "raison": "amandes effilées retirées"
+    },
+    {
+      "id": "ch-725-zuger-kirschtorte-noisettes",
+      "etape": 3,
+      "avant": "Japonais : monter les blancs en neige ferme avec 150 g de sucre, incorporer les amandes moulues, étaler en deux disques et cuire 30 minutes à 150 °C. Biscuit : fouetter les œufs avec 80 g de sucre jusqu’à ce qu’ils blanchissent et triplent de volume, incorporer farine et fécule tamisées, cuire dans une forme de 24 cm 20 minutes à 180 °C. Sirop : faire bouillir l’eau avec 30 g de sucre, laisser refroidir et ajouter 1 dl de kirsch (ou son remplaçant).",
+      "apres": "Japonais : monter les blancs en neige ferme avec 150 g de sucre, incorporer les noisettes moulues, étaler en deux disques et cuire 30 minutes à 150 °C. Biscuit : fouetter les œufs avec 80 g de sucre jusqu’à ce qu’ils blanchissent et triplent de volume, incorporer farine et fécule tamisées, cuire dans une forme de 24 cm 20 minutes à 180 °C. Sirop : faire bouillir l’eau avec 30 g de sucre, laisser refroidir et ajouter 1 dl de kirsch (ou son remplaçant).",
+      "raison": "amandes moulues retirées"
+    },
+    {
+      "id": "ch-725-zuger-kirschtorte-noisettes",
+      "etape": 4,
+      "avant": "Battre le beurre mou avec le sucre glace (en garder 2 cuillerées) et les jaunes jusqu’à une crème mousseuse, parfumée avec le reste du kirsch. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les amandes grillées sur le bord et réfrigérer 3 heures.",
+      "apres": "Battre le beurre mou avec le sucre glace (en garder 2 cuillerées) et les jaunes jusqu’à une crème mousseuse, parfumée avec le reste du kirsch. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les noisettes grillées sur le bord et réfrigérer 3 heures.",
+      "raison": "amandes effilées retirées"
+    },
+    {
+      "id": "ch-726-zuger-kirschtorte-chantilly",
+      "etape": 1,
+      "avant": "Sortir le beurre 1 heure à l’avance, préchauffer le four à 150 °C et tracer deux cercles de 24 cm sur deux papiers cuisson posés sur plaques. Griller les amandes effilées à sec jusqu’à ce qu’elles soient dorées. Préparer à part crème entière, sucre vanillé.",
+      "apres": "Préchauffer le four à 150 °C et tracer deux cercles de 24 cm sur deux papiers cuisson posés sur plaques. Griller les amandes effilées à sec jusqu’à ce qu’elles soient dorées. Préparer à part crème entière, sucre vanillé.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "ch-726-zuger-kirschtorte-chantilly",
+      "etape": 4,
+      "avant": "Battre le beurre mou avec le sucre glace (en garder 2 cuillerées) et les jaunes jusqu’à une crème mousseuse, parfumée avec le reste du kirsch. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les amandes grillées sur le bord et réfrigérer 3 heures.",
+      "apres": "Monter la crème en chantilly ferme avec le sucre glace (en garder 2 cuillerées) et le sucre vanillé, parfumée avec le reste du kirsch. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les amandes grillées sur le bord et réfrigérer 3 heures.",
+      "raison": "beurre et jaunes retirés"
+    },
+    {
+      "id": "ch-730-zuger-kirschtorte-creme-meringuee",
+      "etape": 4,
+      "avant": "Battre le beurre mou avec le sucre glace (en garder 2 cuillerées) et les jaunes jusqu’à une crème mousseuse, parfumée avec le reste du kirsch. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les amandes grillées sur le bord et réfrigérer 3 heures.",
+      "apres": "Battre la crème au beurre meringuée avec le sucre glace (en garder 2 cuillerées) et la parfumer avec le reste du kirsch. Poser un japonais, le tartiner de crème, poser le biscuit, l’imbiber généreusement de sirop, tartiner à nouveau et couvrir du second japonais; masquer le tour et le dessus de crème, coller les amandes grillées sur le bord et réfrigérer 3 heures.",
+      "raison": "jaunes d’œufs retirés (crème au beurre meringuée, sucre glace conservé)"
+    },
+    {
+      "id": "ch-733-nusstorte-noisettes",
+      "etape": 1,
+      "avant": "Travailler rapidement le beurre froid en dés avec 150 g de sucre, le sel, l’œuf et la farine jusqu’à une pâte lisse, la diviser en deux tiers et un tiers, filmer et réfrigérer 30 minutes. Hacher grossièrement les noix et chauffer la crème. Préparer à part noisettes entières.",
+      "apres": "Travailler rapidement le beurre froid en dés avec 150 g de sucre, le sel, l’œuf et la farine jusqu’à une pâte lisse, la diviser en deux tiers et un tiers, filmer et réfrigérer 30 minutes. Chauffer la crème. Préparer à part noisettes entières.",
+      "raison": "noix retirées"
+    },
+    {
+      "id": "ch-733-nusstorte-noisettes",
+      "etape": 3,
+      "avant": "Faire fondre le reste du sucre à sec dans une casserole à fond épais jusqu’à un caramel blond foncé, y ajouter les noix et les enrober 1 minute, verser la crème chaude en remuant et cuire 3 minutes jusqu’à une masse nappante; laisser tiédir 20 minutes.",
+      "apres": "Faire fondre le reste du sucre à sec dans une casserole à fond épais jusqu’à un caramel blond foncé, y ajouter les noisettes et les enrober 1 minute, verser la crème chaude en remuant et cuire 3 minutes jusqu’à une masse nappante; laisser tiédir 20 minutes.",
+      "raison": "noix retirées"
+    },
+    {
+      "id": "ch-778-tarte-vin-cuit-sans-oeuf",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 3 mm, en foncer une plaque à gâteau de 28 cm graissée et piquer le fond. Fouetter le vin cuit avec la crème, le sucre, la fécule et l’œuf jusqu’à un appareil lisse et brun clair, puis le verser sur la pâte.",
+      "apres": "Abaisser la pâte à 3 mm, en foncer une plaque à gâteau de 28 cm graissée et piquer le fond. Fouetter le vin cuit avec la crème, le sucre et la fécule jusqu’à un appareil lisse et brun clair, puis le verser sur la pâte.",
+      "raison": "œuf retiré"
+    },
+    {
+      "id": "ch-779-tarte-vin-cuit-raisinee-pommes",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 3 mm, en foncer une plaque à gâteau de 28 cm graissée et piquer le fond. Fouetter le vin cuit avec la crème, le sucre, la fécule et l’œuf jusqu’à un appareil lisse et brun clair, puis le verser sur la pâte.",
+      "apres": "Abaisser la pâte à 3 mm, en foncer une plaque à gâteau de 28 cm graissée et piquer le fond. Fouetter la raisinée de pommes avec la crème, le sucre, la fécule et l’œuf jusqu’à un appareil lisse et brun clair, puis le verser sur la pâte.",
+      "raison": "vin cuit de poires retiré"
+    },
+    {
+      "id": "ch-780-tarte-vin-cuit-lait",
+      "etape": 3,
+      "avant": "Abaisser la pâte à 3 mm, en foncer une plaque à gâteau de 28 cm graissée et piquer le fond. Fouetter le vin cuit avec la crème, le sucre, la fécule et l’œuf jusqu’à un appareil lisse et brun clair, puis le verser sur la pâte.",
+      "apres": "Abaisser la pâte à 3 mm, en foncer une plaque à gâteau de 28 cm graissée et piquer le fond. Fouetter le vin cuit avec le lait, le sucre, la fécule et l’œuf jusqu’à un appareil lisse et brun clair, puis le verser sur la pâte.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "ch-797-fondue-chocolat-fraises",
+      "etape": 1,
+      "avant": "Peler les bananes et les couper en tronçons de 2 cm, couper pommes et poires en quartiers puis en gros dés et les arroser aussitôt de jus de citron; peler les mandarines et séparer les quartiers. Préparer à part chocolat noir, fraises.",
+      "apres": "Peler les bananes et les couper en tronçons de 2 cm, couper pommes et poires en quartiers puis en gros dés et les arroser aussitôt de jus de citron. Préparer à part chocolat noir, fraises.",
+      "raison": "mandarines retirées"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "ch-013-zopf-epeautre",
+      "raison": "La farine d’épeautre remplace la farine à tresse ; les étapes parlent de « la farine » de façon générique et l’œuf de dorure est toujours présent."
+    },
+    {
+      "id": "ch-283-risotto-merlot",
+      "raison": "« Déglacer au vin » désigne le merlot, présent ; le vin blanc n’est plus nommé."
+    },
+    {
+      "id": "ch-294-cordon-bleu-gruyere",
+      "raison": "« Fromage » désigne le Gruyère, présent ; l’Emmentaler n’est cité que dans l’étape de remplacement."
+    },
+    {
+      "id": "ch-382-polenta-brasato-spezzatino",
+      "raison": "La viande reste du bœuf (ragoût de bœuf) et les étapes parlent de « garniture principale »."
+    },
+    {
+      "id": "ch-383-polenta-brasato-luganighe",
+      "raison": "Étapes génériques (« garniture principale ») ; la durée pour le bœuf est une simple indication conditionnelle, pas une utilisation."
+    },
+    {
+      "id": "ch-385-polenta-brasato-coniglio",
+      "raison": "Étapes génériques (« garniture principale ») ; la durée pour le bœuf est une simple indication conditionnelle, pas une utilisation."
+    },
+    {
+      "id": "ch-390-polenta-brasato-ossibuchi",
+      "raison": "Étapes génériques (« garniture principale ») ; la durée pour le bœuf est une simple indication conditionnelle, pas une utilisation."
+    },
+    {
+      "id": "ch-631-spitzbuebe-groseilles",
+      "raison": "« Biscuits à la confiture de groseilles » est le nom du plat ; les étapes parlent de « garniture » générique."
+    },
+    {
+      "id": "ch-634-spitzbuebe-coings",
+      "raison": "« Biscuits à la confiture de coings » est le nom du plat ; les étapes parlent de « garniture » générique."
+    }
+  ],
+  "relecture": {
+    "modifiees": 2,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "ch-410 étape 6 : répétition « avec les pommes de terre et les poires » remplacée par « avec les accompagnements prévus » (pain retiré). ch-730 étape 4 : le sucre glace n’était plus incorporé à la crème ; il est battu avec la crème au beurre meringuée, sans jaunes. Autres corrections et 9 fiches inchangées vérifiées : aucune autre étape ne cite d’ingrédient retiré (hors étapes de remplacement et noms de plats)."
+  }
+}

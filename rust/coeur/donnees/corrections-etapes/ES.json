@@ -1,0 +1,838 @@
+{
+  "pays": "ES",
+  "corrections": [
+    {
+      "id": "es-003-tostada-mantequilla-mermelada",
+      "etape": 3,
+      "avant": "Arroser aussitôt les tranches chaudes d’un filet d’huile d’olive et saler légèrement pour que l’huile pénètre la mie encore tiède.",
+      "apres": "Saler aussitôt très légèrement les tranches chaudes, pendant que la mie est encore tiède.",
+      "raison": "huile d’olive retirée (remplacée par le beurre)"
+    },
+    {
+      "id": "es-009-tostada-manteca-colora",
+      "etape": 3,
+      "avant": "Arroser aussitôt les tranches chaudes d’un filet d’huile d’olive et saler légèrement pour que l’huile pénètre la mie encore tiède.",
+      "apres": "Saler aussitôt très légèrement les tranches chaudes, pendant que la mie est encore tiède.",
+      "raison": "huile d’olive retirée (remplacée par la manteca colorá)"
+    },
+    {
+      "id": "es-010-tostada-mantequilla-miel",
+      "etape": 3,
+      "avant": "Arroser aussitôt les tranches chaudes d’un filet d’huile d’olive et saler légèrement pour que l’huile pénètre la mie encore tiède.",
+      "apres": "Saler aussitôt très légèrement les tranches chaudes, pendant que la mie est encore tiède.",
+      "raison": "huile d’olive retirée (remplacée par le beurre)"
+    },
+    {
+      "id": "es-011-churros-azucar",
+      "etape": 1,
+      "avant": "Délayer la fécule dans un peu de lait froid, chauffer le reste du lait avec le chocolat haché, ajouter la fécule et cuire en fouettant jusqu’à épaississement; réserver au chaud. Préparer à part sucre en poudre, café moulu.",
+      "apres": "Chauffer le lait sans le faire bouillir et le réserver au chaud. Préparer à part sucre en poudre, café moulu.",
+      "raison": "chocolat et fécule retirés"
+    },
+    {
+      "id": "es-011-churros-azucar",
+      "etape": 6,
+      "avant": "Servir les churros au sucre et café au lait brûlants, avec les tasses de chocolat épais pour les tremper.",
+      "apres": "Servir les churros au sucre et café au lait brûlants, avec les tasses de café au lait pour les tremper.",
+      "raison": "chocolat retiré"
+    },
+    {
+      "id": "es-022-magdalenas-naranja",
+      "etape": 1,
+      "avant": "Prélever le zeste du citron, sortir les œufs à l’avance et disposer 12 caissettes en papier dans une plaque à muffins. Préparer à part orange non traitée, jus d’orange.",
+      "apres": "Prélever le zeste de l’orange, sortir les œufs à l’avance et disposer 12 caissettes en papier dans une plaque à muffins. Préparer à part orange non traitée, jus d’orange.",
+      "raison": "citron retiré"
+    },
+    {
+      "id": "es-024-magdalenas-yogur",
+      "etape": 3,
+      "avant": "Fouetter les œufs et le sucre 5 minutes jusqu’à ce qu’ils blanchissent, verser l’huile et le lait en filet, ajouter le zeste puis la farine tamisée avec la levure et le sel; couvrir la pâte et la laisser 1 heure au réfrigérateur.",
+      "apres": "Fouetter les œufs et le sucre 5 minutes jusqu’à ce qu’ils blanchissent, verser en filet l’huile fouettée avec le yaourt, ajouter le zeste puis la farine tamisée avec la levure et le sel; couvrir la pâte et la laisser 1 heure au réfrigérateur.",
+      "raison": "lait retiré (remplacé par le yaourt)"
+    },
+    {
+      "id": "es-031-bizcocho-yogur",
+      "etape": 3,
+      "avant": "Fouetter les œufs et le sucre jusqu’à ce qu’ils doublent de volume, ajouter l’huile, le lait et le zeste, puis incorporer délicatement la farine tamisée avec la levure.",
+      "apres": "Fouetter les œufs et le sucre jusqu’à ce qu’ils doublent de volume, ajouter l’huile, le yaourt et le zeste, puis incorporer délicatement la farine tamisée avec la levure.",
+      "raison": "lait retiré (remplacé par le yaourt)"
+    },
+    {
+      "id": "es-032-bizcocho-naranja",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C, graisser et fariner un moule à cake de 26 cm, prélever le zeste du citron. Préparer à part oranges non traitées.",
+      "apres": "Préchauffer le four à 180 °C, graisser et fariner un moule à cake de 26 cm. Préparer à part oranges non traitées.",
+      "raison": "citron retiré"
+    },
+    {
+      "id": "es-040-bizcocho-queso",
+      "etape": 3,
+      "avant": "Fouetter les œufs et le sucre jusqu’à ce qu’ils doublent de volume, ajouter l’huile, le lait et le zeste, puis incorporer délicatement la farine tamisée avec la levure.",
+      "apres": "Fouetter les œufs, le sucre et le fromage frais jusqu’à ce qu’ils doublent de volume, ajouter l’huile et le zeste, puis incorporer délicatement la farine tamisée avec la levure.",
+      "raison": "lait retiré (remplacé par le fromage frais)"
+    },
+    {
+      "id": "es-062-mollete-manteca-colora",
+      "etape": 3,
+      "avant": "Arroser aussitôt la mie chaude d’huile d’olive et saler légèrement.",
+      "apres": "Saler aussitôt légèrement la mie chaude.",
+      "raison": "huile d’olive retirée (remplacée par la manteca colorá)"
+    },
+    {
+      "id": "es-064-mollete-zurrapa",
+      "etape": 3,
+      "avant": "Arroser aussitôt la mie chaude d’huile d’olive et saler légèrement.",
+      "apres": "Saler aussitôt légèrement la mie chaude.",
+      "raison": "huile d’olive retirée (remplacée par la zurrapa)"
+    },
+    {
+      "id": "es-066-mollete-mantequilla-mermelada",
+      "etape": 3,
+      "avant": "Arroser aussitôt la mie chaude d’huile d’olive et saler légèrement.",
+      "apres": "Saler aussitôt légèrement la mie chaude.",
+      "raison": "huile d’olive retirée (remplacée par le beurre)"
+    },
+    {
+      "id": "es-072-tortas-de-aceite-canela",
+      "etape": 1,
+      "avant": "Faire chauffer doucement l’huile avec les graines d’anis 2 minutes puis la laisser tiédir; délayer la levure dans l’eau tiède. Préparer à part cannelle moulue.",
+      "apres": "Faire chauffer doucement l’huile 2 minutes puis la laisser tiédir; délayer la levure dans l’eau tiède. Préparer à part cannelle moulue.",
+      "raison": "graines d’anis retirées"
+    },
+    {
+      "id": "es-072-tortas-de-aceite-canela",
+      "etape": 6,
+      "avant": "Servir les galettes à l’huile d’olive parfumées à la cannelle refroidies, deux par personne, avec un café au lait.",
+      "apres": "Servir les galettes à l’huile d’olive parfumées à la cannelle refroidies, deux par personne, avec un café.",
+      "raison": "fiche végétalienne : pas de lait"
+    },
+    {
+      "id": "es-115-batido-naranja-zanahoria",
+      "etape": 1,
+      "avant": "Sortir le lait et le yaourt du réfrigérateur au dernier moment et préparer le mixeur. Laver, peler et couper en morceaux jus d’orange frais, carottes, banane mûre.",
+      "apres": "Sortir le yaourt du réfrigérateur au dernier moment et préparer le mixeur. Laver, peler et couper en morceaux jus d’orange frais, carottes, banane mûre.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "es-115-batido-naranja-zanahoria",
+      "etape": 3,
+      "avant": "Mettre les fruits dans le bol du mixeur avec le jus de citron et le miel, ajouter le yaourt puis le lait froid et mixer 1 minute à pleine vitesse jusqu’à obtenir un mélange lisse et mousseux.",
+      "apres": "Mettre les fruits dans le bol du mixeur avec le jus de citron et le miel, ajouter le yaourt puis le jus d’orange froid et mixer 1 minute à pleine vitesse jusqu’à obtenir un mélange lisse et mousseux.",
+      "raison": "lait retiré (remplacé par le jus d’orange)"
+    },
+    {
+      "id": "es-115-batido-naranja-zanahoria",
+      "etape": 4,
+      "avant": "Ajouter les glaçons et mixer encore 20 secondes; goûter et ajuster la texture avec un trait de lait si le batido est trop épais.",
+      "apres": "Ajouter les glaçons et mixer encore 20 secondes; goûter et ajuster la texture avec un trait de jus d’orange si le batido est trop épais.",
+      "raison": "lait retiré (remplacé par le jus d’orange)"
+    },
+    {
+      "id": "es-116-batido-datiles-cacao",
+      "etape": 3,
+      "avant": "Mettre les fruits dans le bol du mixeur avec le jus de citron et le miel, ajouter le yaourt puis le lait froid et mixer 1 minute à pleine vitesse jusqu’à obtenir un mélange lisse et mousseux.",
+      "apres": "Mettre les fruits dans le bol du mixeur avec le jus de citron, ajouter le yaourt puis le lait froid et mixer 1 minute à pleine vitesse jusqu’à obtenir un mélange lisse et mousseux.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "es-123-napolitana-jamon-queso",
+      "etape": 6,
+      "avant": "Laisser tiédir 10 minutes, poudrer de sucre glace si prévu et servir la napolitaine au jambon et au fromage avec un café au lait ou un chocolat.",
+      "apres": "Laisser tiédir 10 minutes et servir la napolitaine au jambon et au fromage avec un café au lait ou un chocolat.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "es-149-picatostes-cafe-con-leche",
+      "etape": 1,
+      "avant": "Couper le pain rassis en bâtonnets de 2 cm d’épaisseur. Pour le chocolat, chauffer le lait, y fondre le chocolat haché puis l’épaissir 4 minutes avec la fécule délayée dans un peu de lait froid; le garder au chaud. Préparer café fort.",
+      "apres": "Couper le pain rassis en bâtonnets de 2 cm d’épaisseur. Préparer café fort.",
+      "raison": "chocolat et fécule retirés"
+    },
+    {
+      "id": "es-149-picatostes-cafe-con-leche",
+      "etape": 6,
+      "avant": "Servir le pain frit sucré avec café au lait tout chaud, à tremper dans les tasses de chocolat.",
+      "apres": "Servir le pain frit sucré avec café au lait tout chaud, à tremper dans les grands bols.",
+      "raison": "chocolat retiré"
+    },
+    {
+      "id": "es-175-gachas-de-avena-miel-nueces",
+      "etape": 3,
+      "avant": "Hors du feu, ajouter le sucre roux, mélanger et laisser reposer 2 minutes : la bouillie épaissit encore.",
+      "apres": "Hors du feu, ajouter le miel, mélanger et laisser reposer 2 minutes : la bouillie épaissit encore.",
+      "raison": "sucre roux retiré (remplacé par le miel)"
+    },
+    {
+      "id": "es-180-gachas-de-avena-datiles",
+      "etape": 4,
+      "avant": "Hors du feu, ajouter le sucre roux, mélanger et laisser reposer 2 minutes : la bouillie épaissit encore.",
+      "apres": "Hors du feu, mélanger et laisser reposer 2 minutes : la bouillie épaissit encore.",
+      "raison": "sucre roux retiré"
+    },
+    {
+      "id": "es-202-paella-marisco",
+      "etape": 1,
+      "avant": "Râper les tomates coupées en deux sur une râpe à gros trous en jetant la peau, hacher l’ail et chauffer le bouillon avec le safran émietté. Préparer à part crevettes entières, anneaux de calamar, moules, fumet de poisson.",
+      "apres": "Râper les tomates coupées en deux sur une râpe à gros trous en jetant la peau, hacher l’ail et chauffer le fumet de poisson avec le safran émietté. Préparer à part crevettes entières, anneaux de calamar, moules, fumet de poisson.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-202-paella-marisco",
+      "etape": 3,
+      "avant": "Dans la paella de 38 à 40 cm où la garniture a été saisie, ajouter l’ail et la tomate râpée, cuire 5 minutes en remuant pour obtenir un sofrito concentré, saupoudrer de paprika hors du feu vif, puis verser le bouillon safrané bouillant, saler et laisser bouillir 5 minutes pour bien mêler les saveurs.",
+      "apres": "Dans la paella de 38 à 40 cm où la garniture a été saisie, ajouter l’ail et la tomate râpée, cuire 5 minutes en remuant pour obtenir un sofrito concentré, saupoudrer de paprika hors du feu vif, puis verser le fumet safrané bouillant, saler et laisser bouillir 5 minutes pour bien mêler les saveurs.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-206-paella-bacalao-coliflor",
+      "etape": 1,
+      "avant": "Râper les tomates coupées en deux sur une râpe à gros trous en jetant la peau, hacher l’ail et chauffer le bouillon avec le safran émietté. Préparer à part morue dessalée, chou-fleur, fumet de poisson.",
+      "apres": "Râper les tomates coupées en deux sur une râpe à gros trous en jetant la peau, hacher l’ail et chauffer le fumet de poisson avec le safran émietté. Préparer à part morue dessalée, chou-fleur, fumet de poisson.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-206-paella-bacalao-coliflor",
+      "etape": 3,
+      "avant": "Dans la paella de 38 à 40 cm où la garniture a été saisie, ajouter l’ail et la tomate râpée, cuire 5 minutes en remuant pour obtenir un sofrito concentré, saupoudrer de paprika hors du feu vif, puis verser le bouillon safrané bouillant, saler et laisser bouillir 5 minutes pour bien mêler les saveurs.",
+      "apres": "Dans la paella de 38 à 40 cm où la garniture a été saisie, ajouter l’ail et la tomate râpée, cuire 5 minutes en remuant pour obtenir un sofrito concentré, saupoudrer de paprika hors du feu vif, puis verser le fumet safrané bouillant, saler et laisser bouillir 5 minutes pour bien mêler les saveurs.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-209-paella-calamares",
+      "etape": 1,
+      "avant": "Râper les tomates coupées en deux sur une râpe à gros trous en jetant la peau, hacher l’ail et chauffer le bouillon avec le safran émietté. Préparer à part calamars nettoyés, poivron vert, fumet de poisson.",
+      "apres": "Râper les tomates coupées en deux sur une râpe à gros trous en jetant la peau, hacher l’ail et chauffer le fumet de poisson avec le safran émietté. Préparer à part calamars nettoyés, poivron vert, fumet de poisson.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-209-paella-calamares",
+      "etape": 3,
+      "avant": "Dans la paella de 38 à 40 cm où la garniture a été saisie, ajouter l’ail et la tomate râpée, cuire 5 minutes en remuant pour obtenir un sofrito concentré, saupoudrer de paprika hors du feu vif, puis verser le bouillon safrané bouillant, saler et laisser bouillir 5 minutes pour bien mêler les saveurs.",
+      "apres": "Dans la paella de 38 à 40 cm où la garniture a été saisie, ajouter l’ail et la tomate râpée, cuire 5 minutes en remuant pour obtenir un sofrito concentré, saupoudrer de paprika hors du feu vif, puis verser le fumet safrané bouillant, saler et laisser bouillir 5 minutes pour bien mêler les saveurs.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-213-cocido-montanes",
+      "etape": 3,
+      "avant": "Mettre les viandes et l’os de jambon dans une grande marmite avec l’eau froide, porter à ébullition en écumant soigneusement, puis plonger les pois chiches dans un filet et cuire 2 h 30 à petits frémissements, à couvert; ajouter les carottes et les pommes de terre entières pour les 30 dernières minutes.",
+      "apres": "Mettre les viandes et l’os de jambon dans une grande marmite avec l’eau froide, porter à ébullition en écumant soigneusement, puis plonger les haricots blancs dans un filet et cuire 2 h 30 à petits frémissements, à couvert; ajouter les carottes et les pommes de terre entières pour les 30 dernières minutes.",
+      "raison": "pois chiches retirés (remplacés par les haricots blancs)"
+    },
+    {
+      "id": "es-213-cocido-montanes",
+      "etape": 6,
+      "avant": "Servir le pot-au-feu madrilène à la montagnarde en commençant par la soupe aux vermicelles, puis les pois chiches et les légumes sur un grand plat, et enfin les viandes tranchées.",
+      "apres": "Servir le pot-au-feu madrilène à la montagnarde en commençant par la soupe aux vermicelles, puis les haricots blancs et les légumes sur un grand plat, et enfin les viandes tranchées.",
+      "raison": "pois chiches retirés (remplacés par les haricots blancs)"
+    },
+    {
+      "id": "es-216-cocido-pollo",
+      "etape": 1,
+      "avant": "Égoutter les légumineuses, peler les carottes et les pommes de terre, couper le chou en quartiers et rincer les viandes. Préparer à part poulet entier en morceaux, poireau, céleri-branche.",
+      "apres": "Égoutter les légumineuses, peler les carottes et les pommes de terre, couper le chou en quartiers et rincer le poulet. Préparer à part poulet entier en morceaux, poireau, céleri-branche.",
+      "raison": "viandes retirées (remplacées par le poulet)"
+    },
+    {
+      "id": "es-216-cocido-pollo",
+      "etape": 3,
+      "avant": "Mettre les viandes et l’os de jambon dans une grande marmite avec l’eau froide, porter à ébullition en écumant soigneusement, puis plonger les pois chiches dans un filet et cuire 2 h 30 à petits frémissements, à couvert; ajouter les carottes et les pommes de terre entières pour les 30 dernières minutes.",
+      "apres": "Mettre le poulet, le poireau et le céleri dans une grande marmite avec l’eau froide, porter à ébullition en écumant soigneusement, puis plonger les pois chiches dans un filet et cuire 2 h 30 à petits frémissements, à couvert; ajouter les carottes et les pommes de terre entières pour les 30 dernières minutes.",
+      "raison": "viandes et os de jambon retirés"
+    },
+    {
+      "id": "es-216-cocido-pollo",
+      "etape": 6,
+      "avant": "Servir le pot-au-feu madrilène allégé au poulet en commençant par la soupe aux vermicelles, puis les pois chiches et les légumes sur un grand plat, et enfin les viandes tranchées.",
+      "apres": "Servir le pot-au-feu madrilène allégé au poulet en commençant par la soupe aux vermicelles, puis les pois chiches et les légumes sur un grand plat, et enfin le poulet.",
+      "raison": "viandes retirées (remplacées par le poulet)"
+    },
+    {
+      "id": "es-251-arroz-caldoso-bogavante",
+      "etape": 1,
+      "avant": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le bouillon avec le safran. Préparer à part homard vivant, fumet de poisson.",
+      "apres": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le fumet de poisson avec le safran. Préparer à part homard vivant, fumet de poisson.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-251-arroz-caldoso-bogavante",
+      "etape": 3,
+      "avant": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le bouillon bouillant, saler et porter à ébullition.",
+      "apres": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le fumet bouillant, saler et porter à ébullition.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-253-arroz-caldoso-marisco",
+      "etape": 1,
+      "avant": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le bouillon avec le safran. Préparer à part crevettes entières, palourdes, anneaux de calamar, fumet de poisson.",
+      "apres": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le fumet de poisson avec le safran. Préparer à part crevettes entières, palourdes, anneaux de calamar, fumet de poisson.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-253-arroz-caldoso-marisco",
+      "etape": 3,
+      "avant": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le bouillon bouillant, saler et porter à ébullition.",
+      "apres": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le fumet bouillant, saler et porter à ébullition.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-256-arroz-caldoso-pescado",
+      "etape": 1,
+      "avant": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le bouillon avec le safran. Préparer à part filets de merlu, fumet de poisson.",
+      "apres": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le fumet de poisson avec le safran. Préparer à part filets de merlu, fumet de poisson.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-256-arroz-caldoso-pescado",
+      "etape": 2,
+      "avant": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le bouillon bouillant, saler et porter à ébullition.",
+      "apres": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le fumet bouillant, saler et porter à ébullition.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-257-arroz-caldoso-calamares",
+      "etape": 1,
+      "avant": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le bouillon avec le safran. Préparer à part calamars nettoyés, petits pois, fumet de poisson.",
+      "apres": "Hacher l’oignon et l’ail, râper les tomates, ciseler le persil et chauffer le fumet de poisson avec le safran. Préparer à part calamars nettoyés, petits pois, fumet de poisson.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-257-arroz-caldoso-calamares",
+      "etape": 3,
+      "avant": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le bouillon bouillant, saler et porter à ébullition.",
+      "apres": "Dans une large cocotte où la garniture a été saisie, faire fondre l’oignon et l’ail 6 minutes dans l’huile, ajouter la tomate râpée et cuire 6 minutes en sofrito, puis le paprika hors du feu; verser le fumet bouillant, saler et porter à ébullition.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-285-albondigas-merluza",
+      "etape": 1,
+      "avant": "Tremper le pain dans le lait, l’essorer et le mélanger à la viande avec l’œuf, la moitié de l’ail et le persil hachés et le sel; façonner une vingtaine de boulettes et les rouler dans la farine. Préparer à part filets de merlu, fumet de poisson.",
+      "apres": "Tremper le pain dans le lait, l’essorer et le mélanger au merlu haché avec l’œuf, la moitié de l’ail et le persil hachés et le sel; façonner une vingtaine de boulettes et les rouler dans la farine. Préparer à part filets de merlu, fumet de poisson.",
+      "raison": "viande hachée retirée (remplacée par le merlu)"
+    },
+    {
+      "id": "es-285-albondigas-merluza",
+      "etape": 3,
+      "avant": "Dorer les boulettes en deux fois 5 minutes dans l’huile chaude d’une sauteuse et les réserver; dans la même huile, faire fondre l’oignon haché et le reste d’ail 8 minutes, saupoudrer d’une cuillerée de la farine restante, déglacer au vin blanc et mouiller avec le bouillon.",
+      "apres": "Dorer les boulettes en deux fois 5 minutes dans l’huile chaude d’une sauteuse et les réserver; dans la même huile, faire fondre l’oignon haché et le reste d’ail 8 minutes, saupoudrer d’une cuillerée de la farine restante, déglacer au vin blanc et mouiller avec le fumet.",
+      "raison": "bouillon de volaille retiré (remplacé par le fumet)"
+    },
+    {
+      "id": "es-289-albondigas-azafran",
+      "etape": 4,
+      "avant": "Remettre les boulettes dans la sauce et mijoter 20 minutes à couvert à feu doux en secouant la sauteuse; cuire le riz à l’eau salée pendant ce temps.",
+      "apres": "Remettre les boulettes dans la sauce et mijoter 20 minutes à couvert à feu doux en secouant la sauteuse.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "es-289-albondigas-azafran",
+      "etape": 6,
+      "avant": "Servir les boulettes en sauce au safran et aux pommes de terre bien nappées, avec le riz blanc ou, comme souvent en Espagne, avec des frites maison.",
+      "apres": "Servir les boulettes en sauce au safran et aux pommes de terre bien nappées, avec les pommes de terre fondantes mijotées dans la sauce.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "es-290-albondigas-vegetarianas",
+      "etape": 1,
+      "avant": "Tremper le pain dans le lait, l’essorer et le mélanger à la viande avec l’œuf, la moitié de l’ail et le persil hachés et le sel; façonner une vingtaine de boulettes et les rouler dans la farine. Préparer à part lentilles brunes cuites, champignons de Paris hachés, flocons d’avoine, bouillon de légumes.",
+      "apres": "Tremper le pain dans le lait, l’essorer et le mélanger à la farce de lentilles avec l’œuf, la moitié de l’ail et le persil hachés et le sel; façonner une vingtaine de boulettes et les rouler dans la farine. Préparer à part lentilles brunes cuites, champignons de Paris hachés, flocons d’avoine, bouillon de légumes.",
+      "raison": "viande hachée retirée (remplacée par les lentilles)"
+    },
+    {
+      "id": "es-296-estofado-ternera-cerveza",
+      "etape": 4,
+      "avant": "Remettre la viande, déglacer au vin et laisser réduire 3 minutes, mouiller avec le bouillon, ajouter le laurier et mijoter 1 h 30 à couvert à feu doux, jusqu’à ce que la viande se coupe à la cuillère.",
+      "apres": "Remettre la viande, déglacer à la bière et laisser réduire 3 minutes, mouiller avec le bouillon, ajouter le laurier et mijoter 1 h 30 à couvert à feu doux, jusqu’à ce que la viande se coupe à la cuillère.",
+      "raison": "vin blanc retiré (remplacé par la bière)"
+    },
+    {
+      "id": "es-320-merluza-salsa-verde-congelada",
+      "etape": 1,
+      "avant": "Saler les tranches de poisson 10 minutes à l’avance, hacher finement l’ail, ciseler le persil et tiédir le fumet. Préparer à part filets de colin surgelés.",
+      "apres": "Saler les filets de colin décongelés 10 minutes à l’avance, hacher finement l’ail, ciseler le persil et tiédir le fumet. Préparer à part filets de colin surgelés.",
+      "raison": "tranches de merlu retirées (remplacées par le colin)"
+    },
+    {
+      "id": "es-330-caldo-gallego-garavanzos",
+      "etape": 1,
+      "avant": "Peler les pommes de terre et les casser en morceaux, émincer l’oignon, hacher l’ail, laver et émincer la verdure en lanières; rincer les haricots. Préparer à part pois chiches cuits, chou vert frisé, chorizo galicien.",
+      "apres": "Peler les pommes de terre et les casser en morceaux, émincer l’oignon, hacher l’ail, laver et émincer la verdure en lanières; rincer les pois chiches. Préparer à part pois chiches cuits, chou vert frisé, chorizo galicien.",
+      "raison": "haricots blancs retirés (remplacés par les pois chiches)"
+    },
+    {
+      "id": "es-330-caldo-gallego-garavanzos",
+      "etape": 3,
+      "avant": "Dans une grande marmite, faire revenir l’oignon et l’ail 5 minutes dans l’huile, ajouter le paprika hors du feu puis l’eau, porter à frémissement et cuire 10 minutes; ajouter les pommes de terre et les haricots et laisser frémir 25 minutes à couvert.",
+      "apres": "Dans une grande marmite, faire revenir l’oignon et l’ail 5 minutes dans l’huile, ajouter le paprika hors du feu puis l’eau, porter à frémissement et cuire 10 minutes; ajouter les pommes de terre et les pois chiches et laisser frémir 25 minutes à couvert.",
+      "raison": "haricots blancs retirés (remplacés par les pois chiches)"
+    },
+    {
+      "id": "es-332-gazpacho-salmorejo",
+      "etape": 3,
+      "avant": "Mixer longuement les légumes avec le pain, l’ail, le vinaigre et le sel, puis verser l’huile en filet moteur en marche pour émulsionner; ajouter l’eau froide jusqu’à la consistance voulue et passer au chinois pour obtenir un velouté lisse.",
+      "apres": "Mixer longuement les légumes avec le pain, l’ail, le vinaigre et le sel, puis verser l’huile en filet moteur en marche pour émulsionner et passer au chinois pour obtenir un velouté lisse.",
+      "raison": "eau froide retirée (salmorejo épais)"
+    },
+    {
+      "id": "es-340-gazpacho-porra",
+      "etape": 3,
+      "avant": "Mixer longuement les légumes avec le pain, l’ail, le vinaigre et le sel, puis verser l’huile en filet moteur en marche pour émulsionner; ajouter l’eau froide jusqu’à la consistance voulue et passer au chinois pour obtenir un velouté lisse.",
+      "apres": "Mixer longuement les légumes avec le pain, l’ail, le vinaigre et le sel, puis verser l’huile en filet moteur en marche pour émulsionner et passer au chinois pour obtenir un velouté lisse.",
+      "raison": "eau froide retirée (porra épaisse)"
+    },
+    {
+      "id": "es-374-arroz-cubana-sin-platano",
+      "etape": 1,
+      "avant": "Rincer le riz, hacher l’ail et l’oignon, peler les bananes et les couper en deux dans la longueur. Préparer à part petits pois.",
+      "apres": "Rincer le riz, hacher l’ail et l’oignon. Préparer à part petits pois.",
+      "raison": "bananes retirées"
+    },
+    {
+      "id": "es-374-arroz-cubana-sin-platano",
+      "etape": 4,
+      "avant": "Chauffer l’huile de tournesol dans une poêle, y frire d’abord les fruits prévus 2 minutes par face jusqu’à caramélisation, puis frire les œufs un par un en arrosant le blanc d’huile chaude pour une dentelle croustillante et un jaune coulant.",
+      "apres": "Chauffer l’huile de tournesol dans une poêle, y frire les œufs un par un en arrosant le blanc d’huile chaude pour une dentelle croustillante et un jaune coulant.",
+      "raison": "bananes retirées"
+    },
+    {
+      "id": "es-395-pimientos-rellenos-piquillo",
+      "etape": 1,
+      "avant": "Laver les poivrons, découper un chapeau autour du pédoncule et retirer graines et membranes; hacher l’oignon et l’ail. Préparer à part piments piquillos en bocal, jambon serrano, lait entier, farine de blé, beurre doux.",
+      "apres": "Égoutter délicatement les piquillos en les gardant entiers; hacher l’oignon et l’ail. Préparer à part piments piquillos en bocal, jambon serrano, lait entier, farine de blé, beurre doux.",
+      "raison": "poivrons rouges retirés (remplacés par les piquillos)"
+    },
+    {
+      "id": "es-395-pimientos-rellenos-piquillo",
+      "etape": 3,
+      "avant": "Faire fondre la moitié de l’oignon et de l’ail 8 minutes dans la moitié de l’huile, y mélanger la farce et cuire 5 minutes en remuant, puis remplir les poivrons sans trop tasser et les refermer.",
+      "apres": "Faire fondre la moitié de l’oignon et de l’ail 8 minutes dans la moitié de l’huile, y mélanger la farce et cuire 5 minutes en remuant, puis remplir les piquillos sans trop tasser et les refermer.",
+      "raison": "poivrons rouges retirés (remplacés par les piquillos)"
+    },
+    {
+      "id": "es-395-pimientos-rellenos-piquillo",
+      "etape": 4,
+      "avant": "Faire revenir le reste d’oignon et d’ail dans le reste d’huile, ajouter les tomates concassées et cuire 5 minutes; verser cette sauce dans un plat, y poser les poivrons et cuire 45 minutes au four à 190 °C en les arrosant de sauce à mi-cuisson.",
+      "apres": "Faire revenir le reste d’oignon et d’ail dans le reste d’huile, ajouter les tomates concassées et cuire 5 minutes; verser cette sauce dans un plat, y poser les piquillos et cuire 45 minutes au four à 190 °C en les arrosant de sauce à mi-cuisson.",
+      "raison": "poivrons rouges retirés (remplacés par les piquillos)"
+    },
+    {
+      "id": "es-402-tortilla-patatas-sin-cebolla",
+      "etape": 1,
+      "avant": "Peler les pommes de terre, les couper en fines lamelles de 3 mm, émincer l’oignon finement et saler l’ensemble. Battre les œufs avec une pincée de sel dans un grand saladier. Préparer à part pommes de terre à chair ferme, œufs.",
+      "apres": "Peler les pommes de terre, les couper en fines lamelles de 3 mm et les saler. Battre les œufs avec une pincée de sel dans un grand saladier. Préparer à part pommes de terre à chair ferme, œufs.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "es-402-tortilla-patatas-sin-cebolla",
+      "etape": 3,
+      "avant": "Chauffer l’huile d’olive dans une poêle de 24 cm à feu moyen, y plonger pommes de terre et oignon et les confire 20 minutes sans les faire dorer, en remuant de temps en temps, jusqu’à ce qu’elles soient tendres; les égoutter dans une passoire en récupérant l’huile, puis les mélanger aux œufs battus et laisser reposer 5 minutes.",
+      "apres": "Chauffer l’huile d’olive dans une poêle de 24 cm à feu moyen, y plonger les pommes de terre et les confire 20 minutes sans les faire dorer, en remuant de temps en temps, jusqu’à ce qu’elles soient tendres; les égoutter dans une passoire en récupérant l’huile, puis les mélanger aux œufs battus et laisser reposer 5 minutes.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "es-410-tortilla-patatas-betanzos",
+      "etape": 1,
+      "avant": "Peler les pommes de terre, les couper en fines lamelles de 3 mm, émincer l’oignon finement et saler l’ensemble. Battre les œufs avec une pincée de sel dans un grand saladier. Préparer à part œufs extra-frais.",
+      "apres": "Peler les pommes de terre, les couper en fines lamelles de 3 mm et les saler. Battre les œufs avec une pincée de sel dans un grand saladier. Préparer à part œufs extra-frais.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "es-410-tortilla-patatas-betanzos",
+      "etape": 2,
+      "avant": "Chauffer l’huile d’olive dans une poêle de 24 cm à feu moyen, y plonger pommes de terre et oignon et les confire 20 minutes sans les faire dorer, en remuant de temps en temps, jusqu’à ce qu’elles soient tendres; les égoutter dans une passoire en récupérant l’huile, puis les mélanger aux œufs battus et laisser reposer 5 minutes.",
+      "apres": "Chauffer l’huile d’olive dans une poêle de 24 cm à feu moyen, y plonger les pommes de terre et les confire 20 minutes sans les faire dorer, en remuant de temps en temps, jusqu’à ce qu’elles soient tendres; les égoutter dans une passoire en récupérant l’huile, puis les mélanger aux œufs battus et laisser reposer 5 minutes.",
+      "raison": "oignon retiré"
+    },
+    {
+      "id": "es-424-revuelto-ajetes",
+      "etape": 1,
+      "avant": "Battre légèrement les œufs avec le sel et le poivre, sans les faire mousser. Émincer l’ail. Préparer à part jeunes aillets, pommes de terre à chair ferme.",
+      "apres": "Battre légèrement les œufs avec le sel et le poivre, sans les faire mousser. Préparer à part jeunes aillets, pommes de terre à chair ferme.",
+      "raison": "ail retiré (remplacé par les jeunes aillets)"
+    },
+    {
+      "id": "es-424-revuelto-ajetes",
+      "etape": 3,
+      "avant": "Chauffer l’huile dans une grande poêle à feu moyen, faire revenir l’ail 30 secondes sans le colorer puis ajouter la garniture et la faire sauter jusqu’à ce qu’elle soit tendre et sèche.",
+      "apres": "Chauffer l’huile dans une grande poêle à feu moyen, ajouter la garniture et la faire sauter jusqu’à ce qu’elle soit tendre et sèche.",
+      "raison": "ail retiré (remplacé par les jeunes aillets)"
+    },
+    {
+      "id": "es-486-menestra-congelada",
+      "etape": 1,
+      "avant": "Couper les haricots en tronçons, les carottes en rondelles, le chou-fleur en petits bouquets; émincer l’oignon et l’ail. Préparer à part mélange de légumes surgelés pour menestra.",
+      "apres": "Émincer l’oignon et l’ail. Préparer à part mélange de légumes surgelés pour menestra.",
+      "raison": "haricots verts, carottes et chou-fleur retirés"
+    },
+    {
+      "id": "es-597-ensalada-mixta-morue-orange",
+      "etape": 3,
+      "avant": "Disposer dans un grand saladier la laitue en lanières, les tomates et l’oignon, puis répartir dessus le thon émietté, les œufs durs en quartiers et les olives.",
+      "apres": "Disposer dans un grand saladier la laitue en lanières, les tomates et l’oignon, puis répartir dessus la morue émiettée, les œufs durs en quartiers et les olives.",
+      "raison": "thon retiré (remplacé par la morue)"
+    },
+    {
+      "id": "es-598-ensalada-mixta-tomate",
+      "etape": 1,
+      "avant": "Cuire les œufs 10 minutes à l’eau bouillante, les refroidir et les écaler; laver et essorer la laitue, couper les tomates en quartiers et l’oignon en fines lamelles. Préparer à part tomates de saison, origan séché, pain de campagne.",
+      "apres": "Couper les tomates en quartiers et l’oignon en fines lamelles. Préparer à part tomates de saison, origan séché, pain de campagne.",
+      "raison": "œufs et laitue retirés"
+    },
+    {
+      "id": "es-598-ensalada-mixta-tomate",
+      "etape": 3,
+      "avant": "Disposer dans un grand saladier la laitue en lanières, les tomates et l’oignon, puis répartir dessus le thon émietté, les œufs durs en quartiers et les olives.",
+      "apres": "Disposer dans un grand saladier les tomates et l’oignon, puis répartir dessus les olives.",
+      "raison": "laitue, thon et œufs retirés"
+    },
+    {
+      "id": "es-600-ensalada-mixta-esqueixada",
+      "etape": 3,
+      "avant": "Disposer dans un grand saladier la laitue en lanières, les tomates et l’oignon, puis répartir dessus le thon émietté, les œufs durs en quartiers et les olives.",
+      "apres": "Disposer dans un grand saladier la laitue en lanières, les tomates et l’oignon, puis répartir dessus la morue effilochée, les œufs durs en quartiers et les olives.",
+      "raison": "thon retiré (remplacé par la morue)"
+    },
+    {
+      "id": "es-612-rosquillas-tontas",
+      "etape": 4,
+      "avant": "Chauffer l’huile de friture à 170 °C et frire les couronnes par quatre ou cinq, 2 minutes par face, jusqu’à ce qu’elles soient gonflées et dorées; les égoutter sur du papier absorbant.",
+      "apres": "Sortir les couronnes du four quand elles sont gonflées et dorées et les laisser tiédir sur une grille.",
+      "raison": "huile de friture retirée (cuisson au four)"
+    },
+    {
+      "id": "es-613-rosquillas-listas",
+      "etape": 3,
+      "avant": "Chauffer l’huile de friture à 170 °C et frire les couronnes par quatre ou cinq, 2 minutes par face, jusqu’à ce qu’elles soient gonflées et dorées; les égoutter sur du papier absorbant.",
+      "apres": "Ranger les couronnes sur une plaque couverte de papier cuisson, en les espaçant bien, car elles gonflent à la cuisson.",
+      "raison": "huile de friture retirée (cuisson au four)"
+    },
+    {
+      "id": "es-614-rosquillas-naranja",
+      "etape": 1,
+      "avant": "Faire chauffer l’huile d’olive avec les graines d’anis 2 minutes, laisser refroidir. Battre les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter l’huile parfumée et le lait, puis incorporer la farine et la levure jusqu’à une pâte souple qui ne colle plus. Préparer zeste d’orange, jus d’orange, sucre pour enrober.",
+      "apres": "Faire chauffer l’huile d’olive avec les graines d’anis 2 minutes, laisser refroidir. Battre les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter l’huile parfumée et le jus d’orange, puis incorporer la farine et la levure jusqu’à une pâte souple qui ne colle plus. Préparer zeste d’orange, jus d’orange, sucre pour enrober.",
+      "raison": "lait retiré (remplacé par le jus d’orange)"
+    },
+    {
+      "id": "es-615-rosquillas-horno",
+      "etape": 4,
+      "avant": "Chauffer l’huile de friture à 170 °C et frire les couronnes par quatre ou cinq, 2 minutes par face, jusqu’à ce qu’elles soient gonflées et dorées; les égoutter sur du papier absorbant.",
+      "apres": "Sortir les couronnes du four quand elles sont gonflées et dorées et les laisser tiédir sur une grille.",
+      "raison": "huile de friture retirée (cuisson au four)"
+    },
+    {
+      "id": "es-616-rosquillas-vino",
+      "etape": 1,
+      "avant": "Faire chauffer l’huile d’olive avec les graines d’anis 2 minutes, laisser refroidir. Battre les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter l’huile parfumée et le lait, puis incorporer la farine et la levure jusqu’à une pâte souple qui ne colle plus. Préparer vin blanc doux, sucre pour enrober.",
+      "apres": "Faire chauffer l’huile d’olive avec les graines d’anis 2 minutes, laisser refroidir. Battre les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter l’huile parfumée et le vin blanc doux, puis incorporer la farine et la levure jusqu’à une pâte souple qui ne colle plus. Préparer vin blanc doux, sucre pour enrober.",
+      "raison": "lait retiré (remplacé par le vin blanc doux)"
+    },
+    {
+      "id": "es-620-rosquillas-santa-clara",
+      "etape": 3,
+      "avant": "Chauffer l’huile de friture à 170 °C et frire les couronnes par quatre ou cinq, 2 minutes par face, jusqu’à ce qu’elles soient gonflées et dorées; les égoutter sur du papier absorbant.",
+      "apres": "Ranger les couronnes sur une plaque couverte de papier cuisson, en les espaçant bien, car elles gonflent à la cuisson.",
+      "raison": "huile de friture retirée (cuisson au four)"
+    },
+    {
+      "id": "es-624-coca-de-llanda-taronja",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et huiler une plaque à rebords d’environ 30 × 40 cm. Battre les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, ajouter le lait et l’huile puis, en pluie, la farine tamisée avec la levure et le sel. Préparer zeste d’orange, jus d’orange.",
+      "apres": "Préchauffer le four à 180 °C et huiler une plaque à rebords d’environ 30 × 40 cm. Battre les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, ajouter le jus d’orange et l’huile puis, en pluie, la farine tamisée avec la levure et le sel. Préparer zeste d’orange, jus d’orange.",
+      "raison": "lait retiré (remplacé par le jus d’orange)"
+    },
+    {
+      "id": "es-624-coca-de-llanda-taronja",
+      "etape": 6,
+      "avant": "Découper le gâteau valencien en plaque à l’orange en carrés directement dans la plaque et le servir au goûter avec un verre de lait ou de horchata.",
+      "apres": "Découper le gâteau valencien en plaque à l’orange en carrés directement dans la plaque et le servir au goûter avec un verre de horchata.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "es-628-coca-de-llanda-iogurt",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et huiler une plaque à rebords d’environ 30 × 40 cm. Battre les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, ajouter le lait et l’huile puis, en pluie, la farine tamisée avec la levure et le sel. Préparer yaourt nature, zeste de citron.",
+      "apres": "Préchauffer le four à 180 °C et huiler une plaque à rebords d’environ 30 × 40 cm. Battre les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse, ajouter le yaourt et l’huile puis, en pluie, la farine tamisée avec la levure et le sel. Préparer yaourt nature, zeste de citron.",
+      "raison": "lait retiré (remplacé par le yaourt)"
+    },
+    {
+      "id": "es-628-coca-de-llanda-iogurt",
+      "etape": 6,
+      "avant": "Découper le gâteau valencien en plaque au yaourt en carrés directement dans la plaque et le servir au goûter avec un verre de lait ou de horchata.",
+      "apres": "Découper le gâteau valencien en plaque au yaourt en carrés directement dans la plaque et le servir au goûter avec un verre de horchata.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "es-632-bica-trives",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C, beurrer et fariner un moule à cake rectangulaire de 28 cm. Battre les œufs avec le sucre jusqu’à ce que le mélange double de volume, ajouter la crème fraîche et le beurre fondu tiède, puis la farine tamisée avec la levure et le sel. Préparer beurre doux, lait entier.",
+      "apres": "Préchauffer le four à 175 °C, beurrer et fariner un moule à cake rectangulaire de 28 cm. Battre les œufs avec le sucre jusqu’à ce que le mélange double de volume, ajouter le lait et le beurre fondu tiède, puis la farine tamisée avec la levure et le sel. Préparer beurre doux, lait entier.",
+      "raison": "crème fraîche retirée (remplacée par le beurre et le lait)"
+    },
+    {
+      "id": "es-642-pestinos-azucar",
+      "etape": 4,
+      "avant": "Chauffer le miel avec l’eau 3 minutes, plonger les pestiños égouttés quelques secondes dans ce sirop, les retourner et les laisser égoutter sur une grille.",
+      "apres": "Poser les pestiños enrobés de sucre sur une grille et les laisser refroidir quelques minutes.",
+      "raison": "miel et eau retirés (pas de sirop)"
+    },
+    {
+      "id": "es-642-pestinos-azucar",
+      "etape": 6,
+      "avant": "Laisser sécher les pestiños au sucre une heure sur la grille puis les ranger dans une boîte et les servir au goûter avec un café ou un verre de lait.",
+      "apres": "Laisser sécher les pestiños au sucre une heure sur la grille puis les ranger dans une boîte et les servir au goûter avec un café.",
+      "raison": "fiche végétalienne : pas de lait"
+    },
+    {
+      "id": "es-653-sandwich-mixto-atun",
+      "etape": 3,
+      "avant": "Poser huit tranches côté beurré dessous, garnir au thon avec le jambon et le fromage selon la version, puis refermer avec les autres tranches côté beurré dessus.",
+      "apres": "Poser huit tranches côté beurré dessous, garnir de thon à la mayonnaise et de fromage, puis refermer avec les autres tranches côté beurré dessus.",
+      "raison": "jambon retiré (remplacé par le thon)"
+    },
+    {
+      "id": "es-654-sandwich-mixto-pavo",
+      "etape": 3,
+      "avant": "Poser huit tranches côté beurré dessous, garnir à la dinde avec le jambon et le fromage selon la version, puis refermer avec les autres tranches côté beurré dessus.",
+      "apres": "Poser huit tranches côté beurré dessous, garnir de blanc de dinde et de fromage, puis refermer avec les autres tranches côté beurré dessus.",
+      "raison": "jambon retiré (remplacé par la dinde)"
+    },
+    {
+      "id": "es-655-sandwich-mixto-pollo",
+      "etape": 3,
+      "avant": "Poser huit tranches côté beurré dessous, garnir au poulet avec le jambon et le fromage selon la version, puis refermer avec les autres tranches côté beurré dessus.",
+      "apres": "Poser huit tranches côté beurré dessous, garnir de poulet effiloché et de fromage, puis refermer avec les autres tranches côté beurré dessus.",
+      "raison": "jambon retiré (remplacé par le poulet)"
+    },
+    {
+      "id": "es-656-sandwich-mixto-verduras",
+      "etape": 3,
+      "avant": "Poser huit tranches côté beurré dessous, garnir aux légumes grillés avec le jambon et le fromage selon la version, puis refermer avec les autres tranches côté beurré dessus.",
+      "apres": "Poser huit tranches côté beurré dessous, garnir de légumes grillés et de fromage, puis refermer avec les autres tranches côté beurré dessus.",
+      "raison": "jambon retiré (fiche végétarienne)"
+    },
+    {
+      "id": "es-657-sandwich-mixto-chorizo",
+      "etape": 3,
+      "avant": "Poser huit tranches côté beurré dessous, garnir au chorizo avec le jambon et le fromage selon la version, puis refermer avec les autres tranches côté beurré dessus.",
+      "apres": "Poser huit tranches côté beurré dessous, garnir de chorizo, de poivron grillé et de fromage, puis refermer avec les autres tranches côté beurré dessus.",
+      "raison": "jambon retiré (remplacé par le chorizo)"
+    },
+    {
+      "id": "es-664-empanadillas-espinacas",
+      "etape": 1,
+      "avant": "Émincer finement l’oignon et le faire fondre 10 minutes dans l’huile d’olive, ajouter la sauce tomate et le sel, et laisser réduire 5 minutes jusqu’à une sauce épaisse. Préparer épinards frais, raisins secs, pignons de pin et les mélanger à cette base, puis laisser refroidir la farce.",
+      "apres": "Émincer finement l’oignon et le faire fondre 10 minutes dans l’huile d’olive avec le sel. Préparer épinards frais, raisins secs, pignons de pin et les mélanger à cette base, puis laisser refroidir la farce.",
+      "raison": "sauce tomate retirée"
+    },
+    {
+      "id": "es-669-empanadillas-crema",
+      "etape": 1,
+      "avant": "Émincer finement l’oignon et le faire fondre 10 minutes dans l’huile d’olive, ajouter la sauce tomate et le sel, et laisser réduire 5 minutes jusqu’à une sauce épaisse. Préparer lait entier, jaunes d’œufs, sucre, fécule de maïs, sucre glace et les mélanger à cette base, puis laisser refroidir la farce.",
+      "apres": "Préparer lait entier, jaunes d’œufs, sucre, fécule de maïs et sucre glace pour la farce sucrée, qui devra être bien froide.",
+      "raison": "oignon, huile d’olive, sauce tomate et sel retirés"
+    },
+    {
+      "id": "es-670-empanadillas-boniato",
+      "etape": 1,
+      "avant": "Émincer finement l’oignon et le faire fondre 10 minutes dans l’huile d’olive, ajouter la sauce tomate et le sel, et laisser réduire 5 minutes jusqu’à une sauce épaisse. Préparer patate douce, sucre, cannelle moulue, zeste de citron, sucre glace et les mélanger à cette base, puis laisser refroidir la farce.",
+      "apres": "Préparer patate douce, sucre, cannelle moulue, zeste de citron et sucre glace pour la farce sucrée, qui devra être bien froide.",
+      "raison": "oignon, huile d’olive, sauce tomate et sel retirés"
+    },
+    {
+      "id": "es-703-arroz-con-leche-naranja",
+      "etape": 1,
+      "avant": "Rincer rapidement le riz, prélever le zeste de citron en ruban sans la peau blanche et préparer une cuillère en bois. Préparer à part zeste d’orange, jus d’orange.",
+      "apres": "Rincer rapidement le riz, prélever le zeste d’orange en ruban sans la peau blanche et préparer une cuillère en bois. Préparer à part zeste d’orange, jus d’orange.",
+      "raison": "zeste de citron retiré (remplacé par l’orange)"
+    },
+    {
+      "id": "es-706-arroz-con-leche-vainilla",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement avec le zeste, le bâton de cannelle et le sel, verser le riz en pluie puis cuire 50 minutes à feu très doux en remuant souvent, jusqu’à ce que le grain soit fondant et le lait épaissi.",
+      "apres": "Porter le lait à frémissement avec le zeste, la gousse de vanille et le sel, verser le riz en pluie puis cuire 50 minutes à feu très doux en remuant souvent, jusqu’à ce que le grain soit fondant et le lait épaissi.",
+      "raison": "bâton de cannelle retiré (remplacé par la vanille)"
+    },
+    {
+      "id": "es-706-arroz-con-leche-vainilla",
+      "etape": 4,
+      "avant": "Retirer le zeste et la cannelle, ajouter le sucre et le beurre, puis cuire encore 5 minutes en remuant jusqu’à une texture crémeuse et nappante.",
+      "apres": "Retirer le zeste et la gousse de vanille, ajouter le sucre et le beurre, puis cuire encore 5 minutes en remuant jusqu’à une texture crémeuse et nappante.",
+      "raison": "bâton de cannelle retiré (remplacé par la vanille)"
+    },
+    {
+      "id": "es-707-arroz-con-leche-vegetal",
+      "etape": 3,
+      "avant": "Porter le lait à frémissement avec le zeste, le bâton de cannelle et le sel, verser le riz en pluie puis cuire 50 minutes à feu très doux en remuant souvent, jusqu’à ce que le grain soit fondant et le lait épaissi.",
+      "apres": "Porter le lait d’amande à frémissement avec le zeste, le bâton de cannelle et le sel, verser le riz en pluie puis cuire 50 minutes à feu très doux en remuant souvent, jusqu’à ce que le grain soit fondant et le lait épaissi.",
+      "raison": "lait entier retiré (fiche végétalienne)"
+    },
+    {
+      "id": "es-707-arroz-con-leche-vegetal",
+      "etape": 4,
+      "avant": "Retirer le zeste et la cannelle, ajouter le sucre et le beurre, puis cuire encore 5 minutes en remuant jusqu’à une texture crémeuse et nappante.",
+      "apres": "Retirer le zeste et la cannelle, ajouter le sucre et l’huile, puis cuire encore 5 minutes en remuant jusqu’à une texture crémeuse et nappante.",
+      "raison": "beurre retiré (remplacé par l’huile, fiche végétalienne)"
+    },
+    {
+      "id": "es-716-flan-vainilla",
+      "etape": 1,
+      "avant": "Chauffer le lait avec le zeste de citron, couvrir et laisser infuser 10 minutes hors du feu; préchauffer le four à 160 °C et faire chauffer de l’eau pour le bain-marie. Préparer à part gousse de vanille.",
+      "apres": "Chauffer le lait avec la gousse de vanille fendue, couvrir et laisser infuser 10 minutes hors du feu; préchauffer le four à 160 °C et faire chauffer de l’eau pour le bain-marie. Préparer à part gousse de vanille.",
+      "raison": "zeste de citron retiré (remplacé par la vanille)"
+    },
+    {
+      "id": "es-719-flan-tocino",
+      "etape": 1,
+      "avant": "Chauffer le lait avec le zeste de citron, couvrir et laisser infuser 10 minutes hors du feu; préchauffer le four à 160 °C et faire chauffer de l’eau pour le bain-marie. Préparer à part jaunes d’œufs, eau pour le sirop.",
+      "apres": "Chauffer l’eau pour le sirop avec le zeste de citron, couvrir et laisser infuser 10 minutes hors du feu; préchauffer le four à 160 °C et faire chauffer de l’eau pour le bain-marie. Préparer à part jaunes d’œufs, eau pour le sirop.",
+      "raison": "lait retiré (remplacé par le sirop)"
+    },
+    {
+      "id": "es-719-flan-tocino",
+      "etape": 3,
+      "avant": "Cuire le sucre et l’eau en caramel ambré, le verser aussitôt au fond d’un moule à flan en le faisant tourner; fouetter les œufs avec le sucre sans faire mousser, ajouter le lait filtré et verser sur le caramel.",
+      "apres": "Cuire le sucre et l’eau en caramel ambré, le verser aussitôt au fond d’un moule à flan en le faisant tourner; verser par-dessus les jaunes mêlés au sirop filtré.",
+      "raison": "œufs entiers et lait retirés"
+    },
+    {
+      "id": "es-720-flan-naranja",
+      "etape": 1,
+      "avant": "Chauffer le lait avec le zeste de citron, couvrir et laisser infuser 10 minutes hors du feu; préchauffer le four à 160 °C et faire chauffer de l’eau pour le bain-marie. Préparer à part jus d’orange, zeste d’orange.",
+      "apres": "Chauffer doucement le jus d’orange avec le zeste d’orange sans bouillir, couvrir et laisser infuser 10 minutes hors du feu; préchauffer le four à 160 °C et faire chauffer de l’eau pour le bain-marie. Préparer à part jus d’orange, zeste d’orange.",
+      "raison": "lait et zeste de citron retirés"
+    },
+    {
+      "id": "es-720-flan-naranja",
+      "etape": 3,
+      "avant": "Cuire le sucre et l’eau en caramel ambré, le verser aussitôt au fond d’un moule à flan en le faisant tourner; fouetter les œufs avec le sucre sans faire mousser, ajouter le lait filtré et verser sur le caramel.",
+      "apres": "Cuire le sucre et l’eau en caramel ambré, le verser aussitôt au fond d’un moule à flan en le faisant tourner; fouetter les œufs avec le sucre sans faire mousser, ajouter le jus d’orange filtré et verser sur le caramel.",
+      "raison": "lait retiré (remplacé par le jus d’orange)"
+    },
+    {
+      "id": "es-721-natillas-abuela",
+      "etape": 1,
+      "avant": "Infuser le zeste de citron et le bâton de cannelle dans le lait chaud 10 minutes à couvert; délayer la fécule dans un verre de lait froid et fouetter les jaunes avec le sucre. Préparer à part jaunes d’œufs.",
+      "apres": "Infuser le zeste de citron et le bâton de cannelle dans le lait chaud 10 minutes à couvert; fouetter les jaunes avec le sucre. Préparer à part jaunes d’œufs.",
+      "raison": "fécule retirée"
+    },
+    {
+      "id": "es-721-natillas-abuela",
+      "etape": 3,
+      "avant": "Retirer zeste et cannelle, verser le lait chaud sur les jaunes en fouettant, ajouter la fécule délayée puis remettre sur feu doux et cuire 8 à 10 minutes sans cesser de remuer, sans bouillir, jusqu’à ce que la crème nappe la cuillère.",
+      "apres": "Retirer zeste et cannelle, verser le lait chaud sur les jaunes en fouettant, puis remettre sur feu doux et cuire 8 à 10 minutes sans cesser de remuer, sans bouillir, jusqu’à ce que la crème nappe la cuillère.",
+      "raison": "fécule retirée"
+    },
+    {
+      "id": "es-723-natillas-vainilla",
+      "etape": 1,
+      "avant": "Infuser le zeste de citron et le bâton de cannelle dans le lait chaud 10 minutes à couvert; délayer la fécule dans un verre de lait froid et fouetter les jaunes avec le sucre. Préparer à part gousse de vanille.",
+      "apres": "Infuser la gousse de vanille fendue et le bâton de cannelle dans le lait chaud 10 minutes à couvert; délayer la fécule dans un verre de lait froid et fouetter les jaunes avec le sucre. Préparer à part gousse de vanille.",
+      "raison": "zeste de citron retiré (remplacé par la vanille)"
+    },
+    {
+      "id": "es-723-natillas-vainilla",
+      "etape": 3,
+      "avant": "Retirer zeste et cannelle, verser le lait chaud sur les jaunes en fouettant, ajouter la fécule délayée puis remettre sur feu doux et cuire 8 à 10 minutes sans cesser de remuer, sans bouillir, jusqu’à ce que la crème nappe la cuillère.",
+      "apres": "Retirer vanille et cannelle, verser le lait chaud sur les jaunes en fouettant, ajouter la fécule délayée puis remettre sur feu doux et cuire 8 à 10 minutes sans cesser de remuer, sans bouillir, jusqu’à ce que la crème nappe la cuillère.",
+      "raison": "zeste de citron retiré (remplacé par la vanille)"
+    },
+    {
+      "id": "es-727-natillas-naranja",
+      "etape": 1,
+      "avant": "Infuser le zeste de citron et le bâton de cannelle dans le lait chaud 10 minutes à couvert; délayer la fécule dans un verre de lait froid et fouetter les jaunes avec le sucre. Préparer à part zeste d’orange.",
+      "apres": "Infuser le zeste d’orange et le bâton de cannelle dans le lait chaud 10 minutes à couvert; délayer la fécule dans un verre de lait froid et fouetter les jaunes avec le sucre. Préparer à part zeste d’orange.",
+      "raison": "zeste de citron retiré (remplacé par l’orange)"
+    },
+    {
+      "id": "es-732-torrijas-vino",
+      "etape": 1,
+      "avant": "Infuser le zeste de citron et le bâton de cannelle dans le lait chaud avec la moitié du sucre 15 minutes, puis laisser tiédir; battre les œufs dans une assiette creuse. Préparer à part vin rouge, clous de girofle.",
+      "apres": "Infuser le zeste de citron et le bâton de cannelle dans le vin rouge chaud avec la moitié du sucre 15 minutes, puis laisser tiédir; battre les œufs dans une assiette creuse. Préparer à part vin rouge, clous de girofle.",
+      "raison": "lait retiré (remplacé par le vin rouge)"
+    },
+    {
+      "id": "es-732-torrijas-vino",
+      "etape": 3,
+      "avant": "Tremper les tranches de pain dans le lait tiède sans les détremper, les égoutter puis les passer dans l’œuf battu et les faire frire 2 minutes par face dans l’huile chaude jusqu’à ce qu’elles soient dorées.",
+      "apres": "Tremper les tranches de pain dans le vin tiède sans les détremper, les égoutter puis les passer dans l’œuf battu et les faire frire 2 minutes par face dans l’huile chaude jusqu’à ce qu’elles soient dorées.",
+      "raison": "lait retiré (remplacé par le vin rouge)"
+    },
+    {
+      "id": "es-734-torrijas-naranja",
+      "etape": 1,
+      "avant": "Infuser le zeste de citron et le bâton de cannelle dans le lait chaud avec la moitié du sucre 15 minutes, puis laisser tiédir; battre les œufs dans une assiette creuse. Préparer à part jus d’orange, zeste d’orange.",
+      "apres": "Infuser le zeste d’orange et le bâton de cannelle dans le lait chaud avec la moitié du sucre 15 minutes, puis laisser tiédir; battre les œufs dans une assiette creuse. Préparer à part jus d’orange, zeste d’orange.",
+      "raison": "zeste de citron retiré (remplacé par l’orange)"
+    },
+    {
+      "id": "es-749-leche-frita-vainilla",
+      "etape": 1,
+      "avant": "Infuser le zeste et le bâton de cannelle dans 8 dl de lait chaud 10 minutes; délayer la fécule, la farine et le sucre dans le reste du lait froid; huiler un plat rectangulaire. Préparer à part gousse de vanille.",
+      "apres": "Infuser le zeste et la gousse de vanille fendue dans 8 dl de lait chaud 10 minutes; délayer la fécule, la farine et le sucre dans le reste du lait froid; huiler un plat rectangulaire. Préparer à part gousse de vanille.",
+      "raison": "bâton de cannelle retiré (remplacé par la vanille)"
+    },
+    {
+      "id": "es-749-leche-frita-vainilla",
+      "etape": 3,
+      "avant": "Retirer zeste et cannelle, verser le mélange délayé dans le lait chaud et cuire 10 minutes à feu doux en remuant sans arrêt jusqu’à une crème très épaisse qui se détache des parois; la couler sur 2 cm dans le plat, filmer et laisser prendre au froid.",
+      "apres": "Retirer zeste et vanille, verser le mélange délayé dans le lait chaud et cuire 10 minutes à feu doux en remuant sans arrêt jusqu’à une crème très épaisse qui se détache des parois; la couler sur 2 cm dans le plat, filmer et laisser prendre au froid.",
+      "raison": "bâton de cannelle retiré (remplacé par la vanille)"
+    },
+    {
+      "id": "es-762-tarta-de-queso-sin-horno",
+      "etape": 1,
+      "avant": "Sortir le fromage et les œufs 30 minutes à l’avance; préchauffer le four à 200 °C, beurrer un moule à charnière de 22 cm et le chemiser de papier cuisson froissé. Préparer à part biscuits secs, beurre doux fondu, feuilles de gélatine.",
+      "apres": "Sortir le fromage 30 minutes à l’avance; préchauffer le four à 200 °C, beurrer un moule à charnière de 22 cm et le chemiser de papier cuisson froissé. Préparer à part biscuits secs, beurre doux fondu, feuilles de gélatine.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "es-762-tarta-de-queso-sin-horno",
+      "etape": 3,
+      "avant": "Lisser le fromage frais avec le sucre, ajouter les œufs un à un puis la crème et enfin la farine tamisée, en mélangeant juste assez pour obtenir un appareil homogène.",
+      "apres": "Lisser le fromage frais avec le sucre, puis ajouter la crème en mélangeant juste assez pour obtenir un appareil homogène.",
+      "raison": "œufs et farine retirés"
+    },
+    {
+      "id": "es-769-tarta-de-queso-yogur",
+      "etape": 3,
+      "avant": "Lisser le fromage frais avec le sucre, ajouter les œufs un à un puis la crème et enfin la farine tamisée, en mélangeant juste assez pour obtenir un appareil homogène.",
+      "apres": "Lisser le fromage frais avec le sucre, ajouter les œufs un à un puis la farine tamisée et enfin le yaourt grec, en mélangeant juste assez pour obtenir un appareil homogène.",
+      "raison": "crème retirée (remplacée par le yaourt grec)"
+    },
+    {
+      "id": "es-795-manzanas-asadas-aceite",
+      "etape": 3,
+      "avant": "Poser les pommes dans un plat à four, garnir chaque cavité de sucre, d’une noisette de beurre et d’une lanière de zeste, verser l’eau au fond avec le bâton de cannelle cassé.",
+      "apres": "Poser les pommes dans un plat à four, garnir chaque cavité de sucre, d’un filet d’huile d’olive et d’une lanière de zeste, verser l’eau au fond avec le bâton de cannelle cassé.",
+      "raison": "beurre retiré (remplacé par l’huile d’olive, fiche végétalienne)"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "es-279-macarrones-tomate-casero",
+      "raison": "La sauce tomate de l’étape 3 est la sauce maison préparée à l’étape 2 avec les tomates et le sucre ; aucun ingrédient retiré n’est utilisé."
+    },
+    {
+      "id": "es-376-arroz-cubana-integral",
+      "raison": "« le riz » désigne le riz complet présent ; l’étape propre à la variante adapte la cuisson."
+    },
+    {
+      "id": "es-605-pan-con-chocolate-untado",
+      "raison": "Le chocolat à croquer n’est plus utilisé ; « pain au chocolat » est le nom du plat."
+    },
+    {
+      "id": "es-609-pan-con-chocolate-cacao",
+      "raison": "Le chocolat à croquer n’est plus utilisé ; « pain au chocolat » est le nom du plat."
+    },
+    {
+      "id": "es-659-sandwich-mixto-bikini",
+      "raison": "« le fromage » désigne la mozzarella et l’emmental présents ; aucun ingrédient retiré n’est utilisé."
+    }
+  ],
+  "relecture": {
+    "modifiees": 0,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "Relecture complète des 83 fiches (toutes les étapes, pas seulement les signalées) : les 115 corrections sont exactes et minimales, les 5 fiches inchangées le sont à raison. Les boissons d’accompagnement « café au lait ou chocolat chaud » sont laissées comme nom de boisson hors recette ; seuls le « verre de lait » servi tel quel et les mentions de lait dans les fiches végétaliennes ont été retirés."
+  }
+}

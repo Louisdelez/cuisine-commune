@@ -1,0 +1,646 @@
+{
+  "pays": "BO",
+  "corrections": [
+    {
+      "id": "bo-017-pastel-azucar-morena",
+      "etape": 3,
+      "avant": "Égoutter les pastels sur du papier absorbant et les saupoudrer aussitôt de sucre glace pendant qu’ils sont encore brûlants.",
+      "apres": "Égoutter les pastels sur du papier absorbant et les garder brûlants.",
+      "raison": "sucre glace retiré"
+    },
+    {
+      "id": "bo-025-saltena-vegetariana",
+      "etape": 1,
+      "avant": "La veille, faire revenir les oignons hachés avec le piment jaune, le cumin et l’origan, ajouter la viande et le bouillon, cuire 20 minutes, puis les pommes de terre en petits dés et les petits pois 10 minutes ; hors du feu, incorporer la gélatine gonflée et le sucre restant à goût, et réfrigérer le jigote toute la nuit pour qu’il prenne. Préparer à part carottes, fèves fraîches écossées, bouillon de légumes, agar-agar.",
+      "apres": "La veille, faire revenir les oignons hachés avec le piment jaune, le cumin et l’origan, ajouter les carottes en petits dés, les fèves et le bouillon de légumes, cuire 20 minutes, puis les pommes de terre en petits dés et les petits pois 10 minutes ; incorporer l’agar-agar et le sucre restant à goût, porter 2 minutes à ébullition, et réfrigérer le jigote toute la nuit pour qu’il prenne. Préparer à part carottes, fèves fraîches écossées, bouillon de légumes, agar-agar.",
+      "raison": "bœuf et bouillon de bœuf retirés, gélatine retirée"
+    },
+    {
+      "id": "bo-052-bunuelos-miel",
+      "etape": 3,
+      "avant": "Faire fondre la chancaca dans l’eau du sirop avec la cannelle et les girofles, puis réduire 12 minutes à petits bouillons jusqu’à un sirop nappant. Chauffer l’huile à 180 °C, prélever des boules de pâte les mains huilées, les étirer en disques fins et troués au centre et les frire 1 minute par face jusqu’à ce qu’ils soient dorés.",
+      "apres": "Chauffer le miel dans l’eau du sirop avec la cannelle et les girofles 3 minutes seulement, sans le laisser bouillir. Chauffer l’huile à 180 °C, prélever des boules de pâte les mains huilées, les étirer en disques fins et troués au centre et les frire 1 minute par face jusqu’à ce qu’ils soient dorés.",
+      "raison": "chancaca retirée"
+    },
+    {
+      "id": "bo-053-bunuelos-canela",
+      "etape": 3,
+      "avant": "Faire fondre la chancaca dans l’eau du sirop avec la cannelle et les girofles, puis réduire 12 minutes à petits bouillons jusqu’à un sirop nappant. Chauffer l’huile à 180 °C, prélever des boules de pâte les mains huilées, les étirer en disques fins et troués au centre et les frire 1 minute par face jusqu’à ce qu’ils soient dorés.",
+      "apres": "Faire fondre le sucre en poudre pour le sirop dans l’eau du sirop avec la cannelle et les girofles, puis réduire 12 minutes à petits bouillons jusqu’à un sirop nappant. Chauffer l’huile à 180 °C, prélever des boules de pâte les mains huilées, les étirer en disques fins et troués au centre et les frire 1 minute par face jusqu’à ce qu’ils soient dorés.",
+      "raison": "chancaca retirée"
+    },
+    {
+      "id": "bo-089-marraqueta-garnie-dulce-leche",
+      "etape": 2,
+      "avant": "Fendre les marraquetas en deux dans l’épaisseur sans séparer complètement les moitiés, puis tartiner légèrement l’intérieur de beurre.",
+      "apres": "Fendre les marraquetas en deux dans l’épaisseur sans séparer complètement les moitiés.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "bo-129-sonso-manteca",
+      "etape": 3,
+      "avant": "Égoutter le manioc et l’écraser encore brûlant au presse-purée avec le beurre et le lait, puis incorporer le fromage et le sel en pétrissant à la main jusqu’à obtenir une pâte lisse qui ne colle plus aux doigts.",
+      "apres": "Égoutter le manioc et l’écraser encore brûlant au presse-purée avec le saindoux et le lait, puis incorporer le fromage et le sel en pétrissant à la main jusqu’à obtenir une pâte lisse qui ne colle plus aux doigts.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "bo-140-masaco-manteca",
+      "etape": 4,
+      "avant": "Piler les tronçons encore chauds au mortier ou au pilon avec le beurre et le sel, par petites quantités, jusqu’à obtenir une pâte compacte où restent quelques morceaux.",
+      "apres": "Piler les tronçons encore chauds au mortier ou au pilon avec le saindoux chaud, le fromage émietté et le sel, par petites quantités, jusqu’à obtenir une pâte compacte où restent quelques morceaux.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "bo-150-pan-de-arroz-manteca",
+      "etape": 1,
+      "avant": "Préchauffer le four à 190 °C, faire tiédir le lait avec le beurre jusqu’à ce qu’il fonde et râper finement le fromage. Préparer à part saindoux.",
+      "apres": "Préchauffer le four à 190 °C, faire tiédir le lait avec le saindoux jusqu’à ce qu’il fonde et râper finement le fromage. Préparer à part saindoux.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "bo-150-pan-de-arroz-manteca",
+      "etape": 3,
+      "avant": "Mélanger la farine de riz, l’amidon de manioc, la levure, le sel et le sucre, verser le lait beurré tiède, ajouter les œufs puis le fromage et pétrir jusqu’à obtenir une pâte souple et légèrement collante; la laisser reposer 15 minutes.",
+      "apres": "Mélanger la farine de riz, l’amidon de manioc, la levure, le sel et le sucre, verser le lait tiède au saindoux, ajouter les œufs puis le fromage et pétrir jusqu’à obtenir une pâte souple et légèrement collante; la laisser reposer 15 minutes.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "bo-152-sandwich-de-chola-pierna",
+      "etape": 1,
+      "avant": "La veille, frotter l’épaule de porc avec l’ail écrasé, le cumin, l’origan, le sel et l’huile, et la laisser mariner au réfrigérateur toute la nuit; émincer les oignons, tailler les carottes en julienne et les couvrir de vinaigre avec une pincée de sel. Préparer à part gigot de porc.",
+      "apres": "La veille, frotter le gigot de porc avec l’ail écrasé, le cumin, l’origan, le sel et l’huile, et le laisser mariner au réfrigérateur toute la nuit; émincer les oignons, tailler les carottes en julienne et les couvrir de vinaigre avec une pincée de sel. Préparer à part gigot de porc.",
+      "raison": "épaule de porc retirée"
+    },
+    {
+      "id": "bo-153-sandwich-de-chola-pollo",
+      "etape": 1,
+      "avant": "La veille, frotter l’épaule de porc avec l’ail écrasé, le cumin, l’origan, le sel et l’huile, et la laisser mariner au réfrigérateur toute la nuit; émincer les oignons, tailler les carottes en julienne et les couvrir de vinaigre avec une pincée de sel. Préparer à part cuisses de poulet.",
+      "apres": "La veille, frotter les cuisses de poulet avec l’ail écrasé, le cumin, l’origan, le sel et l’huile, et les laisser mariner au réfrigérateur toute la nuit; émincer les oignons, tailler les carottes en julienne et les couvrir de vinaigre avec une pincée de sel. Préparer à part cuisses de poulet.",
+      "raison": "épaule de porc retirée"
+    },
+    {
+      "id": "bo-153-sandwich-de-chola-pollo",
+      "etape": 3,
+      "avant": "Rôtir la viande 2 heures à 170 °C dans un plat couvert avec un verre d’eau, puis 20 minutes à découvert à 210 °C pour dorer la couenne; laisser reposer 15 minutes et trancher finement en récupérant le jus.",
+      "apres": "Rôtir les cuisses de poulet 50 minutes à 200 °C dans un plat avec un verre d’eau jusqu’à ce que la peau soit dorée; laisser reposer 15 minutes et effilocher en récupérant le jus.",
+      "raison": "porc (couenne) retiré"
+    },
+    {
+      "id": "bo-153-sandwich-de-chola-pollo",
+      "etape": 4,
+      "avant": "Ouvrir les pains, les tremper légèrement côté mie dans le jus de rôti, garnir de tranches de porc encore tièdes puis d’une bonne cuillerée d’escabèche égouttée.",
+      "apres": "Ouvrir les pains, les tremper légèrement côté mie dans le jus de rôti, garnir de poulet effiloché encore tiède puis d’une bonne cuillerée d’escabèche égouttée.",
+      "raison": "porc retiré"
+    },
+    {
+      "id": "bo-161-fricase-espinazo",
+      "etape": 1,
+      "avant": "La veille, faire tremper le chuño dans un grand volume d’eau froide; le lendemain, le peler en le pressant entre les doigts et le rincer. Couper les côtes en morceaux, hacher l’oignon et l’ail. Préparer à part échine de porc.",
+      "apres": "La veille, faire tremper le chuño dans un grand volume d’eau froide; le lendemain, le peler en le pressant entre les doigts et le rincer. Couper l’échine de porc en gros morceaux, hacher l’oignon et l’ail. Préparer à part échine de porc.",
+      "raison": "côtes de porc retirées"
+    },
+    {
+      "id": "bo-164-fricase-chanchito",
+      "etape": 1,
+      "avant": "La veille, faire tremper le chuño dans un grand volume d’eau froide; le lendemain, le peler en le pressant entre les doigts et le rincer. Couper les côtes en morceaux, hacher l’oignon et l’ail. Préparer à part viande de porcelet.",
+      "apres": "La veille, faire tremper le chuño dans un grand volume d’eau froide; le lendemain, le peler en le pressant entre les doigts et le rincer. Couper la viande de porcelet en morceaux, hacher l’oignon et l’ail. Préparer à part viande de porcelet.",
+      "raison": "côtes de porc retirées"
+    },
+    {
+      "id": "bo-168-fricase-aji-suave",
+      "etape": 3,
+      "avant": "Couvrir la viande de 2,5 litres d’eau froide, porter à ébullition en écumant, puis ajouter l’oignon, l’ail, le piment jaune moulu, le cumin, l’origan et le sel et laisser mijoter 1 h 30 à couvert jusqu’à ce que la viande se détache de l’os.",
+      "apres": "Couvrir la viande de 2,5 litres d’eau froide, porter à ébullition en écumant, puis ajouter l’oignon, l’ail, les piments jaunes frais mixés, le cumin, l’origan et le sel et laisser mijoter 1 h 30 à couvert jusqu’à ce que la viande se détache de l’os.",
+      "raison": "piment jaune moulu retiré"
+    },
+    {
+      "id": "bo-215-chairo-mote",
+      "etape": 1,
+      "avant": "La veille, mettre le chuño et le blé pelé à tremper séparément dans de l’eau froide. Le jour même, peler le chuño en le frottant, le rincer plusieurs fois puis l’émietter grossièrement à la main; couper pommes de terre et carottes en petits bâtonnets, hacher oignon et ail. Préparer à part mote de blé cuit, poitrine de bœuf.",
+      "apres": "La veille, mettre le chuño à tremper dans de l’eau froide. Le jour même, peler le chuño en le frottant, le rincer plusieurs fois puis l’émietter grossièrement à la main; couper pommes de terre et carottes en petits bâtonnets, hacher oignon et ail. Préparer à part mote de blé cuit, poitrine de bœuf.",
+      "raison": "blé pelé retiré"
+    },
+    {
+      "id": "bo-215-chairo-mote",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon et l’ail 5 minutes dans l’huile, ajouter la garniture préparée et le blé égoutté, mouiller avec l’eau, assaisonner de cumin et d’origan et cuire 1 heure à petits frémissements en écumant; ajouter alors le chuño émietté et les carottes et poursuivre 25 minutes.",
+      "apres": "Faire revenir l’oignon et l’ail 5 minutes dans l’huile, ajouter la garniture préparée, mouiller avec l’eau, assaisonner de cumin et d’origan et cuire 1 heure à petits frémissements en écumant; ajouter alors le chuño émietté, le mote de blé et les carottes et poursuivre 25 minutes.",
+      "raison": "blé pelé retiré"
+    },
+    {
+      "id": "bo-218-chairo-tunta",
+      "etape": 1,
+      "avant": "La veille, mettre le chuño et le blé pelé à tremper séparément dans de l’eau froide. Le jour même, peler le chuño en le frottant, le rincer plusieurs fois puis l’émietter grossièrement à la main; couper pommes de terre et carottes en petits bâtonnets, hacher oignon et ail. Préparer à part tunta (chuño blanc), poitrine de bœuf.",
+      "apres": "La veille, mettre la tunta et le blé pelé à tremper séparément dans de l’eau froide. Le jour même, rincer la tunta plusieurs fois puis l’émietter grossièrement à la main; couper pommes de terre et carottes en petits bâtonnets, hacher oignon et ail. Préparer à part tunta (chuño blanc), poitrine de bœuf.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-218-chairo-tunta",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon et l’ail 5 minutes dans l’huile, ajouter la garniture préparée et le blé égoutté, mouiller avec l’eau, assaisonner de cumin et d’origan et cuire 1 heure à petits frémissements en écumant; ajouter alors le chuño émietté et les carottes et poursuivre 25 minutes.",
+      "apres": "Faire revenir l’oignon et l’ail 5 minutes dans l’huile, ajouter la garniture préparée et le blé égoutté, mouiller avec l’eau, assaisonner de cumin et d’origan et cuire 1 heure à petits frémissements en écumant; ajouter alors la tunta émiettée et les carottes et poursuivre 25 minutes.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-241-lawa-choclo",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans 500 ml d’eau froide prélevée sur le total jusqu’à ce qu’il n’y ait plus de grumeaux. Couper les pommes de terre en dés, hacher l’oignon et l’ail. Préparer à part maïs frais égrené (choclo), jarret de bœuf.",
+      "apres": "Mixer grossièrement le maïs frais égrené avec 500 ml d’eau froide prélevée sur le total. Couper les pommes de terre en dés, hacher l’oignon et l’ail. Préparer à part maïs frais égrené (choclo), jarret de bœuf.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "bo-241-lawa-choclo",
+      "etape": 4,
+      "avant": "Verser la farine délayée en filet en fouettant sans cesse, puis cuire 15 minutes à feu doux en remuant à la cuillère en bois jusqu’à ce que la soupe nappe comme un velouté épais.",
+      "apres": "Verser le maïs mixé en filet en remuant sans cesse, puis cuire 20 minutes à feu doux en remuant à la cuillère en bois jusqu’à ce que la soupe nappe comme un velouté épais.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "bo-242-lawa-maiz-seco",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans 500 ml d’eau froide prélevée sur le total jusqu’à ce qu’il n’y ait plus de grumeaux. Couper les pommes de terre en dés, hacher l’oignon et l’ail. Préparer à part maïs blanc sec concassé, épaule d’agneau.",
+      "apres": "Couper les pommes de terre en dés, hacher l’oignon et l’ail. Préparer à part maïs blanc sec concassé, épaule d’agneau.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "bo-242-lawa-maiz-seco",
+      "etape": 4,
+      "avant": "Verser la farine délayée en filet en fouettant sans cesse, puis cuire 15 minutes à feu doux en remuant à la cuillère en bois jusqu’à ce que la soupe nappe comme un velouté épais.",
+      "apres": "Écraser une partie du maïs concassé contre la paroi à la cuillère, puis cuire 15 minutes à feu doux en remuant à la cuillère en bois jusqu’à ce que la soupe nappe comme un velouté épais.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "bo-244-lawa-chuno",
+      "etape": 1,
+      "avant": "Délayer la farine de maïs dans 500 ml d’eau froide prélevée sur le total jusqu’à ce qu’il n’y ait plus de grumeaux. Couper les pommes de terre en dés, hacher l’oignon et l’ail. Préparer à part chuño moulu, jarret de bœuf.",
+      "apres": "Délayer le chuño moulu dans 500 ml d’eau froide prélevée sur le total jusqu’à ce qu’il n’y ait plus de grumeaux. Couper les pommes de terre en dés, hacher l’oignon et l’ail. Préparer à part chuño moulu, jarret de bœuf.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "bo-244-lawa-chuno",
+      "etape": 4,
+      "avant": "Verser la farine délayée en filet en fouettant sans cesse, puis cuire 15 minutes à feu doux en remuant à la cuillère en bois jusqu’à ce que la soupe nappe comme un velouté épais.",
+      "apres": "Verser le chuño délayé en filet en fouettant sans cesse, puis cuire 15 minutes à feu doux en remuant à la cuillère en bois jusqu’à ce que la soupe nappe comme un velouté épais.",
+      "raison": "farine de maïs retirée"
+    },
+    {
+      "id": "bo-255-saice-suave",
+      "etape": 3,
+      "avant": "Faire revenir les oignons 8 minutes dans l’huile, ajouter l’ail, le piment rouge, le cumin et l’origan, cuire 2 minutes puis ajouter la viande et l’égrener 8 minutes à feu vif; verser les tomates et l’eau et laisser mijoter 30 minutes à couvert.",
+      "apres": "Faire revenir les oignons 8 minutes dans l’huile, ajouter l’ail, le paprika doux, le cumin et l’origan, cuire 2 minutes puis ajouter la viande et l’égrener 8 minutes à feu vif; verser les tomates et l’eau et laisser mijoter 30 minutes à couvert.",
+      "raison": "piment rouge retiré"
+    },
+    {
+      "id": "bo-265-silpancho-sin-huevo",
+      "etape": 4,
+      "avant": "Faire dorer les rondelles de pommes de terre 8 minutes dans la même poêle, puis cuire les œufs au plat 3 minutes, jaune coulant.",
+      "apres": "Faire dorer les rondelles de pommes de terre 8 minutes dans la même poêle.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "bo-265-silpancho-sin-huevo",
+      "etape": 6,
+      "avant": "Monter l’escalope de Cochabamba sans œuf, à la laitue en couches dans chaque assiette : riz, pommes de terre, escalope, œuf au plat et salade crue par-dessus, et servir immédiatement.",
+      "apres": "Monter l’escalope de Cochabamba sans œuf, à la laitue en couches dans chaque assiette : riz, pommes de terre, escalope et salade crue à la laitue par-dessus, et servir immédiatement.",
+      "raison": "œufs retirés"
+    },
+    {
+      "id": "bo-275-pique-macho-suave",
+      "etape": 1,
+      "avant": "Cuire les œufs 10 minutes, les écaler et les couper en quartiers. Couper la viande en lanières de 1 cm, les saucisses en rondelles, les oignons en quartiers, les tomates en tranches et le locoto en lanières sans pépins. Tailler les pommes de terre en frites. Préparer à part poivron rouge.",
+      "apres": "Cuire les œufs 10 minutes, les écaler et les couper en quartiers. Couper la viande en lanières de 1 cm, les saucisses en rondelles, les oignons en quartiers, les tomates en tranches et le poivron rouge en lanières sans pépins. Tailler les pommes de terre en frites. Préparer à part poivron rouge.",
+      "raison": "locoto retiré"
+    },
+    {
+      "id": "bo-275-pique-macho-suave",
+      "etape": 3,
+      "avant": "Faire sauter la viande 5 minutes à feu vif dans 2 cuillerées d’huile avec l’ail écrasé, le cumin et le sel, ajouter les saucisses, puis mouiller avec l’eau et laisser réduire 8 minutes pour obtenir un jus court; ajouter les oignons et le locoto et cuire 3 minutes en gardant du croquant.",
+      "apres": "Faire sauter la viande 5 minutes à feu vif dans 2 cuillerées d’huile avec l’ail écrasé, le cumin et le sel, ajouter les saucisses, puis mouiller avec l’eau et laisser réduire 8 minutes pour obtenir un jus court; ajouter les oignons et le poivron rouge et cuire 3 minutes en gardant du croquant.",
+      "raison": "locoto retiré"
+    },
+    {
+      "id": "bo-280-pique-macho-vegetariano",
+      "etape": 1,
+      "avant": "Cuire les œufs 10 minutes, les écaler et les couper en quartiers. Couper la viande en lanières de 1 cm, les saucisses en rondelles, les oignons en quartiers, les tomates en tranches et le locoto en lanières sans pépins. Tailler les pommes de terre en frites. Préparer à part champignons de Paris, fromage frais en bâtonnets.",
+      "apres": "Cuire les œufs 10 minutes, les écaler et les couper en quartiers. Couper les champignons en quartiers, les oignons en quartiers, les tomates en tranches et le locoto en lanières sans pépins. Tailler les pommes de terre en frites. Préparer à part champignons de Paris, fromage frais en bâtonnets.",
+      "raison": "viande et saucisses retirées"
+    },
+    {
+      "id": "bo-280-pique-macho-vegetariano",
+      "etape": 3,
+      "avant": "Faire sauter la viande 5 minutes à feu vif dans 2 cuillerées d’huile avec l’ail écrasé, le cumin et le sel, ajouter les saucisses, puis mouiller avec l’eau et laisser réduire 8 minutes pour obtenir un jus court; ajouter les oignons et le locoto et cuire 3 minutes en gardant du croquant.",
+      "apres": "Faire sauter les champignons 8 minutes à feu vif dans 2 cuillerées d’huile avec l’ail écrasé, le cumin et le sel, puis mouiller avec l’eau et laisser réduire 8 minutes pour obtenir un jus court; ajouter les oignons et le locoto et cuire 3 minutes en gardant du croquant.",
+      "raison": "viande et saucisses retirées"
+    },
+    {
+      "id": "bo-280-pique-macho-vegetariano",
+      "etape": 6,
+      "avant": "Étaler les frites sur un grand plat, verser dessus la viande et son jus, puis disposer tomates et œufs durs : le pique macho végétarien se pose au centre de la table et chacun se sert à la fourchette.",
+      "apres": "Étaler les frites sur un grand plat, verser dessus les champignons et leur jus, puis disposer tomates, œufs durs et bâtonnets de fromage : le pique macho végétarien se pose au centre de la table et chacun se sert à la fourchette.",
+      "raison": "viande retirée"
+    },
+    {
+      "id": "bo-286-majadito-yuca",
+      "etape": 1,
+      "avant": "Rincer le riz, hacher finement oignons, tomates, poivron et ail, peler les plantains et les couper en biseau. Préparer à part manioc, charque de bœuf.",
+      "apres": "Rincer le riz, hacher finement oignons, tomates, poivron et ail, peler le manioc et le couper en tronçons. Préparer à part manioc, charque de bœuf.",
+      "raison": "plantains retirés"
+    },
+    {
+      "id": "bo-286-majadito-yuca",
+      "etape": 3,
+      "avant": "Frire les tranches de plantain 3 minutes par face dans le reste de l’huile jusqu’à ce qu’elles caramélisent, puis cuire les œufs au plat dans la même poêle.",
+      "apres": "Cuire les œufs au plat dans le reste de l’huile.",
+      "raison": "plantains retirés"
+    },
+    {
+      "id": "bo-286-majadito-yuca",
+      "etape": 6,
+      "avant": "Répartir dans les assiettes avec un œuf au plat et quelques tranches de plantain frit, puis servir bien chaud le riz au charque de Santa Cruz au manioc frit.",
+      "apres": "Répartir dans les assiettes avec un œuf au plat et quelques bâtonnets de manioc frit, puis servir bien chaud le riz au charque de Santa Cruz au manioc frit.",
+      "raison": "plantains retirés"
+    },
+    {
+      "id": "bo-299-picante-suave",
+      "etape": 3,
+      "avant": "Cuire la viande dans l’eau salée à frémissements en écumant jusqu’à ce qu’elle soit tendre, et garder le bouillon; dans une cocotte, faire revenir les oignons 10 minutes dans l’huile, ajouter l’ail, le piment, le cumin et l’origan, puis les tomates, et cuire 5 minutes avant de mouiller avec 600 ml du bouillon.",
+      "apres": "Cuire la viande dans l’eau salée à frémissements en écumant jusqu’à ce qu’elle soit tendre, et garder le bouillon; dans une cocotte, faire revenir les oignons 10 minutes dans l’huile, ajouter l’ail, le paprika doux, le cumin et l’origan, puis les tomates, et cuire 5 minutes avant de mouiller avec 600 ml du bouillon.",
+      "raison": "piment rouge retiré"
+    },
+    {
+      "id": "bo-308-sajta-gallina",
+      "etape": 1,
+      "avant": "Couper le poulet en morceaux, ciseler deux oignons et l’ail, râper deux tomates et émincer finement l’oignon rouge et le troisième oignon pour la salade crue; préparer à part poule fermière.",
+      "apres": "Couper la poule fermière en huit morceaux, ciseler deux oignons et l’ail, râper deux tomates et émincer finement l’oignon rouge et le troisième oignon pour la salade crue; préparer à part poule fermière.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "bo-308-sajta-gallina",
+      "etape": 3,
+      "avant": "Pocher le poulet 25 minutes dans le bouillon de volaille frémissant, puis le retirer; dans une cocotte, faire revenir à l’huile les oignons ciselés et l’ail 8 minutes, ajouter le piment jaune moulu, les tomates râpées, le cumin et l’origan, cuire 5 minutes puis mouiller avec 50 cl de bouillon de cuisson.",
+      "apres": "Pocher la poule 1 heure 30 dans le bouillon de volaille frémissant, puis la retirer; dans une cocotte, faire revenir à l’huile les oignons ciselés et l’ail 8 minutes, ajouter le piment jaune moulu, les tomates râpées, le cumin et l’origan, cuire 5 minutes puis mouiller avec 50 cl de bouillon de cuisson.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "bo-308-sajta-gallina",
+      "etape": 4,
+      "avant": "Remettre le poulet et les petits pois dans la sauce et laisser mijoter 15 minutes à couvert jusqu’à ce qu’elle nappe la viande; mélanger à part l’oignon émincé, les deux tomates restantes en dés, le persil haché et une pincée de sel.",
+      "apres": "Remettre la poule et les petits pois dans la sauce et laisser mijoter 15 minutes à couvert jusqu’à ce qu’elle nappe la viande; mélanger à part l’oignon émincé, les deux tomates restantes en dés, le persil haché et une pincée de sel.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "bo-327-plato-paceno-mote",
+      "etape": 1,
+      "avant": "Effeuiller les épis de maïs, laisser les fèves dans leurs cosses, laver les pommes de terre et couper le fromage frais en quatre tranches épaisses; préparer à part maïs mote.",
+      "apres": "Égoutter le maïs mote trempé, laisser les fèves dans leurs cosses, laver les pommes de terre et couper le fromage frais en quatre tranches épaisses; préparer à part maïs mote.",
+      "raison": "épis de maïs retirés"
+    },
+    {
+      "id": "bo-327-plato-paceno-mote",
+      "etape": 3,
+      "avant": "Cuire les épis 25 minutes à l’eau non salée, les fèves 15 minutes à l’eau salée et les pommes de terre en robe des champs 20 minutes, puis égoutter chaque légume et le garder au chaud sous un torchon.",
+      "apres": "Cuire le maïs mote 40 minutes à l’eau non salée, les fèves 15 minutes à l’eau salée et les pommes de terre en robe des champs 20 minutes, puis égoutter chaque légume et le garder au chaud sous un torchon.",
+      "raison": "épis de maïs retirés"
+    },
+    {
+      "id": "bo-327-plato-paceno-mote",
+      "etape": 6,
+      "avant": "Dresser l’assiette de La Paz au maïs mote en disposant côte à côte l’épi de maïs, les fèves, les pommes de terre et le fromage doré, avec la sauce de locoto à part.",
+      "apres": "Dresser l’assiette de La Paz au maïs mote en disposant côte à côte le maïs mote, les fèves, les pommes de terre et le fromage doré, avec la sauce de locoto à part.",
+      "raison": "épis de maïs retirés"
+    },
+    {
+      "id": "bo-338-aji-de-fideo-suave",
+      "etape": 1,
+      "avant": "Ciseler les oignons et l’ail, râper les tomates, délayer le piment rouge moulu dans un peu d’eau tiède et préparer à part paprika doux.",
+      "apres": "Ciseler les oignons et l’ail, râper les tomates, délayer le paprika doux dans un peu d’eau tiède.",
+      "raison": "piment rouge retiré"
+    },
+    {
+      "id": "bo-338-aji-de-fideo-suave",
+      "etape": 3,
+      "avant": "Faire dorer les pâtes 3 minutes dans l’huile chaude en remuant, les réserver, puis faire revenir dans la même cocotte les oignons et l’ail 6 minutes; ajouter le piment délayé, les tomates, le cumin et l’origan et cuire 5 minutes.",
+      "apres": "Faire dorer les pâtes 3 minutes dans l’huile chaude en remuant, les réserver, puis faire revenir dans la même cocotte les oignons et l’ail 6 minutes; ajouter le paprika délayé, les tomates, le cumin et l’origan et cuire 5 minutes.",
+      "raison": "piment rouge retiré"
+    },
+    {
+      "id": "bo-341-thimpu-tunta",
+      "etape": 1,
+      "avant": "Faire tremper le chuño une nuit puis le peler en le frottant; couper l’agneau en quatre gros morceaux, peler les pommes de terre et un oignon, et préparer à part tunta.",
+      "apres": "Faire tremper la tunta une nuit en changeant l’eau; couper l’agneau en quatre gros morceaux, peler les pommes de terre et un oignon, et préparer à part tunta.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-341-thimpu-tunta",
+      "etape": 3,
+      "avant": "Mettre l’agneau dans l’eau froide avec un oignon coupé en quatre, deux gousses d’ail, le cumin, l’origan et le sel; porter à ébullition, écumer, puis cuire 1 heure 15 à petit frémissement. Ajouter les pommes de terre et le chuño pour les 25 dernières minutes.",
+      "apres": "Mettre l’agneau dans l’eau froide avec un oignon coupé en quatre, deux gousses d’ail, le cumin, l’origan et le sel; porter à ébullition, écumer, puis cuire 1 heure 15 à petit frémissement. Ajouter les pommes de terre pour les 25 dernières minutes et la tunta pour les 15 dernières.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-341-thimpu-tunta",
+      "etape": 6,
+      "avant": "Servir le pot-au-feu d’agneau à la tunta dans de grandes assiettes creuses : un morceau de viande, les pommes de terre, le chuño et un peu de bouillon, nappés de sauce de piment.",
+      "apres": "Servir le pot-au-feu d’agneau à la tunta dans de grandes assiettes creuses : un morceau de viande, les pommes de terre, la tunta et un peu de bouillon, nappés de sauce de piment.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-366-trucha-papillote",
+      "etape": 3,
+      "avant": "Fariner légèrement les truites, chauffer l’huile dans une grande poêle et les cuire 5 à 6 minutes par face à feu moyen-vif, jusqu’à ce que la peau soit dorée et que la chair se détache de l’arête.",
+      "apres": "Ouvrir les papillotes avec précaution à la sortie du four et vérifier que la chair se détache de l’arête.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "bo-370-trucha-horno",
+      "etape": 3,
+      "avant": "Fariner légèrement les truites, chauffer l’huile dans une grande poêle et les cuire 5 à 6 minutes par face à feu moyen-vif, jusqu’à ce que la peau soit dorée et que la chair se détache de l’arête.",
+      "apres": "Arroser les truites d’un filet d’huile à mi-cuisson et vérifier que la peau est dorée et que la chair se détache de l’arête.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "bo-372-milanesa-pollo",
+      "etape": 1,
+      "avant": "Aplatir les escalopes au maillet entre deux feuilles de film, les frotter d’ail pilé et de sel; préparer trois assiettes de farine, d’œufs battus et de chapelure, puis préparer à part blancs de poulet.",
+      "apres": "Aplatir les blancs de poulet au maillet entre deux feuilles de film, les frotter d’ail pilé et de sel; préparer trois assiettes de farine, d’œufs battus et de chapelure.",
+      "raison": "escalopes de bœuf retirées"
+    },
+    {
+      "id": "bo-378-milanesa-sandwich",
+      "etape": 3,
+      "avant": "Cuire le riz 18 minutes à couvert, frire les pommes de terre taillées en bâtonnets dans la même huile 8 minutes, et préparer la salade de laitue, tomates et oignon rouge au jus de citron vert.",
+      "apres": "Frire les pommes de terre taillées en bâtonnets dans la même huile 8 minutes, et préparer la salade de laitue, tomates et oignon rouge au jus de citron vert.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "bo-378-milanesa-sandwich",
+      "etape": 6,
+      "avant": "Servir l’escalope panée en sandwich bien chaude avec le riz, les frites et la salade, un quartier de citron vert posé sur la viande.",
+      "apres": "Servir l’escalope panée en sandwich bien chaude avec les frites et la salade, un quartier de citron vert posé sur la viande.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "bo-379-milanesa-pescado",
+      "etape": 1,
+      "avant": "Aplatir les escalopes au maillet entre deux feuilles de film, les frotter d’ail pilé et de sel; préparer trois assiettes de farine, d’œufs battus et de chapelure, puis préparer à part filets de poisson surubí.",
+      "apres": "Couper les filets de surubí en portions, les frotter d’ail pilé et de sel; préparer trois assiettes de farine, d’œufs battus et de chapelure.",
+      "raison": "escalopes de bœuf retirées"
+    },
+    {
+      "id": "bo-379-milanesa-pescado",
+      "etape": 6,
+      "avant": "Servir l’escalope panée de poisson bien chaude avec le riz, les frites et la salade, un quartier de citron vert posé sur la viande.",
+      "apres": "Servir l’escalope panée de poisson bien chaude avec le riz, les frites et la salade, un quartier de citron vert posé sur le poisson.",
+      "raison": "viande retirée (fiche pescétarienne)"
+    },
+    {
+      "id": "bo-382-chanka-gallina",
+      "etape": 1,
+      "avant": "Couper le poulet en morceaux, écosser les fèves, peler les pommes de terre, tailler les oignons verts en tronçons et préparer à part poule fermière.",
+      "apres": "Couper la poule fermière en morceaux, écosser les fèves, peler les pommes de terre, tailler les oignons verts en tronçons et préparer à part poule fermière.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "bo-382-chanka-gallina",
+      "etape": 3,
+      "avant": "Mettre le poulet dans l’eau froide avec l’ail écrasé, le cumin, le sel et le poivre, porter à ébullition, écumer et cuire 30 minutes à petit frémissement; ajouter les pommes de terre et les fèves et cuire encore 20 minutes.",
+      "apres": "Mettre la poule dans l’eau froide avec l’ail écrasé, le cumin, le sel et le poivre, porter à ébullition, écumer et cuire 1 heure 30 à petit frémissement; ajouter les pommes de terre et les fèves et cuire encore 20 minutes.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "bo-382-chanka-gallina",
+      "etape": 6,
+      "avant": "Servir la soupe de poulet de Cochabamba à l’ancienne brûlante dans de grands bols, un morceau de poulet par bol, la llajua à part pour que chacun l’ajoute à son goût.",
+      "apres": "Servir la soupe de poulet de Cochabamba à l’ancienne brûlante dans de grands bols, un morceau de poule par bol, la llajua à part pour que chacun l’ajoute à son goût.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "bo-392-falso-conejo-pollo",
+      "etape": 1,
+      "avant": "Aplatir les escalopes au maillet, les saler, puis les passer dans la farine, l’œuf battu et la chapelure; ciseler les oignons et l’ail, râper les tomates et préparer à part blancs de poulet, bouillon de volaille.",
+      "apres": "Ouvrir les blancs de poulet en deux et les aplatir au maillet, les saler, puis les passer dans la farine, l’œuf battu et la chapelure; ciseler les oignons et l’ail, râper les tomates et préparer à part blancs de poulet, bouillon de volaille.",
+      "raison": "escalopes de bœuf retirées"
+    },
+    {
+      "id": "bo-392-falso-conejo-pollo",
+      "etape": 3,
+      "avant": "Dorer les escalopes panées 2 minutes par face dans la moitié de l’huile et les réserver; dans une sauteuse, faire revenir oignons et ail dans le reste d’huile 8 minutes, ajouter le piment rouge moulu, les tomates, le cumin et l’origan, cuire 5 minutes puis mouiller avec le bouillon de bœuf.",
+      "apres": "Dorer les escalopes panées 2 minutes par face dans la moitié de l’huile et les réserver; dans une sauteuse, faire revenir oignons et ail dans le reste d’huile 8 minutes, ajouter le piment rouge moulu, les tomates, le cumin et l’origan, cuire 5 minutes puis mouiller avec le bouillon de volaille.",
+      "raison": "bouillon de bœuf retiré"
+    },
+    {
+      "id": "bo-395-falso-conejo-suave",
+      "etape": 3,
+      "avant": "Dorer les escalopes panées 2 minutes par face dans la moitié de l’huile et les réserver; dans une sauteuse, faire revenir oignons et ail dans le reste d’huile 8 minutes, ajouter le piment rouge moulu, les tomates, le cumin et l’origan, cuire 5 minutes puis mouiller avec le bouillon de bœuf.",
+      "apres": "Dorer les escalopes panées 2 minutes par face dans la moitié de l’huile et les réserver; dans une sauteuse, faire revenir oignons et ail dans le reste d’huile 8 minutes, ajouter le paprika doux, les tomates, le cumin et l’origan, cuire 5 minutes puis mouiller avec le bouillon de bœuf.",
+      "raison": "piment rouge retiré"
+    },
+    {
+      "id": "bo-396-falso-conejo-chuno",
+      "etape": 4,
+      "avant": "Plonger les escalopes dans la sauce frémissante et laisser mijoter 10 minutes à couvert, en les retournant une fois, pendant que cuisent le riz 18 minutes et les pommes de terre 20 minutes à l’eau salée.",
+      "apres": "Plonger les escalopes dans la sauce frémissante et laisser mijoter 10 minutes à couvert, en les retournant une fois, pendant que cuisent le riz 18 minutes et le chuño 20 minutes à l’eau salée.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "bo-396-falso-conejo-chuno",
+      "etape": 6,
+      "avant": "Servir le faux lapin au chuño nappé de sa sauce rouge, avec le riz et les pommes de terre épluchées.",
+      "apres": "Servir le faux lapin au chuño nappé de sa sauce rouge, avec le riz et le chuño pelé.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "bo-399-falso-conejo-fideo",
+      "etape": 4,
+      "avant": "Plonger les escalopes dans la sauce frémissante et laisser mijoter 10 minutes à couvert, en les retournant une fois, pendant que cuisent le riz 18 minutes et les pommes de terre 20 minutes à l’eau salée.",
+      "apres": "Plonger les escalopes dans la sauce frémissante et laisser mijoter 10 minutes à couvert, en les retournant une fois, pendant que cuisent les spaghetti selon le temps indiqué et les pommes de terre 20 minutes à l’eau salée.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "bo-399-falso-conejo-fideo",
+      "etape": 6,
+      "avant": "Servir le faux lapin avec spaghetti nappé de sa sauce rouge, avec le riz et les pommes de terre épluchées.",
+      "apres": "Servir le faux lapin avec spaghetti nappé de sa sauce rouge, avec les spaghetti et les pommes de terre épluchées.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "bo-415-arroz-con-queso-queso-fresco",
+      "etape": 1,
+      "avant": "Rincer le riz jusqu’à ce que l’eau soit claire, hacher finement l’oignon et l’ail, râper le fromage. Préparer à part fromage frais émietté.",
+      "apres": "Rincer le riz jusqu’à ce que l’eau soit claire, hacher finement l’oignon et l’ail. Préparer à part fromage frais émietté.",
+      "raison": "fromage râpé retiré"
+    },
+    {
+      "id": "bo-429-tallarin-pesto",
+      "etape": 1,
+      "avant": "Inciser, ébouillanter puis peler les tomates et les concasser, hacher l’oignon et l’ail. Préparer à part basilic frais, épinards frais, fromage frais émietté, lait concentré non sucré.",
+      "apres": "Hacher l’oignon et l’ail. Préparer à part basilic frais, épinards frais, fromage frais émietté, lait concentré non sucré.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "bo-429-tallarin-pesto",
+      "etape": 3,
+      "avant": "Chauffer l’huile dans une sauteuse, faire fondre l’oignon et l’ail 5 minutes, ajouter les tomates, l’origan, le laurier et le sel, puis laisser mijoter 20 minutes à feu doux à demi couvert jusqu’à une sauce épaisse.",
+      "apres": "Chauffer l’huile dans une sauteuse, faire fondre l’oignon et l’ail 5 minutes, ajouter la sauce verte, l’origan, le laurier et le sel, puis chauffer 5 minutes à feu doux sans faire bouillir.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "bo-429-tallarin-pesto",
+      "etape": 6,
+      "avant": "Servir les spaghettis à la bolivienne au pesto dans des assiettes chaudes, avec une salade de laitue et de tomates.",
+      "apres": "Servir les spaghettis à la bolivienne au pesto dans des assiettes chaudes, parsemés de fromage frais émietté.",
+      "raison": "tomates retirées"
+    },
+    {
+      "id": "bo-449-pacumutu-limon",
+      "etape": 1,
+      "avant": "Couper la viande en gros cubes de 4 cm, la mélanger avec le vinaigre, le cumin, le sel et la moitié de l’huile et laisser mariner au frais; couper un oignon en quartiers et hacher l’autre avec les tomates pour la sauce. Préparer à part citrons verts.",
+      "apres": "Couper la viande en gros cubes de 4 cm, la mélanger avec le jus de deux citrons verts, le cumin, le sel et la moitié de l’huile et laisser mariner au frais; couper un oignon en quartiers et hacher l’autre avec les tomates pour la sauce. Préparer à part citrons verts.",
+      "raison": "vinaigre retiré"
+    },
+    {
+      "id": "bo-498-estofado-vino",
+      "etape": 3,
+      "avant": "Saisir la viande en deux fois dans l’huile chaude d’une cocotte, la réserver, faire fondre oignons, ail et poivron 6 minutes, ajouter tomates et concentré, remettre la viande, mouiller avec le bouillon, ajouter le laurier et laisser mijoter à couvert 1 heure 15 à feu doux.",
+      "apres": "Saisir la viande en deux fois dans l’huile chaude d’une cocotte, la réserver, faire fondre oignons, ail et poivron 6 minutes, ajouter tomates et concentré, remettre la viande, mouiller avec le vin rouge et un verre d’eau, ajouter le laurier et laisser mijoter à couvert 1 heure 15 à feu doux.",
+      "raison": "bouillon de bœuf retiré"
+    },
+    {
+      "id": "bo-503-chuno-phuti-tunta",
+      "etape": 1,
+      "avant": "Faire tremper le chuño une nuit dans un grand volume d’eau froide en changeant l’eau deux fois, puis le presser, retirer la fine peau noire et le couper en petits morceaux. Émincer l’oignon, épépiner et couper les tomates en dés, émietter le fromage et battre les œufs avec le sel. Préparer à part tunta.",
+      "apres": "Faire tremper la tunta une nuit dans un grand volume d’eau froide en changeant l’eau deux fois, puis la presser et la couper en petits morceaux. Émincer l’oignon, épépiner et couper les tomates en dés, émietter le fromage et battre les œufs avec le sel. Préparer à part tunta.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-503-chuno-phuti-tunta",
+      "etape": 3,
+      "avant": "Cuire le chuño 20 minutes à l’eau bouillante salée, l’égoutter ; faire fondre l’oignon 5 minutes dans l’huile, ajouter la tomate et cuire 3 minutes, puis le chuño et le faire sauter 5 minutes à feu moyen en remuant.",
+      "apres": "Cuire la tunta 15 minutes à l’eau bouillante salée, l’égoutter ; faire fondre l’oignon 5 minutes dans l’huile, ajouter la tomate et cuire 3 minutes, puis la tunta et la faire sauter 5 minutes à feu moyen en remuant.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-503-chuno-phuti-tunta",
+      "etape": 4,
+      "avant": "Verser les œufs battus sur le chuño, remuer doucement 2 à 3 minutes jusqu’à ce qu’ils prennent en gros grumeaux tendres, puis ajouter le fromage émietté et couvrir une minute hors du feu pour qu’il fonde.",
+      "apres": "Verser les œufs battus sur la tunta, remuer doucement 2 à 3 minutes jusqu’à ce qu’ils prennent en gros grumeaux tendres, puis ajouter le fromage émietté et couvrir une minute hors du feu pour qu’il fonde.",
+      "raison": "chuño retiré"
+    },
+    {
+      "id": "bo-550-salchipapa-camote",
+      "etape": 1,
+      "avant": "Éplucher les pommes de terre, les couper en frites, les rincer à l’eau froide et bien les sécher dans un torchon. Couper les saucisses en biais, émincer la laitue et couper les tomates en rondelles. Préparer à part patates douces.",
+      "apres": "Éplucher les patates douces, les couper en frites un peu épaisses, les rincer à l’eau froide et bien les sécher dans un torchon. Couper les saucisses en biais, émincer la laitue et couper les tomates en rondelles. Préparer à part patates douces.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "bo-610-humintas-manteca",
+      "etape": 1,
+      "avant": "Mixer ou moudre les grains de maïs avec le lait jusqu’à une pâte épaisse et un peu granuleuse ; faire fondre le beurre et l’incorporer avec le sucre et le sel, puis émietter le fromage frais. Ébouillanter 1 minute les feuilles de maïs pour les assouplir. Préparer à part saindoux.",
+      "apres": "Mixer ou moudre les grains de maïs avec le lait jusqu’à une pâte épaisse et un peu granuleuse ; faire fondre le saindoux et l’incorporer avec le sucre et le sel, puis émietter le fromage frais. Ébouillanter 1 minute les feuilles de maïs pour les assouplir. Préparer à part saindoux.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "bo-623-rosquetes-naranja",
+      "etape": 1,
+      "avant": "Battre les jaunes d’œufs 5 minutes jusqu’à ce qu’ils blanchissent, ajouter le beurre fondu et le lait, puis la farine tamisée avec la levure et le sel ; pétrir jusqu’à une pâte souple qui ne colle plus et la laisser reposer 15 minutes. Préparer à part zeste d’orange, jus d’orange.",
+      "apres": "Battre les jaunes d’œufs 5 minutes jusqu’à ce qu’ils blanchissent, ajouter le beurre fondu et le jus d’orange, puis la farine tamisée avec la levure et le sel ; pétrir jusqu’à une pâte souple qui ne colle plus et la laisser reposer 15 minutes. Préparer à part zeste d’orange, jus d’orange.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "bo-628-rosquetes-vino",
+      "etape": 1,
+      "avant": "Battre les jaunes d’œufs 5 minutes jusqu’à ce qu’ils blanchissent, ajouter le beurre fondu et le lait, puis la farine tamisée avec la levure et le sel ; pétrir jusqu’à une pâte souple qui ne colle plus et la laisser reposer 15 minutes. Préparer à part vin blanc doux.",
+      "apres": "Battre les jaunes d’œufs 5 minutes jusqu’à ce qu’ils blanchissent, ajouter le beurre fondu et le vin blanc doux, puis la farine tamisée avec la levure et le sel ; pétrir jusqu’à une pâte souple qui ne colle plus et la laisser reposer 15 minutes. Préparer à part vin blanc doux.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "bo-630-rosquetes-manteca",
+      "etape": 1,
+      "avant": "Battre les jaunes d’œufs 5 minutes jusqu’à ce qu’ils blanchissent, ajouter le beurre fondu et le lait, puis la farine tamisée avec la levure et le sel ; pétrir jusqu’à une pâte souple qui ne colle plus et la laisser reposer 15 minutes. Préparer à part saindoux.",
+      "apres": "Battre les jaunes d’œufs 5 minutes jusqu’à ce qu’ils blanchissent, ajouter le saindoux fondu et le lait, puis la farine tamisée avec la levure et le sel ; pétrir jusqu’à une pâte souple qui ne colle plus et la laisser reposer 15 minutes. Préparer à part saindoux.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "bo-632-queque-naranja",
+      "etape": 3,
+      "avant": "Incorporer la farine tamisée avec la levure et le sel en alternant avec le lait, sans trop travailler la pâte ; la verser dans le moule à cake, lisser et cuire 45 à 50 minutes, jusqu’à ce qu’une lame plantée au centre ressorte sèche.",
+      "apres": "Incorporer la farine tamisée avec la levure et le sel en alternant avec le jus d’orange, sans trop travailler la pâte ; la verser dans le moule à cake, lisser et cuire 45 à 50 minutes, jusqu’à ce qu’une lame plantée au centre ressorte sèche.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "bo-675-alfajores-mermelada",
+      "etape": 4,
+      "avant": "Garnir la moitié des disques d’une cuillerée de dulce de leche et les recouvrir d’un second disque en pressant délicatement pour faire déborder un peu la garniture.",
+      "apres": "Garnir la moitié des disques d’une cuillerée de confiture de fraises et les recouvrir d’un second disque en pressant délicatement pour faire déborder un peu la garniture.",
+      "raison": "dulce de leche retiré"
+    },
+    {
+      "id": "bo-720-leche-asada-individual",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et beurrer un plat à gratin. Chauffer le lait jusqu’aux premiers frémissements puis le laisser tiédir. Préparer à part beurre doux pour les ramequins.",
+      "apres": "Préchauffer le four à 180 °C et beurrer 6 ramequins. Chauffer le lait jusqu’aux premiers frémissements puis le laisser tiédir. Préparer à part beurre doux pour les ramequins.",
+      "raison": "beurre pour le plat retiré"
+    },
+    {
+      "id": "bo-734-tres-leches-coco",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C et chemiser de papier cuisson un plat rectangulaire de 22 × 30 cm. Mélanger le lait concentré, le lait évaporé et la crème dans un pichet. Préparer à part lait de coco, noix de coco râpée.",
+      "apres": "Préchauffer le four à 180 °C et chemiser de papier cuisson un plat rectangulaire de 22 × 30 cm. Mélanger le lait concentré, le lait évaporé et le lait de coco dans un pichet. Préparer à part lait de coco, noix de coco râpée.",
+      "raison": "crème liquide retirée"
+    },
+    {
+      "id": "bo-740-tres-leches-vasitos",
+      "etape": 3,
+      "avant": "Couvrir et réfrigérer au moins 4 heures ; monter les blancs d’œufs en neige ferme en versant le sucre pour la meringue en pluie, étaler la meringue sur le gâteau et la saupoudrer de cannelle moulue.",
+      "apres": "Couvrir et réfrigérer au moins 4 heures ; fouetter la crème liquide pour la chantilly avec le sucre glace en chantilly ferme, l’étaler sur le gâteau et la saupoudrer de cannelle moulue.",
+      "raison": "blancs d’œufs et sucre pour la meringue retirés"
+    },
+    {
+      "id": "bo-773-mazamorra-harina",
+      "etape": 1,
+      "avant": "La veille, faire tremper le maïs blanc concassé dans un grand volume d’eau froide ; le lendemain, l’égoutter et le rincer. Préparer à part farine de maïs blanc, eau froide pour délayer.",
+      "apres": "Délayer la farine de maïs blanc dans l’eau froide jusqu’à ce qu’il n’y ait plus de grumeaux.",
+      "raison": "maïs concassé retiré"
+    },
+    {
+      "id": "bo-773-mazamorra-harina",
+      "etape": 3,
+      "avant": "Cuire le maïs dans l’eau avec la cannelle et le sel 1 h 30 à feu doux, à couvert, jusqu’à ce que les grains éclatent ; verser le lait et le sucre et laisser mijoter 20 minutes en remuant souvent, jusqu’à ce que la crème nappe la cuillère.",
+      "apres": "Porter l’eau à ébullition avec la cannelle et le sel, y verser la farine délayée en filet en fouettant et cuire 20 minutes à feu doux ; verser le lait et le sucre et laisser mijoter 20 minutes en remuant souvent, jusqu’à ce que la crème nappe la cuillère.",
+      "raison": "maïs concassé retiré"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "bo-232-locro-pollo",
+      "raison": "« la viande » désigne les cuisses de poulet ; « à la poule — version poulet » est le nom du plat"
+    },
+    {
+      "id": "bo-233-locro-charque",
+      "raison": "« la viande » désigne le charque ; « à la poule » est le nom du plat"
+    },
+    {
+      "id": "bo-237-locro-pato",
+      "raison": "« la viande » désigne les cuisses de canard ; « à la poule » est le nom du plat"
+    },
+    {
+      "id": "bo-251-saice-cuchillo",
+      "raison": "« la viande » désigne le rumsteck taillé ; « bœuf haché » est le nom du plat"
+    },
+    {
+      "id": "bo-252-saice-pollo",
+      "raison": "« la viande » désigne le poulet ; « ragoût de bœuf haché » est le nom du plat"
+    },
+    {
+      "id": "bo-253-saice-chancho",
+      "raison": "« la viande » désigne le porc ; « ragoût de bœuf haché » est le nom du plat"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "60 fiches relues étape par étape. Seule bo-399 étape 4 reprise : « les spaghetti et les pommes de terre 20 minutes » laissait croire 20 minutes pour les pâtes, précisé « selon le temps indiqué » comme l’étape de variante. Les 87 autres corrections et les 6 fiches inchangées (noms de plat, « la viande » désignant l’ingrédient ajouté) sont justes."
+  }
+}

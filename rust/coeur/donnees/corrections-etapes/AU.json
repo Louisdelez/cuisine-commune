@@ -1,0 +1,1133 @@
+{
+  "pays": "AU",
+  "corrections": [
+    {
+      "id": "au-003-vegemite-toast-crumpets",
+      "etape": 3,
+      "avant": "Faire griller les tranches de pain au grille-pain ou sous le gril du four jusqu’à ce qu’elles soient bien dorées et croustillantes en surface.",
+      "apres": "Faire griller les crumpets au grille-pain ou sous le gril du four jusqu’à ce qu’ils soient bien dorés et croustillants en surface.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "au-003-vegemite-toast-crumpets",
+      "etape": 4,
+      "avant": "Beurrer aussitôt le toast chaud pour que le beurre fonde, puis étaler par-dessus une couche très fine de Vegemite, du bout du couteau, sans en mettre trop.",
+      "apres": "Beurrer aussitôt les crumpets chauds pour que le beurre fonde, puis étaler par-dessus une couche très fine de Vegemite, du bout du couteau, sans en mettre trop.",
+      "raison": "pain de mie retiré : le toast est désormais un crumpet"
+    },
+    {
+      "id": "au-027-bacon-and-eggs-muffin",
+      "etape": 4,
+      "avant": "Dans la même poêle, ajouter le reste d’huile, casser les œufs et les cuire à feu doux 3 à 4 minutes, jusqu’à ce que le blanc soit pris et le jaune encore coulant; pendant ce temps, griller et beurrer le pain.",
+      "apres": "Dans la même poêle, ajouter le reste d’huile, casser les œufs et les cuire à feu doux 3 à 4 minutes, jusqu’à ce que le blanc soit pris et le jaune encore coulant; pendant ce temps, griller et beurrer les muffins anglais.",
+      "raison": "pain de mie retiré"
+    },
+    {
+      "id": "au-027-bacon-and-eggs-muffin",
+      "etape": 6,
+      "avant": "Dresser les œufs au bacon sur muffin anglais sur les toasts beurrés dans des assiettes chaudes, poivrer et servir avec la sauce tomate à part.",
+      "apres": "Dresser les œufs au bacon sur muffin anglais sur les muffins grillés et beurrés dans des assiettes chaudes, poivrer et servir avec la sauce tomate à part.",
+      "raison": "pain de mie retiré : les toasts sont désormais les muffins anglais"
+    },
+    {
+      "id": "au-067-toasted-muesli-pecan-erable",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C et tapisser une grande plaque de papier cuisson. Tiédir le miel avec l’huile et le sel, puis préparer noix de pécan, sirop d’érable.",
+      "apres": "Préchauffer le four à 160 °C et tapisser une grande plaque de papier cuisson. Tiédir le sirop d’érable avec l’huile et le sel, puis préparer noix de pécan, sirop d’érable.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "au-067-toasted-muesli-pecan-erable",
+      "etape": 3,
+      "avant": "Mélanger les flocons d’avoine et les graines de tournesol avec le miel tiède jusqu’à ce que tout soit bien enrobé, étaler en couche fine sur la plaque et cuire 25 minutes en remuant à mi-cuisson.",
+      "apres": "Mélanger les flocons d’avoine et les graines de tournesol avec le sirop d’érable tiède jusqu’à ce que tout soit bien enrobé, étaler en couche fine sur la plaque et cuire 25 minutes en remuant à mi-cuisson.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "au-069-toasted-muesli-canneberges",
+      "etape": 4,
+      "avant": "Laisser refroidir complètement sur la plaque sans toucher pour que des grappes se forment, puis ajouter les raisins secs et casser grossièrement.",
+      "apres": "Laisser refroidir complètement sur la plaque sans toucher pour que des grappes se forment, puis ajouter les canneberges séchées et casser grossièrement.",
+      "raison": "raisins secs retirés"
+    },
+    {
+      "id": "au-100-pancakes-babeurre",
+      "etape": 1,
+      "avant": "Tamiser la farine, la levure et le sel, ajouter le sucre, puis fouetter les œufs avec le lait et la moitié du beurre fondu et les verser sur les poudres en mélangeant juste assez; préparer babeurre, bicarbonate de soude.",
+      "apres": "Tamiser la farine, la levure et le sel, ajouter le sucre, puis fouetter les œufs avec le babeurre et la moitié du beurre fondu et les verser sur les poudres en mélangeant juste assez; préparer babeurre, bicarbonate de soude.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "au-105-french-toast-brioche",
+      "etape": 3,
+      "avant": "Tremper chaque tranche de pain 15 secondes par face dans l’appareil aux œufs pour qu’elle s’imbibe sans se défaire, puis la laisser égoutter un instant au-dessus du plat.",
+      "apres": "Tremper chaque tranche de brioche 8 secondes par face dans l’appareil aux œufs pour qu’elle s’imbibe sans se défaire, puis la laisser égoutter un instant au-dessus du plat.",
+      "raison": "pain de mie épais retiré"
+    },
+    {
+      "id": "au-107-french-toast-cheddar",
+      "etape": 1,
+      "avant": "Battre dans un plat creux les œufs, le lait, le sucre, la vanille et le sel jusqu’à ce que le mélange soit homogène. Préparer à part cheddar râpé, ciboulette, poivre noir.",
+      "apres": "Battre dans un plat creux les œufs, le lait, le sel et le poivre jusqu’à ce que le mélange soit homogène. Préparer à part cheddar râpé, ciboulette, poivre noir.",
+      "raison": "sucre et vanille retirés"
+    },
+    {
+      "id": "au-111-big-brekkie-halloumi",
+      "etape": 3,
+      "avant": "Cuire les saucisses 12 minutes à feu moyen dans une grande poêle huilée en les retournant souvent, ajouter le bacon pour les 4 dernières minutes, puis réserver au four; dans la même poêle, saisir les demi-tomates face coupée et les champignons 5 minutes avec une noix de beurre.",
+      "apres": "Saisir les tranches de halloumi à feu moyen dans une grande poêle huilée, puis les réserver au four; dans la même poêle, saisir les demi-tomates face coupée et les champignons 5 minutes avec une noix de beurre.",
+      "raison": "bacon et saucisses retirés (végétarien)"
+    },
+    {
+      "id": "au-115-big-brekkie-chorizo",
+      "etape": 3,
+      "avant": "Cuire les saucisses 12 minutes à feu moyen dans une grande poêle huilée en les retournant souvent, ajouter le bacon pour les 4 dernières minutes, puis réserver au four; dans la même poêle, saisir les demi-tomates face coupée et les champignons 5 minutes avec une noix de beurre.",
+      "apres": "Cuire le bacon et les rondelles de chorizo 4 minutes à feu moyen dans une grande poêle huilée en les retournant souvent, puis réserver au four; dans la même poêle, saisir les demi-tomates face coupée et les champignons 5 minutes avec une noix de beurre.",
+      "raison": "saucisses de porc retirées"
+    },
+    {
+      "id": "au-128-bacon-egg-roll-muffin",
+      "etape": 1,
+      "avant": "Ouvrir les petits pains en deux sans les séparer et les beurrer légèrement à l’intérieur. Préparer à part muffins anglais au blé.",
+      "apres": "Ouvrir les muffins anglais en deux à la main et les beurrer légèrement à l’intérieur.",
+      "raison": "petits pains moelleux retirés"
+    },
+    {
+      "id": "au-128-bacon-egg-roll-muffin",
+      "etape": 4,
+      "avant": "Toaster rapidement les petits pains face beurrée dans la poêle chaude, puis y glisser deux tranches de bacon et un œuf assaisonné.",
+      "apres": "Toaster rapidement les muffins face beurrée dans la poêle chaude, puis y glisser deux tranches de bacon et un œuf assaisonné.",
+      "raison": "petits pains moelleux retirés"
+    },
+    {
+      "id": "au-129-bacon-egg-roll-wrap",
+      "etape": 1,
+      "avant": "Ouvrir les petits pains en deux sans les séparer et les beurrer légèrement à l’intérieur. Préparer à part tortillas de blé.",
+      "apres": "Étaler les tortillas de blé et les beurrer légèrement d’un côté.",
+      "raison": "petits pains moelleux retirés"
+    },
+    {
+      "id": "au-129-bacon-egg-roll-wrap",
+      "etape": 4,
+      "avant": "Toaster rapidement les petits pains face beurrée dans la poêle chaude, puis y glisser deux tranches de bacon et un œuf assaisonné.",
+      "apres": "Tiédir rapidement les tortillas face beurrée dans la poêle chaude, puis y poser deux tranches de bacon et un œuf assaisonné.",
+      "raison": "petits pains moelleux retirés"
+    },
+    {
+      "id": "au-188-eggs-benny-rosti",
+      "etape": 4,
+      "avant": "Casser les œufs un à un dans l’eau vinaigrée frémissante, les pocher 3 minutes, les égoutter sur du papier absorbant, pendant que les muffins ouverts en deux grillent.",
+      "apres": "Casser les œufs un à un dans l’eau vinaigrée frémissante, les pocher 3 minutes, les égoutter sur du papier absorbant, pendant que les rösti restent au chaud au four.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "au-188-eggs-benny-rosti",
+      "etape": 6,
+      "avant": "Poser un œuf poché sur chaque moitié de muffin, napper de hollandaise et servir les œufs bénédicte sur rösti immédiatement.",
+      "apres": "Poser un œuf poché sur chaque rösti, napper de hollandaise et servir les œufs bénédicte sur rösti immédiatement.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "au-190-eggs-benny-levain",
+      "etape": 4,
+      "avant": "Casser les œufs un à un dans l’eau vinaigrée frémissante, les pocher 3 minutes, les égoutter sur du papier absorbant, pendant que les muffins ouverts en deux grillent.",
+      "apres": "Casser les œufs un à un dans l’eau vinaigrée frémissante, les pocher 3 minutes, les égoutter sur du papier absorbant, pendant que les tranches de pain au levain grillent.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "au-190-eggs-benny-levain",
+      "etape": 6,
+      "avant": "Poser un œuf poché sur chaque moitié de muffin, napper de hollandaise et servir les œufs bénédicte sur pain au levain immédiatement.",
+      "apres": "Poser deux œufs pochés sur chaque tranche de pain grillé, napper de hollandaise et servir les œufs bénédicte sur pain au levain immédiatement.",
+      "raison": "muffins anglais retirés"
+    },
+    {
+      "id": "au-207-meat-pie-poulet",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon 4 minutes dans l’huile, ajouter la viande et la colorer 6 minutes en l’égrenant, saupoudrer de farine, ajouter le concentré de tomate, la sauce Worcestershire et le bouillon, puis laisser mijoter 20 minutes à feu doux jusqu’à une sauce épaisse; saler, poivrer et laisser refroidir complètement.",
+      "apres": "Faire revenir l’oignon 4 minutes dans l’huile, ajouter le poulet et le poireau et les colorer 6 minutes, saupoudrer de farine, ajouter le bouillon de volaille, puis laisser mijoter 20 minutes à feu doux jusqu’à une sauce épaisse; lier avec la crème, saler, poivrer et laisser refroidir complètement.",
+      "raison": "bœuf, concentré de tomate et sauce Worcestershire retirés"
+    },
+    {
+      "id": "au-217-sausage-roll-lentilles",
+      "etape": 1,
+      "avant": "Râper finement l’oignon et la carotte, les presser dans un torchon, puis les mélanger dans un saladier à la viande, à la chapelure, à un œuf, au sel et au poivre; battre le second œuf pour la dorure. Préparer à part lentilles brunes cuites, champignons de Paris, cumin moulu.",
+      "apres": "Râper finement l’oignon et la carotte, les presser dans un torchon, puis les mélanger dans un saladier aux lentilles, à la chapelure, à un œuf, au sel et au poivre; battre le second œuf pour la dorure. Préparer à part lentilles brunes cuites, champignons de Paris, cumin moulu.",
+      "raison": "chair à saucisse retirée (végétarien)"
+    },
+    {
+      "id": "au-234-aussie-burger-haricots",
+      "etape": 1,
+      "avant": "Égoutter la betterave et l’ananas sur du papier absorbant, couper la tomate et l’oignon en rondelles, laver la laitue; façonner la viande en quatre steaks de 1,5 cm d’épaisseur, salés et poivrés. Préparer à part haricots rouges en conserve, chapelure, cumin moulu, carotte râpée.",
+      "apres": "Égoutter la betterave et l’ananas sur du papier absorbant, couper la tomate et l’oignon en rondelles, laver la laitue. Préparer à part haricots rouges en conserve, chapelure, cumin moulu, carotte râpée.",
+      "raison": "bœuf haché et bacon retirés (végétarien)"
+    },
+    {
+      "id": "au-234-aussie-burger-haricots",
+      "etape": 3,
+      "avant": "Chauffer la plaque huilée, cuire les steaks 4 minutes par face, griller à côté le bacon et les rondelles d’ananas 2 minutes par face, puis cuire les œufs au plat en gardant le jaune légèrement coulant; poser le cheddar sur les steaks la dernière minute.",
+      "apres": "Chauffer la plaque huilée, griller les rondelles d’ananas 2 minutes par face à côté des galettes, puis cuire les œufs au plat en gardant le jaune légèrement coulant; poser le cheddar sur les galettes la dernière minute.",
+      "raison": "bœuf haché et bacon retirés (végétarien)"
+    },
+    {
+      "id": "au-234-aussie-burger-haricots",
+      "etape": 4,
+      "avant": "Toaster les pains coupés côté mie, puis monter : sauce tomate, laitue, tomate, steak au fromage, oignon, betterave, ananas, bacon et œuf, et refermer.",
+      "apres": "Toaster les pains coupés côté mie, puis monter : sauce tomate, laitue, tomate, galette au fromage, oignon, betterave, ananas et œuf, et refermer.",
+      "raison": "bœuf haché et bacon retirés (végétarien)"
+    },
+    {
+      "id": "au-235-aussie-burger-bacon",
+      "etape": 1,
+      "avant": "Égoutter la betterave et l’ananas sur du papier absorbant, couper la tomate et l’oignon en rondelles, laver la laitue; façonner la viande en quatre steaks de 1,5 cm d’épaisseur, salés et poivrés. Préparer à part bacon, cornichons.",
+      "apres": "Couper la tomate et l’oignon en rondelles, laver la laitue; façonner la viande en quatre steaks de 1,5 cm d’épaisseur, salés et poivrés. Préparer à part bacon, cornichons.",
+      "raison": "betterave, ananas et œufs retirés"
+    },
+    {
+      "id": "au-235-aussie-burger-bacon",
+      "etape": 3,
+      "avant": "Chauffer la plaque huilée, cuire les steaks 4 minutes par face, griller à côté le bacon et les rondelles d’ananas 2 minutes par face, puis cuire les œufs au plat en gardant le jaune légèrement coulant; poser le cheddar sur les steaks la dernière minute.",
+      "apres": "Chauffer la plaque huilée, cuire les steaks 4 minutes par face, griller à côté le bacon 2 minutes par face; poser le cheddar sur les steaks la dernière minute.",
+      "raison": "betterave, ananas et œufs retirés"
+    },
+    {
+      "id": "au-235-aussie-burger-bacon",
+      "etape": 4,
+      "avant": "Toaster les pains coupés côté mie, puis monter : sauce tomate, laitue, tomate, steak au fromage, oignon, betterave, ananas, bacon et œuf, et refermer.",
+      "apres": "Toaster les pains coupés côté mie, puis monter : sauce tomate, laitue, tomate, steak au fromage, oignon, cornichons et bacon, et refermer.",
+      "raison": "betterave, ananas et œufs retirés"
+    },
+    {
+      "id": "au-235-aussie-burger-bacon",
+      "etape": 6,
+      "avant": "Servir le burger australien simple au bacon tout de suite, maintenu par une pique, avec une serviette : le jus de betterave tache, c’est la règle.",
+      "apres": "Servir le burger australien simple au bacon tout de suite, maintenu par une pique, avec une serviette.",
+      "raison": "betterave, ananas et œufs retirés"
+    },
+    {
+      "id": "au-236-aussie-burger-oignons",
+      "etape": 1,
+      "avant": "Égoutter la betterave et l’ananas sur du papier absorbant, couper la tomate et l’oignon en rondelles, laver la laitue; façonner la viande en quatre steaks de 1,5 cm d’épaisseur, salés et poivrés. Préparer à part oignons rouges, beurre doux.",
+      "apres": "Égoutter la betterave et l’ananas sur du papier absorbant, couper la tomate en rondelles, laver la laitue; façonner la viande en quatre steaks de 1,5 cm d’épaisseur, salés et poivrés. Préparer à part oignons rouges, beurre doux.",
+      "raison": "oignon jaune retiré"
+    },
+    {
+      "id": "au-236-aussie-burger-oignons",
+      "etape": 4,
+      "avant": "Toaster les pains coupés côté mie, puis monter : sauce tomate, laitue, tomate, steak au fromage, oignon, betterave, ananas, bacon et œuf, et refermer.",
+      "apres": "Toaster les pains coupés côté mie, puis monter : sauce tomate, laitue, tomate, steak au fromage, oignons rouges grillés, betterave, ananas, bacon et œuf, et refermer.",
+      "raison": "oignon jaune retiré"
+    },
+    {
+      "id": "au-237-aussie-burger-halloumi",
+      "etape": 2,
+      "avant": "Chauffer la plaque huilée, cuire les steaks 4 minutes par face, griller à côté le bacon et les rondelles d’ananas 2 minutes par face, puis cuire les œufs au plat en gardant le jaune légèrement coulant; poser le cheddar sur les steaks la dernière minute.",
+      "apres": "Chauffer la plaque huilée, cuire les steaks 4 minutes par face, griller à côté le bacon et les rondelles d’ananas 2 minutes par face, puis cuire les œufs au plat en gardant le jaune légèrement coulant.",
+      "raison": "cheddar retiré"
+    },
+    {
+      "id": "au-249-salad-roll-avocat",
+      "etape": 3,
+      "avant": "Ouvrir les petits pains sans les séparer complètement, les beurrer finement pour faire barrière à l’humidité et y poser la laitue, la tomate salée et poivrée, la carotte râpée, la betterave et le cheddar.",
+      "apres": "Ouvrir les petits pains sans les séparer complètement, les tartiner d’avocat écrasé pour faire barrière à l’humidité et y poser la laitue, la tomate salée et poivrée, la carotte râpée, la betterave et le cheddar.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "au-281-pasta-salad-pesto",
+      "etape": 2,
+      "avant": "Cuire les pâtes al dente dans une grande casserole d’eau salée, les égoutter, les rincer à l’eau froide et les mélanger aussitôt avec l’huile d’olive pour qu’elles ne collent pas; laisser refroidir.",
+      "apres": "Cuire les pâtes al dente dans une grande casserole d’eau salée, les égoutter, les rincer à l’eau froide et les mélanger aussitôt avec une cuillerée de pesto pour qu’elles ne collent pas; laisser refroidir.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "au-281-pasta-salad-pesto",
+      "etape": 4,
+      "avant": "Mélanger dans un grand saladier les pâtes froides, les légumes, le vinaigre, le sel et le poivre, puis réfrigérer au moins 30 minutes pour que les saveurs se mêlent.",
+      "apres": "Mélanger dans un grand saladier les pâtes froides, les légumes, le pesto, le sel et le poivre, puis réfrigérer au moins 30 minutes pour que les saveurs se mêlent.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "au-284-pasta-salad-cremeuse",
+      "etape": 2,
+      "avant": "Cuire les pâtes al dente dans une grande casserole d’eau salée, les égoutter, les rincer à l’eau froide et les mélanger aussitôt avec l’huile d’olive pour qu’elles ne collent pas; laisser refroidir.",
+      "apres": "Cuire les pâtes al dente dans une grande casserole d’eau salée, les égoutter, les rincer à l’eau froide et bien les égoutter de nouveau pour qu’elles ne collent pas; laisser refroidir.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "au-284-pasta-salad-cremeuse",
+      "etape": 4,
+      "avant": "Mélanger dans un grand saladier les pâtes froides, les légumes, le vinaigre, le sel et le poivre, puis réfrigérer au moins 30 minutes pour que les saveurs se mêlent.",
+      "apres": "Mélanger dans un grand saladier les pâtes froides, les légumes, la mayonnaise, le sel et le poivre, puis réfrigérer au moins 30 minutes pour que les saveurs se mêlent.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "au-289-pasta-salad-cesar",
+      "etape": 2,
+      "avant": "Cuire les pâtes al dente dans une grande casserole d’eau salée, les égoutter, les rincer à l’eau froide et les mélanger aussitôt avec l’huile d’olive pour qu’elles ne collent pas; laisser refroidir.",
+      "apres": "Cuire les pâtes al dente dans une grande casserole d’eau salée, les égoutter, les rincer à l’eau froide et bien les égoutter de nouveau pour qu’elles ne collent pas; laisser refroidir.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "au-289-pasta-salad-cesar",
+      "etape": 4,
+      "avant": "Mélanger dans un grand saladier les pâtes froides, les légumes, le vinaigre, le sel et le poivre, puis réfrigérer au moins 30 minutes pour que les saveurs se mêlent.",
+      "apres": "Mélanger dans un grand saladier les pâtes froides, les légumes, la sauce César, le sel et le poivre, puis réfrigérer au moins 30 minutes pour que les saveurs se mêlent.",
+      "raison": "huile d’olive et vinaigre retirés"
+    },
+    {
+      "id": "au-296-potato-salad-yaourt",
+      "etape": 4,
+      "avant": "Mélanger la mayonnaise, la crème aigre, le sel et le poivre, puis enrober délicatement les pommes de terre encore tièdes de cette sauce avec les oignons nouveaux et le persil, et réfrigérer 30 minutes.",
+      "apres": "Mélanger le yaourt grec, le sel et le poivre, puis enrober délicatement les pommes de terre encore tièdes de cette sauce avec les oignons nouveaux et le persil, et réfrigérer 30 minutes.",
+      "raison": "mayonnaise et crème aigre retirées"
+    },
+    {
+      "id": "au-298-potato-salad-oignon-rouge",
+      "etape": 1,
+      "avant": "Laver les pommes de terre sans les peler, émincer les oignons nouveaux et ciseler le persil. Préparer à part oignon rouge, vinaigre de vin rouge.",
+      "apres": "Laver les pommes de terre sans les peler et ciseler le persil. Préparer à part oignon rouge, vinaigre de vin rouge.",
+      "raison": "oignons nouveaux retirés"
+    },
+    {
+      "id": "au-298-potato-salad-oignon-rouge",
+      "etape": 4,
+      "avant": "Mélanger la mayonnaise, la crème aigre, le sel et le poivre, puis enrober délicatement les pommes de terre encore tièdes de cette sauce avec les oignons nouveaux et le persil, et réfrigérer 30 minutes.",
+      "apres": "Mélanger la mayonnaise, la crème aigre, le sel et le poivre, puis enrober délicatement les pommes de terre encore tièdes de cette sauce avec l’oignon rouge mariné et le persil, et réfrigérer 30 minutes.",
+      "raison": "oignons nouveaux retirés"
+    },
+    {
+      "id": "au-299-potato-salad-vinaigrette",
+      "etape": 4,
+      "avant": "Mélanger la mayonnaise, la crème aigre, le sel et le poivre, puis enrober délicatement les pommes de terre encore tièdes de cette sauce avec les oignons nouveaux et le persil, et réfrigérer 30 minutes.",
+      "apres": "Saler et poivrer la vinaigrette, puis enrober délicatement les pommes de terre encore tièdes de cette sauce avec les oignons nouveaux et le persil, et réfrigérer 30 minutes.",
+      "raison": "mayonnaise et crème aigre retirées (végétalien)"
+    },
+    {
+      "id": "au-300-potato-salad-patate-douce",
+      "etape": 1,
+      "avant": "Laver les pommes de terre sans les peler, émincer les oignons nouveaux et ciseler le persil. Préparer à part patates douces, huile d’olive.",
+      "apres": "Laver les patates douces, émincer les oignons nouveaux et ciseler le persil. Préparer à part patates douces, huile d’olive.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-300-potato-salad-patate-douce",
+      "etape": 3,
+      "avant": "Cuire les pommes de terre 15 à 20 minutes dans une grande casserole d’eau froide salée portée à frémissement, jusqu’à ce qu’une lame s’y enfonce sans résistance; les égoutter, les laisser tiédir puis les couper en morceaux de 3 cm.",
+      "apres": "Sortir les patates douces du four quand une lame s’y enfonce sans résistance et les laisser tiédir sur la plaque.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-300-potato-salad-patate-douce",
+      "etape": 4,
+      "avant": "Mélanger la mayonnaise, la crème aigre, le sel et le poivre, puis enrober délicatement les pommes de terre encore tièdes de cette sauce avec les oignons nouveaux et le persil, et réfrigérer 30 minutes.",
+      "apres": "Mélanger la mayonnaise, la crème aigre, le sel et le poivre, puis enrober délicatement les patates douces encore tièdes de cette sauce avec les oignons nouveaux et le persil, et réfrigérer 30 minutes.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-306-caesar-salad-kale",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C, laver et essorer soigneusement la laitue romaine, presser le citron et préparer chou kale, sel fin.",
+      "apres": "Préchauffer le four à 200 °C, laver et essorer soigneusement le chou kale, presser le citron et préparer le sel fin.",
+      "raison": "laitue romaine retirée"
+    },
+    {
+      "id": "au-306-caesar-salad-kale",
+      "etape": 4,
+      "avant": "Déchirer la romaine en grosses feuilles, l’enrober de sauce César au dernier moment, puis ajouter les croûtons et le reste du parmesan en copeaux.",
+      "apres": "Enrober le chou kale de sauce César au dernier moment, puis ajouter les croûtons et le reste du parmesan en copeaux.",
+      "raison": "laitue romaine retirée"
+    },
+    {
+      "id": "au-348-pea-and-ham-soup-vegetarienne",
+      "etape": 3,
+      "avant": "Mettre le jarret dans une grande marmite avec les pois, les légumes, le laurier et l’eau froide, porter à ébullition, écumer puis laisser mijoter à couvert 2 heures en remuant de temps en temps.",
+      "apres": "Mettre dans une grande marmite les pois, les légumes revenus, le laurier et le bouillon de légumes, porter à ébullition, écumer puis laisser mijoter à couvert 1 h 30 en remuant de temps en temps.",
+      "raison": "jarret de porc et eau retirés (végétalien : plus de pain beurré)"
+    },
+    {
+      "id": "au-348-pea-and-ham-soup-vegetarienne",
+      "etape": 4,
+      "avant": "Retirer le jarret, ôter la couenne et l’os, effilocher la viande et la remettre dans la soupe; écraser une partie des pois pour épaissir et poivrer.",
+      "apres": "Retirer le laurier, puis écraser une partie des pois pour épaissir et poivrer.",
+      "raison": "jarret de porc et eau retirés (végétalien : plus de pain beurré)"
+    },
+    {
+      "id": "au-348-pea-and-ham-soup-vegetarienne",
+      "etape": 6,
+      "avant": "Servir la soupe de pois cassés au jambon en version végétarienne sans jambon très chaude dans des bols creux, avec du pain beurré.",
+      "apres": "Servir la soupe de pois cassés végétarienne très chaude dans des bols creux.",
+      "raison": "jarret de porc retiré : fiche végétalienne, plus de mention du jambon ni de pain beurré"
+    },
+    {
+      "id": "au-353-laksa-tofu",
+      "etape": 3,
+      "avant": "Faire revenir la préparation pour laksa 2 minutes dans l’huile jusqu’à ce qu’elle embaume, verser le bouillon et le lait de coco, ajouter la sauce de poisson et laisser frémir 10 minutes.",
+      "apres": "Faire revenir la préparation pour laksa végétarienne 2 minutes dans l’huile jusqu’à ce qu’elle embaume, verser le bouillon de légumes et le lait de coco, ajouter la sauce soja et laisser frémir 10 minutes.",
+      "raison": "sauce de poisson retirée (végétarien)"
+    },
+    {
+      "id": "au-357-laksa-legumes",
+      "etape": 3,
+      "avant": "Faire revenir la préparation pour laksa 2 minutes dans l’huile jusqu’à ce qu’elle embaume, verser le bouillon et le lait de coco, ajouter la sauce de poisson et laisser frémir 10 minutes.",
+      "apres": "Faire revenir la préparation pour laksa végétarienne 2 minutes dans l’huile jusqu’à ce qu’elle embaume, verser le bouillon de légumes et le lait de coco, ajouter la sauce soja et laisser frémir 10 minutes.",
+      "raison": "sauce de poisson retirée (végétarien)"
+    },
+    {
+      "id": "au-398-pasty-patate-douce",
+      "etape": 1,
+      "avant": "Couper la viande, les pommes de terre, le rutabaga et l’oignon en petits dés crus de 1 cm, les assaisonner de sel et de poivre et préparer patates douces.",
+      "apres": "Couper la viande, les patates douces, le rutabaga et l’oignon en petits dés crus de 1 cm et les assaisonner de sel et de poivre.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-441-roast-lamb-citron-origan",
+      "etape": 3,
+      "avant": "Piquer le gigot d’une douzaine d’incisions, y glisser l’ail en lamelles et des pluches de romarin, l’enduire du reste d’huile, saler et poivrer, puis le poser sur les légumes et rôtir 1 h 30 pour une viande rosée, en arrosant deux fois avec les jus.",
+      "apres": "Piquer le gigot d’une douzaine d’incisions, y glisser l’ail en lamelles, l’enduire du reste d’huile, saler et poivrer, puis le poser sur les légumes et rôtir 1 h 30 pour une viande rosée, en arrosant deux fois avec les jus.",
+      "raison": "romarin retiré"
+    },
+    {
+      "id": "au-442-roast-lamb-grecque",
+      "etape": 6,
+      "avant": "Trancher le gigot d’agneau rôti à la grecque avec tzatziki à table et le servir avec les légumes rôtis et la sauce à la menthe.",
+      "apres": "Trancher le gigot d’agneau rôti à la grecque avec tzatziki à table et le servir avec les légumes rôtis et le tzatziki.",
+      "raison": "sauce à la menthe retirée"
+    },
+    {
+      "id": "au-486-fish-and-chips-pane",
+      "etape": 1,
+      "avant": "Éplucher les pommes de terre, les tailler en frites de 1 cm, les rincer et les sécher dans un torchon. Couper le poisson en 4 portions, l’éponger et le saler. Préparer la pâte en fouettant 120 g de farine, la levure, une pincée de sel et le liquide froid prévu, et garder le reste de farine pour fariner le poisson; préparer aussi chapelure, œufs.",
+      "apres": "Éplucher les pommes de terre, les tailler en frites de 1 cm, les rincer et les sécher dans un torchon. Couper le poisson en 4 portions, l’éponger et le saler. Battre les œufs dans une assiette creuse, verser la chapelure dans une autre et garder la farine pour fariner le poisson.",
+      "raison": "levure chimique et eau gazeuse retirées"
+    },
+    {
+      "id": "au-503-shepherds-pie-lentilles",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon et les carottes 5 minutes dans l’huile, ajouter la viande et la colorer 6 minutes en l’égrenant, saupoudrer de farine, ajouter le concentré de tomate, la sauce Worcestershire, le thym et le bouillon, puis laisser mijoter 20 minutes à couvert; ajouter les petits pois les 5 dernières minutes, saler et poivrer.",
+      "apres": "Faire revenir l’oignon et les carottes 5 minutes dans l’huile, saupoudrer de farine, ajouter le concentré de tomate, le thym et le bouillon, puis laisser mijoter 20 minutes à couvert; ajouter les petits pois les 5 dernières minutes, saler et poivrer.",
+      "raison": "agneau et sauce Worcestershire aux anchois retirés (végétarien)"
+    },
+    {
+      "id": "au-503-shepherds-pie-lentilles",
+      "etape": 4,
+      "avant": "Pendant le mijotage, cuire les pommes de terre 20 minutes à l’eau salée, les égoutter et les écraser avec le beurre et le lait chaud. Verser la viande dans un plat de 25 × 20 cm, couvrir de purée, la strier à la fourchette et cuire 25 minutes au four jusqu’à ce que les crêtes soient dorées.",
+      "apres": "Pendant le mijotage, cuire les pommes de terre 20 minutes à l’eau salée, les égoutter et les écraser avec le beurre et le lait chaud. Verser la garniture aux lentilles dans un plat de 25 × 20 cm, couvrir de purée, la strier à la fourchette et cuire 25 minutes au four jusqu’à ce que les crêtes soient dorées.",
+      "raison": "agneau et sauce Worcestershire aux anchois retirés (végétarien)"
+    },
+    {
+      "id": "au-504-shepherds-pie-patate-douce",
+      "etape": 1,
+      "avant": "Éplucher et couper les pommes de terre en morceaux réguliers, hacher l’oignon, couper les carottes en petits dés et préchauffer le four à 200 °C. Préparer à part patates douces.",
+      "apres": "Éplucher et couper les patates douces en morceaux réguliers, hacher l’oignon, couper les carottes en petits dés et préchauffer le four à 200 °C.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-504-shepherds-pie-patate-douce",
+      "etape": 4,
+      "avant": "Pendant le mijotage, cuire les pommes de terre 20 minutes à l’eau salée, les égoutter et les écraser avec le beurre et le lait chaud. Verser la viande dans un plat de 25 × 20 cm, couvrir de purée, la strier à la fourchette et cuire 25 minutes au four jusqu’à ce que les crêtes soient dorées.",
+      "apres": "Pendant le mijotage, cuire les patates douces 15 minutes à l’eau salée, bien les égoutter et les écraser avec le beurre et un trait de lait chaud. Verser la viande dans un plat de 25 × 20 cm, couvrir de purée, la strier à la fourchette et cuire 25 minutes au four jusqu’à ce que les crêtes soient dorées.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-524-beef-stir-fry-nouilles",
+      "etape": 1,
+      "avant": "Couper le bœuf en fines lanières contre le fil, le mélanger avec 1 cuillerée de sauce soja et la fécule, émincer l’oignon, couper la carotte en bâtonnets et les oignons nouveaux en tronçons; préparer nouilles aux œufs. Lancer la cuisson du riz.",
+      "apres": "Couper le bœuf en fines lanières contre le fil, le mélanger avec 1 cuillerée de sauce soja et la fécule, émincer l’oignon, couper la carotte en bâtonnets et les oignons nouveaux en tronçons; préparer nouilles aux œufs. Mettre une casserole d’eau à bouillir.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "au-524-beef-stir-fry-nouilles",
+      "etape": 6,
+      "avant": "Servir aussitôt le sauté de bœuf au wok et aux nouilles sur le riz jasmin chaud.",
+      "apres": "Servir aussitôt le sauté de bœuf au wok et aux nouilles, bien chaud.",
+      "raison": "riz jasmin retiré"
+    },
+    {
+      "id": "au-547-lasagne-saumon",
+      "etape": 3,
+      "avant": "Faire revenir l’oignon, l’ail et la carotte 5 minutes dans l’huile, ajouter la garniture principale et la colorer 6 minutes, puis le coulis, le concentré de tomate et l’origan; laisser mijoter 30 minutes à feu doux. Pendant ce temps, faire fondre le beurre, y cuire la farine 1 minute, verser le lait en fouettant et cuire jusqu’à épaississement; saler.",
+      "apres": "Faire revenir l’oignon, l’ail et la carotte 5 minutes dans l’huile, ajouter l’origan, puis les mélanger au saumon, aux épinards et à l’aneth. Pendant ce temps, faire fondre le beurre, y cuire la farine 1 minute, verser le lait en fouettant et cuire jusqu’à épaississement; saler.",
+      "raison": "bœuf, coulis et concentré de tomate retirés"
+    },
+    {
+      "id": "au-547-lasagne-saumon",
+      "etape": 4,
+      "avant": "Dans un plat de 30 × 20 cm, alterner trois fois sauce, feuilles de lasagnes et béchamel, terminer par la béchamel, le cheddar et le parmesan, puis cuire 40 minutes au four jusqu’à ce que le dessus soit bien doré.",
+      "apres": "Dans un plat de 30 × 20 cm, alterner trois fois garniture au saumon, feuilles de lasagnes et béchamel, terminer par la béchamel, le cheddar et le parmesan, puis cuire 40 minutes au four jusqu’à ce que le dessus soit bien doré.",
+      "raison": "bœuf, coulis et concentré de tomate retirés"
+    },
+    {
+      "id": "au-549-lasagne-courgette",
+      "etape": 4,
+      "avant": "Dans un plat de 30 × 20 cm, alterner trois fois sauce, feuilles de lasagnes et béchamel, terminer par la béchamel, le cheddar et le parmesan, puis cuire 40 minutes au four jusqu’à ce que le dessus soit bien doré.",
+      "apres": "Dans un plat de 30 × 20 cm, alterner trois fois sauce, lamelles de courgette et béchamel, terminer par la béchamel, le cheddar et le parmesan, puis cuire 40 minutes au four jusqu’à ce que le dessus soit bien doré.",
+      "raison": "feuilles de lasagnes retirées"
+    },
+    {
+      "id": "au-551-butter-chicken-paneer",
+      "etape": 1,
+      "avant": "Couper le poulet en morceaux, le mélanger au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner au réfrigérateur; hacher l’oignon, l’ail et le gingembre et préparer fromage paneer.",
+      "apres": "Couper le paneer en cubes, le mélanger au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner au réfrigérateur; hacher l’oignon, l’ail et le gingembre.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-551-butter-chicken-paneer",
+      "etape": 3,
+      "avant": "Saisir les morceaux marinés 5 minutes dans la moitié du beurre et les réserver; faire fondre l’oignon dans le reste du beurre 6 minutes, ajouter l’ail et le gingembre 1 minute puis le coulis de tomate, et laisser compoter 10 minutes.",
+      "apres": "Dorer les cubes marinés 3 minutes dans la moitié du beurre et les réserver; faire fondre l’oignon dans le reste du beurre 6 minutes, ajouter l’ail et le gingembre 1 minute puis le coulis de tomate, et laisser compoter 10 minutes.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-551-butter-chicken-paneer",
+      "etape": 4,
+      "avant": "Remettre la viande dans la sauce, ajouter la crème et laisser mijoter 12 minutes à feu doux jusqu’à ce que la sauce soit onctueuse; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "apres": "Ajouter la crème à la sauce et laisser mijoter 12 minutes à feu doux jusqu’à ce qu’elle soit onctueuse, en remettant le paneer les 5 dernières minutes; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-551-butter-chicken-paneer",
+      "etape": 6,
+      "avant": "Servir le poulet au beurre version paneer sur le riz basmati, avec les naans chauds pour saucer.",
+      "apres": "Servir le paneer au beurre façon butter chicken sur le riz basmati, avec les naans chauds pour saucer.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-552-butter-chicken-pois-chiches",
+      "etape": 1,
+      "avant": "Couper le poulet en morceaux, le mélanger au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner au réfrigérateur; hacher l’oignon, l’ail et le gingembre et préparer pois chiches cuits, jeunes pousses d’épinards.",
+      "apres": "Égoutter les pois chiches, les mélanger au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner au réfrigérateur; hacher l’oignon, l’ail et le gingembre et préparer jeunes pousses d’épinards.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-552-butter-chicken-pois-chiches",
+      "etape": 3,
+      "avant": "Saisir les morceaux marinés 5 minutes dans la moitié du beurre et les réserver; faire fondre l’oignon dans le reste du beurre 6 minutes, ajouter l’ail et le gingembre 1 minute puis le coulis de tomate, et laisser compoter 10 minutes.",
+      "apres": "Faire fondre l’oignon dans la moitié du beurre 6 minutes, ajouter l’ail et le gingembre 1 minute puis le coulis de tomate et le reste du beurre, et laisser compoter 10 minutes.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-552-butter-chicken-pois-chiches",
+      "etape": 4,
+      "avant": "Remettre la viande dans la sauce, ajouter la crème et laisser mijoter 12 minutes à feu doux jusqu’à ce que la sauce soit onctueuse; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "apres": "Ajouter les pois chiches marinés et la crème à la sauce et laisser mijoter 12 minutes à feu doux jusqu’à ce qu’elle soit onctueuse, en y faisant tomber les épinards à la fin; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-552-butter-chicken-pois-chiches",
+      "etape": 6,
+      "avant": "Servir le poulet au beurre version pois chiches sur le riz basmati, avec les naans chauds pour saucer.",
+      "apres": "Servir les pois chiches au beurre façon butter chicken sur le riz basmati, avec les naans chauds pour saucer.",
+      "raison": "poulet retiré (végétarien)"
+    },
+    {
+      "id": "au-553-butter-chicken-crevettes",
+      "etape": 1,
+      "avant": "Couper le poulet en morceaux, le mélanger au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner au réfrigérateur; hacher l’oignon, l’ail et le gingembre et préparer crevettes crues décortiquées.",
+      "apres": "Mélanger les crevettes au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner 15 minutes au réfrigérateur; hacher l’oignon, l’ail et le gingembre.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "au-553-butter-chicken-crevettes",
+      "etape": 3,
+      "avant": "Saisir les morceaux marinés 5 minutes dans la moitié du beurre et les réserver; faire fondre l’oignon dans le reste du beurre 6 minutes, ajouter l’ail et le gingembre 1 minute puis le coulis de tomate, et laisser compoter 10 minutes.",
+      "apres": "Saisir les crevettes marinées 2 minutes dans la moitié du beurre et les réserver; faire fondre l’oignon dans le reste du beurre 6 minutes, ajouter l’ail et le gingembre 1 minute puis le coulis de tomate, et laisser compoter 10 minutes.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "au-553-butter-chicken-crevettes",
+      "etape": 4,
+      "avant": "Remettre la viande dans la sauce, ajouter la crème et laisser mijoter 12 minutes à feu doux jusqu’à ce que la sauce soit onctueuse; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "apres": "Ajouter la crème à la sauce et laisser mijoter 12 minutes à feu doux jusqu’à ce qu’elle soit onctueuse, en remettant les crevettes pour les 3 dernières minutes; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "au-553-butter-chicken-crevettes",
+      "etape": 6,
+      "avant": "Servir le poulet au beurre version crevettes sur le riz basmati, avec les naans chauds pour saucer.",
+      "apres": "Servir les crevettes au beurre façon butter chicken sur le riz basmati, avec les naans chauds pour saucer.",
+      "raison": "blancs de poulet retirés (fiche pescétarienne)"
+    },
+    {
+      "id": "au-554-butter-chicken-agneau",
+      "etape": 1,
+      "avant": "Couper le poulet en morceaux, le mélanger au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner au réfrigérateur; hacher l’oignon, l’ail et le gingembre et préparer épaule d’agneau désossée.",
+      "apres": "Couper l’agneau en cubes, le mélanger au yaourt, au garam masala, au cumin, au piment et au sel et laisser mariner au réfrigérateur; hacher l’oignon, l’ail et le gingembre.",
+      "raison": "poulet retiré"
+    },
+    {
+      "id": "au-554-butter-chicken-agneau",
+      "etape": 6,
+      "avant": "Servir le poulet au beurre version agneau sur le riz basmati, avec les naans chauds pour saucer.",
+      "apres": "Servir l’agneau au beurre façon butter chicken sur le riz basmati, avec les naans chauds pour saucer.",
+      "raison": "blancs de poulet retirés"
+    },
+    {
+      "id": "au-557-butter-chicken-coco",
+      "etape": 4,
+      "avant": "Remettre la viande dans la sauce, ajouter la crème et laisser mijoter 12 minutes à feu doux jusqu’à ce que la sauce soit onctueuse; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "apres": "Remettre la viande dans la sauce et laisser mijoter 12 minutes à feu doux, puis verser le lait de coco et laisser frémir sans bouillir jusqu’à ce que la sauce soit onctueuse; cuire pendant ce temps le riz basmati et réchauffer les naans au four.",
+      "raison": "crème liquide retirée"
+    },
+    {
+      "id": "au-565-pho-tofu",
+      "etape": 3,
+      "avant": "Blanchir les os 5 minutes à l’eau bouillante, les rincer, puis les couvrir de l’eau froide avec l’oignon, le gingembre et les épices grillés; écumer et laisser frémir 3 heures sans bouillir, puis filtrer et assaisonner avec la sauce de poisson et le sucre.",
+      "apres": "Verser le bouillon de légumes sur l’oignon, le gingembre et les épices grillés, laisser frémir 45 minutes sans bouillir, puis filtrer et assaisonner avec la sauce soja et le sucre.",
+      "raison": "os de bœuf, eau et sauce de poisson retirés (végétalien)"
+    },
+    {
+      "id": "au-567-pho-legumes",
+      "etape": 3,
+      "avant": "Blanchir les os 5 minutes à l’eau bouillante, les rincer, puis les couvrir de l’eau froide avec l’oignon, le gingembre et les épices grillés; écumer et laisser frémir 3 heures sans bouillir, puis filtrer et assaisonner avec la sauce de poisson et le sucre.",
+      "apres": "Verser le bouillon de légumes sur l’oignon, le gingembre et les épices grillés, laisser frémir 45 minutes sans bouillir, puis filtrer et assaisonner avec la sauce soja et le sucre.",
+      "raison": "os de bœuf, eau et sauce de poisson retirés (végétalien)"
+    },
+    {
+      "id": "au-570-pho-champignons",
+      "etape": 3,
+      "avant": "Blanchir les os 5 minutes à l’eau bouillante, les rincer, puis les couvrir de l’eau froide avec l’oignon, le gingembre et les épices grillés; écumer et laisser frémir 3 heures sans bouillir, puis filtrer et assaisonner avec la sauce de poisson et le sucre.",
+      "apres": "Verser le bouillon de légumes sur l’oignon, le gingembre, les épices grillés et les pieds de shiitakés, laisser frémir 45 minutes sans bouillir, puis filtrer et assaisonner avec la sauce soja et le sucre.",
+      "raison": "os de bœuf, eau et sauce de poisson retirés (végétalien)"
+    },
+    {
+      "id": "au-577-beef-casserole-patates-douces",
+      "etape": 1,
+      "avant": "Couper le bœuf en cubes de 4 cm et les rouler dans la farine, couper les oignons en quartiers, les carottes et le céleri en tronçons, les pommes de terre en gros morceaux, préchauffer le four à 160 °C et préparer patates douces.",
+      "apres": "Couper le bœuf en cubes de 4 cm et les rouler dans la farine, couper les oignons en quartiers, les carottes et le céleri en tronçons, les patates douces en gros cubes et préchauffer le four à 160 °C.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-577-beef-casserole-patates-douces",
+      "etape": 4,
+      "avant": "Couvrir et cuire 2 heures au four, ajouter les pommes de terre et poursuivre 30 minutes jusqu’à ce que la viande se défasse à la fourchette et que la sauce soit épaisse; retirer le laurier et rectifier l’assaisonnement.",
+      "apres": "Couvrir et cuire 2 heures au four, ajouter les patates douces et poursuivre 25 minutes jusqu’à ce que la viande se défasse à la fourchette et que la sauce soit épaisse; retirer le laurier et rectifier l’assaisonnement.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "au-614-scones-fromage",
+      "etape": 1,
+      "avant": "Préchauffer le four à 220 °C, fariner une plaque et un emporte-pièce de 5 cm. Mélanger la farine, le sucre et le sel, couper le beurre froid en dés et préparer cheddar râpé, paprika doux, beurre demi-sel pour servir.",
+      "apres": "Préchauffer le four à 220 °C, fariner une plaque et un emporte-pièce de 5 cm. Mélanger la farine et le sel, couper le beurre froid en dés et préparer cheddar râpé, paprika doux, beurre demi-sel pour servir.",
+      "raison": "sucre, confiture et crème retirés"
+    },
+    {
+      "id": "au-614-scones-fromage",
+      "etape": 6,
+      "avant": "Servir les scones au fromage tièdes, ouverts à la main, avec la confiture et la crème épaisse, et une théière bien chaude.",
+      "apres": "Servir les scones au fromage tièdes, ouverts à la main, avec le beurre demi-sel, et une théière bien chaude.",
+      "raison": "sucre, confiture et crème retirés"
+    },
+    {
+      "id": "au-615-scones-limonade",
+      "etape": 1,
+      "avant": "Préchauffer le four à 220 °C, fariner une plaque et un emporte-pièce de 5 cm. Mélanger la farine, le sucre et le sel, couper le beurre froid en dés et préparer limonade gazeuse, crème liquide entière.",
+      "apres": "Préchauffer le four à 220 °C, fariner une plaque et un emporte-pièce de 5 cm. Mélanger la farine, le sucre et le sel, puis préparer limonade gazeuse, crème liquide entière.",
+      "raison": "beurre et lait retirés"
+    },
+    {
+      "id": "au-615-scones-limonade",
+      "etape": 3,
+      "avant": "Sabler rapidement le beurre dans la farine, verser presque tout le lait et mélanger au couteau jusqu’à une pâte souple, en ajoutant le reste si besoin; l’abaisser à la main sur 2,5 cm d’épaisseur et découper 12 scones d’un coup sec, sans tourner l’emporte-pièce.",
+      "apres": "Verser presque toute la limonade et la crème liquide dans la farine et mélanger au couteau jusqu’à une pâte souple, en ajoutant le reste si besoin; l’abaisser à la main sur 2,5 cm d’épaisseur et découper 12 scones d’un coup sec, sans tourner l’emporte-pièce.",
+      "raison": "beurre et lait retirés"
+    },
+    {
+      "id": "au-615-scones-limonade",
+      "etape": 4,
+      "avant": "Serrer les scones les uns contre les autres sur la plaque, badigeonner le dessus d’un peu de lait et cuire 12 à 15 minutes, jusqu’à ce qu’ils soient bien levés et dorés; les envelopper aussitôt dans un torchon propre.",
+      "apres": "Serrer les scones les uns contre les autres sur la plaque, badigeonner le dessus d’un peu de crème liquide et cuire 12 à 15 minutes, jusqu’à ce qu’ils soient bien levés et dorés; les envelopper aussitôt dans un torchon propre.",
+      "raison": "beurre et lait retirés"
+    },
+    {
+      "id": "au-618-scones-ciboulette",
+      "etape": 1,
+      "avant": "Préchauffer le four à 220 °C, fariner une plaque et un emporte-pièce de 5 cm. Mélanger la farine, le sucre et le sel, couper le beurre froid en dés et préparer ciboulette, parmesan râpé, beurre demi-sel pour servir.",
+      "apres": "Préchauffer le four à 220 °C, fariner une plaque et un emporte-pièce de 5 cm. Mélanger la farine et le sel, couper le beurre froid en dés et préparer ciboulette, parmesan râpé, beurre demi-sel pour servir.",
+      "raison": "sucre, confiture et crème retirés"
+    },
+    {
+      "id": "au-618-scones-ciboulette",
+      "etape": 6,
+      "avant": "Servir les scones à la ciboulette tièdes, ouverts à la main, avec la confiture et la crème épaisse, et une théière bien chaude.",
+      "apres": "Servir les scones à la ciboulette tièdes, ouverts à la main, avec le beurre demi-sel, et une théière bien chaude.",
+      "raison": "sucre, confiture et crème retirés"
+    },
+    {
+      "id": "au-619-scones-babeurre",
+      "etape": 3,
+      "avant": "Sabler rapidement le beurre dans la farine, verser presque tout le lait et mélanger au couteau jusqu’à une pâte souple, en ajoutant le reste si besoin; l’abaisser à la main sur 2,5 cm d’épaisseur et découper 12 scones d’un coup sec, sans tourner l’emporte-pièce.",
+      "apres": "Sabler rapidement le beurre dans la farine, verser presque tout le babeurre et mélanger au couteau jusqu’à une pâte souple, en ajoutant le reste si besoin; l’abaisser à la main sur 2,5 cm d’épaisseur et découper 12 scones d’un coup sec, sans tourner l’emporte-pièce.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "au-619-scones-babeurre",
+      "etape": 4,
+      "avant": "Serrer les scones les uns contre les autres sur la plaque, badigeonner le dessus d’un peu de lait et cuire 12 à 15 minutes, jusqu’à ce qu’ils soient bien levés et dorés; les envelopper aussitôt dans un torchon propre.",
+      "apres": "Serrer les scones les uns contre les autres sur la plaque, badigeonner le dessus d’un peu de babeurre et cuire 12 à 15 minutes, jusqu’à ce qu’ils soient bien levés et dorés; les envelopper aussitôt dans un torchon propre.",
+      "raison": "lait entier retiré"
+    },
+    {
+      "id": "au-628-anzac-biscuits-orange",
+      "etape": 3,
+      "avant": "Faire fondre le beurre avec le golden syrup à feu doux; hors du feu, délayer le bicarbonate dans l’eau bouillante et l’ajouter : le mélange mousse. Le verser sur les ingrédients secs, bien mélanger, puis former 24 boules de pâte, les espacer de 5 cm sur les plaques et les aplatir légèrement.",
+      "apres": "Faire fondre le beurre avec le golden syrup à feu doux; hors du feu, délayer le bicarbonate dans le jus d’orange chaud et l’ajouter : le mélange mousse. Le verser sur les ingrédients secs, bien mélanger, puis former 24 boules de pâte, les espacer de 5 cm sur les plaques et les aplatir légèrement.",
+      "raison": "eau bouillante retirée"
+    },
+    {
+      "id": "au-630-anzac-biscuits-miel",
+      "etape": 3,
+      "avant": "Faire fondre le beurre avec le golden syrup à feu doux; hors du feu, délayer le bicarbonate dans l’eau bouillante et l’ajouter : le mélange mousse. Le verser sur les ingrédients secs, bien mélanger, puis former 24 boules de pâte, les espacer de 5 cm sur les plaques et les aplatir légèrement.",
+      "apres": "Faire fondre le beurre avec le miel à feu doux; hors du feu, délayer le bicarbonate dans l’eau bouillante et l’ajouter : le mélange mousse. Le verser sur les ingrédients secs, bien mélanger, puis former 24 boules de pâte, les espacer de 5 cm sur les plaques et les aplatir légèrement.",
+      "raison": "golden syrup retiré"
+    },
+    {
+      "id": "au-633-lamingtons-framboise",
+      "etape": 4,
+      "avant": "Préparer le glaçage au bain-marie avec le sucre glace, le cacao, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "apres": "Sortir la gelée épaissie du réfrigérateur; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "raison": "sucre glace et cacao retirés"
+    },
+    {
+      "id": "au-634-lamingtons-chocolat-blanc",
+      "etape": 4,
+      "avant": "Préparer le glaçage au bain-marie avec le sucre glace, le cacao, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "apres": "Préparer le glaçage au bain-marie avec le chocolat blanc, le sucre glace, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "au-635-lamingtons-caramel",
+      "etape": 4,
+      "avant": "Préparer le glaçage au bain-marie avec le sucre glace, le cacao, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "apres": "Préparer le glaçage au caramel avec le lait concentré sucré, la cassonade, le sucre glace, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "au-636-lamingtons-fraise",
+      "etape": 4,
+      "avant": "Préparer le glaçage au bain-marie avec le sucre glace, le cacao, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "apres": "Préparer le glaçage au bain-marie avec le sucre glace, la poudre de fraises lyophilisées, une pointe de colorant rose, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "au-637-lamingtons-passion",
+      "etape": 4,
+      "avant": "Préparer le glaçage au bain-marie avec le sucre glace, le cacao, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "apres": "Préparer le glaçage au bain-marie avec le sucre glace, la pulpe de fruits de la passion, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "au-640-lamingtons-cafe",
+      "etape": 4,
+      "avant": "Préparer le glaçage au bain-marie avec le sucre glace, le cacao, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "apres": "Préparer le glaçage au bain-marie avec le sucre glace, le café soluble, le reste du beurre et du lait jusqu’à ce qu’il soit lisse et fluide; tremper chaque carré à la fourchette, l’égoutter puis le rouler dans la noix de coco et le laisser prendre sur une grille 30 minutes.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "au-644-fairy-bread-chocolat",
+      "etape": 1,
+      "avant": "Sortir le beurre 30 minutes à l’avance pour qu’il soit bien mou, verser les billes de sucre dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins, couper les oranges en quartiers et préparer pâte à tartiner chocolat-noisette.",
+      "apres": "Verser les billes de sucre dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins, couper les oranges en quartiers et préparer pâte à tartiner chocolat-noisette.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "au-644-fairy-bread-chocolat",
+      "etape": 3,
+      "avant": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de beurre mou, puis la retourner et la presser côté beurré dans les billes de sucre pour la couvrir entièrement.",
+      "apres": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de pâte à tartiner chocolat-noisette, puis la retourner et la presser côté tartiné dans les billes de sucre pour la couvrir entièrement.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "au-646-fairy-bread-fromage-frais",
+      "etape": 1,
+      "avant": "Sortir le beurre 30 minutes à l’avance pour qu’il soit bien mou, verser les billes de sucre dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins, couper les oranges en quartiers et préparer fromage frais à tartiner.",
+      "apres": "Verser les billes de sucre dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins, couper les oranges en quartiers et préparer fromage frais à tartiner.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "au-646-fairy-bread-fromage-frais",
+      "etape": 3,
+      "avant": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de beurre mou, puis la retourner et la presser côté beurré dans les billes de sucre pour la couvrir entièrement.",
+      "apres": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de fromage frais, puis la retourner et la presser côté tartiné dans les billes de sucre pour la couvrir entièrement.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "au-649-fairy-bread-paillettes-chocolat",
+      "etape": 1,
+      "avant": "Sortir le beurre 30 minutes à l’avance pour qu’il soit bien mou, verser les billes de sucre dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins, couper les oranges en quartiers et préparer paillettes de chocolat noir.",
+      "apres": "Sortir le beurre 30 minutes à l’avance pour qu’il soit bien mou, verser les paillettes de chocolat noir dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins et couper les oranges en quartiers.",
+      "raison": "billes de sucre retirées"
+    },
+    {
+      "id": "au-649-fairy-bread-paillettes-chocolat",
+      "etape": 3,
+      "avant": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de beurre mou, puis la retourner et la presser côté beurré dans les billes de sucre pour la couvrir entièrement.",
+      "apres": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de beurre mou, puis la retourner et la presser côté beurré dans les paillettes de chocolat pour la couvrir entièrement.",
+      "raison": "billes de sucre retirées"
+    },
+    {
+      "id": "au-649-fairy-bread-paillettes-chocolat",
+      "etape": 6,
+      "avant": "Disposer le pain des fées aux paillettes chocolatées sur un grand plat avec les fraises, les raisins et les quartiers d’orange, juste avant de passer à table, pour que le sucre reste croquant.",
+      "apres": "Disposer le pain des fées aux paillettes chocolatées sur un grand plat avec les fraises, les raisins et les quartiers d’orange, juste avant de passer à table, pour que les paillettes restent croquantes.",
+      "raison": "billes de sucre retirées"
+    },
+    {
+      "id": "au-650-fairy-bread-arc-en-ciel",
+      "etape": 1,
+      "avant": "Sortir le beurre 30 minutes à l’avance pour qu’il soit bien mou, verser les billes de sucre dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins, couper les oranges en quartiers et préparer vermicelles de sucre arc-en-ciel.",
+      "apres": "Sortir le beurre 30 minutes à l’avance pour qu’il soit bien mou, verser les vermicelles de sucre arc-en-ciel dans une assiette creuse, laver et équeuter les fraises, égrapper les raisins et couper les oranges en quartiers.",
+      "raison": "billes de sucre retirées"
+    },
+    {
+      "id": "au-650-fairy-bread-arc-en-ciel",
+      "etape": 3,
+      "avant": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de beurre mou, puis la retourner et la presser côté beurré dans les billes de sucre pour la couvrir entièrement.",
+      "apres": "Tartiner chaque tranche de pain jusqu’aux bords d’une couche fine et régulière de beurre mou, puis la retourner et la presser côté beurré dans les vermicelles de sucre pour la couvrir entièrement.",
+      "raison": "billes de sucre retirées"
+    },
+    {
+      "id": "au-651-pizza-scrolls-vegemite",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer extrait de levure au malt d’orge (Vegemite), cheddar râpé.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Préparer à part extrait de levure au malt d’orge (Vegemite), cheddar râpé.",
+      "raison": "sauce tomate et jambon retirés (végétarien)"
+    },
+    {
+      "id": "au-651-pizza-scrolls-vegemite",
+      "etape": 3,
+      "avant": "Abaisser la pâte en rectangle de 40 × 30 cm, l’étaler de sauce en laissant une bande libre de 2 cm sur un grand côté, répartir la garniture puis le fromage, rouler serré vers la bande libre et couper 12 tranches de 3 cm.",
+      "apres": "Abaisser la pâte en rectangle de 40 × 30 cm, l’étaler de Vegemite détendue en laissant une bande libre de 2 cm sur un grand côté, répartir le fromage, rouler serré vers la bande libre et couper 12 tranches de 3 cm.",
+      "raison": "sauce tomate et jambon retirés (végétarien)"
+    },
+    {
+      "id": "au-653-pizza-scrolls-salami",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer saucisson sec de porc (salami), origan séché.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le salami en fines lanières et préparer l’origan séché.",
+      "raison": "jambon retiré"
+    },
+    {
+      "id": "au-654-pizza-scrolls-epinards-feta",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer jeunes pousses d’épinards, feta.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Laver les jeunes pousses d’épinards et préparer la feta.",
+      "raison": "jambon retiré (végétarien)"
+    },
+    {
+      "id": "au-655-pizza-scrolls-poulet-bbq",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer blancs de poulet cuits effilochés, sauce barbecue, oignon rouge.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Préparer à part blancs de poulet cuits effilochés, sauce barbecue, oignon rouge.",
+      "raison": "jambon retiré"
+    },
+    {
+      "id": "au-656-pizza-scrolls-legumes",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer poivron rouge, maïs doux en grains, courgette.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Préparer à part poivron rouge, maïs doux en grains, courgette.",
+      "raison": "jambon retiré (végétarien)"
+    },
+    {
+      "id": "au-657-pizza-scrolls-bacon",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer bacon fumé.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le bacon fumé en lardons.",
+      "raison": "jambon retiré"
+    },
+    {
+      "id": "au-659-pizza-scrolls-thon",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer thon en conserve égoutté, maïs doux en grains.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Émietter le thon égoutté et préparer le maïs doux en grains.",
+      "raison": "jambon retiré"
+    },
+    {
+      "id": "au-660-pizza-scrolls-champignons",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Couper le jambon en dés et préparer champignons de Paris, ail.",
+      "apres": "Mélanger la farine, la levure et le sel, ajouter l’eau tiède et l’huile et pétrir 8 minutes jusqu’à une pâte lisse; la laisser lever 1 heure à couvert. Nettoyer les champignons de Paris et peler l’ail.",
+      "raison": "jambon retiré (végétarien)"
+    },
+    {
+      "id": "au-667-caramel-slice-citron",
+      "etape": 4,
+      "avant": "Laisser refroidir complètement, fondre le chocolat avec l’huile au bain-marie, l’étaler sur le caramel et laisser figer 2 heures au réfrigérateur avant de couper 24 petits carrés au couteau chaud.",
+      "apres": "Laisser refroidir complètement, mélanger le sucre glace avec le jus et le zeste de citron, étaler ce glaçage sur le caramel et laisser figer 2 heures au réfrigérateur avant de couper 24 petits carrés au couteau chaud.",
+      "raison": "chocolat noir et huile retirés"
+    },
+    {
+      "id": "au-669-caramel-slice-tim-tam",
+      "etape": 3,
+      "avant": "Mélanger la farine, la cassonade, la noix de coco et le beurre fondu, tasser dans le moule et cuire 15 minutes; pendant ce temps, cuire le lait concentré, le reste du beurre et le golden syrup à feu doux 8 à 10 minutes en remuant sans cesse jusqu’à ce qu’il épaississe et blondisse, le verser sur la base et cuire encore 12 minutes.",
+      "apres": "Mélanger les miettes de Tim Tam, la noix de coco et le beurre fondu, tasser dans le moule et cuire 10 minutes; pendant ce temps, cuire le lait concentré, le reste du beurre et le golden syrup à feu doux 8 à 10 minutes en remuant sans cesse jusqu’à ce qu’il épaississe et blondisse, le verser sur la base et cuire encore 12 minutes.",
+      "raison": "farine et cassonade retirées"
+    },
+    {
+      "id": "au-675-muffins-fromage-courgette",
+      "etape": 1,
+      "avant": "Préchauffer le four à 190 °C et garnir un moule à muffins de 12 caissettes en papier. Mélanger la farine et le sucre dans un saladier, battre à part les œufs, le lait, l’huile et la vanille, et préparer courgettes, cheddar râpé, ciboulette.",
+      "apres": "Préchauffer le four à 190 °C et garnir un moule à muffins de 12 caissettes en papier. Mettre la farine dans un saladier, battre à part les œufs, le lait et l’huile, et préparer courgettes, cheddar râpé, ciboulette.",
+      "raison": "sucre et vanille retirés"
+    },
+    {
+      "id": "au-680-muffins-jambon-mais",
+      "etape": 1,
+      "avant": "Préchauffer le four à 190 °C et garnir un moule à muffins de 12 caissettes en papier. Mélanger la farine et le sucre dans un saladier, battre à part les œufs, le lait, l’huile et la vanille, et préparer jambon blanc de porc, maïs doux en grains, cheddar râpé.",
+      "apres": "Préchauffer le four à 190 °C et garnir un moule à muffins de 12 caissettes en papier. Mettre la farine dans un saladier, battre à part les œufs, le lait et l’huile, et préparer jambon blanc de porc, maïs doux en grains, cheddar râpé.",
+      "raison": "sucre et vanille retirés"
+    },
+    {
+      "id": "au-683-dim-sims-poulet",
+      "etape": 1,
+      "avant": "Hacher très finement le chou et l’oignon, les saler légèrement 10 minutes puis les presser dans un torchon; les mélanger au porc, à la sauce soja, à l’huile de sésame, à la fécule et au poivre en battant la farce 2 minutes, et préparer cuisses de poulet désossées hachées.",
+      "apres": "Hacher très finement le chou et l’oignon, les saler légèrement 10 minutes puis les presser dans un torchon; les mélanger au poulet haché, à la sauce soja, à l’huile de sésame, à la fécule et au poivre en battant la farce 2 minutes.",
+      "raison": "porc retiré"
+    },
+    {
+      "id": "au-685-dim-sims-boeuf",
+      "etape": 1,
+      "avant": "Hacher très finement le chou et l’oignon, les saler légèrement 10 minutes puis les presser dans un torchon; les mélanger au porc, à la sauce soja, à l’huile de sésame, à la fécule et au poivre en battant la farce 2 minutes, et préparer bœuf haché, sauce d’huître.",
+      "apres": "Hacher très finement le chou et l’oignon, les saler légèrement 10 minutes puis les presser dans un torchon; les mélanger au bœuf haché, à la sauce d’huître, à la sauce soja, à l’huile de sésame, à la fécule et au poivre en battant la farce 2 minutes.",
+      "raison": "porc retiré"
+    },
+    {
+      "id": "au-686-dim-sims-legumes",
+      "etape": 1,
+      "avant": "Hacher très finement le chou et l’oignon, les saler légèrement 10 minutes puis les presser dans un torchon; les mélanger au porc, à la sauce soja, à l’huile de sésame, à la fécule et au poivre en battant la farce 2 minutes, et préparer tofu ferme, carottes, vermicelles de riz.",
+      "apres": "Hacher très finement le chou et l’oignon, les saler légèrement 10 minutes puis les presser dans un torchon; les mélanger au tofu émietté, aux carottes râpées, aux vermicelles de riz trempés, à la sauce soja, à l’huile de sésame, à la fécule et au poivre en battant la farce 2 minutes.",
+      "raison": "porc retiré (végétarien)"
+    },
+    {
+      "id": "au-698-muesli-bars-sans-noix",
+      "etape": 1,
+      "avant": "Préchauffer le four à 170 °C et chemiser un moule de 20 × 30 cm de papier cuisson. Mélanger les flocons d’avoine, le riz soufflé, les amandes et la noix de coco dans un saladier, et préparer graines de courge, graines de lin.",
+      "apres": "Préchauffer le four à 170 °C et chemiser un moule de 20 × 30 cm de papier cuisson. Mélanger les flocons d’avoine, le riz soufflé, les graines de courge, les graines de lin et la noix de coco dans un saladier.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "au-700-muesli-bars-golden-syrup",
+      "etape": 3,
+      "avant": "Faire fondre le beurre, le miel et la cassonade à feu doux puis laisser bouillonner 2 minutes; verser sur les ingrédients secs, bien mélanger et tasser fermement dans le moule au dos d’une cuillère mouillée.",
+      "apres": "Faire fondre le beurre, le golden syrup et la cassonade à feu doux puis laisser bouillonner 2 minutes; verser sur les ingrédients secs, bien mélanger et tasser fermement dans le moule au dos d’une cuillère mouillée.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "au-745-trifle-chocolate",
+      "etape": 1,
+      "avant": "Dissoudre la préparation pour gelée dans l’eau bouillante, ajouter l’eau froide et laisser tiédir. Couper la génoise en cubes de 3 cm et en tapisser le fond d’un grand bol en verre. Préparer à part cake au chocolat aux œufs, crème dessert au chocolat, framboises, chocolat noir à râper.",
+      "apres": "Couper le cake au chocolat en cubes de 3 cm et en tapisser le fond d’un grand bol en verre. Préparer à part crème dessert au chocolat, framboises, chocolat noir à râper.",
+      "raison": "génoise, gelée, eau et crème anglaise retirées"
+    },
+    {
+      "id": "au-745-trifle-chocolate",
+      "etape": 3,
+      "avant": "Verser la gelée tiède sur la génoise et réfrigérer 2 heures jusqu’à ce qu’elle soit prise, puis étaler la crème anglaise épaisse en couche régulière sur le trifle au chocolat.",
+      "apres": "Répartir les framboises sur le cake, puis étaler la crème dessert au chocolat en couche régulière sur le trifle au chocolat.",
+      "raison": "génoise, gelée, eau et crème anglaise retirées"
+    },
+    {
+      "id": "au-745-trifle-chocolate",
+      "etape": 4,
+      "avant": "Fouetter la crème avec le sucre glace en chantilly souple et l’étaler sur la crème anglaise; couvrir et réfrigérer au moins 4 heures, idéalement une nuit.",
+      "apres": "Fouetter la crème avec le sucre glace en chantilly souple et l’étaler sur la crème dessert au chocolat; couvrir et réfrigérer au moins 4 heures, idéalement une nuit.",
+      "raison": "génoise, gelée, eau et crème anglaise retirées"
+    },
+    {
+      "id": "au-752-cheesecake-baked-vanilla",
+      "etape": 3,
+      "avant": "Battre le fromage frais ramolli jusqu’à ce qu’il soit lisse, ajouter le lait concentré, la vanille puis le jus de citron en filet : la crème épaissit aussitôt. Fouetter la crème liquide en chantilly et l’incorporer délicatement.",
+      "apres": "Battre le fromage frais ramolli jusqu’à ce qu’il soit lisse, ajouter le sucre, les graines de la gousse de vanille puis les œufs un à un, sans trop fouetter pour que l’appareil reste lisse.",
+      "raison": "lait concentré, citron, crème et extrait de vanille retirés"
+    },
+    {
+      "id": "au-752-cheesecake-baked-vanilla",
+      "etape": 4,
+      "avant": "Verser l’appareil sur la base, lisser et réfrigérer au moins 4 heures, idéalement une nuit, jusqu’à ce que le cheesecake cuit à la vanille soit bien pris.",
+      "apres": "Verser l’appareil sur la base, lisser, cuire 50 minutes à 150 °C et laisser refroidir dans le four éteint, puis réfrigérer au moins 4 heures, idéalement une nuit, jusqu’à ce que le cheesecake cuit à la vanille soit bien pris.",
+      "raison": "lait concentré, citron, crème et extrait de vanille retirés"
+    },
+    {
+      "id": "au-772-bread-butter-pudding-brioche",
+      "etape": 1,
+      "avant": "Préchauffer le four à 170 °C. Beurrer les tranches de pain sur une face, les couper en triangles et les disposer en écailles dans un plat à gratin beurré. Préparer à part brioche tranchée.",
+      "apres": "Préchauffer le four à 170 °C. Beurrer à peine les tranches de brioche sur une face, les couper en triangles et les disposer en écailles dans un plat à gratin beurré.",
+      "raison": "pain blanc retiré"
+    },
+    {
+      "id": "au-772-bread-butter-pudding-brioche",
+      "etape": 3,
+      "avant": "Fouetter les œufs avec le sucre, la vanille, le lait et la crème, puis verser cette crème sur le pain et appuyer pour l’imbiber; laisser reposer 20 minutes.",
+      "apres": "Fouetter les œufs avec le sucre, la vanille, le lait et la crème, puis verser cette crème sur la brioche et appuyer pour l’imbiber; laisser reposer 10 minutes.",
+      "raison": "pain blanc retiré"
+    },
+    {
+      "id": "au-776-bread-butter-pudding-croissant",
+      "etape": 1,
+      "avant": "Préchauffer le four à 170 °C. Beurrer les tranches de pain sur une face, les couper en triangles et les disposer en écailles dans un plat à gratin beurré. Préparer à part croissants de la veille.",
+      "apres": "Préchauffer le four à 170 °C. Couper les croissants en deux dans l’épaisseur et les disposer en écailles dans un plat à gratin.",
+      "raison": "pain blanc et beurre retirés"
+    },
+    {
+      "id": "au-776-bread-butter-pudding-croissant",
+      "etape": 3,
+      "avant": "Fouetter les œufs avec le sucre, la vanille, le lait et la crème, puis verser cette crème sur le pain et appuyer pour l’imbiber; laisser reposer 20 minutes.",
+      "apres": "Fouetter les œufs avec le sucre, la vanille, le lait et la crème, puis verser cette crème sur les croissants et appuyer pour l’imbiber; laisser reposer 20 minutes.",
+      "raison": "pain blanc et beurre retirés"
+    },
+    {
+      "id": "au-780-bread-butter-pudding-panettone",
+      "etape": 1,
+      "avant": "Préchauffer le four à 170 °C. Beurrer les tranches de pain sur une face, les couper en triangles et les disposer en écailles dans un plat à gratin beurré. Préparer à part panettone tranché (brioche italienne).",
+      "apres": "Préchauffer le four à 170 °C. Couper les tranches de panettone en triangles et les disposer en écailles dans un plat à gratin.",
+      "raison": "pain blanc et beurre retirés"
+    },
+    {
+      "id": "au-780-bread-butter-pudding-panettone",
+      "etape": 3,
+      "avant": "Fouetter les œufs avec le sucre, la vanille, le lait et la crème, puis verser cette crème sur le pain et appuyer pour l’imbiber; laisser reposer 20 minutes.",
+      "apres": "Fouetter les œufs avec le sucre, la vanille, le lait et la crème, puis verser cette crème sur le panettone et appuyer pour l’imbiber; laisser reposer 20 minutes.",
+      "raison": "pain blanc et beurre retirés"
+    },
+    {
+      "id": "au-781-tiramisu-strawberry",
+      "etape": 1,
+      "avant": "Préparer le café fort, le laisser refroidir et y ajouter la liqueur. Préparer à part fraises, jus d’orange, sucre pour les fraises.",
+      "apres": "Équeuter et trancher les fraises, puis les sucrer. Préparer à part le jus d’orange.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-781-tiramisu-strawberry",
+      "etape": 3,
+      "avant": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le café et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "apres": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le jus d’orange et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-781-tiramisu-strawberry",
+      "etape": 4,
+      "avant": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis poudrer de cacao au tamis juste avant de servir le tiramisu aux fraises.",
+      "apres": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis décorer de fraises juste avant de servir le tiramisu aux fraises.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-782-tiramisu-lemon",
+      "etape": 1,
+      "avant": "Préparer le café fort, le laisser refroidir et y ajouter la liqueur. Préparer à part limoncello, sirop de citron (eau, sucre et jus de citron), lemon curd (crème de citron aux œufs et au beurre).",
+      "apres": "Mélanger le sirop de citron et le limoncello. Préparer à part lemon curd (crème de citron aux œufs et au beurre).",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-782-tiramisu-lemon",
+      "etape": 3,
+      "avant": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le café et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "apres": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le sirop au limoncello et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-782-tiramisu-lemon",
+      "etape": 4,
+      "avant": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis poudrer de cacao au tamis juste avant de servir le tiramisu au citron.",
+      "apres": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, avant de servir le tiramisu au citron.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-783-tiramisu-berry",
+      "etape": 1,
+      "avant": "Préparer le café fort, le laisser refroidir et y ajouter la liqueur. Préparer à part fruits rouges surgelés, sucre pour le sirop, eau pour le sirop.",
+      "apres": "Sortir les fruits rouges surgelés. Préparer à part sucre pour le sirop, eau pour le sirop.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-783-tiramisu-berry",
+      "etape": 3,
+      "avant": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le café et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "apres": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le sirop de fruits rouges et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-783-tiramisu-berry",
+      "etape": 4,
+      "avant": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis poudrer de cacao au tamis juste avant de servir le tiramisu aux fruits rouges.",
+      "apres": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, avant de servir le tiramisu aux fruits rouges.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-784-tiramisu-mango",
+      "etape": 1,
+      "avant": "Préparer le café fort, le laisser refroidir et y ajouter la liqueur. Préparer à part mangues, jus de mangue, noix de coco râpée grillée.",
+      "apres": "Couper les mangues en dés. Préparer à part jus de mangue, noix de coco râpée grillée.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-784-tiramisu-mango",
+      "etape": 3,
+      "avant": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le café et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "apres": "Fouetter le mascarpone avec le sucre glace, puis ajouter la crème liquide froide et fouetter jusqu’à obtenir une crème ferme et lisse. Tremper rapidement chaque biscuit dans le jus de mangue et en tapisser un plat de 20 × 30 cm, couvrir de la moitié de la crème, puis refaire une couche.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-784-tiramisu-mango",
+      "etape": 4,
+      "avant": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis poudrer de cacao au tamis juste avant de servir le tiramisu à la mangue.",
+      "apres": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis parsemer de noix de coco grillée juste avant de servir le tiramisu à la mangue.",
+      "raison": "café, liqueur de café et cacao retirés"
+    },
+    {
+      "id": "au-788-tiramisu-alcohol-free",
+      "etape": 1,
+      "avant": "Préparer le café fort, le laisser refroidir et y ajouter la liqueur. Préparer à part sucre roux, extrait de vanille.",
+      "apres": "Préparer le café fort. Préparer à part sucre roux, extrait de vanille.",
+      "raison": "liqueur de café retirée"
+    },
+    {
+      "id": "au-789-tiramisu-raspberry",
+      "etape": 4,
+      "avant": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis poudrer de cacao au tamis juste avant de servir le tiramisu aux framboises.",
+      "apres": "Lisser, couvrir et réfrigérer au moins 6 heures, idéalement une nuit, puis râper le chocolat blanc sur le dessus juste avant de servir le tiramisu aux framboises.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "au-795-sponge-cake-chocolate",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C, beurrer deux moules ronds de 20 cm et en chemiser le fond de papier cuisson. Tamiser trois fois la farine avec la fécule. Préparer à part cacao non sucré en poudre, chocolat noir, crème pour la ganache.",
+      "apres": "Préchauffer le four à 180 °C, beurrer deux moules ronds de 20 cm et en chemiser le fond de papier cuisson. Tamiser trois fois la farine avec le cacao. Préparer à part cacao non sucré en poudre, chocolat noir, crème pour la ganache.",
+      "raison": "fécule de maïs retirée"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "au-178-beans-on-toast-maison",
+      "raison": "Les étapes parlent des haricots en général, désormais préparés maison avec les haricots cuits ; aucune n’utilise la conserve à la sauce tomate retirée."
+    },
+    {
+      "id": "au-211-sausage-roll-agneau-menthe",
+      "raison": "« La viande » désigne l’agneau haché présent ; « friand à la saucisse » est le nom du plat."
+    },
+    {
+      "id": "au-212-sausage-roll-poulet",
+      "raison": "« La viande » désigne le poulet haché présent ; « friand à la saucisse » est le nom du plat."
+    },
+    {
+      "id": "au-214-sausage-roll-boeuf-oignon",
+      "raison": "« La viande » désigne le bœuf haché présent ; « friand à la saucisse » est le nom du plat."
+    },
+    {
+      "id": "au-483-fish-and-chips-merlu",
+      "raison": "Les étapes parlent du poisson en général, ici les filets de merlu présents."
+    },
+    {
+      "id": "au-485-fish-and-chips-whiting",
+      "raison": "Les étapes parlent du poisson en général, ici les filets de merlan King George présents."
+    },
+    {
+      "id": "au-658-pizza-scrolls-pesto",
+      "raison": "« Sauce » à l’étape 3 désigne la couche étalée, ici le pesto qui remplace la sauce tomate ; le jambon est toujours présent."
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 4,
+    "retirees": 0,
+    "note": "Ajout des étapes de service oubliées qui nommaient encore le poulet retiré (au-553, au-554, étape 6) ; « toast » remplacé par les crumpets ou muffins (au-003 étape 4, au-027 étape 6) ; au-348 étape 6 ne mentionne plus le jambon dans une fiche végétalienne. Les autres corrections et les 7 fiches inchangées sont justes."
+  }
+}

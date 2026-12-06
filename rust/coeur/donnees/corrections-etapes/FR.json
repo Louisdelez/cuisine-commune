@@ -1,0 +1,537 @@
+{
+  "pays": "FR",
+  "corrections": [
+    {
+      "id": "fr-032-pain-perdu-brioche-fleur-oranger",
+      "etape": 3,
+      "avant": "Tremper chaque tranche trente secondes par face pour la version à la brioche et à la fleur d’oranger : le pain doit être imbibé à cœur sans se déliter.",
+      "apres": "Tremper chaque tranche trente secondes par face pour la version à la brioche et à la fleur d’oranger : la brioche doit être imbibée à cœur sans se déliter.",
+      "raison": "pain rassis retiré"
+    },
+    {
+      "id": "fr-083-fromage-blanc-faisselle",
+      "etape": 1,
+      "avant": "Faire griller à sec les flocons d’avoine et les cerneaux de noix concassés quatre à cinq minutes dans une poêle, en remuant, jusqu’à ce qu’ils sentent le biscuit; les laisser refroidir. Préparer faisselle, crème fraîche épaisse, sucre en poudre.",
+      "apres": "Faire griller à sec les cerneaux de noix concassés quatre à cinq minutes dans une poêle, en remuant, jusqu’à ce qu’ils sentent le biscuit; les laisser refroidir. Préparer faisselle, crème fraîche épaisse, sucre en poudre.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "fr-083-fromage-blanc-faisselle",
+      "etape": 3,
+      "avant": "Fouetter le fromage blanc avec le sucre vanillé pour le rendre lisse et mousseux, puis le répartir dans quatre bols.",
+      "apres": "Saupoudrer de sucre vanillé la faisselle démoulée dans les quatre bols, sans la fouetter, pour qu’elle garde sa texture moulée.",
+      "raison": "fromage blanc retiré"
+    },
+    {
+      "id": "fr-083-fromage-blanc-faisselle",
+      "etape": 4,
+      "avant": "Garnir chaque bol de la préparation en faisselle à la crème, parsemer de flocons et de noix grillés au dernier moment pour qu’ils restent croquants, et arroser d’un filet de miel.",
+      "apres": "Garnir chaque bol de la préparation en faisselle à la crème, parsemer de noix grillées au dernier moment pour qu’elles restent croquantes, et arroser d’un filet de miel.",
+      "raison": "flocons d’avoine retirés"
+    },
+    {
+      "id": "fr-083-fromage-blanc-faisselle",
+      "etape": 6,
+      "avant": "Servir le bol de fromage blanc en faisselle à la crème bien frais, avec une tartine ou une tasse de thé.",
+      "apres": "Servir le bol de faisselle à la crème bien frais, avec une tartine ou une tasse de thé.",
+      "raison": "fromage blanc retiré"
+    },
+    {
+      "id": "fr-086-fromage-blanc-creme-marrons",
+      "etape": 4,
+      "avant": "Garnir chaque bol de la préparation à la crème de marrons, parsemer de flocons et de noix grillés au dernier moment pour qu’ils restent croquants, et arroser d’un filet de miel.",
+      "apres": "Garnir chaque bol de la préparation à la crème de marrons, parsemer de flocons et de noix grillés au dernier moment pour qu’ils restent croquants.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "fr-099-chocolat-chaud-campagne-miel",
+      "etape": 1,
+      "avant": "Hacher finement le chocolat sur une planche; couper la baguette en quatre tronçons puis chacun en deux dans l’épaisseur. Préparer pain de campagne en tranches, miel de fleurs.",
+      "apres": "Hacher finement le chocolat sur une planche. Préparer pain de campagne en tranches, miel de fleurs.",
+      "raison": "baguette retirée"
+    },
+    {
+      "id": "fr-107-oeufs-coque-ciboulette",
+      "etape": 3,
+      "avant": "Pendant la cuisson, griller les tranches de pain, les beurrer encore chaudes et les couper en mouillettes d’un doigt de large; sortir les œufs et les passer dix secondes sous l’eau froide.",
+      "apres": "Pendant la cuisson, griller les tranches de pain et les couper en mouillettes d’un doigt de large; sortir les œufs et les passer dix secondes sous l’eau froide.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "fr-108-oeufs-coque-brioche",
+      "etape": 4,
+      "avant": "Pendant la cuisson, griller les tranches de pain, les beurrer encore chaudes et les couper en mouillettes d’un doigt de large; sortir les œufs et les passer dix secondes sous l’eau froide.",
+      "apres": "Pendant la cuisson, griller les tranches de brioche, les beurrer encore chaudes et les couper en mouillettes d’un doigt de large; sortir les œufs et les passer dix secondes sous l’eau froide.",
+      "raison": "pain de campagne retiré"
+    },
+    {
+      "id": "fr-160-compote-caramel-beurre-sale",
+      "etape": 3,
+      "avant": "Mettre les fruits dans une casserole à fond épais avec l’eau et la cassonade, couvrir et cuire à feu doux vingt minutes en remuant de temps en temps, jusqu’à ce qu’ils s’écrasent facilement sous la cuillère.",
+      "apres": "Mettre les fruits dans une casserole à fond épais avec l’eau et le caramel au beurre salé fondu, couvrir et cuire à feu doux vingt minutes en remuant de temps en temps, jusqu’à ce qu’ils s’écrasent facilement sous la cuillère.",
+      "raison": "cassonade retirée"
+    },
+    {
+      "id": "fr-165-granola-pecan-erable",
+      "etape": 1,
+      "avant": "Préchauffer le four à 160 °C. Dans un saladier, mélanger les flocons d’avoine, la cassonade et le sel, puis ajouter le miel tiédi et l’huile et remuer jusqu’à ce que tous les flocons soient bien enrobés. Préparer noix de pécan, sirop d’érable.",
+      "apres": "Préchauffer le four à 160 °C. Dans un saladier, mélanger les flocons d’avoine, la cassonade et le sel, puis ajouter le sirop d’érable tiédi et l’huile et remuer jusqu’à ce que tous les flocons soient bien enrobés. Préparer noix de pécan, sirop d’érable.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "fr-169-granola-lait-amandes-effilees",
+      "etape": 6,
+      "avant": "Servir le granola aux amandes effilées, servi avec du lait froid sur un yaourt nature, à raison de quatre cuillerées à soupe par bol.",
+      "apres": "Servir le granola aux amandes effilées avec du lait froid, à raison de quatre cuillerées à soupe par bol.",
+      "raison": "yaourt retiré"
+    },
+    {
+      "id": "fr-213-croque-monsieur-chevre-miel",
+      "etape": 4,
+      "avant": "Napper le dessus de chaque croque avec le reste de béchamel, parsemer d’emmental râpé et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "apres": "Napper le dessus de chaque croque avec le reste de béchamel et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "raison": "emmental retiré"
+    },
+    {
+      "id": "fr-214-croque-monsieur-savoyard",
+      "etape": 4,
+      "avant": "Napper le dessus de chaque croque avec le reste de béchamel, parsemer d’emmental râpé et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "apres": "Napper le dessus de chaque croque avec le reste de béchamel et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "raison": "emmental retiré"
+    },
+    {
+      "id": "fr-217-croque-monsieur-dinde-comte",
+      "etape": 4,
+      "avant": "Napper le dessus de chaque croque avec le reste de béchamel, parsemer d’emmental râpé et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "apres": "Napper le dessus de chaque croque avec le reste de béchamel, parsemer de comté râpé et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "raison": "emmental retiré, remplacé par le comté"
+    },
+    {
+      "id": "fr-220-croque-monsieur-raclette",
+      "etape": 4,
+      "avant": "Napper le dessus de chaque croque avec le reste de béchamel, parsemer d’emmental râpé et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "apres": "Napper le dessus de chaque croque avec le reste de béchamel et cuire douze minutes, puis passer deux minutes sous le gril jusqu’à ce que le fromage soit bien doré et bouillonnant.",
+      "raison": "emmental retiré"
+    },
+    {
+      "id": "fr-302-blanquette-dinde",
+      "etape": 3,
+      "avant": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de dinde et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (1 h 15 pour le veau, moins pour les volailles et poissons).",
+      "apres": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de dinde et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (40 minutes pour la dinde).",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "fr-303-blanquette-poulet",
+      "etape": 3,
+      "avant": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de poulet et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (1 h 15 pour le veau, moins pour les volailles et poissons).",
+      "apres": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de poulet et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (45 minutes pour le poulet).",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "fr-304-blanquette-lotte",
+      "etape": 3,
+      "avant": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de lotte et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (1 h 15 pour le veau, moins pour les volailles et poissons).",
+      "apres": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de lotte et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (8 à 10 minutes pour la lotte).",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "fr-306-blanquette-morilles",
+      "etape": 1,
+      "avant": "Peler les carottes et les couper en tronçons de 3 cm, piquer l’oignon avec les clous de girofle, nettoyer et émincer les champignons, presser le demi-citron. Préparer à part morilles séchées, vin jaune du Jura.",
+      "apres": "Peler les carottes et les couper en tronçons de 3 cm, piquer l’oignon avec les clous de girofle, presser le demi-citron. Préparer à part morilles séchées, vin jaune du Jura.",
+      "raison": "champignons de Paris retirés"
+    },
+    {
+      "id": "fr-306-blanquette-morilles",
+      "etape": 4,
+      "avant": "Égoutter la garniture et les carottes en gardant 70 cl de bouillon. Faire fondre le beurre, ajouter la farine, cuire 2 minutes sans coloration, mouiller avec le bouillon en fouettant puis laisser épaissir 10 minutes avec les champignons. Hors du feu, lier avec la crème mélangée au jaune d’œuf et au jus de citron, poivrer et remettre la garniture dans la sauce sans faire bouillir.",
+      "apres": "Égoutter la garniture et les carottes en gardant 70 cl de bouillon. Faire fondre le beurre, ajouter la farine, cuire 2 minutes sans coloration, mouiller avec le bouillon en fouettant puis laisser épaissir 10 minutes avec les morilles. Hors du feu, lier avec la crème mélangée au jaune d’œuf et au jus de citron, poivrer et remettre la garniture dans la sauce sans faire bouillir.",
+      "raison": "champignons de Paris retirés"
+    },
+    {
+      "id": "fr-307-blanquette-porc",
+      "etape": 3,
+      "avant": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de porc et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (1 h 15 pour le veau, moins pour les volailles et poissons).",
+      "apres": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de porc et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (1 heure pour le porc).",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "fr-308-blanquette-saumon-cabillaud",
+      "etape": 3,
+      "avant": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de saumon et cabillaud et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (1 h 15 pour le veau, moins pour les volailles et poissons).",
+      "apres": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de saumon et cabillaud et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (6 minutes pour les poissons).",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "fr-310-blanquette-lapin",
+      "etape": 3,
+      "avant": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de lapin et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (1 h 15 pour le veau, moins pour les volailles et poissons).",
+      "apres": "Porter l’eau à frémissement avec les carottes, l’oignon piqué, le bouquet garni et le sel, y plonger la garniture de la version de lapin et cuire à couvert, à tout petit frémissement, en écumant régulièrement, jusqu’à ce qu’elle soit tendre (50 minutes pour le lapin).",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "fr-326-pot-au-feu-potee-chou",
+      "etape": 1,
+      "avant": "Ficeler la viande pour qu’elle garde sa forme, peler carottes et navets, fendre et laver les poireaux puis les ficeler en botte, piquer l’oignon avec les clous de girofle. Préparer à part chou vert frisé, palette de porc demi-sel, saucisses fumées, poitrine demi-sel.",
+      "apres": "Ficeler la viande pour qu’elle garde sa forme, peler les carottes, piquer l’oignon avec les clous de girofle. Préparer à part chou vert frisé, palette de porc demi-sel, saucisses fumées, poitrine demi-sel.",
+      "raison": "navets et poireaux retirés"
+    },
+    {
+      "id": "fr-326-pot-au-feu-potee-chou",
+      "etape": 4,
+      "avant": "Ajouter carottes, navets, poireaux et céleri pour 1 heure de cuisson; cuire les pommes de terre à part 25 minutes dans un mélange de bouillon et d’eau pour ne pas troubler le bouillon, puis dégraisser la surface à la louche.",
+      "apres": "Ajouter carottes et céleri pour 1 heure de cuisson; cuire les pommes de terre à part 25 minutes dans un mélange de bouillon et d’eau pour ne pas troubler le bouillon, puis dégraisser la surface à la louche.",
+      "raison": "navets et poireaux retirés"
+    },
+    {
+      "id": "fr-376-escalope-creme-poulet-curry",
+      "etape": 1,
+      "avant": "Aplatir légèrement les escalopes entre deux feuilles de papier cuisson, les fariner très légèrement et ciseler l’échalote; mettre le riz à cuire 11 minutes à l’eau bouillante salée. Préparer à part blancs de poulet, curry doux en poudre, oignon jaune.",
+      "apres": "Aplatir légèrement les escalopes entre deux feuilles de papier cuisson, les fariner très légèrement et émincer l’oignon; mettre le riz à cuire 11 minutes à l’eau bouillante salée. Préparer à part blancs de poulet, curry doux en poudre, oignon jaune.",
+      "raison": "échalote retirée"
+    },
+    {
+      "id": "fr-376-escalope-creme-poulet-curry",
+      "etape": 4,
+      "avant": "Faire suer l’échalote dans la poêle, déglacer avec un peu d’eau en grattant les sucs, ajouter la crème et laisser réduire 3 à 4 minutes jusqu’à ce qu’elle nappe la cuillère; remettre les escalopes et leur jus 1 minute dans la sauce.",
+      "apres": "Faire suer l’oignon dans la poêle, déglacer avec un peu d’eau en grattant les sucs, ajouter la crème et laisser réduire 3 à 4 minutes jusqu’à ce qu’elle nappe la cuillère; remettre les escalopes et leur jus 1 minute dans la sauce.",
+      "raison": "échalote retirée"
+    },
+    {
+      "id": "fr-384-endives-jambon-poulet",
+      "etape": 6,
+      "avant": "Servir les endives au jambon au poulet après 5 minutes de repos, pour que la sauce se tienne.",
+      "apres": "Servir les endives gratinées au poulet après 5 minutes de repos, pour que la sauce se tienne.",
+      "raison": "jambon retiré"
+    },
+    {
+      "id": "fr-385-endives-jambon-vegetariennes",
+      "etape": 6,
+      "avant": "Servir les endives au jambon végétariennes aux champignons après 5 minutes de repos, pour que la sauce se tienne.",
+      "apres": "Servir les endives gratinées végétariennes aux champignons après 5 minutes de repos, pour que la sauce se tienne.",
+      "raison": "jambon retiré, fiche végétarienne"
+    },
+    {
+      "id": "fr-405-veloutes-courgettes-fromage-fondu",
+      "etape": 4,
+      "avant": "Hors du feu, ajouter la crème (ou le fromage prévu) et mixer longuement au mixeur plongeant jusqu’à une texture lisse et nappante; détendre d’un peu d’eau chaude si besoin, saler et poivrer.",
+      "apres": "Hors du feu, ajouter les portions de fromage fondu et mixer longuement au mixeur plongeant jusqu’à une texture lisse et nappante; détendre d’un peu d’eau chaude si besoin, saler et poivrer.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "fr-413-soupe-oignon-cidre-camembert",
+      "etape": 3,
+      "avant": "Faire fondre les oignons dans le beurre à feu moyen-doux trente-cinq à quarante minutes en remuant souvent, jusqu’à une couleur blond foncé sans brûler; saupoudrer de farine, remuer une minute, déglacer avec le vin blanc (ou l’alcool prévu), verser le bouillon chaud et laisser mijoter vingt minutes.",
+      "apres": "Faire fondre les oignons dans le beurre à feu moyen-doux trente-cinq à quarante minutes en remuant souvent, jusqu’à une couleur blond foncé sans brûler; saupoudrer de farine, remuer une minute, déglacer avec le cidre brut, verser le bouillon chaud et laisser mijoter vingt minutes.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "fr-417-soupe-oignon-biere-mimolette",
+      "etape": 3,
+      "avant": "Faire fondre les oignons dans le beurre à feu moyen-doux trente-cinq à quarante minutes en remuant souvent, jusqu’à une couleur blond foncé sans brûler; saupoudrer de farine, remuer une minute, déglacer avec le vin blanc (ou l’alcool prévu), verser le bouillon chaud et laisser mijoter vingt minutes.",
+      "apres": "Faire fondre les oignons dans le beurre à feu moyen-doux trente-cinq à quarante minutes en remuant souvent, jusqu’à une couleur blond foncé sans brûler; saupoudrer de farine, remuer une minute, déglacer avec la bière blonde, verser le bouillon chaud et laisser mijoter vingt minutes.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "fr-442-tartiflette-croziflette",
+      "etape": 1,
+      "avant": "Préchauffer le four à 200 °C et préparer : crozets de Savoie au blé et au sarrasin. Cuire les pommes de terre entières dans leur peau vingt minutes à l’eau salée (sauf pour la version aux crozets), les éplucher tièdes et les couper en rondelles épaisses.",
+      "apres": "Préchauffer le four à 200 °C et préparer : crozets de Savoie au blé et au sarrasin.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "fr-442-tartiflette-croziflette",
+      "etape": 3,
+      "avant": "Faire revenir à la poêle, dans le beurre, les oignons émincés et la garniture prévue pour la tartiflette aux crozets une dizaine de minutes jusqu’à belle coloration, déglacer au vin blanc (ou à l’alcool prévu) et laisser réduire deux minutes; mélanger délicatement avec les pommes de terre et poivrer.",
+      "apres": "Faire revenir à la poêle, dans le beurre, les oignons émincés et la garniture prévue pour la tartiflette aux crozets une dizaine de minutes jusqu’à belle coloration, déglacer au vin blanc (ou à l’alcool prévu) et laisser réduire deux minutes; mélanger délicatement avec les crozets et poivrer.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "fr-449-tartiflette-poireaux",
+      "etape": 3,
+      "avant": "Faire revenir à la poêle, dans le beurre, les oignons émincés et la garniture prévue pour la tartiflette aux poireaux une dizaine de minutes jusqu’à belle coloration, déglacer au vin blanc (ou à l’alcool prévu) et laisser réduire deux minutes; mélanger délicatement avec les pommes de terre et poivrer.",
+      "apres": "Faire revenir à la poêle, dans le beurre, la garniture prévue pour la tartiflette aux poireaux une dizaine de minutes jusqu’à belle coloration, déglacer au vin blanc (ou à l’alcool prévu) et laisser réduire deux minutes; mélanger délicatement avec les pommes de terre et poivrer.",
+      "raison": "oignons retirés"
+    },
+    {
+      "id": "fr-450-tartiflette-maroilles",
+      "etape": 3,
+      "avant": "Faire revenir à la poêle, dans le beurre, les oignons émincés et la garniture prévue pour la tartiflette au maroilles une dizaine de minutes jusqu’à belle coloration, déglacer au vin blanc (ou à l’alcool prévu) et laisser réduire deux minutes; mélanger délicatement avec les pommes de terre et poivrer.",
+      "apres": "Faire revenir à la poêle, dans le beurre, les oignons émincés et la garniture prévue pour la tartiflette au maroilles une dizaine de minutes jusqu’à belle coloration, déglacer à la bière blonde et laisser réduire deux minutes; mélanger délicatement avec les pommes de terre et poivrer.",
+      "raison": "vin blanc de Savoie retiré"
+    },
+    {
+      "id": "fr-503-cassoulet-carcassonne",
+      "etape": 3,
+      "avant": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté; dégraisser légèrement les cuisses confites. Monter le cassoulet de Carcassonne en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "apres": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté. Monter le cassoulet de Carcassonne en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "raison": "cuisses de canard confites retirées"
+    },
+    {
+      "id": "fr-504-cassoulet-tout-canard",
+      "etape": 3,
+      "avant": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté; dégraisser légèrement les cuisses confites. Monter le cassoulet tout canard en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "apres": "Dégraisser légèrement les cuisses confites. Monter le cassoulet tout canard en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "raison": "poitrine et saucisse de Toulouse retirées; les saucisses de canard sont déjà dorées à l’étape 2, ne pas les dorer deux fois"
+    },
+    {
+      "id": "fr-505-cassoulet-tout-porc",
+      "etape": 3,
+      "avant": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté; dégraisser légèrement les cuisses confites. Monter le cassoulet tout porc en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "apres": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté. Monter le cassoulet tout porc en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "raison": "cuisses de canard confites retirées"
+    },
+    {
+      "id": "fr-506-cassoulet-vegetarien",
+      "etape": 3,
+      "avant": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté; dégraisser légèrement les cuisses confites. Monter le cassoulet végétarien au tofu fumé en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "apres": "Monter le cassoulet végétarien au tofu fumé en couches dans une terrine large : haricots, tofu et champignons, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "raison": "viandes et graisse de canard retirées, fiche végétalienne; viandes retirées, fiche végétalienne"
+    },
+    {
+      "id": "fr-509-cassoulet-poulet",
+      "etape": 3,
+      "avant": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté; dégraisser légèrement les cuisses confites. Monter le cassoulet au poulet fermier en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "apres": "Dorer dans la graisse de canard la poitrine en morceaux puis la saucisse tronçonnée, cinq minutes de chaque côté. Monter le cassoulet au poulet fermier en couches dans une terrine large : haricots, viandes, haricots, en mouillant au ras avec le bouillon de cuisson relevé du concentré de tomate.",
+      "raison": "cuisses de canard confites retirées"
+    },
+    {
+      "id": "fr-513-poulet-basquaise-dinde",
+      "etape": 1,
+      "avant": "Épépiner les poivrons et les tailler en lanières, émincer les oignons, écraser l’ail. Couper les cuisses en deux à l’articulation et les saler. Préparer à part sauté de dinde.",
+      "apres": "Épépiner les poivrons et les tailler en lanières, émincer les oignons, écraser l’ail. Préparer à part sauté de dinde.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "fr-513-poulet-basquaise-dinde",
+      "etape": 3,
+      "avant": "Dorer le poulet dans l’huile d’olive dix minutes, peau dessous, dans une grande sauteuse, puis le réserver. Faire fondre à feu moyen oignons et poivrons quinze minutes avec l’ail, mouiller au vin blanc, ajouter tomates, thym et piment pour la version à la dinde.",
+      "apres": "Dorer la dinde dans l’huile d’olive dix minutes, dans une grande sauteuse, puis la réserver. Faire fondre à feu moyen oignons et poivrons quinze minutes avec l’ail, mouiller au vin blanc, ajouter tomates, thym et piment pour la version à la dinde.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "fr-513-poulet-basquaise-dinde",
+      "etape": 4,
+      "avant": "Remettre le poulet dans la sauce, couvrir et laisser mijoter quarante minutes à feu doux; retirer le couvercle les dix dernières minutes pour que la sauce nappe la cuillère.",
+      "apres": "Remettre la dinde dans la sauce, couvrir et laisser mijoter quarante minutes à feu doux; retirer le couvercle les dix dernières minutes pour que la sauce nappe la cuillère.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "fr-513-poulet-basquaise-dinde",
+      "etape": 6,
+      "avant": "Servir le poulet basquaise à la dinde bien chaud, nappé de sa sauce aux poivrons, avec du riz blanc ou du pain de campagne.",
+      "apres": "Servir la dinde à la basquaise bien chaude, nappée de sa sauce aux poivrons, avec du riz blanc ou du pain de campagne.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "fr-517-poulet-basquaise-blancs-poulet",
+      "etape": 1,
+      "avant": "Épépiner les poivrons et les tailler en lanières, émincer les oignons, écraser l’ail. Couper les cuisses en deux à l’articulation et les saler. Préparer à part blancs de poulet.",
+      "apres": "Épépiner les poivrons et les tailler en lanières, émincer les oignons, écraser l’ail. Préparer à part blancs de poulet.",
+      "raison": "cuisses de poulet retirées"
+    },
+    {
+      "id": "fr-521-lapin-moutarde-cidre",
+      "etape": 3,
+      "avant": "Dorer le lapin dans le beurre et l’huile dans une cocotte, dix minutes en le retournant, puis ajouter les échalotes deux minutes. Mouiller au vin blanc, gratter les sucs, ajouter thym et laurier, couvrir et laisser mijoter quarante-cinq minutes à feu doux pour la version au cidre.",
+      "apres": "Dorer le lapin dans le beurre et l’huile dans une cocotte, dix minutes en le retournant, puis ajouter les échalotes deux minutes. Mouiller au cidre brut, gratter les sucs, ajouter thym et laurier, couvrir et laisser mijoter quarante-cinq minutes à feu doux pour la version au cidre.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "fr-544-papillotes-dorade-fenouil",
+      "etape": 1,
+      "avant": "Précuire les pommes de terre dix minutes à l’eau salée, les couper en rondelles fines; émincer l’échalote, trancher le citron. Préparer filets de dorade, bulbe de fenouil, orange.",
+      "apres": "Précuire les pommes de terre dix minutes à l’eau salée, les couper en rondelles fines; émincer l’échalote, peler l’orange à vif et la trancher. Préparer filets de dorade, bulbe de fenouil, orange.",
+      "raison": "citron jaune retiré"
+    },
+    {
+      "id": "fr-544-papillotes-dorade-fenouil",
+      "etape": 3,
+      "avant": "Découper quatre grandes feuilles de papier cuisson, y répartir les rondelles de pommes de terre et l’échalote, poser le poisson, saler, poivrer, ajouter citron, thym, vin blanc et huile pour la version à la dorade et au fenouil.",
+      "apres": "Découper quatre grandes feuilles de papier cuisson, y répartir les rondelles de pommes de terre et l’échalote, poser le poisson, saler, poivrer, ajouter orange, thym, vin blanc et huile pour la version à la dorade et au fenouil.",
+      "raison": "citron jaune retiré"
+    },
+    {
+      "id": "fr-550-papillotes-coco-citron-vert",
+      "etape": 3,
+      "avant": "Découper quatre grandes feuilles de papier cuisson, y répartir les rondelles de pommes de terre et l’échalote, poser le poisson, saler, poivrer, ajouter citron, thym, vin blanc et huile pour la version au lait de coco et au citron vert.",
+      "apres": "Découper quatre grandes feuilles de papier cuisson, y répartir les rondelles de pommes de terre et l’échalote, poser le poisson, saler, poivrer, ajouter citron vert, thym, lait de coco et huile pour la version au lait de coco et au citron vert.",
+      "raison": "citron jaune et vin blanc retirés"
+    },
+    {
+      "id": "fr-553-soupe-poisson-cotriade",
+      "etape": 2,
+      "avant": "Faire suer oignons et poireau dans l’huile d’olive dix minutes, ajouter les poissons et les remuer cinq minutes à feu vif jusqu’à ce qu’ils se défassent, puis les tomates, le concentré, l’ail, le bouquet garni, l’orange et le safran. Couvrir de deux litres d’eau bouillante et cuire quarante minutes à gros frémissement pour la version en cotriade bretonne.",
+      "apres": "Faire suer oignons et poireau dans l’huile d’olive dix minutes, ajouter les tomates, le concentré, l’ail, le bouquet garni, l’orange et le safran. Couvrir de deux litres d’eau bouillante et cuire quarante minutes à gros frémissement pour la version en cotriade bretonne.",
+      "raison": "poissons de roche retirés (les poissons de la cotriade sont pochés plus tard)"
+    },
+    {
+      "id": "fr-562-choucroute-mer",
+      "etape": 2,
+      "avant": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version de la mer.",
+      "apres": "Faire fondre l’oignon dans le beurre cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute et les aromates, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version de la mer.",
+      "raison": "saindoux et viandes retirés, fiche pescétarienne; palette et poitrine retirées"
+    },
+    {
+      "id": "fr-562-choucroute-mer",
+      "etape": 4,
+      "avant": "Ajouter les saucisses de Montbéliard quarante minutes avant la fin et les pommes de terre épluchées trente minutes avant, posées sur la choucroute. Réchauffer les saucisses de Strasbourg dix minutes dans une eau frémissante, sans bouillir.",
+      "apres": "Ajouter les pommes de terre épluchées trente minutes avant la fin, posées sur la choucroute.",
+      "raison": "saucisses retirées, fiche pescétarienne"
+    },
+    {
+      "id": "fr-562-choucroute-mer",
+      "etape": 6,
+      "avant": "Dresser la choucroute garnie de la mer sur un grand plat chaud, les viandes tranchées par-dessus, avec de la moutarde et un verre de vin d’Alsace.",
+      "apres": "Dresser la choucroute garnie de la mer sur un grand plat chaud, les poissons par-dessus, avec de la moutarde et un verre de vin d’Alsace.",
+      "raison": "viandes retirées, fiche pescétarienne"
+    },
+    {
+      "id": "fr-563-choucroute-canard",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version au canard.",
+      "apres": "Faire fondre l’oignon dans la graisse de canard cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version au canard.",
+      "raison": "saindoux retiré; palette retirée"
+    },
+    {
+      "id": "fr-564-choucroute-biere",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version à la bière.",
+      "apres": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller à la bière blonde et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version à la bière.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "fr-564-choucroute-biere",
+      "etape": 6,
+      "avant": "Dresser la choucroute garnie à la bière sur un grand plat chaud, les viandes tranchées par-dessus, avec de la moutarde et un verre de vin d’Alsace.",
+      "apres": "Dresser la choucroute garnie à la bière sur un grand plat chaud, les viandes tranchées par-dessus, avec de la moutarde et un verre de bière d’Alsace.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "fr-565-choucroute-jarret",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version au jarret de porc.",
+      "apres": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, le jarret et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version au jarret de porc.",
+      "raison": "palette retirée"
+    },
+    {
+      "id": "fr-568-choucroute-kassler",
+      "etape": 2,
+      "avant": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version au kassler.",
+      "apres": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version au kassler.",
+      "raison": "palette retirée"
+    },
+    {
+      "id": "fr-569-choucroute-knacks",
+      "etape": 1,
+      "avant": "Rincer la choucroute à l’eau froide une ou deux fois selon son acidité et la presser à la main. Émincer l’oignon, enfermer genièvre, girofle et poivre dans une boule à thé. Préparer saucisses de Strasbourg, choucroute cuite au vin blanc.",
+      "apres": "Émincer l’oignon, enfermer genièvre, girofle et poivre dans une boule à thé. Préparer saucisses de Strasbourg, choucroute cuite au vin blanc.",
+      "raison": "choucroute crue retirée (choucroute déjà cuite)"
+    },
+    {
+      "id": "fr-569-choucroute-knacks",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version express aux knacks.",
+      "apres": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version express aux knacks.",
+      "raison": "palette retirée"
+    },
+    {
+      "id": "fr-570-choucroute-volaille",
+      "etape": 3,
+      "avant": "Faire fondre l’oignon dans le saindoux cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates, la palette et la poitrine, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version sans porc à la volaille.",
+      "apres": "Faire fondre l’oignon dans l’huile de tournesol cinq minutes dans une grande cocotte, ajouter la moitié de la choucroute, les aromates et les cuisses de poulet dorées, couvrir du reste de choucroute et mouiller au vin blanc et d’un verre d’eau. Couvrir et cuire une heure trente à feu très doux pour la version sans porc à la volaille.",
+      "raison": "saindoux retiré; palette et poitrine retirées"
+    },
+    {
+      "id": "fr-570-choucroute-volaille",
+      "etape": 4,
+      "avant": "Ajouter les saucisses de Montbéliard quarante minutes avant la fin et les pommes de terre épluchées trente minutes avant, posées sur la choucroute. Réchauffer les saucisses de Strasbourg dix minutes dans une eau frémissante, sans bouillir.",
+      "apres": "Ajouter les pommes de terre épluchées trente minutes avant la fin, posées sur la choucroute.",
+      "raison": "saucisses de porc retirées"
+    },
+    {
+      "id": "fr-574-paupiettes-poisson",
+      "etape": 3,
+      "avant": "Dorer les paupiettes de tous côtés dans le beurre et l’huile, dix minutes à feu moyen, ajouter les échalotes deux minutes puis mouiller au vin blanc et au bouillon. Ajouter thym et laurier et laisser braiser à couvert quarante-cinq minutes à feu doux pour la version de poisson, en les retournant à mi-cuisson.",
+      "apres": "Dorer les paupiettes de tous côtés dans le beurre et l’huile, dix minutes à feu moyen, ajouter les échalotes deux minutes puis mouiller au vin blanc et au fumet de poisson. Ajouter thym et laurier et laisser braiser à couvert quarante-cinq minutes à feu doux pour la version de poisson, en les retournant à mi-cuisson.",
+      "raison": "bouillon de volaille retiré"
+    },
+    {
+      "id": "fr-574-paupiettes-poisson",
+      "etape": 4,
+      "avant": "Retirer les paupiettes, faire réduire la sauce cinq minutes à découvert jusqu’à ce qu’elle soit sirupeuse, puis retirer la ficelle ou la barde avant de remettre la viande dans la sauce.",
+      "apres": "Retirer les paupiettes, faire réduire la sauce cinq minutes à découvert jusqu’à ce qu’elle soit sirupeuse, puis retirer la ficelle ou la barde avant de remettre le poisson dans la sauce.",
+      "raison": "paupiettes de veau retirées, fiche pescétarienne"
+    },
+    {
+      "id": "fr-580-paupiettes-cidre-pommes",
+      "etape": 3,
+      "avant": "Dorer les paupiettes de tous côtés dans le beurre et l’huile, dix minutes à feu moyen, ajouter les échalotes deux minutes puis mouiller au vin blanc et au bouillon. Ajouter thym et laurier et laisser braiser à couvert quarante-cinq minutes à feu doux pour la version au cidre et aux pommes, en les retournant à mi-cuisson.",
+      "apres": "Dorer les paupiettes de tous côtés dans le beurre et l’huile, dix minutes à feu moyen, ajouter les échalotes deux minutes puis mouiller au cidre et au bouillon. Ajouter thym et laurier et laisser braiser à couvert quarante-cinq minutes à feu doux pour la version au cidre et aux pommes, en les retournant à mi-cuisson.",
+      "raison": "vin blanc retiré"
+    },
+    {
+      "id": "fr-636-financiers-noisette",
+      "etape": 1,
+      "avant": "Cuire le beurre dans une casserole à feu moyen jusqu’à ce qu’il prenne une couleur noisette et sente la noisette grillée, puis le filtrer et le laisser tiédir. Mélanger poudre d’amandes, sucre glace, farine et sel. Préparer poudre de noisettes, noisettes entières.",
+      "apres": "Cuire le beurre dans une casserole à feu moyen jusqu’à ce qu’il prenne une couleur noisette et sente la noisette grillée, puis le filtrer et le laisser tiédir. Mélanger poudre de noisettes, sucre glace, farine et sel. Préparer poudre de noisettes, noisettes entières.",
+      "raison": "poudre d’amandes retirée"
+    },
+    {
+      "id": "fr-657-bugnes-oreillettes",
+      "etape": 1,
+      "avant": "Mélanger la farine, la levure, le sucre et le sel, creuser un puits, y casser les œufs, ajouter le beurre mou et le lait, puis pétrir jusqu’à une pâte lisse et souple. Ajouter huile d’olive douce, citrons jaunes non traités.",
+      "apres": "Mélanger la farine, la levure, le sucre et le sel, creuser un puits, y casser les œufs, ajouter l’huile d’olive douce et le lait, puis pétrir jusqu’à une pâte lisse et souple. Ajouter huile d’olive douce, citrons jaunes non traités.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "fr-674-canneles-fleur-oranger",
+      "etape": 2,
+      "avant": "Laisser refroidir la pâte des cannelés sans alcool à la fleur d’oranger, ajouter le rhum, couvrir et la laisser reposer vingt-quatre heures au réfrigérateur; le lendemain, la remuer doucement et retirer la gousse.",
+      "apres": "Laisser refroidir la pâte des cannelés sans alcool à la fleur d’oranger, couvrir et la laisser reposer vingt-quatre heures au réfrigérateur; le lendemain, la remuer doucement et retirer la gousse.",
+      "raison": "rhum retiré; l’eau de fleur d’oranger est déjà ajoutée à la pâte refroidie par l’étape propre (3), ne pas la doubler"
+    },
+    {
+      "id": "fr-767-fondant-chocolat-amandes-sans-farine",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C, beurrer et fariner légèrement un moule de 22 cm avec une noix de beurre et une pincée de farine prises sur les quantités. Fondre le chocolat avec le reste du beurre au bain-marie et préparer poudre d’amandes.",
+      "apres": "Préchauffer le four à 180 °C, beurrer légèrement un moule de 22 cm avec une noix de beurre prise sur les quantités. Fondre le chocolat avec le reste du beurre au bain-marie et préparer poudre d’amandes.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "fr-767-fondant-chocolat-amandes-sans-farine",
+      "etape": 3,
+      "avant": "Fouetter les œufs et le sucre 2 minutes jusqu’à ce qu’ils blanchissent légèrement, ajouter le chocolat fondu tiède, puis la farine et le sel, sans trop travailler la pâte; la verser dans le moule.",
+      "apres": "Fouetter les œufs et le sucre 2 minutes jusqu’à ce qu’ils blanchissent légèrement, ajouter le chocolat fondu tiède, puis la poudre d’amandes et le sel, sans trop travailler la pâte; la verser dans le moule.",
+      "raison": "farine retirée"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "fr-040-pain-perdu-baguette-demi-sel",
+      "raison": "« le pain » désigne la baguette présente, « beurre » le beurre demi-sel; l’étape propre dit « à la place du beurre doux »"
+    },
+    {
+      "id": "fr-519-poulet-basquaise-poulet-entier",
+      "raison": "les cuisses citées font partie du poulet fermier découpé, toujours présent"
+    },
+    {
+      "id": "fr-552-soupe-poisson-atlantique",
+      "raison": "« les poissons » désigne les grondins, congre et merlan ajoutés; l’étape propre dit « remplacer les poissons de roche »"
+    },
+    {
+      "id": "fr-557-soupe-poisson-filets-express",
+      "raison": "« les poissons » désigne les filets ajoutés; l’étape propre dit « remplacer les poissons de roche »"
+    },
+    {
+      "id": "fr-561-choucroute-riesling",
+      "raison": "le riesling est un vin blanc d’Alsace : « vin blanc » et « vin d’Alsace » le désignent; « à la place du sylvaner » est l’étape propre"
+    }
+  ],
+  "relecture": {
+    "modifiees": 2,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "72 corrections (54 fiches) relues et 5 fiches inchangées confirmées. fr-674 étape 2 : l’ajout de l’eau de fleur d’oranger est supprimé, car l’étape propre 3 l’ajoute déjà à la pâte refroidie (sinon dose doublée). fr-504 étape 3 : la double cuisson des saucisses de canard (déjà dorées à l’étape 2) est supprimée. Les corrections d’étape finale de fr-384 et fr-513 sont conservées : elles alignent le texte sur le titre réel de la fiche (« Endives gratinées au poulet », « Dinde à la basquaise »)."
+  }
+}

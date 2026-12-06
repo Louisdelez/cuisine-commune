@@ -1,0 +1,818 @@
+{
+  "pays": "DE",
+  "corrections": [
+    {
+      "id": "de-008-broetchen-fromage",
+      "etape": 6,
+      "avant": "Laisser tiédir les petits pains au fromage avec jambon 10 minutes sur une grille, puis les servir dans une corbeille avec le beurre et la confiture.",
+      "apres": "Laisser tiédir les petits pains au fromage avec jambon 10 minutes sur une grille, puis les servir dans une corbeille avec le beurre et le jambon cuit.",
+      "raison": "confiture de fraises retirée"
+    },
+    {
+      "id": "de-024-franzbroetchen-mohn",
+      "etape": 3,
+      "avant": "Aplatir le beurre de tourage en carré entre deux feuilles de papier, l’enfermer dans la pâte et donner trois tours simples, avec 20 minutes de froid entre chaque tour. Étaler en rectangle de 40 × 50 cm, badigeonner d’eau, couvrir du mélange sucre roux et cannelle, rouler serré par le grand côté et couper en 12 tronçons.",
+      "apres": "Aplatir le beurre de tourage en carré entre deux feuilles de papier, l’enfermer dans la pâte et donner trois tours simples, avec 20 minutes de froid entre chaque tour. Étaler en rectangle de 40 × 50 cm, badigeonner d’eau, couvrir de la crème au pavot et du reste de sucre roux, rouler serré par le grand côté et couper en 12 tronçons.",
+      "raison": "cannelle retirée"
+    },
+    {
+      "id": "de-046-vollkornbrot-sauerteig",
+      "etape": 1,
+      "avant": "Délayer la levure et le sirop de betterave dans l’eau tiède, ajouter les farines, le sel et le vinaigre, puis mélanger 5 minutes à la cuillère en bois en une pâte collante; beurrer un moule à cake de 30 cm. Préparer à part levain de seigle actif, levure de boulanger fraîche.",
+      "apres": "Délayer la levure et le sirop de betterave dans l’eau tiède, ajouter les farines, le sel et le levain de seigle, puis mélanger 5 minutes à la cuillère en bois en une pâte collante; beurrer un moule à cake de 30 cm. Préparer à part levain de seigle actif, levure de boulanger fraîche.",
+      "raison": "vinaigre de cidre retiré"
+    },
+    {
+      "id": "de-054-marmeladenbrot-pflaumenmus",
+      "etape": 3,
+      "avant": "Mélanger les fruits préparés avec le sucre gélifiant et le jus de citron dans une grande casserole, porter à pleine ébullition en remuant et faire bouillir 3 minutes; vérifier la prise sur une assiette froide.",
+      "apres": "Remettre le Pflaumenmus mixé dans une grande casserole, porter à pleine ébullition en remuant et faire bouillir 3 minutes; vérifier la prise sur une assiette froide.",
+      "raison": "sucre gélifiant et jus de citron retirés"
+    },
+    {
+      "id": "de-058-marmeladenbrot-honig",
+      "etape": 3,
+      "avant": "Mélanger les fruits préparés avec le sucre gélifiant et le jus de citron dans une grande casserole, porter à pleine ébullition en remuant et faire bouillir 3 minutes; vérifier la prise sur une assiette froide.",
+      "apres": "Verser le miel de fleurs dans un pot ébouillanté et le laisser à température ambiante pour qu’il reste crémeux et coule facilement.",
+      "raison": "sucre gélifiant et jus de citron retirés"
+    },
+    {
+      "id": "de-058-marmeladenbrot-honig",
+      "etape": 4,
+      "avant": "Verser la confiture brûlante dans les pots, fermer aussitôt, retourner 5 minutes puis laisser refroidir; pendant ce temps, préparer le café filtre et faire chauffer le lait.",
+      "apres": "Fermer le pot de miel; pendant ce temps, préparer le café filtre et faire chauffer le lait.",
+      "raison": "pas de confiture sans sucre gélifiant ni fruits"
+    },
+    {
+      "id": "de-058-marmeladenbrot-honig",
+      "etape": 6,
+      "avant": "Beurrer les tranches de pain, les couvrir de confiture et servir la tartine version miel avec le café au lait; le reste de la confiture se garde pour les jours suivants.",
+      "apres": "Beurrer les tranches de pain, les napper de miel et servir la tartine version miel avec le café au lait; le reste du miel se garde pour les jours suivants.",
+      "raison": "pas de confiture dans la version miel"
+    },
+    {
+      "id": "de-059-marmeladenbrot-nussnougat",
+      "etape": 3,
+      "avant": "Mélanger les fruits préparés avec le sucre gélifiant et le jus de citron dans une grande casserole, porter à pleine ébullition en remuant et faire bouillir 3 minutes; vérifier la prise sur une assiette froide.",
+      "apres": "Laisser reposer la pâte aux noisettes 10 minutes à température ambiante en la remuant de temps en temps; vérifier qu’elle nappe bien la cuillère.",
+      "raison": "sucre gélifiant et jus de citron retirés"
+    },
+    {
+      "id": "de-059-marmeladenbrot-nussnougat",
+      "etape": 4,
+      "avant": "Verser la confiture brûlante dans les pots, fermer aussitôt, retourner 5 minutes puis laisser refroidir; pendant ce temps, préparer le café filtre et faire chauffer le lait.",
+      "apres": "Fermer le pot de pâte aux noisettes; pendant ce temps, préparer le café filtre et faire chauffer le lait.",
+      "raison": "pas de confiture dans la version noisettes"
+    },
+    {
+      "id": "de-059-marmeladenbrot-nussnougat",
+      "etape": 6,
+      "avant": "Beurrer les tranches de pain, les couvrir de confiture et servir la tartine version pâte à tartiner aux noisettes avec le café au lait; le reste de la confiture se garde pour les jours suivants.",
+      "apres": "Beurrer les tranches de pain, les couvrir de pâte aux noisettes et servir la tartine version pâte à tartiner aux noisettes avec le café au lait; le reste de la pâte se garde pour les jours suivants.",
+      "raison": "pas de confiture dans la version noisettes"
+    },
+    {
+      "id": "de-065-mettbroetchen-roggen",
+      "etape": 3,
+      "avant": "Dans un bol froid, assaisonner le Mett avec le sel et le poivre en le travaillant brièvement à la fourchette, sans le réchauffer avec les mains, puis couper les petits pains en deux et les beurrer finement.",
+      "apres": "Dans un bol froid, assaisonner le Mett avec le sel et le poivre en le travaillant brièvement à la fourchette, sans le réchauffer avec les mains, puis beurrer finement les tranches de pain de seigle.",
+      "raison": "petits pains blancs retirés"
+    },
+    {
+      "id": "de-065-mettbroetchen-roggen",
+      "etape": 4,
+      "avant": "Étaler une couche épaisse de Mett sur chaque moitié de petit pain, lisser à la fourchette en dessinant des stries et parsemer d’oignon haché.",
+      "apres": "Étaler une couche épaisse de Mett sur chaque tranche de pain de seigle, lisser à la fourchette en dessinant des stries et parsemer d’oignon haché.",
+      "raison": "petits pains blancs retirés"
+    },
+    {
+      "id": "de-065-mettbroetchen-roggen",
+      "etape": 6,
+      "avant": "Servir le petit pain au porc haché cru sur pain de seigle immédiatement, sans attendre à température ambiante, avec un café ou un thé.",
+      "apres": "Servir la tartine de porc haché cru sur pain de seigle immédiatement, sans attendre à température ambiante, avec un café ou un thé.",
+      "raison": "petits pains blancs retirés"
+    },
+    {
+      "id": "de-066-mettbroetchen-brezel",
+      "etape": 3,
+      "avant": "Dans un bol froid, assaisonner le Mett avec le sel et le poivre en le travaillant brièvement à la fourchette, sans le réchauffer avec les mains, puis couper les petits pains en deux et les beurrer finement.",
+      "apres": "Dans un bol froid, assaisonner le Mett avec le sel et le poivre en le travaillant brièvement à la fourchette, sans le réchauffer avec les mains, puis couper les bretzels en deux et les beurrer finement.",
+      "raison": "petits pains blancs retirés"
+    },
+    {
+      "id": "de-066-mettbroetchen-brezel",
+      "etape": 4,
+      "avant": "Étaler une couche épaisse de Mett sur chaque moitié de petit pain, lisser à la fourchette en dessinant des stries et parsemer d’oignon haché.",
+      "apres": "Étaler une couche épaisse de Mett sur chaque moitié de bretzel, lisser à la fourchette en dessinant des stries et parsemer d’oignon haché.",
+      "raison": "petits pains blancs retirés"
+    },
+    {
+      "id": "de-066-mettbroetchen-brezel",
+      "etape": 6,
+      "avant": "Servir le petit pain au porc haché cru sur bretzel immédiatement, sans attendre à température ambiante, avec un café ou un thé.",
+      "apres": "Servir la bretzel garnie de porc haché cru immédiatement, sans attendre à température ambiante, avec un café ou un thé.",
+      "raison": "petits pains blancs retirés"
+    },
+    {
+      "id": "de-070-mettbroetchen-vegan",
+      "etape": 1,
+      "avant": "Acheter le Mett le matin même chez le boucher et le garder au réfrigérateur jusqu’au dernier moment; peler et hacher très finement l’oignon. Préparer à part galettes de riz soufflé, bouillon de légumes chaud, concentré de tomate, sauce soja, margarine végétale.",
+      "apres": "Peler et hacher très finement l’oignon. Préparer à part galettes de riz soufflé, bouillon de légumes chaud, concentré de tomate, sauce soja, margarine végétale.",
+      "raison": "Mett retiré (fiche végétalienne)"
+    },
+    {
+      "id": "de-070-mettbroetchen-vegan",
+      "etape": 3,
+      "avant": "Dans un bol froid, assaisonner le Mett avec le sel et le poivre en le travaillant brièvement à la fourchette, sans le réchauffer avec les mains, puis couper les petits pains en deux et les beurrer finement.",
+      "apres": "Dans un bol froid, assaisonner la masse aux galettes de riz avec le sel et le poivre en la travaillant brièvement à la fourchette, sans la réchauffer avec les mains, puis couper les petits pains en deux et les tartiner finement de margarine.",
+      "raison": "Mett et beurre retirés (fiche végétalienne)"
+    },
+    {
+      "id": "de-070-mettbroetchen-vegan",
+      "etape": 4,
+      "avant": "Étaler une couche épaisse de Mett sur chaque moitié de petit pain, lisser à la fourchette en dessinant des stries et parsemer d’oignon haché.",
+      "apres": "Étaler une couche épaisse de masse aux galettes de riz sur chaque moitié de petit pain, lisser à la fourchette en dessinant des stries et parsemer d’oignon haché.",
+      "raison": "Mett retiré (fiche végétalienne)"
+    },
+    {
+      "id": "de-070-mettbroetchen-vegan",
+      "etape": 6,
+      "avant": "Servir le petit pain au porc haché cru en version végétale aux galettes de riz immédiatement, sans attendre à température ambiante, avec un café ou un thé.",
+      "apres": "Servir le petit pain façon Mett en version végétale aux galettes de riz immédiatement, sans attendre à température ambiante, avec un café ou un thé.",
+      "raison": "fiche végétalienne : plus de mention de porc"
+    },
+    {
+      "id": "de-076-leberwurstbrot-vollkorn",
+      "etape": 3,
+      "avant": "Beurrer très finement les tranches de pain de seigle, puis les tartiner d’une couche épaisse et régulière de saucisse de foie au couteau.",
+      "apres": "Beurrer très finement les tranches de pain complet aux graines, puis les tartiner d’une couche épaisse et régulière de saucisse de foie au couteau.",
+      "raison": "pain de seigle retiré"
+    },
+    {
+      "id": "de-080-leberwurstbrot-vegetarisch",
+      "etape": 1,
+      "avant": "Sortir la saucisse de foie du réfrigérateur 10 minutes à l’avance pour qu’elle s’étale facilement, laver et trancher le concombre. Préparer à part champignons de Paris, oignon jaune, haricots blancs cuits, huile de tournesol, marjolaine fraîche.",
+      "apres": "Laver et trancher le concombre. Préparer à part champignons de Paris, oignon jaune, haricots blancs cuits, huile de tournesol, marjolaine fraîche.",
+      "raison": "saucisse de foie retirée"
+    },
+    {
+      "id": "de-080-leberwurstbrot-vegetarisch",
+      "etape": 3,
+      "avant": "Beurrer très finement les tranches de pain de seigle, puis les tartiner d’une couche épaisse et régulière de saucisse de foie au couteau.",
+      "apres": "Beurrer très finement les tranches de pain de seigle, puis les tartiner d’une couche épaisse et régulière de crème aux champignons au couteau.",
+      "raison": "saucisse de foie retirée"
+    },
+    {
+      "id": "de-080-leberwurstbrot-vegetarisch",
+      "etape": 6,
+      "avant": "Dresser les tartines de pâté de foie végétale aux champignons sur une planche en bois avec les rondelles de concombre et servir avec un café ou un thé noir.",
+      "apres": "Dresser les tartines de pâté végétal aux champignons sur une planche en bois avec les rondelles de concombre et servir avec un café ou un thé noir.",
+      "raison": "fiche végétarienne : plus de mention de foie"
+    },
+    {
+      "id": "de-087-weisswurstfruehstueck-roggenbrot",
+      "etape": 4,
+      "avant": "Réchauffer les bretzels 3 minutes au four à 180 °C, les couper et les beurrer légèrement, puis verser la moutarde douce dans de petits ramequins.",
+      "apres": "Garder au chaud les tranches de pain de seigle grillées, puis verser la moutarde douce dans de petits ramequins.",
+      "raison": "bretzels retirés"
+    },
+    {
+      "id": "de-115-spiegelei-bratkartoffeln",
+      "etape": 1,
+      "avant": "Casser chaque œuf dans une tasse pour vérifier qu’il n’y a pas de coquille et beurrer les tranches de pain. Préparer à part pommes de terre cuites la veille, oignon jaune, huile de colza.",
+      "apres": "Casser chaque œuf dans une tasse pour vérifier qu’il n’y a pas de coquille. Préparer à part pommes de terre cuites la veille, oignon jaune, huile de colza.",
+      "raison": "pain et beurre pour tartines retirés"
+    },
+    {
+      "id": "de-115-spiegelei-bratkartoffeln",
+      "etape": 6,
+      "avant": "Servir l’œuf au plat avec pommes sautées aussitôt, deux œufs par assiette, avec la tartine beurrée à côté.",
+      "apres": "Servir l’œuf au plat avec pommes sautées aussitôt, deux œufs par assiette, sur les pommes de terre dorées.",
+      "raison": "pain et beurre pour tartines retirés"
+    },
+    {
+      "id": "de-195-arme-ritter-hefezopf",
+      "etape": 3,
+      "avant": "Tremper chaque tranche de pain 20 secondes de chaque côté dans le mélange, la laisser égoutter, puis la dorer 3 minutes par face dans le beurre moussant à feu moyen.",
+      "apres": "Tremper chaque tranche de brioche 10 secondes de chaque côté dans le mélange, la laisser égoutter, puis la dorer 3 minutes par face dans le beurre moussant à feu moyen.",
+      "raison": "pain blanc retiré"
+    },
+    {
+      "id": "de-220-frikadellen-linsen",
+      "etape": 3,
+      "avant": "Pétrir à la main la viande, le pain pressé, l’œuf, l’oignon, la moutarde, la marjolaine, le sel et le poivre jusqu’à une farce homogène, former 8 galettes de 2 cm d’épaisseur les mains mouillées, puis les cuire dans l’huile chaude 5 minutes par face à feu moyen.",
+      "apres": "Pétrir à la main la farce aux lentilles, le pain pressé, l’œuf, l’oignon, la moutarde, la marjolaine, le sel et le poivre jusqu’à une farce homogène, former 8 galettes de 2 cm d’épaisseur les mains mouillées, puis les cuire dans l’huile chaude 5 minutes par face à feu moyen.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "de-220-frikadellen-linsen",
+      "etape": 6,
+      "avant": "Servir les boulettes de viande poêlées version végétarienne aux lentilles avec les pommes de terre et un peu de moutarde.",
+      "apres": "Servir les boulettes poêlées version végétarienne aux lentilles avec les pommes de terre et un peu de moutarde.",
+      "raison": "fiche végétarienne : plus de mention de viande"
+    },
+    {
+      "id": "de-243-linseneintopf-spaetzle",
+      "etape": 1,
+      "avant": "Rincer les lentilles. Peler et couper en dés les pommes de terre, les carottes et le céleri-rave, émincer le poireau et l’oignon. Préparer à part farine de blé, œufs, eau gazeuse.",
+      "apres": "Rincer les lentilles. Peler et couper en dés les carottes et le céleri-rave, émincer le poireau et l’oignon. Préparer à part farine de blé, œufs, eau gazeuse.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "de-267-kaesespaetzle-bergkaese",
+      "etape": 3,
+      "avant": "Presser la pâte par portions à travers une presse à spätzle dans une grande casserole d’eau bouillante salée, retirer les spätzle à l’écumoire dès qu’ils remontent, puis les monter en couches dans un plat chaud en alternant avec l’emmental et le poivre.",
+      "apres": "Presser la pâte par portions à travers une presse à spätzle dans une grande casserole d’eau bouillante salée, retirer les spätzle à l’écumoire dès qu’ils remontent, puis les monter en couches dans un plat chaud en alternant avec le fromage de montagne et le poivre.",
+      "raison": "emmental retiré"
+    },
+    {
+      "id": "de-289-kohlrouladen-linsen",
+      "etape": 3,
+      "avant": "Mélanger la viande, le pain, l’oignon, l’œuf, le sel et le poivre; superposer les feuilles deux par deux, y poser la farce, rabattre les côtés et rouler en paquets serrés ficelés. Dorer les roulades 8 minutes dans l’huile sur toutes les faces dans une cocotte, ajouter le concentré de tomate, mouiller avec le bouillon et braiser 50 minutes à couvert à feu doux.",
+      "apres": "Mélanger la farce aux lentilles et champignons, le pain, l’oignon, l’œuf, le sel et le poivre; superposer les feuilles deux par deux, y poser la farce, rabattre les côtés et rouler en paquets serrés ficelés. Dorer les roulades 8 minutes dans l’huile sur toutes les faces dans une cocotte, ajouter le concentré de tomate, mouiller avec le bouillon de légumes et braiser 50 minutes à couvert à feu doux.",
+      "raison": "viande hachée retirée; bouillon de bœuf retiré"
+    },
+    {
+      "id": "de-299-gulasch-wuerstchen",
+      "etape": 1,
+      "avant": "Couper la viande en cubes de 3 cm et l’éponger, émincer les oignons, écraser l’ail. Préparer à part saucisses de Francfort.",
+      "apres": "Couper les saucisses en rondelles épaisses, émincer les oignons, écraser l’ail. Préparer à part saucisses de Francfort.",
+      "raison": "paleron de bœuf retiré"
+    },
+    {
+      "id": "de-299-gulasch-wuerstchen",
+      "etape": 3,
+      "avant": "Saisir la viande par petites quantités 5 minutes dans l’huile très chaude dans une cocotte et la réserver; y fondre les oignons 15 minutes jusqu’à ce qu’ils soient bien dorés, ajouter l’ail, le concentré de tomate puis le paprika hors du feu pour qu’il ne brûle pas. Remettre la viande, mouiller avec le bouillon, ajouter le carvi et la marjolaine et mijoter 1 h 30 à couvert à feu doux.",
+      "apres": "Faire fondre les oignons 15 minutes dans l’huile chaude dans une cocotte jusqu’à ce qu’ils soient bien dorés, ajouter l’ail, le concentré de tomate puis le paprika hors du feu pour qu’il ne brûle pas. Mouiller avec le bouillon, ajouter le carvi et la marjolaine, mijoter 15 minutes à couvert à feu doux, puis ajouter les saucisses et poursuivre 15 minutes.",
+      "raison": "paleron de bœuf retiré"
+    },
+    {
+      "id": "de-337-dampfnudeln-salzkruste",
+      "etape": 3,
+      "avant": "Faire fondre le beurre pour la cocotte avec l’eau dans une cocotte en fonte à couvercle bien hermétique, y serrer les boules, couvrir et cuire 25 minutes à feu moyen sans jamais soulever le couvercle.",
+      "apres": "Faire chauffer l’huile de tournesol et le gros sel avec l’eau dans une cocotte en fonte à couvercle bien hermétique, y serrer les boules, couvrir et cuire 25 minutes à feu moyen sans jamais soulever le couvercle.",
+      "raison": "beurre pour la cocotte retiré"
+    },
+    {
+      "id": "de-357-currywurst-broetchen",
+      "etape": 1,
+      "avant": "Couper les pommes de terre en bâtonnets, les rincer, les sécher et les enrober de 3 cuillerées d’huile et de sel; les cuire 35 minutes à 220 °C en les retournant à mi-cuisson. Préparer à part petits pains blancs.",
+      "apres": "Couper les petits pains en deux et les réchauffer 5 minutes au four à 180 °C pour qu’ils soient croustillants. Préparer à part petits pains blancs.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "de-357-currywurst-broetchen",
+      "etape": 6,
+      "avant": "Dresser la saucisse au curry avec petit pain dans des barquettes ou des assiettes, nappée de sauce chaude et saupoudrée d’une pincée de curry, avec les frites à côté.",
+      "apres": "Dresser la saucisse au curry avec petit pain dans des barquettes ou des assiettes, nappée de sauce chaude et saupoudrée d’une pincée de curry, avec le petit pain à côté.",
+      "raison": "pommes de terre (frites) retirées"
+    },
+    {
+      "id": "de-364-matjes-joghurt",
+      "etape": 3,
+      "avant": "Mélanger la crème aigre et le yaourt avec poivre, pommes, oignon et cornichons, y coucher les filets et laisser mariner 30 minutes au frais; pendant ce temps, cuire les pommes de terre 20 minutes à l’eau salée.",
+      "apres": "Mélanger le yaourt avec poivre, pommes, oignon et cornichons, y coucher les filets et laisser mariner 30 minutes au frais; pendant ce temps, cuire les pommes de terre 20 minutes à l’eau salée.",
+      "raison": "crème aigre retirée"
+    },
+    {
+      "id": "de-367-matjes-schwarzbrot",
+      "etape": 3,
+      "avant": "Mélanger la crème aigre et le yaourt avec poivre, pommes, oignon et cornichons, y coucher les filets et laisser mariner 30 minutes au frais; pendant ce temps, cuire les pommes de terre 20 minutes à l’eau salée.",
+      "apres": "Mélanger la crème aigre et le yaourt avec poivre, pommes, oignon et cornichons, y coucher les filets et laisser mariner 30 minutes au frais; pendant ce temps, beurrer les tranches de pain noir de seigle.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "de-367-matjes-schwarzbrot",
+      "etape": 4,
+      "avant": "Peler ou non les pommes de terre selon l’habitude de la maison et les garder au chaud dans la casserole couverte.",
+      "apres": "Couper les tranches de pain noir beurrées en deux et les garder sous un linge propre.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "de-367-matjes-schwarzbrot",
+      "etape": 6,
+      "avant": "Servir les harengs Matjes sur pain noir bien froids, avec les pommes de terre brûlantes, contraste typique du nord.",
+      "apres": "Servir les harengs Matjes sur pain noir bien froids, posés sur les tartines beurrées, comme dans les kiosques du nord.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "de-368-matjes-rote-zwiebeln",
+      "etape": 1,
+      "avant": "Rincer et éponger les filets de hareng, les couper en deux; peler les pommes et les couper en lamelles arrosées de citron, émincer l’oignon en fins anneaux et les cornichons en rondelles. Préparer à part oignons rouges.",
+      "apres": "Rincer et éponger les filets de hareng, les couper en deux; peler les pommes et les couper en lamelles arrosées de citron, émincer les oignons rouges en fins anneaux et les cornichons en rondelles. Préparer à part oignons rouges.",
+      "raison": "oignon blanc retiré"
+    },
+    {
+      "id": "de-368-matjes-rote-zwiebeln",
+      "etape": 3,
+      "avant": "Mélanger la crème aigre et le yaourt avec poivre, pommes, oignon et cornichons, y coucher les filets et laisser mariner 30 minutes au frais; pendant ce temps, cuire les pommes de terre 20 minutes à l’eau salée.",
+      "apres": "Mélanger la crème aigre et le yaourt avec poivre, pommes, oignons rouges et cornichons, y coucher les filets et laisser mariner 30 minutes au frais; pendant ce temps, cuire les pommes de terre 20 minutes à l’eau salée.",
+      "raison": "oignon blanc retiré"
+    },
+    {
+      "id": "de-375-spargel-pfannkuchen",
+      "etape": 1,
+      "avant": "Peler les asperges de la pointe vers la base avec un éplucheur, couper 2 cm au pied, brosser les pommes de terre nouvelles et faire fondre le beurre doucement. Préparer à part farine de blé, œufs, lait entier, beurre doux.",
+      "apres": "Peler les asperges de la pointe vers la base avec un éplucheur, couper 2 cm au pied et faire fondre le beurre doucement. Préparer à part farine de blé, œufs, lait entier, beurre doux.",
+      "raison": "pommes de terre nouvelles retirées"
+    },
+    {
+      "id": "de-375-spargel-pfannkuchen",
+      "etape": 3,
+      "avant": "Cuire les pommes de terre 20 minutes à l’eau salée; dans une grande casserole d’eau salée et sucrée, cuire les asperges 12 à 15 minutes à frémissement jusqu’à ce qu’elles plient légèrement.",
+      "apres": "Dans une grande casserole d’eau salée et sucrée, cuire les asperges 12 à 15 minutes à frémissement jusqu’à ce qu’elles plient légèrement.",
+      "raison": "pommes de terre nouvelles retirées"
+    },
+    {
+      "id": "de-390-senfeier-sahne",
+      "etape": 1,
+      "avant": "Éplucher les pommes de terre et les couper en morceaux égaux, faire chauffer ensemble le lait et le bouillon. Préparer à part crème liquide.",
+      "apres": "Éplucher les pommes de terre et les couper en morceaux égaux, faire chauffer le lait. Préparer à part crème liquide.",
+      "raison": "bouillon de légumes retiré"
+    },
+    {
+      "id": "de-390-senfeier-sahne",
+      "etape": 2,
+      "avant": "Cuire les pommes de terre 20 minutes à l’eau salée; en parallèle, cuire les œufs 9 minutes, les passer sous l’eau froide et les écaler. Faire mousser le beurre, y cuire la farine 2 minutes, verser le lait et le bouillon chauds en fouettant et mijoter 5 minutes.",
+      "apres": "Cuire les pommes de terre 20 minutes à l’eau salée; en parallèle, cuire les œufs 9 minutes, les passer sous l’eau froide et les écaler. Faire mousser le beurre, y cuire la farine 2 minutes, verser le lait chaud en fouettant et mijoter 5 minutes.",
+      "raison": "bouillon de légumes retiré"
+    },
+    {
+      "id": "de-396-koenigsberger-klopse-reis",
+      "etape": 3,
+      "avant": "Porter le bouillon à frémissement avec le laurier, y pocher les boulettes 15 minutes sans bouillir et cuire en parallèle les pommes de terre 20 minutes à l’eau salée; réserver les boulettes et 600 ml de bouillon.",
+      "apres": "Porter le bouillon à frémissement avec le laurier, y pocher les boulettes 15 minutes sans bouillir et cuire en parallèle le riz 15 minutes à l’eau salée; réserver les boulettes et 600 ml de bouillon.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "de-396-koenigsberger-klopse-reis",
+      "etape": 6,
+      "avant": "Servir les boulettes de Königsberg aux câpres avec riz bien nappées de sauce, avec les pommes de terre.",
+      "apres": "Servir les boulettes de Königsberg aux câpres avec riz bien nappées de sauce, avec le riz en dôme à côté.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "de-400-koenigsberger-klopse-vegetarisch",
+      "etape": 1,
+      "avant": "Tremper le petit pain dans l’eau tiède et le presser, hacher finement l’oignon, puis mélanger la viande avec le pain, l’œuf, l’oignon, le sel et le poivre et façonner 12 boulettes. Préparer à part haché végétal de pois, bouillon de légumes.",
+      "apres": "Tremper le petit pain dans l’eau tiède et le presser, hacher finement l’oignon, puis mélanger le haché végétal de pois avec le pain, l’œuf, l’oignon, le sel et le poivre et façonner 12 boulettes. Préparer à part haché végétal de pois, bouillon de légumes.",
+      "raison": "viande hachée retirée"
+    },
+    {
+      "id": "de-411-wurstsalat-regensburger",
+      "etape": 1,
+      "avant": "Retirer la peau de la saucisse et la couper en fines lanières, émincer les oignons en anneaux très fins, couper les cornichons en rondelles et ciseler le persil. Préparer à part saucisses de porc de Ratisbonne, pain de seigle.",
+      "apres": "Retirer la peau des saucisses de Ratisbonne et les couper en demi-rondelles, émincer les oignons en anneaux très fins, couper les cornichons en rondelles et ciseler le persil. Préparer à part saucisses de porc de Ratisbonne, pain de seigle.",
+      "raison": "saucisse type lyoner retirée"
+    },
+    {
+      "id": "de-434-nudelsalat-tomate-mozzarella",
+      "etape": 3,
+      "avant": "Fouetter la mayonnaise, le yaourt, la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "apres": "Fouetter l’huile d’olive, le vinaigre balsamique, la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "raison": "mayonnaise et yaourt retirés"
+    },
+    {
+      "id": "de-435-nudelsalat-pesto",
+      "etape": 3,
+      "avant": "Fouetter la mayonnaise, le yaourt, la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "apres": "Fouetter la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "raison": "mayonnaise et yaourt retirés"
+    },
+    {
+      "id": "de-438-nudelsalat-feta",
+      "etape": 3,
+      "avant": "Fouetter la mayonnaise, le yaourt, la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "apres": "Fouetter l’huile d’olive, le yaourt, la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "de-439-nudelsalat-grillgemuese",
+      "etape": 3,
+      "avant": "Fouetter la mayonnaise, le yaourt, la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "apres": "Fouetter le yaourt, la moutarde, le vinaigre, le sel et le poivre dans un grand saladier, y verser les pâtes froides, le poivron et les cornichons et mélanger.",
+      "raison": "mayonnaise retirée"
+    },
+    {
+      "id": "de-478-zwiebelkuchen-muerbeteig",
+      "etape": 1,
+      "avant": "Délayer la levure dans le lait tiède, la pétrir 8 minutes avec la farine, le beurre fondu et une pincée de sel, puis laisser lever 1 heure à couvert; émincer finement les oignons. Préparer à part farine de blé pour pâte brisée, beurre doux froid, eau froide.",
+      "apres": "Émincer finement les oignons. Préparer à part farine de blé pour pâte brisée, beurre doux froid, eau froide.",
+      "raison": "levure, lait, farine et beurre de la pâte levée retirés"
+    },
+    {
+      "id": "de-480-zwiebelkuchen-quark",
+      "etape": 3,
+      "avant": "Faire fondre les oignons 25 minutes à feu doux dans l’huile avec le reste du sel jusqu’à ce qu’ils soient tendres et translucides sans colorer, les laisser tiédir, puis les mélanger à la crème, aux œufs battus, au poivre et à la muscade.",
+      "apres": "Faire fondre les oignons 25 minutes à feu doux dans l’huile avec le reste du sel jusqu’à ce qu’ils soient tendres et translucides sans colorer, les laisser tiédir, puis les mélanger au quark, aux œufs battus, au poivre et à la muscade.",
+      "raison": "crème fraîche retirée"
+    },
+    {
+      "id": "de-498-huehnerfrikassee-pastete",
+      "etape": 1,
+      "avant": "Porter le bouillon à frémissement, y pocher les blancs de poulet 15 minutes à couvert, les retirer et les couper en dés en gardant le bouillon; cuire le riz à l’eau salée. Préparer à part bouchées à la reine en pâte feuilletée, champignons de Paris.",
+      "apres": "Porter le bouillon à frémissement, y pocher les blancs de poulet 15 minutes à couvert, les retirer et les couper en dés en gardant le bouillon; nettoyer et émincer les champignons. Préparer à part bouchées à la reine en pâte feuilletée, champignons de Paris.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "de-498-huehnerfrikassee-pastete",
+      "etape": 6,
+      "avant": "Servir la fricassée de poulet en bouchées à la reine sur le riz, bien nappée de sauce, avec une salade verte.",
+      "apres": "Servir la fricassée de poulet en bouchées à la reine aussitôt, bien nappée de sauce, avec une salade verte.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "de-526-gruenkohl-vegan",
+      "etape": 3,
+      "avant": "Faire fondre le saindoux dans une grande cocotte, y blondir les oignons, ajouter le chou haché, le bouillon, le piment de la Jamaïque, le sel et le poivre, couvrir et laisser mijoter 1 h 30 à feu doux en remuant de temps en temps.",
+      "apres": "Faire chauffer l’huile de colza dans une grande cocotte, y blondir les oignons, ajouter le chou haché, le bouillon, le piment de la Jamaïque, le sel et le poivre, couvrir et laisser mijoter 1 h 30 à feu doux en remuant de temps en temps.",
+      "raison": "saindoux retiré (fiche végétalienne)"
+    },
+    {
+      "id": "de-547-labskaus-selbst-gepoekelt",
+      "etape": 1,
+      "avant": "Peler les pommes de terre et les couper en morceaux, hacher les oignons, couper le corned-beef et les betteraves en petits dés en gardant un peu de jus de betterave. Préparer à part poitrine de bœuf saumurée, feuilles de laurier, baies de genièvre.",
+      "apres": "Peler les pommes de terre et les couper en morceaux, hacher les oignons, couper les betteraves en petits dés en gardant un peu de jus de betterave. Préparer à part poitrine de bœuf saumurée, feuilles de laurier, baies de genièvre.",
+      "raison": "corned-beef retiré"
+    },
+    {
+      "id": "de-547-labskaus-selbst-gepoekelt",
+      "etape": 3,
+      "avant": "Cuire les pommes de terre 20 minutes à l’eau salée; pendant ce temps, faire fondre les oignons dans le beurre, ajouter le corned-beef et le bouillon et laisser mijoter 10 minutes en écrasant à la fourchette.",
+      "apres": "Cuire les pommes de terre 20 minutes à l’eau salée; pendant ce temps, faire fondre les oignons dans le beurre, ajouter la poitrine de bœuf hachée et le bouillon et laisser mijoter 10 minutes en écrasant à la fourchette.",
+      "raison": "corned-beef retiré"
+    },
+    {
+      "id": "de-558-kassler-sauerkraut-bier",
+      "etape": 3,
+      "avant": "Faire fondre le saindoux dans une cocotte, y blondir l’oignon, ajouter la choucroute, le laurier, le sucre, le poivre et le bouillon, mélanger puis poser le Kasseler dessus.",
+      "apres": "Faire fondre le saindoux dans une cocotte, y blondir l’oignon, ajouter la choucroute, le laurier, le sucre, le poivre, le carvi et la bière brune, mélanger puis poser le Kasseler dessus.",
+      "raison": "bouillon de légumes retiré"
+    },
+    {
+      "id": "de-565-forelle-filet",
+      "etape": 1,
+      "avant": "Rincer et éponger les truites, les saler et poivrer à l’intérieur et à l’extérieur, peler les pommes de terre et hacher le persil. Préparer à part filets de truite.",
+      "apres": "Rincer et éponger les filets de truite, les saler et poivrer des deux côtés, peler les pommes de terre et hacher le persil. Préparer à part filets de truite.",
+      "raison": "truites entières retirées"
+    },
+    {
+      "id": "de-565-forelle-filet",
+      "etape": 3,
+      "avant": "Cuire les pommes de terre 20 minutes à l’eau salée; fariner les truites, les tapoter pour ôter l’excédent, puis les dorer 5 à 6 minutes de chaque côté dans les deux tiers du beurre moussant, à feu moyen.",
+      "apres": "Cuire les pommes de terre 20 minutes à l’eau salée; fariner les filets côté chair, les tapoter pour ôter l’excédent, puis les dorer 3 minutes côté peau et 1 minute côté chair dans les deux tiers du beurre moussant, à feu moyen.",
+      "raison": "truites entières retirées"
+    },
+    {
+      "id": "de-565-forelle-filet",
+      "etape": 4,
+      "avant": "Retirer les truites, ajouter le reste du beurre dans la poêle, le laisser blondir, ajouter le jus de citron et le persil et en arroser aussitôt les poissons.",
+      "apres": "Retirer les filets de truite, ajouter le reste du beurre dans la poêle, le laisser blondir, ajouter le jus de citron et le persil et en arroser aussitôt les poissons.",
+      "raison": "truites entières vidées retirées"
+    },
+    {
+      "id": "de-583-toast-ueberbacken-tomate-mozzarella",
+      "etape": 3,
+      "avant": "Répartir la garniture sur chaque tranche de pain grillé, couvrir d’une tranche de gouda, puis saupoudrer de paprika et de poivre.",
+      "apres": "Répartir la garniture sur chaque tranche de pain grillé, couvrir de tranches de mozzarella, puis saupoudrer de paprika et de poivre.",
+      "raison": "gouda retiré"
+    },
+    {
+      "id": "de-589-toast-ueberbacken-birne-blauschimmel",
+      "etape": 3,
+      "avant": "Répartir la garniture sur chaque tranche de pain grillé, couvrir d’une tranche de gouda, puis saupoudrer de paprika et de poivre.",
+      "apres": "Répartir la garniture sur chaque tranche de pain grillé, couvrir de morceaux de fromage bleu, puis saupoudrer de paprika et de poivre.",
+      "raison": "gouda retiré"
+    },
+    {
+      "id": "de-594-gefuellte-paprika-bulgur",
+      "etape": 1,
+      "avant": "Couper un chapeau sur chaque poivron, retirer graines et membranes, hacher finement l’oignon et précuire le riz 10 minutes à l’eau salée. Préparer à part boulgour, pois chiches cuits, menthe fraîche.",
+      "apres": "Couper un chapeau sur chaque poivron, retirer graines et membranes, hacher finement l’oignon. Préparer à part boulgour, pois chiches cuits, menthe fraîche.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "de-594-gefuellte-paprika-bulgur",
+      "etape": 3,
+      "avant": "Mélanger le riz précuit avec la farce, l’oignon, l’œuf, la moitié du paprika, le sel et le poivre, remplir les poivrons sans trop tasser et remettre les chapeaux.",
+      "apres": "Mélanger la farce au boulgour avec l’oignon, l’œuf, la moitié du paprika, le sel et le poivre, remplir les poivrons sans trop tasser et remettre les chapeaux.",
+      "raison": "riz et viande retirés"
+    },
+    {
+      "id": "de-597-gefuellte-paprika-quinoa",
+      "etape": 1,
+      "avant": "Couper un chapeau sur chaque poivron, retirer graines et membranes, hacher finement l’oignon et précuire le riz 10 minutes à l’eau salée. Préparer à part quinoa, maïs doux, haricots rouges cuits.",
+      "apres": "Couper un chapeau sur chaque poivron, retirer graines et membranes, hacher finement l’oignon. Préparer à part quinoa, maïs doux, haricots rouges cuits.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "de-597-gefuellte-paprika-quinoa",
+      "etape": 3,
+      "avant": "Mélanger le riz précuit avec la farce, l’oignon, l’œuf, la moitié du paprika, le sel et le poivre, remplir les poivrons sans trop tasser et remettre les chapeaux.",
+      "apres": "Mélanger la farce au quinoa avec l’oignon, l’œuf, la moitié du paprika, le sel et le poivre, remplir les poivrons sans trop tasser et remettre les chapeaux.",
+      "raison": "riz et viande retirés"
+    },
+    {
+      "id": "de-612-bienenstich-buttercreme",
+      "etape": 4,
+      "avant": "Laisser refroidir, couper le gâteau en deux dans l’épaisseur et détailler le couvercle en 12 parts. Cuire un flan épais avec le lait, le sucre et la préparation pour la crème, le refroidir en remuant, y incorporer la crème fouettée, garnir la base, reposer les parts du couvercle et réfrigérer 2 heures.",
+      "apres": "Laisser refroidir, couper le gâteau en deux dans l’épaisseur et détailler le couvercle en 12 parts. Cuire un flan épais avec le lait, le sucre et la préparation pour la crème, le refroidir en remuant, y incorporer le beurre fouetté cuillerée par cuillerée, garnir la base, reposer les parts du couvercle et réfrigérer 2 heures.",
+      "raison": "crème entière retirée"
+    },
+    {
+      "id": "de-613-bienenstich-sahne",
+      "etape": 4,
+      "avant": "Laisser refroidir, couper le gâteau en deux dans l’épaisseur et détailler le couvercle en 12 parts. Cuire un flan épais avec le lait, le sucre et la préparation pour la crème, le refroidir en remuant, y incorporer la crème fouettée, garnir la base, reposer les parts du couvercle et réfrigérer 2 heures.",
+      "apres": "Laisser refroidir, couper le gâteau en deux dans l’épaisseur et détailler le couvercle en 12 parts. Garnir la base de chantilly en couche épaisse, reposer les parts du couvercle et réfrigérer 2 heures.",
+      "raison": "lait, sucre et préparation pour flan retirés"
+    },
+    {
+      "id": "de-615-bienenstich-haselnuss",
+      "etape": 3,
+      "avant": "Étaler la pâte dans un moule à charnière de 26 cm chemisé de papier. Faire fondre le beurre, le sucre, le miel et la crème pour le nappage, ajouter les amandes, laisser tiédir et étaler sur la pâte; laisser gonfler 15 minutes puis cuire 25 minutes à 180 °C.",
+      "apres": "Étaler la pâte dans un moule à charnière de 26 cm chemisé de papier. Faire fondre le beurre, le sucre, le miel et la crème pour le nappage, ajouter les noisettes effilées, laisser tiédir et étaler sur la pâte; laisser gonfler 15 minutes puis cuire 25 minutes à 180 °C.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "de-618-bienenstich-quark",
+      "etape": 4,
+      "avant": "Laisser refroidir, couper le gâteau en deux dans l’épaisseur et détailler le couvercle en 12 parts. Cuire un flan épais avec le lait, le sucre et la préparation pour la crème, le refroidir en remuant, y incorporer la crème fouettée, garnir la base, reposer les parts du couvercle et réfrigérer 2 heures.",
+      "apres": "Laisser refroidir, couper le gâteau en deux dans l’épaisseur et détailler le couvercle en 12 parts. Cuire un flan épais avec le lait, le sucre et la préparation pour la crème, le refroidir en remuant, y incorporer le quark lissé au citron, garnir la base, reposer les parts du couvercle et réfrigérer 2 heures.",
+      "raison": "crème entière retirée"
+    },
+    {
+      "id": "de-623-marmorkuchen-orange",
+      "etape": 1,
+      "avant": "Battre le beurre mou avec le sucre, le sucre vanillé et le sel 5 minutes jusqu’à ce qu’il blanchisse, incorporer les œufs un à un, puis la farine mélangée à la levure en alternance avec le lait. Préparer en parallèle : oranges non traitées.",
+      "apres": "Battre le beurre mou avec le sucre, le sucre vanillé et le sel 5 minutes jusqu’à ce qu’il blanchisse, incorporer les œufs un à un, puis la farine mélangée à la levure en alternance avec le jus des oranges. Préparer en parallèle : oranges non traitées.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "de-623-marmorkuchen-orange",
+      "etape": 3,
+      "avant": "Verser les deux tiers de la pâte dans le moule à kouglof beurré et fariné; mélanger le cacao et 2 cuillerées de lait au reste, l’étaler dessus et tirer une fourchette en spirale à travers les deux pâtes pour les marbrer.",
+      "apres": "Verser les deux tiers de la pâte dans le moule à kouglof beurré et fariné; mélanger le cacao et 2 cuillerées de jus d’orange au reste, l’étaler dessus et tirer une fourchette en spirale à travers les deux pâtes pour les marbrer.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "de-626-marmorkuchen-joghurt",
+      "etape": 1,
+      "avant": "Battre le beurre mou avec le sucre, le sucre vanillé et le sel 5 minutes jusqu’à ce qu’il blanchisse, incorporer les œufs un à un, puis la farine mélangée à la levure en alternance avec le lait. Préparer en parallèle : yaourt nature.",
+      "apres": "Battre le beurre mou avec le sucre, le sucre vanillé et le sel 5 minutes jusqu’à ce qu’il blanchisse, incorporer les œufs un à un, puis la farine mélangée à la levure en alternance avec le yaourt. Préparer en parallèle : yaourt nature.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "de-626-marmorkuchen-joghurt",
+      "etape": 3,
+      "avant": "Verser les deux tiers de la pâte dans le moule à kouglof beurré et fariné; mélanger le cacao et 2 cuillerées de lait au reste, l’étaler dessus et tirer une fourchette en spirale à travers les deux pâtes pour les marbrer.",
+      "apres": "Verser les deux tiers de la pâte dans le moule à kouglof beurré et fariné; mélanger le cacao et 2 cuillerées de yaourt au reste, l’étaler dessus et tirer une fourchette en spirale à travers les deux pâtes pour les marbrer.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "de-627-marmorkuchen-oel",
+      "etape": 1,
+      "avant": "Battre le beurre mou avec le sucre, le sucre vanillé et le sel 5 minutes jusqu’à ce qu’il blanchisse, incorporer les œufs un à un, puis la farine mélangée à la levure en alternance avec le lait. Préparer en parallèle : huile de tournesol.",
+      "apres": "Fouetter les œufs avec le sucre, le sucre vanillé et le sel 5 minutes jusqu’à ce qu’ils moussent, verser l’huile en filet, puis la farine mélangée à la levure en alternance avec le lait. Préparer en parallèle : huile de tournesol.",
+      "raison": "beurre mou retiré"
+    },
+    {
+      "id": "de-656-waffeln-quark",
+      "etape": 1,
+      "avant": "Battre le beurre mou avec le sucre, le sucre vanillé et le sel jusqu’à ce qu’il soit crémeux, ajouter les œufs un à un, puis la farine mélangée à la levure en alternance avec le lait. Laisser reposer la pâte 10 minutes et préparer : quark maigre, beurre doux fondu.",
+      "apres": "Fouetter les œufs avec le sucre, le sucre vanillé et le sel jusqu’à ce que le mélange soit mousseux, puis ajouter la farine mélangée à la levure en alternance avec le lait. Laisser reposer la pâte 10 minutes et préparer : quark maigre, beurre doux fondu.",
+      "raison": "beurre mou retiré"
+    },
+    {
+      "id": "de-660-waffeln-kaese",
+      "etape": 1,
+      "avant": "Battre le beurre mou avec le sucre, le sucre vanillé et le sel jusqu’à ce qu’il soit crémeux, ajouter les œufs un à un, puis la farine mélangée à la levure en alternance avec le lait. Laisser reposer la pâte 10 minutes et préparer : emmental râpé, ciboulette, poivre noir moulu.",
+      "apres": "Battre le beurre mou avec le sel jusqu’à ce qu’il soit crémeux, ajouter les œufs un à un, puis la farine mélangée à la levure en alternance avec le lait. Laisser reposer la pâte 10 minutes et préparer : emmental râpé, ciboulette, poivre noir moulu.",
+      "raison": "sucre et sucre vanillé retirés"
+    },
+    {
+      "id": "de-672-plaetzchen-vanillekipferl",
+      "etape": 1,
+      "avant": "Mélanger la farine, le sucre, le sucre vanillé et le sel, ajouter le beurre froid en dés et l’œuf et pétrir très rapidement avec les mains froides. Ajouter selon la version : amandes en poudre, gousse de vanille, sucre glace vanillé. Former un pâton, l’envelopper et le laisser reposer 1 heure au réfrigérateur.",
+      "apres": "Mélanger la farine, le sucre, le sucre vanillé et le sel, ajouter le beurre froid en dés et pétrir très rapidement avec les mains froides. Ajouter selon la version : amandes en poudre, gousse de vanille, sucre glace vanillé. Former un pâton, l’envelopper et le laisser reposer 1 heure au réfrigérateur.",
+      "raison": "œuf retiré"
+    },
+    {
+      "id": "de-709-rote-gruetze-gruen",
+      "etape": 1,
+      "avant": "Trier et rincer les fruits frais, ou laisser les fruits surgelés à moitié décongeler dans une passoire en gardant leur jus. Fendre la gousse de vanille et en gratter les graines. Délayer la fécule dans 1 dl de jus de cerise froid. Préparer à part rhubarbe, groseilles vertes, kiwis, raisin blanc sans pépins, jus de pomme.",
+      "apres": "Trier et rincer les fruits frais, ou laisser les fruits surgelés à moitié décongeler dans une passoire en gardant leur jus. Fendre la gousse de vanille et en gratter les graines. Délayer la fécule dans 1 dl de jus de pomme froid. Préparer à part rhubarbe, groseilles vertes, kiwis, raisin blanc sans pépins, jus de pomme.",
+      "raison": "jus de cerise retiré"
+    },
+    {
+      "id": "de-709-rote-gruetze-gruen",
+      "etape": 3,
+      "avant": "Porter le reste du jus de cerise à frémissement avec le sucre, la gousse et les graines de vanille et le zeste de citron, verser la fécule délayée en fouettant et laisser bouillonner 1 minute jusqu’à ce que le jus devienne clair et épais; ajouter les fruits pour le gruau en version verte à la rhubarbe et remuer très doucement 2 minutes à feu doux, sans les écraser.",
+      "apres": "Porter le reste du jus de pomme à frémissement avec le sucre, la gousse et les graines de vanille et le zeste de citron, verser la fécule délayée en fouettant et laisser bouillonner 1 minute jusqu’à ce que le jus devienne clair et épais; ajouter les fruits pour le gruau en version verte à la rhubarbe et remuer très doucement 2 minutes à feu doux, sans les écraser.",
+      "raison": "jus de cerise retiré"
+    },
+    {
+      "id": "de-710-rote-gruetze-gelb",
+      "etape": 1,
+      "avant": "Trier et rincer les fruits frais, ou laisser les fruits surgelés à moitié décongeler dans une passoire en gardant leur jus. Fendre la gousse de vanille et en gratter les graines. Délayer la fécule dans 1 dl de jus de cerise froid. Préparer à part abricots, pêches, ananas frais, jus d’orange.",
+      "apres": "Trier et rincer les fruits frais, ou laisser les fruits surgelés à moitié décongeler dans une passoire en gardant leur jus. Fendre la gousse de vanille et en gratter les graines. Délayer la fécule dans 1 dl de jus d’orange froid. Préparer à part abricots, pêches, ananas frais, jus d’orange.",
+      "raison": "jus de cerise retiré"
+    },
+    {
+      "id": "de-710-rote-gruetze-gelb",
+      "etape": 3,
+      "avant": "Porter le reste du jus de cerise à frémissement avec le sucre, la gousse et les graines de vanille et le zeste de citron, verser la fécule délayée en fouettant et laisser bouillonner 1 minute jusqu’à ce que le jus devienne clair et épais; ajouter les fruits pour le gruau en version jaune aux abricots et remuer très doucement 2 minutes à feu doux, sans les écraser.",
+      "apres": "Porter le reste du jus d’orange à frémissement avec le sucre, la gousse et les graines de vanille et le zeste de citron, verser la fécule délayée en fouettant et laisser bouillonner 1 minute jusqu’à ce que le jus devienne clair et épais; ajouter les fruits pour le gruau en version jaune aux abricots et remuer très doucement 2 minutes à feu doux, sans les écraser.",
+      "raison": "jus de cerise retiré"
+    },
+    {
+      "id": "de-718-schwarzwaelder-kirschtorte-himbeeren",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C (chaleur tournante 160 °C) et chemiser de papier cuisson le fond d’un moule à charnière de 26 cm. Égoutter les griottes en gardant 2,5 dl de leur jus. Tamiser ensemble la farine, 40 g de fécule, le cacao et la levure. Préparer à part framboises, jus de pomme.",
+      "apres": "Préchauffer le four à 180 °C (chaleur tournante 160 °C) et chemiser de papier cuisson le fond d’un moule à charnière de 26 cm. Trier délicatement les framboises sans les laver. Tamiser ensemble la farine, 40 g de fécule, le cacao et la levure. Préparer à part framboises, jus de pomme.",
+      "raison": "griottes au sirop retirées"
+    },
+    {
+      "id": "de-718-schwarzwaelder-kirschtorte-himbeeren",
+      "etape": 3,
+      "avant": "Fouetter les œufs et le sucre 8 minutes jusqu’à ce que le mélange triple de volume et forme un ruban, incorporer les poudres tamisées à la spatule, verser dans le moule et cuire 30 minutes; laisser refroidir, puis couper la génoise en trois disques. Délayer les 20 g de fécule restants dans un peu de jus, porter le jus à ébullition, lier et y remettre les griottes. Pour la forêt-noire aux framboises, fouetter la crème bien froide avec le sucre glace.",
+      "apres": "Fouetter les œufs et le sucre 8 minutes jusqu’à ce que le mélange triple de volume et forme un ruban, incorporer les poudres tamisées à la spatule, verser dans le moule et cuire 30 minutes; laisser refroidir, puis couper la génoise en trois disques. Délayer les 20 g de fécule restants dans un peu de jus de pomme, porter le reste du jus à ébullition, lier, laisser tiédir et y mêler les framboises. Pour la forêt-noire aux framboises, fouetter la crème bien froide avec le sucre glace.",
+      "raison": "griottes au sirop retirées"
+    },
+    {
+      "id": "de-718-schwarzwaelder-kirschtorte-himbeeren",
+      "etape": 4,
+      "avant": "Poser un disque sur le plat, l’étaler de cerises liées puis d’une couche de crème, couvrir du deuxième disque, étaler de crème, poser le dernier disque et masquer tout le gâteau de crème. Râper le chocolat noir en copeaux au couteau-économe et en couvrir le dessus et les côtés, puis réfrigérer 4 heures.",
+      "apres": "Poser un disque sur le plat, l’étaler de framboises liées puis d’une couche de crème, couvrir du deuxième disque, étaler de crème, poser le dernier disque et masquer tout le gâteau de crème. Râper le chocolat noir en copeaux au couteau-économe et en couvrir le dessus et les côtés, puis réfrigérer 4 heures.",
+      "raison": "griottes au sirop retirées"
+    },
+    {
+      "id": "de-719-schwarzwaelder-kirschtorte-weisse-schokolade",
+      "etape": 1,
+      "avant": "Préchauffer le four à 180 °C (chaleur tournante 160 °C) et chemiser de papier cuisson le fond d’un moule à charnière de 26 cm. Égoutter les griottes en gardant 2,5 dl de leur jus. Tamiser ensemble la farine, 40 g de fécule, le cacao et la levure. Préparer à part chocolat blanc, farine de blé.",
+      "apres": "Préchauffer le four à 180 °C (chaleur tournante 160 °C) et chemiser de papier cuisson le fond d’un moule à charnière de 26 cm. Égoutter les griottes en gardant 2,5 dl de leur jus. Tamiser ensemble la farine, 40 g de fécule et la levure. Préparer à part chocolat blanc, farine de blé.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "de-719-schwarzwaelder-kirschtorte-weisse-schokolade",
+      "etape": 4,
+      "avant": "Poser un disque sur le plat, l’étaler de cerises liées puis d’une couche de crème, couvrir du deuxième disque, étaler de crème, poser le dernier disque et masquer tout le gâteau de crème. Râper le chocolat noir en copeaux au couteau-économe et en couvrir le dessus et les côtés, puis réfrigérer 4 heures.",
+      "apres": "Poser un disque sur le plat, l’étaler de cerises liées puis d’une couche de crème, couvrir du deuxième disque, étaler de crème, poser le dernier disque et masquer tout le gâteau de crème. Râper le chocolat blanc en copeaux au couteau-économe et en couvrir le dessus et les côtés, puis réfrigérer 4 heures.",
+      "raison": "chocolat noir retiré"
+    },
+    {
+      "id": "de-728-apfelstrudel-blaetterteig",
+      "etape": 1,
+      "avant": "Pétrir 8 minutes la farine, l’eau tiède, l’huile et le sel en une pâte lisse et souple, la huiler, la couvrir d’un bol chaud et la laisser reposer 30 minutes. Peler les pommes, les couper en fines lamelles et les arroser de jus de citron; mélanger sucre, cannelle et raisins secs. Préparer à part pâte feuilletée, jaune d’œuf.",
+      "apres": "Sortir la pâte feuilletée du réfrigérateur 10 minutes avant de la dérouler. Peler les pommes, les couper en fines lamelles et les arroser de jus de citron; mélanger sucre, cannelle et raisins secs. Préparer à part pâte feuilletée, jaune d’œuf.",
+      "raison": "farine, eau tiède et huile retirées"
+    },
+    {
+      "id": "de-728-apfelstrudel-blaetterteig",
+      "etape": 3,
+      "avant": "Faire dorer la chapelure dans 40 g de beurre. Abaisser la pâte sur un grand torchon fariné puis l’étirer sur le dos des mains jusqu’à ce qu’elle soit fine comme du papier, sur environ 60 × 80 cm; la badigeonner de beurre fondu, répartir la chapelure sur les deux tiers, puis les pommes au sucre et à la cannelle pour le strudel en pâte feuilletée.",
+      "apres": "Faire dorer la chapelure dans 40 g de beurre. Dérouler les deux rouleaux de pâte feuilletée bord à bord sur un grand torchon; les badigeonner de beurre fondu, répartir la chapelure sur les deux tiers, puis les pommes au sucre et à la cannelle pour le strudel en pâte feuilletée.",
+      "raison": "farine retirée, pâte étirée remplacée"
+    },
+    {
+      "id": "de-754-pudding-griess",
+      "etape": 1,
+      "avant": "Prélever 1 dl de lait froid et y délayer la fécule et les jaunes d’œufs au fouet. Rincer quatre coupes à l’eau froide sans les essuyer. Préparer à part semoule de blé dur, zeste de citron.",
+      "apres": "Prélever 1 dl de lait froid et y délayer les jaunes d’œufs au fouet. Rincer quatre coupes à l’eau froide sans les essuyer. Préparer à part semoule de blé dur, zeste de citron.",
+      "raison": "fécule retirée"
+    },
+    {
+      "id": "de-754-pudding-griess",
+      "etape": 3,
+      "avant": "Porter le reste du lait à ébullition avec le sucre et le sel, retirer du feu, verser le mélange à la fécule en fouettant vivement puis remettre sur le feu et laisser bouillonner 1 minute sans cesser de fouetter jusqu’à ce que la crème épaississe nettement.",
+      "apres": "Porter le reste du lait à ébullition avec le sucre et le sel, retirer du feu, verser le mélange aux jaunes en fouettant vivement puis remettre sur le feu et laisser bouillonner 1 minute sans cesser de fouetter jusqu’à ce que la crème épaississe nettement.",
+      "raison": "fécule retirée"
+    },
+    {
+      "id": "de-777-germknoedel-nuss",
+      "etape": 6,
+      "avant": "Poser chaque quenelle aux noix dans une assiette creuse, l’arroser de beurre fondu et la couvrir d’un mélange de pavot moulu et de sucre glace, à servir aussitôt.",
+      "apres": "Poser chaque quenelle aux noix dans une assiette creuse, l’arroser de beurre fondu et la couvrir d’un mélange de noix moulues et de sucre glace, à servir aussitôt.",
+      "raison": "pavot retiré"
+    },
+    {
+      "id": "de-778-germknoedel-zimt",
+      "etape": 6,
+      "avant": "Poser chaque quenelle à la cannelle dans une assiette creuse, l’arroser de beurre fondu et la couvrir d’un mélange de pavot moulu et de sucre glace, à servir aussitôt.",
+      "apres": "Poser chaque quenelle à la cannelle dans une assiette creuse, l’arroser de beurre fondu et la couvrir d’un mélange de cannelle et de sucre glace, à servir aussitôt.",
+      "raison": "pavot retiré"
+    },
+    {
+      "id": "de-790-windbeutel-eis",
+      "etape": 4,
+      "avant": "Laisser refroidir complètement, fouetter la crème bien froide avec le sucre vanillé et en garnir généreusement la base des choux à la poche cannelée.",
+      "apres": "Laisser refroidir complètement les choux, faire fondre le chocolat dans le lait chaud et garder la sauce tiède.",
+      "raison": "crème entière et sucre vanillé retirés"
+    },
+    {
+      "id": "de-791-frankfurter-kranz-johannisbeergelee",
+      "etape": 4,
+      "avant": "Couper la couronne en trois disques, garnir chacun de confiture et de crème au beurre, refermer, masquer tout le gâteau du reste de crème et le couvrir de pralin en pressant; dresser des rosaces de crème coiffées de cerises confites et réfrigérer 2 heures.",
+      "apres": "Couper la couronne en trois disques, garnir chacun de gelée de groseilles et de crème au beurre, refermer, masquer tout le gâteau du reste de crème et le couvrir de pralin en pressant; dresser des rosaces de crème coiffées de cerises confites et réfrigérer 2 heures.",
+      "raison": "confiture de groseilles retirée"
+    },
+    {
+      "id": "de-794-frankfurter-kranz-vanillecreme",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C (chaleur tournante 160 °C) et beurrer un moule couronne de 26 cm. Cuire le flan avec le lait et 50 g de sucre, le couvrir d’un film au contact et le laisser refroidir à température ambiante. Préparer à part gousse de vanille, jaunes d’œufs, fécule de maïs.",
+      "apres": "Préchauffer le four à 175 °C (chaleur tournante 160 °C) et beurrer un moule couronne de 26 cm. Cuire la crème vanille avec le lait et 50 g de sucre, la couvrir d’un film au contact et la laisser refroidir à température ambiante. Préparer à part gousse de vanille, jaunes d’œufs, fécule de maïs.",
+      "raison": "flan en poudre retiré"
+    },
+    {
+      "id": "de-794-frankfurter-kranz-vanillecreme",
+      "etape": 3,
+      "avant": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les amandes 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne à la crème vanille maison, fouetter 230 g de beurre mou avec le reste du sucre puis ajouter le flan cuillerée par cuillerée.",
+      "apres": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les amandes 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne à la crème vanille maison, fouetter 230 g de beurre mou avec le reste du sucre puis ajouter la crème vanille cuillerée par cuillerée.",
+      "raison": "flan en poudre retiré"
+    },
+    {
+      "id": "de-795-frankfurter-kranz-mascarpone",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C (chaleur tournante 160 °C) et beurrer un moule couronne de 26 cm. Cuire le flan avec le lait et 50 g de sucre, le couvrir d’un film au contact et le laisser refroidir à température ambiante. Préparer à part beurre doux, mascarpone, crème entière, sucre glace.",
+      "apres": "Préchauffer le four à 175 °C (chaleur tournante 160 °C) et beurrer un moule couronne de 26 cm. Préparer à part beurre doux, mascarpone, crème entière, sucre glace.",
+      "raison": "flan en poudre et lait retirés"
+    },
+    {
+      "id": "de-795-frankfurter-kranz-mascarpone",
+      "etape": 2,
+      "avant": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les amandes 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne à la crème mascarpone, fouetter 230 g de beurre mou avec le reste du sucre puis ajouter le flan cuillerée par cuillerée.",
+      "apres": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les amandes 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne à la crème mascarpone, monter la crème entière bien froide en chantilly ferme.",
+      "raison": "flan en poudre retiré"
+    },
+    {
+      "id": "de-795-frankfurter-kranz-mascarpone",
+      "etape": 4,
+      "avant": "Couper la couronne en trois disques, garnir chacun de confiture et de crème au beurre, refermer, masquer tout le gâteau du reste de crème et le couvrir de pralin en pressant; dresser des rosaces de crème coiffées de cerises confites et réfrigérer 2 heures.",
+      "apres": "Couper la couronne en trois disques, garnir chacun de confiture et de crème au mascarpone, refermer, masquer tout le gâteau du reste de crème et le couvrir de pralin en pressant; dresser des rosaces de crème coiffées de cerises confites et réfrigérer 2 heures.",
+      "raison": "crème au beurre remplacée"
+    },
+    {
+      "id": "de-796-frankfurter-kranz-haselnuss",
+      "etape": 3,
+      "avant": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les amandes 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne au pralin de noisettes, fouetter 230 g de beurre mou avec le reste du sucre puis ajouter le flan cuillerée par cuillerée.",
+      "apres": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les noisettes hachées 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne au pralin de noisettes, fouetter 230 g de beurre mou avec le reste du sucre puis ajouter le flan cuillerée par cuillerée.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "de-797-frankfurter-kranz-leicht",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C (chaleur tournante 160 °C) et beurrer un moule couronne de 26 cm. Cuire le flan avec le lait et 50 g de sucre, le couvrir d’un film au contact et le laisser refroidir à température ambiante. Préparer à part beurre doux, fromage blanc, crème entière, stabilisant pour crème fouettée.",
+      "apres": "Préchauffer le four à 175 °C (chaleur tournante 160 °C) et beurrer un moule couronne de 26 cm. Préparer à part beurre doux, fromage blanc, crème entière, stabilisant pour crème fouettée.",
+      "raison": "flan en poudre et lait retirés"
+    },
+    {
+      "id": "de-797-frankfurter-kranz-leicht",
+      "etape": 2,
+      "avant": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les amandes 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne en version allégée, fouetter 230 g de beurre mou avec le reste du sucre puis ajouter le flan cuillerée par cuillerée.",
+      "apres": "Fouetter 150 g de beurre mou avec 150 g de sucre et le zeste jusqu’à ce qu’il blanchisse, ajouter les œufs un à un puis la farine, la fécule et la levure; cuire 40 minutes et laisser refroidir. Pour le pralin, faire fondre 20 g de beurre et 100 g de sucre, y rouler les amandes 5 minutes jusqu’à ce qu’elles soient dorées, puis étaler sur un papier. Pour la couronne en version allégée, fouetter la crème entière avec le stabilisant et le reste du sucre.",
+      "raison": "flan en poudre retiré"
+    },
+    {
+      "id": "de-797-frankfurter-kranz-leicht",
+      "etape": 4,
+      "avant": "Couper la couronne en trois disques, garnir chacun de confiture et de crème au beurre, refermer, masquer tout le gâteau du reste de crème et le couvrir de pralin en pressant; dresser des rosaces de crème coiffées de cerises confites et réfrigérer 2 heures.",
+      "apres": "Couper la couronne en trois disques, garnir chacun de confiture et de crème au fromage blanc, refermer, masquer tout le gâteau du reste de crème et le couvrir de pralin en pressant; dresser des rosaces de crème coiffées de cerises confites et réfrigérer 2 heures.",
+      "raison": "crème au beurre remplacée"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "de-078-leberwurstbrot-grob",
+      "raison": "« saucisse de foie » désigne la saucisse de foie grossière encore présente"
+    },
+    {
+      "id": "de-310-schweinebraten-haxe",
+      "raison": "la viande, la couenne et le rôti désignent les jarrets de porc encore présents"
+    },
+    {
+      "id": "de-577-backfisch-bierteig",
+      "raison": "le « liquide froid » est la bière blonde ajoutée; aucune étape ne cite l’eau gazeuse hors remplacement"
+    },
+    {
+      "id": "de-705-rote-gruetze-kirschen",
+      "raison": "« les fruits » désignent les griottes ajoutées; aucune étape ne cite le mélange de fruits rouges hors remplacement"
+    },
+    {
+      "id": "de-706-rote-gruetze-waldbeeren",
+      "raison": "« les fruits » désignent les baies ajoutées; aucune étape ne cite le mélange de fruits rouges hors remplacement"
+    },
+    {
+      "id": "de-707-rote-gruetze-erdbeeren",
+      "raison": "« les fruits » désignent les fraises ajoutées; aucune étape ne cite le mélange de fruits rouges hors remplacement"
+    },
+    {
+      "id": "de-708-rote-gruetze-johannisbeeren",
+      "raison": "« les fruits » désignent les groseilles et le cassis ajoutés; aucune étape ne cite le mélange de fruits rouges hors remplacement"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 3,
+    "retirees": 0,
+    "note": "Ajouté : de-065 et de-066 étape 6 (servaient encore « le petit pain » alors que les petits pains sont retirés), de-565 étape 4 (« les truites » entières → les filets de truite). Modifié : de-656 étape 1 (« fouetter les œufs un à un » maladroit, verbe manquant). Autres corrections et les 7 fiches inchangées validées."
+  }
+}

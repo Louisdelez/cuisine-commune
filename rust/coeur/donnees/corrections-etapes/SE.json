@@ -1,0 +1,852 @@
+{
+  "pays": "SE",
+  "corrections": [
+    {
+      "id": "se-004-havregrynsgrot-ragflingor",
+      "etape": 1,
+      "avant": "Mesurer les flocons d’avoine, l’eau et le lait entier dans une casserole à fond épais et ajouter le sel. Préparer à part flocons de seigle.",
+      "apres": "Mesurer les flocons de seigle, l’eau et le lait entier dans une casserole à fond épais et ajouter le sel.",
+      "raison": "flocons d’avoine retirés, remplacés par les flocons de seigle dans le même rôle"
+    },
+    {
+      "id": "se-036-filmjolk-socker-kanel",
+      "etape": 3,
+      "avant": "Parsemer chaque bol de flocons, de graines et de raisins secs, et arroser d’un mince filet de sirop.",
+      "apres": "Parsemer chaque bol de flocons, de graines et de raisins secs.",
+      "raison": "sirop retiré"
+    },
+    {
+      "id": "se-041-kvarg-blabar",
+      "etape": 1,
+      "avant": "Laisser décongeler les baies 30 minutes à température ambiante, ou 1 minute au micro-ondes. Préparer à part myrtilles.",
+      "apres": "Rincer délicatement les myrtilles et les laisser égoutter quelques minutes sur du papier absorbant.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-041-kvarg-blabar",
+      "etape": 3,
+      "avant": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les baies à la fourchette avec leur jus.",
+      "apres": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les myrtilles à la fourchette avec leur jus.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-041-kvarg-blabar",
+      "etape": 4,
+      "avant": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer de baies écrasées et parsemer de flocons.",
+      "apres": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer de myrtilles écrasées et parsemer de flocons.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-042-kvarg-hallon",
+      "etape": 1,
+      "avant": "Laisser décongeler les baies 30 minutes à température ambiante, ou 1 minute au micro-ondes. Préparer à part framboises.",
+      "apres": "Trier délicatement les framboises sans les rincer et les réserver au frais.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-042-kvarg-hallon",
+      "etape": 3,
+      "avant": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les baies à la fourchette avec leur jus.",
+      "apres": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les framboises à la fourchette avec leur jus.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-042-kvarg-hallon",
+      "etape": 4,
+      "avant": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer de baies écrasées et parsemer de flocons.",
+      "apres": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer de framboises écrasées et parsemer de flocons.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-045-kvarg-lingon",
+      "etape": 1,
+      "avant": "Laisser décongeler les baies 30 minutes à température ambiante, ou 1 minute au micro-ondes. Préparer à part airelles rouges, sucre en poudre.",
+      "apres": "Trier et rincer les airelles rouges, puis les laisser égoutter sur du papier absorbant. Préparer à part le sucre en poudre.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-045-kvarg-lingon",
+      "etape": 3,
+      "avant": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les baies à la fourchette avec leur jus.",
+      "apres": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les airelles à la fourchette avec leur jus.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-045-kvarg-lingon",
+      "etape": 4,
+      "avant": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer de baies écrasées et parsemer de flocons.",
+      "apres": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer d’airelles écrasées et parsemer de flocons.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-047-kvarg-jordgubbar",
+      "etape": 1,
+      "avant": "Laisser décongeler les baies 30 minutes à température ambiante, ou 1 minute au micro-ondes. Préparer à part fraises.",
+      "apres": "Rincer et équeuter les fraises, puis les laisser égoutter sur du papier absorbant.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-047-kvarg-jordgubbar",
+      "etape": 3,
+      "avant": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les baies à la fourchette avec leur jus.",
+      "apres": "Fouetter le kvarg avec le lait et le miel jusqu’à une crème lisse et souple, puis écraser grossièrement les fraises à la fourchette avec leur jus.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-047-kvarg-jordgubbar",
+      "etape": 4,
+      "avant": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer de baies écrasées et parsemer de flocons.",
+      "apres": "Torréfier les flocons d’avoine et les graines de tournesol 3 minutes à sec dans une poêle; répartir le kvarg dans quatre bols, marbrer de fraises écrasées et parsemer de flocons.",
+      "raison": "baies surgelées retirées"
+    },
+    {
+      "id": "se-060-granola-osockrad",
+      "etape": 3,
+      "avant": "Tiédir le miel avec l’huile de colza, verser sur le mélange sec et bien enrober; étaler sur la plaque en tassant légèrement et cuire 25 à 30 minutes en retournant une fois à mi-cuisson, jusqu’à une belle couleur dorée.",
+      "apres": "Tiédir l’huile de colza, verser sur le mélange sec et bien enrober; étaler sur la plaque en tassant légèrement et cuire 25 à 30 minutes en retournant une fois à mi-cuisson, jusqu’à une belle couleur dorée.",
+      "raison": "miel retiré"
+    },
+    {
+      "id": "se-086-kokt-agg-knacke",
+      "etape": 4,
+      "avant": "Écaler les œufs, les trancher à l’éminceur à œufs et beurrer les tranches de pain.",
+      "apres": "Écaler les œufs, les trancher à l’éminceur à œufs et beurrer les galettes de knäckebröd.",
+      "raison": "pain complet retiré"
+    },
+    {
+      "id": "se-088-kokt-agg-avokado",
+      "etape": 4,
+      "avant": "Écaler les œufs, les trancher à l’éminceur à œufs et beurrer les tranches de pain.",
+      "apres": "Écaler les œufs et les trancher à l’éminceur à œufs.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "se-088-kokt-agg-avokado",
+      "etape": 6,
+      "avant": "Disposer l’œuf cuit à l’avocat sur les tartines beurrées, saler, poivrer et servir avec un café.",
+      "apres": "Disposer l’œuf cuit à l’avocat sur les tartines, saler, poivrer et servir avec un café.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "se-135-limpa-ol",
+      "etape": 1,
+      "avant": "Faire fondre le beurre doux dans le lait, ajouter le sirop brun et laisser tiédir à 37 °C; y délayer la levure fraîche. Mélanger les farines et le sel, verser le liquide et préparer bière brune, eau tiède.",
+      "apres": "Faire fondre le beurre doux dans la bière brune et l’eau tiède, ajouter le sirop brun et laisser tiédir à 37 °C; y délayer la levure fraîche. Mélanger les farines et le sel, puis verser le liquide.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-140-limpa-ljus-sirap",
+      "etape": 1,
+      "avant": "Faire fondre le beurre doux dans le lait, ajouter le sirop brun et laisser tiédir à 37 °C; y délayer la levure fraîche. Mélanger les farines et le sel, verser le liquide et préparer sirop blond (ljus sirap).",
+      "apres": "Faire fondre le beurre doux dans le lait, ajouter le sirop blond et laisser tiédir à 37 °C; y délayer la levure fraîche. Mélanger les farines et le sel, puis verser le liquide.",
+      "raison": "sirop brun retiré"
+    },
+    {
+      "id": "se-143-frallor-dinkel",
+      "etape": 1,
+      "avant": "La veille au soir, délayer la levure dans l’eau froide, ajouter l’huile de colza, la farine de blé et le sel, puis préparer et incorporer farine d’épeautre. Mélanger à la cuillère en bois jusqu’à obtenir une pâte collante et homogène.",
+      "apres": "La veille au soir, délayer la levure dans l’eau froide, ajouter l’huile de colza, la farine d’épeautre et le sel. Mélanger à la cuillère en bois jusqu’à obtenir une pâte collante et homogène.",
+      "raison": "farine de blé retirée"
+    },
+    {
+      "id": "se-147-frallor-yoghurt",
+      "etape": 1,
+      "avant": "La veille au soir, délayer la levure dans l’eau froide, ajouter l’huile de colza, la farine de blé et le sel, puis préparer et incorporer yaourt nature, eau tiède. Mélanger à la cuillère en bois jusqu’à obtenir une pâte collante et homogène.",
+      "apres": "La veille au soir, délayer la levure dans l’eau tiède, ajouter le yaourt nature, l’huile de colza, la farine de blé et le sel. Mélanger à la cuillère en bois jusqu’à obtenir une pâte collante et homogène.",
+      "raison": "eau froide retirée"
+    },
+    {
+      "id": "se-156-tunnbrod-farskost",
+      "etape": 3,
+      "avant": "Empiler les galettes sous un torchon dès la sortie de la poêle pour qu’elles restent souples, puis les tartiner du beurre pour les galettes.",
+      "apres": "Empiler les galettes sous un torchon dès la sortie de la poêle pour qu’elles restent souples.",
+      "raison": "beurre pour les galettes retiré"
+    },
+    {
+      "id": "se-161-kavring-karnmjolk",
+      "etape": 3,
+      "avant": "Verser le lait fermenté et le sirop sur les ingrédients secs et mélanger à la cuillère jusqu’à obtenir une pâte épaisse et homogène, sans pétrir. Verser dans le moule, lisser et cuire 1 heure 30 sur la grille du bas.",
+      "apres": "Verser le babeurre et le sirop sur les ingrédients secs et mélanger à la cuillère jusqu’à obtenir une pâte épaisse et homogène, sans pétrir. Verser dans le moule, lisser et cuire 1 heure 30 sur la grille du bas.",
+      "raison": "lait fermenté retiré"
+    },
+    {
+      "id": "se-170-kavring-surdeg",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C et beurrer un moule à cake de 1,5 litre. Mélanger la farine de seigle, la farine de blé, le bicarbonate et le sel, puis ajouter levain de seigle.",
+      "apres": "Préchauffer le four à 175 °C et beurrer un moule à cake de 1,5 litre. Mélanger la farine de seigle, la farine de blé et le sel, puis ajouter le levain de seigle.",
+      "raison": "bicarbonate retiré"
+    },
+    {
+      "id": "se-173-rostat-brod-mjukost",
+      "etape": 4,
+      "avant": "Beurrer les tranches encore chaudes pour que le beurre fonde, rafraîchir les œufs sous l’eau froide et les poser dans des coquetiers avec une pincée de sel et de poivre.",
+      "apres": "Tartiner les tranches encore chaudes de fromage fondu pour qu’il fonde, rafraîchir les œufs sous l’eau froide et les poser dans des coquetiers avec une pincée de sel et de poivre.",
+      "raison": "beurre retiré"
+    },
+    {
+      "id": "se-198-barsmoothie-vegansk",
+      "etape": 1,
+      "avant": "Verser dans le bol du mixeur le yaourt, le lait, les flocons d’avoine, le miel et les graines de lin moulues, puis ajouter yaourt végétal à l’avoine, boisson d’avoine, sirop d’érable, myrtilles surgelées.",
+      "apres": "Verser dans le bol du mixeur les flocons d’avoine et les graines de lin moulues, puis ajouter yaourt végétal à l’avoine, boisson d’avoine, sirop d’érable, myrtilles surgelées.",
+      "raison": "yaourt, lait et miel retirés (végétalien)"
+    },
+    {
+      "id": "se-198-barsmoothie-vegansk",
+      "etape": 3,
+      "avant": "Mixer 1 minute à pleine puissance avec les glaçons jusqu’à obtenir une texture lisse et épaisse; ajouter un trait de lait si le smoothie est trop compact.",
+      "apres": "Mixer 1 minute à pleine puissance avec les glaçons jusqu’à obtenir une texture lisse et épaisse; ajouter un trait de boisson d’avoine si le smoothie est trop compact.",
+      "raison": "lait retiré (végétalien)"
+    },
+    {
+      "id": "se-205-kottbullar-vego",
+      "etape": 3,
+      "avant": "Mélanger la viande hachée, la panade, l’oignon, l’œuf, le piment de la Jamaïque, le sel et le poivre sans trop travailler la farce; façonner à mains mouillées des boulettes de la taille d’une noix et les dorer en deux fournées dans le beurre 8 à 10 minutes en secouant la poêle.",
+      "apres": "Mélanger les protéines de pois, la panade, l’oignon, l’œuf, le piment de la Jamaïque, le sel et le poivre sans trop travailler la farce; façonner à mains mouillées des boulettes de la taille d’une noix et les dorer en deux fournées dans le beurre 8 à 10 minutes en secouant la poêle.",
+      "raison": "viande hachée retirée (végétarien)"
+    },
+    {
+      "id": "se-205-kottbullar-vego",
+      "etape": 6,
+      "avant": "Servir les boulettes de viande végétariennes aux protéines de pois bien chaudes avec la sauce, la purée et une cuillerée de confiture d’airelles, éventuellement des concombres au vinaigre (pressgurka).",
+      "apres": "Servir les boulettes végétariennes aux protéines de pois bien chaudes avec la sauce, la purée et une cuillerée de confiture d’airelles, éventuellement des concombres au vinaigre (pressgurka).",
+      "raison": "mention de viande (végétarien)"
+    },
+    {
+      "id": "se-206-kottbullar-brunsas",
+      "etape": 4,
+      "avant": "Déglacer la poêle avec le bouillon, ajouter la crème et la sauce soja, réduire 5 minutes jusqu’à ce que la sauce nappe la cuillère, puis y remettre les boulettes; écraser les pommes de terre égouttées avec le lait chaud pour la purée et une noix de beurre.",
+      "apres": "Ajouter la sauce soja à la sauce brune, réduire 5 minutes jusqu’à ce qu’elle nappe la cuillère, puis y remettre les boulettes; écraser les pommes de terre égouttées avec le lait chaud pour la purée et une noix de beurre.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "se-207-kottbullar-spagetti",
+      "etape": 1,
+      "avant": "Mélanger la chapelure et le lait et laisser gonfler 10 minutes; hacher très finement l’oignon; peler les pommes de terre et les mettre à cuire 20 minutes à l’eau salée. Préparer à part spaghetti, ketchup.",
+      "apres": "Mélanger la chapelure et le lait et laisser gonfler 10 minutes; hacher très finement l’oignon. Préparer à part spaghetti, ketchup.",
+      "raison": "pommes de terre retirées"
+    },
+    {
+      "id": "se-207-kottbullar-spagetti",
+      "etape": 3,
+      "avant": "Déglacer la poêle avec le bouillon, ajouter la crème et la sauce soja, réduire 5 minutes jusqu’à ce que la sauce nappe la cuillère, puis y remettre les boulettes; écraser les pommes de terre égouttées avec le lait chaud pour la purée et une noix de beurre.",
+      "apres": "Déglacer la poêle avec le bouillon, ajouter la crème et la sauce soja, réduire 5 minutes jusqu’à ce que la sauce nappe la cuillère, puis y remettre les boulettes.",
+      "raison": "pommes de terre et lait pour la purée retirés"
+    },
+    {
+      "id": "se-207-kottbullar-spagetti",
+      "etape": 6,
+      "avant": "Servir les boulettes de viande avec spaghetti et ketchup bien chaudes avec la sauce, la purée et une cuillerée de confiture d’airelles, éventuellement des concombres au vinaigre (pressgurka).",
+      "apres": "Servir les boulettes de viande avec spaghetti et ketchup bien chaudes avec la sauce et une cuillerée de confiture d’airelles, éventuellement des concombres au vinaigre (pressgurka).",
+      "raison": "purée retirée"
+    },
+    {
+      "id": "se-208-kottbullar-kokt-potatis",
+      "etape": 1,
+      "avant": "Mélanger la chapelure et le lait et laisser gonfler 10 minutes; hacher très finement l’oignon; peler les pommes de terre et les mettre à cuire 20 minutes à l’eau salée. Préparer à part pommes de terre à chair ferme, persil plat.",
+      "apres": "Mélanger la chapelure et le lait et laisser gonfler 10 minutes; hacher très finement l’oignon. Préparer à part pommes de terre à chair ferme, persil plat.",
+      "raison": "pommes de terre farineuses retirées (cuisson faite à l’étape 4)"
+    },
+    {
+      "id": "se-208-kottbullar-kokt-potatis",
+      "etape": 3,
+      "avant": "Déglacer la poêle avec le bouillon, ajouter la crème et la sauce soja, réduire 5 minutes jusqu’à ce que la sauce nappe la cuillère, puis y remettre les boulettes; écraser les pommes de terre égouttées avec le lait chaud pour la purée et une noix de beurre.",
+      "apres": "Déglacer la poêle avec le bouillon, ajouter la crème et la sauce soja, réduire 5 minutes jusqu’à ce que la sauce nappe la cuillère, puis y remettre les boulettes.",
+      "raison": "purée et lait pour la purée retirés"
+    },
+    {
+      "id": "se-208-kottbullar-kokt-potatis",
+      "etape": 6,
+      "avant": "Servir les boulettes de viande avec pommes de terre bouillies bien chaudes avec la sauce, la purée et une cuillerée de confiture d’airelles, éventuellement des concombres au vinaigre (pressgurka).",
+      "apres": "Servir les boulettes de viande avec pommes de terre bouillies bien chaudes avec la sauce, les pommes de terre persillées et une cuillerée de confiture d’airelles, éventuellement des concombres au vinaigre (pressgurka).",
+      "raison": "purée retirée"
+    },
+    {
+      "id": "se-224-artsoppa-vego",
+      "etape": 3,
+      "avant": "Mettre les pois dans une grande casserole avec 2 l d’eau froide, porter à ébullition et écumer soigneusement les peaux qui remontent; ajouter les oignons, le laurier et la viande, couvrir à moitié et cuire 1 h 15 à petits frémissements en remuant de temps en temps.",
+      "apres": "Mettre les pois dans une grande casserole avec 2 l d’eau froide, porter à ébullition et écumer soigneusement les peaux qui remontent; ajouter les oignons et le laurier, couvrir à moitié et cuire 1 h 15 à petits frémissements en remuant de temps en temps.",
+      "raison": "viande retirée (végétalien)"
+    },
+    {
+      "id": "se-224-artsoppa-vego",
+      "etape": 4,
+      "avant": "Retirer la viande, la couper en morceaux et la remettre dans la soupe; ajuster l’épaisseur avec un peu d’eau chaude, saler prudemment car la viande est déjà salée, et poivrer.",
+      "apres": "Ajuster l’épaisseur avec un peu d’eau chaude, saler prudemment car le bouillon est déjà salé, et poivrer.",
+      "raison": "viande retirée (végétalien)"
+    },
+    {
+      "id": "se-232-korv-stroganoff-kyckling",
+      "etape": 1,
+      "avant": "Retirer la peau de la saucisse et la couper en bâtonnets de 5 mm sur 5 cm, émincer l’oignon; mettre le riz à cuire dans 6 dl d’eau salée, 15 minutes à couvert. Préparer à part filets de poulet.",
+      "apres": "Émincer l’oignon; mettre le riz à cuire dans 6 dl d’eau salée, 15 minutes à couvert. Préparer à part filets de poulet.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "se-232-korv-stroganoff-kyckling",
+      "etape": 3,
+      "avant": "Faire fondre le beurre dans une sauteuse, y faire suer l’oignon 3 minutes, ajouter les lanières de saucisse et les dorer 5 minutes; incorporer le concentré de tomate et le faire revenir 1 minute en remuant.",
+      "apres": "Faire fondre le beurre dans une sauteuse, y faire suer l’oignon 3 minutes, ajouter les lanières de poulet et les dorer 5 minutes; incorporer le concentré de tomate et le faire revenir 1 minute en remuant.",
+      "raison": "saucisse retirée"
+    },
+    {
+      "id": "se-233-korv-stroganoff-vego",
+      "etape": 1,
+      "avant": "Retirer la peau de la saucisse et la couper en bâtonnets de 5 mm sur 5 cm, émincer l’oignon; mettre le riz à cuire dans 6 dl d’eau salée, 15 minutes à couvert. Préparer à part saucisses végétales.",
+      "apres": "Émincer l’oignon; mettre le riz à cuire dans 6 dl d’eau salée, 15 minutes à couvert. Préparer à part saucisses végétales.",
+      "raison": "falukorv retirée"
+    },
+    {
+      "id": "se-233-korv-stroganoff-vego",
+      "etape": 3,
+      "avant": "Faire fondre le beurre dans une sauteuse, y faire suer l’oignon 3 minutes, ajouter les lanières de saucisse et les dorer 5 minutes; incorporer le concentré de tomate et le faire revenir 1 minute en remuant.",
+      "apres": "Faire fondre le beurre dans une sauteuse, y faire suer l’oignon 3 minutes, ajouter les lanières de saucisse végétale et les dorer 3 minutes; incorporer le concentré de tomate et le faire revenir 1 minute en remuant.",
+      "raison": "falukorv retirée"
+    },
+    {
+      "id": "se-236-korv-stroganoff-kokosmjolk",
+      "etape": 4,
+      "avant": "Verser la crème, porter à frémissement et laisser mijoter 5 minutes jusqu’à ce que la sauce soit rose et nappante; poivrer et goûter avant de saler.",
+      "apres": "Verser le lait de coco, porter à frémissement et laisser mijoter 5 minutes jusqu’à ce que la sauce soit rose et nappante; poivrer et goûter avant de saler.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "se-238-korv-stroganoff-pasta",
+      "etape": 1,
+      "avant": "Retirer la peau de la saucisse et la couper en bâtonnets de 5 mm sur 5 cm, émincer l’oignon; mettre le riz à cuire dans 6 dl d’eau salée, 15 minutes à couvert. Préparer à part penne.",
+      "apres": "Retirer la peau de la saucisse et la couper en bâtonnets de 5 mm sur 5 cm, émincer l’oignon. Préparer à part penne.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "se-238-korv-stroganoff-pasta",
+      "etape": 6,
+      "avant": "Servir la saucisse Stroganoff avec des pâtes sur le riz bien chaud, avec des concombres au vinaigre ou une salade de chou à côté.",
+      "apres": "Servir la saucisse Stroganoff avec des pâtes bien chaude, avec des concombres au vinaigre ou une salade de chou à côté.",
+      "raison": "riz retiré"
+    },
+    {
+      "id": "se-239-korv-stroganoff-grillkorv",
+      "etape": 1,
+      "avant": "Retirer la peau de la saucisse et la couper en bâtonnets de 5 mm sur 5 cm, émincer l’oignon; mettre le riz à cuire dans 6 dl d’eau salée, 15 minutes à couvert. Préparer à part saucisses fumées de porc (grillkorv).",
+      "apres": "Émincer l’oignon; mettre le riz à cuire dans 6 dl d’eau salée, 15 minutes à couvert. Préparer à part saucisses fumées de porc (grillkorv).",
+      "raison": "falukorv retirée"
+    },
+    {
+      "id": "se-239-korv-stroganoff-grillkorv",
+      "etape": 3,
+      "avant": "Faire fondre le beurre dans une sauteuse, y faire suer l’oignon 3 minutes, ajouter les lanières de saucisse et les dorer 5 minutes; incorporer le concentré de tomate et le faire revenir 1 minute en remuant.",
+      "apres": "Faire fondre le beurre dans une sauteuse, y faire suer l’oignon 3 minutes, ajouter les rondelles de saucisse grillées et les dorer 2 minutes; incorporer le concentré de tomate et le faire revenir 1 minute en remuant.",
+      "raison": "falukorv retirée"
+    },
+    {
+      "id": "se-240-korv-stroganoff-latt",
+      "etape": 4,
+      "avant": "Verser la crème, porter à frémissement et laisser mijoter 5 minutes jusqu’à ce que la sauce soit rose et nappante; poivrer et goûter avant de saler.",
+      "apres": "Verser le fromage frais délayé dans le lait et chauffer doucement 5 minutes sans faire bouillir jusqu’à ce que la sauce soit rose et nappante; poivrer et goûter avant de saler.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "se-257-raggmunk-rokt-lax",
+      "etape": 2,
+      "avant": "Poêler les tranches de lard à sec 4 minutes par face jusqu’à ce qu’elles soient croustillantes et les garder au chaud; mélanger aussitôt les pommes de terre râpées à la pâte, chauffer une noix de beurre dans la poêle avec un peu de graisse rendue, y verser des petites louches de mélange en les étalant finement et cuire 3 minutes par face à feu moyen jusqu’à ce que les galettes soient dorées et croustillantes.",
+      "apres": "Mélanger les pommes de terre râpées à la pâte, chauffer une noix de beurre dans la poêle, y verser des petites louches de mélange en les étalant finement et cuire 3 minutes par face à feu moyen jusqu’à ce que les galettes soient dorées et croustillantes.",
+      "raison": "lard retiré"
+    },
+    {
+      "id": "se-257-raggmunk-rokt-lax",
+      "etape": 6,
+      "avant": "Servir les galettes de pommes de terre au lard remplacé par du saumon fumé bien chaudes, avec une généreuse cuillerée de confiture d’airelles.",
+      "apres": "Servir les galettes de pommes de terre au saumon fumé bien chaudes, avec une généreuse cuillerée de crème fraîche.",
+      "raison": "lard et confiture d’airelles retirés"
+    },
+    {
+      "id": "se-258-raggmunk-svamp",
+      "etape": 2,
+      "avant": "Poêler les tranches de lard à sec 4 minutes par face jusqu’à ce qu’elles soient croustillantes et les garder au chaud; mélanger aussitôt les pommes de terre râpées à la pâte, chauffer une noix de beurre dans la poêle avec un peu de graisse rendue, y verser des petites louches de mélange en les étalant finement et cuire 3 minutes par face à feu moyen jusqu’à ce que les galettes soient dorées et croustillantes.",
+      "apres": "Mélanger les pommes de terre râpées à la pâte, chauffer une noix de beurre dans la poêle, y verser des petites louches de mélange en les étalant finement et cuire 3 minutes par face à feu moyen jusqu’à ce que les galettes soient dorées et croustillantes.",
+      "raison": "lard retiré (végétarien)"
+    },
+    {
+      "id": "se-258-raggmunk-svamp",
+      "etape": 6,
+      "avant": "Servir les galettes de pommes de terre au lard remplacé par des champignons (végétariennes) bien chaudes, avec une généreuse cuillerée de confiture d’airelles.",
+      "apres": "Servir les galettes de pommes de terre aux champignons bien chaudes, avec une généreuse cuillerée de confiture d’airelles.",
+      "raison": "mention du lard (végétarien)"
+    },
+    {
+      "id": "se-264-kroppkakor-oland",
+      "etape": 1,
+      "avant": "Passer les pommes de terre cuites et refroidies au presse-purée, y mêler l’œuf, la farine et 1 c. à café de sel pour obtenir une pâte souple qui ne colle pas. Préparer à part pommes de terre crues râpées et pressées, lard fumé de porc, oignon jaune.",
+      "apres": "Mêler aux pommes de terre crues râpées et pressées l’œuf, la farine et 1 c. à café de sel pour obtenir une pâte souple qui ne colle pas. Préparer à part lard fumé de porc, oignon jaune.",
+      "raison": "pommes de terre cuites retirées"
+    },
+    {
+      "id": "se-270-kroppkakor-fisk",
+      "etape": 6,
+      "avant": "Servir les boulettes de pommes de terre farcies au saumon bien chaudes, arrosées de beurre fondu, avec la confiture d’airelles.",
+      "apres": "Servir les boulettes de pommes de terre farcies au saumon bien chaudes, arrosées de beurre fondu.",
+      "raison": "confiture d’airelles retirée"
+    },
+    {
+      "id": "se-272-ugnspannkaka-naturell",
+      "etape": 6,
+      "avant": "Couper la crêpe au four nature à la confiture de fraises en grands carrés et la servir chaude avec la confiture d’airelles et une salade de chou râpé.",
+      "apres": "Couper la crêpe au four nature à la confiture de fraises en grands carrés et la servir chaude avec la confiture de fraises et une salade de chou râpé.",
+      "raison": "confiture d’airelles retirée"
+    },
+    {
+      "id": "se-280-ugnspannkaka-blabar",
+      "etape": 6,
+      "avant": "Couper la crêpe au four aux myrtilles en grands carrés et la servir chaude avec la confiture d’airelles et une salade de chou râpé.",
+      "apres": "Couper la crêpe au four aux myrtilles en grands carrés et la servir chaude avec une salade de chou râpé.",
+      "raison": "confiture d’airelles retirée"
+    },
+    {
+      "id": "se-296-sill-och-potatis-matjes",
+      "etape": 1,
+      "avant": "Égoutter les filets de harengs et les couper en morceaux de 2 cm; brosser les pommes de terre nouvelles sans les peler. Préparer à part filets de hareng matjes, beurre noisette, œufs durs.",
+      "apres": "Égoutter les filets de hareng matjes; brosser les pommes de terre nouvelles sans les peler. Préparer à part beurre noisette, œufs durs.",
+      "raison": "harengs marinés retirés"
+    },
+    {
+      "id": "se-296-sill-och-potatis-matjes",
+      "etape": 3,
+      "avant": "Préparer la sauce ou la garniture de la version choisie, y mélanger délicatement les morceaux de hareng et laisser reposer au froid pendant la cuisson des pommes de terre.",
+      "apres": "Préparer la sauce ou la garniture de la version choisie et laisser reposer les filets de matjes au froid pendant la cuisson des pommes de terre.",
+      "raison": "harengs marinés retirés"
+    },
+    {
+      "id": "se-296-sill-och-potatis-matjes",
+      "etape": 6,
+      "avant": "Servir le hareng mariné et pommes de terre au matjes avec les pommes de terre chaudes, la crème aigre à la ciboulette et le pain croustillant de seigle.",
+      "apres": "Servir le hareng matjes et pommes de terre avec les pommes de terre chaudes, la crème aigre à la ciboulette et le pain croustillant de seigle.",
+      "raison": "hareng mariné retiré"
+    },
+    {
+      "id": "se-330-pastasallad-dillsas",
+      "etape": 4,
+      "avant": "Fouetter l’huile d’olive, le vinaigre, le sel et le poivre, verser sur les pâtes froides, ajouter les légumes et mélanger délicatement.",
+      "apres": "Fouetter la crème fraîche, l’aneth ciselé, la moutarde, le vinaigre, le sel et le poivre, verser sur les pâtes froides, ajouter les légumes et mélanger délicatement.",
+      "raison": "huile d’olive retirée"
+    },
+    {
+      "id": "se-342-kaldolmar-vego",
+      "etape": 3,
+      "avant": "Mélanger la viande, le riz, le lait, l’œuf, l’oignon râpé, le sel et le poivre; déposer une cuillerée de farce sur chaque feuille, rabattre les côtés et rouler serré; dorer les rouleaux au beurre dans une poêle, côté soudure dessous, puis les ranger dans un plat à four.",
+      "apres": "Mélanger les lentilles aux champignons, le riz, le lait, l’œuf, l’oignon râpé, le sel et le poivre; déposer une cuillerée de farce sur chaque feuille, rabattre les côtés et rouler serré; dorer les rouleaux au beurre dans une poêle, côté soudure dessous, puis les ranger dans un plat à four.",
+      "raison": "viande retirée (végétarien)"
+    },
+    {
+      "id": "se-351-polsa-not",
+      "etape": 1,
+      "avant": "Parer le cœur de bœuf, couper viande et cœur en gros morceaux, hacher les oignons, rincer l’orge. Préparer à part paleron de bœuf.",
+      "apres": "Couper l’épaule de porc et le paleron de bœuf en gros morceaux, hacher les oignons, rincer l’orge.",
+      "raison": "cœur de bœuf retiré"
+    },
+    {
+      "id": "se-352-polsa-flask",
+      "etape": 1,
+      "avant": "Parer le cœur de bœuf, couper viande et cœur en gros morceaux, hacher les oignons, rincer l’orge. Préparer à part échine de porc.",
+      "apres": "Couper l’épaule et l’échine de porc en gros morceaux, hacher les oignons, rincer l’orge.",
+      "raison": "cœur de bœuf retiré"
+    },
+    {
+      "id": "se-355-polsa-havregryn",
+      "etape": 1,
+      "avant": "Parer le cœur de bœuf, couper viande et cœur en gros morceaux, hacher les oignons, rincer l’orge. Préparer à part gruau d’avoine.",
+      "apres": "Parer le cœur de bœuf, couper viande et cœur en gros morceaux, hacher les oignons. Préparer à part gruau d’avoine.",
+      "raison": "orge retiré"
+    },
+    {
+      "id": "se-355-polsa-havregryn",
+      "etape": 3,
+      "avant": "Couvrir les viandes d’eau froide, porter à ébullition en écumant, ajouter le poivre de la Jamaïque, le laurier et le sel et laisser frémir 1 h 30; retirer les viandes, filtrer le bouillon, cuire l’orge dedans 30 minutes avec les oignons.",
+      "apres": "Couvrir les viandes d’eau froide, porter à ébullition en écumant, ajouter le poivre de la Jamaïque, le laurier et le sel et laisser frémir 1 h 30; retirer les viandes, filtrer le bouillon, y cuire les oignons 30 minutes.",
+      "raison": "orge retiré"
+    },
+    {
+      "id": "se-355-polsa-havregryn",
+      "etape": 4,
+      "avant": "Hacher grossièrement les viandes au couteau ou au hachoir, les remettre dans l’orge avec la marjolaine et le poivre noir, et laisser mijoter 15 minutes jusqu’à une consistance de hachis épais; pendant ce temps, cuire les pommes de terre et faire les œufs au plat au beurre.",
+      "apres": "Hacher grossièrement les viandes au couteau ou au hachoir, les remettre dans le bouillon avec la marjolaine et le poivre noir, et laisser mijoter 15 minutes jusqu’à une consistance de hachis épais; pendant ce temps, cuire les pommes de terre et faire les œufs au plat au beurre.",
+      "raison": "orge retiré"
+    },
+    {
+      "id": "se-359-polsa-vego",
+      "etape": 1,
+      "avant": "Parer le cœur de bœuf, couper viande et cœur en gros morceaux, hacher les oignons, rincer l’orge. Préparer à part lentilles vertes, champignons de Paris, bouillon de légumes.",
+      "apres": "Hacher les oignons, rincer l’orge. Préparer à part lentilles vertes, champignons de Paris, bouillon de légumes.",
+      "raison": "viandes retirées (végétarien)"
+    },
+    {
+      "id": "se-359-polsa-vego",
+      "etape": 3,
+      "avant": "Couvrir les viandes d’eau froide, porter à ébullition en écumant, ajouter le poivre de la Jamaïque, le laurier et le sel et laisser frémir 1 h 30; retirer les viandes, filtrer le bouillon, cuire l’orge dedans 30 minutes avec les oignons.",
+      "apres": "Porter le bouillon de légumes à ébullition, ajouter le poivre de la Jamaïque, le laurier et le sel, y cuire les lentilles 20 minutes, les retirer, puis cuire l’orge dedans 30 minutes avec les oignons.",
+      "raison": "viandes et eau retirées (végétarien)"
+    },
+    {
+      "id": "se-359-polsa-vego",
+      "etape": 4,
+      "avant": "Hacher grossièrement les viandes au couteau ou au hachoir, les remettre dans l’orge avec la marjolaine et le poivre noir, et laisser mijoter 15 minutes jusqu’à une consistance de hachis épais; pendant ce temps, cuire les pommes de terre et faire les œufs au plat au beurre.",
+      "apres": "Hacher grossièrement les lentilles et les champignons poêlés au couteau, les mettre dans l’orge avec la marjolaine et le poivre noir, et laisser mijoter 15 minutes jusqu’à une consistance de hachis épais; pendant ce temps, cuire les pommes de terre et faire les œufs au plat au beurre.",
+      "raison": "viandes retirées (végétarien)"
+    },
+    {
+      "id": "se-363-blodpudding-rarorda-lingon",
+      "etape": 6,
+      "avant": "Servir le boudin noir suédois aux airelles fraîches aussitôt, avec les pommes de terre et la confiture d’airelles bien froide à côté.",
+      "apres": "Servir le boudin noir suédois aux airelles fraîches aussitôt, avec les pommes de terre et les airelles écrasées au sucre bien froides à côté.",
+      "raison": "confiture d’airelles retirée"
+    },
+    {
+      "id": "se-379-stekt-stromming-kokt-potatis",
+      "etape": 3,
+      "avant": "Cuire les pommes de terre 20 minutes dans l’eau salée, les égoutter et les écraser avec le beurre doux et le lait chaud en une purée lisse; la garder au chaud à couvert.",
+      "apres": "Cuire les pommes de terre nouvelles 15 minutes dans l’eau salée avec quelques brins d’aneth, les égoutter et les garder au chaud à couvert.",
+      "raison": "pommes de terre farineuses, lait et beurre doux (purée) retirés"
+    },
+    {
+      "id": "se-379-stekt-stromming-kokt-potatis",
+      "etape": 6,
+      "avant": "Servir les harengs de la Baltique poêlés aux pommes de terre bouillies bien chauds sur la purée, avec la confiture d’airelles et quelques rondelles de concombre au vinaigre si l’on en a.",
+      "apres": "Servir les harengs de la Baltique poêlés aux pommes de terre bouillies bien chauds, avec les pommes de terre à l’aneth, la confiture d’airelles et quelques rondelles de concombre au vinaigre si l’on en a.",
+      "raison": "purée retirée"
+    },
+    {
+      "id": "se-422-wallenbergare-kyckling",
+      "etape": 6,
+      "avant": "Dresser les biftecks de veau à la crème variante au poulet avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "apres": "Dresser les biftecks de poulet à la crème avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "se-423-wallenbergare-lax",
+      "etape": 1,
+      "avant": "Placer la viande et la crème au réfrigérateur jusqu’au dernier moment, éplucher les pommes de terre. Préparer filet de saumon sans peau, zeste de citron.",
+      "apres": "Placer le saumon et la crème au réfrigérateur jusqu’au dernier moment, éplucher les pommes de terre. Préparer zeste de citron.",
+      "raison": "viande retirée (pescétarien)"
+    },
+    {
+      "id": "se-423-wallenbergare-lax",
+      "etape": 3,
+      "avant": "Mélanger la viande avec le sel, ajouter les jaunes un à un puis la crème froide en filet en travaillant jusqu’à une farce lisse; former quatre larges galettes d’un bon centimètre, les passer dans la chapelure et les cuire 4 minutes par face à feu moyen-doux dans la moitié du beurre.",
+      "apres": "Mélanger le saumon haché avec le sel, ajouter les jaunes un à un puis la crème froide en filet en travaillant jusqu’à une farce lisse; former quatre larges galettes d’un bon centimètre, les passer dans la chapelure et les cuire 4 minutes par face à feu moyen-doux dans la moitié du beurre.",
+      "raison": "viande retirée (pescétarien)"
+    },
+    {
+      "id": "se-423-wallenbergare-lax",
+      "etape": 6,
+      "avant": "Dresser les biftecks de veau à la crème variante au saumon avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "apres": "Dresser les biftecks de saumon à la crème avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "se-424-wallenbergare-flask",
+      "etape": 6,
+      "avant": "Dresser les biftecks de veau à la crème variante au porc avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "apres": "Dresser les biftecks de porc à la crème avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "se-425-wallenbergare-kalkon",
+      "etape": 6,
+      "avant": "Dresser les biftecks de veau à la crème variante à la dinde avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "apres": "Dresser les biftecks de dinde à la crème avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "raison": "veau retiré"
+    },
+    {
+      "id": "se-428-wallenbergare-kokt-potatis",
+      "etape": 3,
+      "avant": "Cuire les pommes de terre 20 minutes à l’eau salée, les écraser avec le lait chaud et 20 g de beurre en purée lisse; cuire les petits pois 3 minutes à l’eau bouillante et faire fondre le reste du beurre.",
+      "apres": "Cuire les petits pois 3 minutes à l’eau bouillante et faire fondre le reste du beurre.",
+      "raison": "pommes de terre farineuses et lait (purée) retirés"
+    },
+    {
+      "id": "se-428-wallenbergare-kokt-potatis",
+      "etape": 6,
+      "avant": "Dresser les biftecks de veau à la crème avec pommes de terre vapeur avec la purée et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "apres": "Dresser les biftecks de veau à la crème avec les pommes de terre vapeur et les petits pois, arrosés de beurre fondu, à la suédoise.",
+      "raison": "purée retirée"
+    },
+    {
+      "id": "se-432-janssons-frestelse-rokt-lax",
+      "etape": 3,
+      "avant": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des filets de sprats égouttés, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "apres": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des lanières de saumon fumé et de l’aneth ciselé, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "raison": "sprats retirés"
+    },
+    {
+      "id": "se-437-janssons-frestelse-skinka",
+      "etape": 3,
+      "avant": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des filets de sprats égouttés, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "apres": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des dés de jambon cuit, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "raison": "sprats retirés"
+    },
+    {
+      "id": "se-438-janssons-frestelse-utan-fisk",
+      "etape": 3,
+      "avant": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des filets de sprats égouttés, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "apres": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des câpres hachées, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "raison": "sprats retirés (végétarien)"
+    },
+    {
+      "id": "se-440-janssons-frestelse-sill",
+      "etape": 3,
+      "avant": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des filets de sprats égouttés, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "apres": "Étaler la moitié des pommes de terre dans le plat, couvrir des oignons et des morceaux de hareng mariné égouttés, poivrer puis recouvrir du reste des pommes de terre; verser la moitié du mélange crème et lait.",
+      "raison": "sprats retirés"
+    },
+    {
+      "id": "se-465-kycklinggryta-kokos",
+      "etape": 3,
+      "avant": "Faire dorer le poulet 6 minutes dans l’huile chaude d’une sauteuse, ajouter l’oignon et le faire fondre 3 minutes, puis verser le bouillon et la crème et laisser mijoter 10 minutes à petit feu.",
+      "apres": "Faire dorer le poulet 6 minutes dans l’huile chaude d’une sauteuse, ajouter l’oignon et le faire fondre 3 minutes, puis verser le bouillon et le lait de coco et laisser mijoter 10 minutes à petit feu.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "se-500-flaskfilegryta-kokos",
+      "etape": 3,
+      "avant": "Saisir les médaillons 1 minute par face dans le beurre très chaud, les réserver, faire fondre l’oignon dans la sauteuse puis ajouter le concentré de tomate, le bouillon et la crème et porter à frémissement.",
+      "apres": "Saisir les médaillons 1 minute par face dans le beurre très chaud, les réserver, faire fondre l’oignon dans la sauteuse puis ajouter le concentré de tomate, le bouillon et le lait de coco et porter à frémissement.",
+      "raison": "crème retirée"
+    },
+    {
+      "id": "se-503-dillkott-citron",
+      "etape": 3,
+      "avant": "Filtrer 6 dl de bouillon, faire un roux avec le beurre et la farine, mouiller peu à peu en fouettant, cuire 5 minutes, puis assaisonner avec le vinaigre et le sucre et ajouter les pluches d’aneth hachées ; remettre la viande dans la sauce. Cuire les pommes de terre épluchées 20 minutes à l’eau salée.",
+      "apres": "Filtrer 6 dl de bouillon, faire un roux avec le beurre et la farine, mouiller peu à peu en fouettant, cuire 5 minutes, puis assaisonner avec le jus du citron et le sucre et ajouter les pluches d’aneth hachées ; remettre la viande dans la sauce. Cuire les pommes de terre épluchées 20 minutes à l’eau salée.",
+      "raison": "vinaigre retiré"
+    },
+    {
+      "id": "se-528-fisksoppa-kokos",
+      "etape": 4,
+      "avant": "Verser la crème liquide, porter à frémissement puis déposer le poisson et le pocher 4 minutes à feu doux sans remuer pour garder les morceaux entiers.",
+      "apres": "Verser le lait de coco, porter à frémissement puis déposer le poisson et le pocher 4 minutes à feu doux sans remuer pour garder les morceaux entiers.",
+      "raison": "crème liquide retirée"
+    },
+    {
+      "id": "se-558-renskav-farska-lingon",
+      "etape": 6,
+      "avant": "Servir l’émincé de renne aux airelles fraîches avec les pommes de terre et une bonne cuillerée de confiture d’airelles.",
+      "apres": "Servir l’émincé de renne aux airelles fraîches avec les pommes de terre et une bonne cuillerée d’airelles écrasées au sucre.",
+      "raison": "confiture d’airelles retirée"
+    },
+    {
+      "id": "se-592-sjomansbiff-utan-alkohol",
+      "etape": 4,
+      "avant": "Déglacer la poêle avec la bière et le bouillon de bœuf, verser sur les couches et cuire 1 h 15 au four à couvert jusqu’à ce que viande et pommes de terre soient tendres.",
+      "apres": "Déglacer la poêle avec le bouillon de bœuf et la sauce soja, verser sur les couches et cuire 1 h 15 au four à couvert jusqu’à ce que viande et pommes de terre soient tendres.",
+      "raison": "bière retirée"
+    },
+    {
+      "id": "se-596-sjomansbiff-purjolok",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C. Aplatir légèrement les tranches de bœuf, éplucher les pommes de terre et les couper en rondelles épaisses, émincer les oignons et préparer poireaux.",
+      "apres": "Préchauffer le four à 175 °C. Aplatir légèrement les tranches de bœuf, éplucher les pommes de terre et les couper en rondelles épaisses, émincer les poireaux.",
+      "raison": "oignons retirés"
+    },
+    {
+      "id": "se-596-sjomansbiff-purjolok",
+      "etape": 3,
+      "avant": "Saisir les tranches de bœuf dans la moitié du beurre 1 minute par face, puis dorer les oignons dans le reste. Monter en couches dans une cocotte : pommes de terre, bœuf, oignons, en salant et poivrant chaque couche et en finissant par les pommes de terre ; glisser le laurier.",
+      "apres": "Saisir les tranches de bœuf dans la moitié du beurre 1 minute par face, puis faire revenir doucement les poireaux 5 minutes dans le reste. Monter en couches dans une cocotte : pommes de terre, bœuf, poireaux, en salant et poivrant chaque couche et en finissant par les pommes de terre ; glisser le laurier.",
+      "raison": "oignons retirés"
+    },
+    {
+      "id": "se-626-sockerkaka-apelsin",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C, beurrer le moule à kouglof et le chemiser de chapelure. Faire fondre le beurre avec le lait et préparer orange non traitée, jus d’orange.",
+      "apres": "Préchauffer le four à 175 °C, beurrer le moule à kouglof et le chemiser de chapelure. Faire fondre le beurre avec le jus d’orange et préparer orange non traitée.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-626-sockerkaka-apelsin",
+      "etape": 3,
+      "avant": "Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse et triple de volume, incorporer la farine mêlée à la levure en alternant avec le beurre fondu au lait, sans trop travailler.",
+      "apres": "Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse et triple de volume, incorporer la farine mêlée à la levure en alternant avec le beurre fondu au jus d’orange, sans trop travailler.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-626-sockerkaka-apelsin",
+      "etape": 6,
+      "avant": "Servir le gâteau de Savoie suédois à l’orange en tranches épaisses, avec un café ou un verre de lait.",
+      "apres": "Servir le gâteau de Savoie suédois à l’orange en tranches épaisses, avec un café.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-629-sockerkaka-kaffe",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C, beurrer le moule à kouglof et le chemiser de chapelure. Faire fondre le beurre avec le lait et préparer café fort refroidi.",
+      "apres": "Préchauffer le four à 175 °C, beurrer le moule à kouglof et le chemiser de chapelure. Faire fondre le beurre, le laisser tiédir et préparer café fort refroidi.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-629-sockerkaka-kaffe",
+      "etape": 3,
+      "avant": "Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse et triple de volume, incorporer la farine mêlée à la levure en alternant avec le beurre fondu au lait, sans trop travailler.",
+      "apres": "Fouetter les œufs et le sucre 5 minutes jusqu’à ce que le mélange blanchisse et triple de volume, incorporer la farine mêlée à la levure en alternant avec le beurre fondu au café, sans trop travailler.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-629-sockerkaka-kaffe",
+      "etape": 6,
+      "avant": "Servir le gâteau de Savoie suédois au café en tranches épaisses, avec un café ou un verre de lait.",
+      "apres": "Servir le gâteau de Savoie suédois au café en tranches épaisses, avec un café.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-645-chokladbollar-apelsin",
+      "etape": 1,
+      "avant": "Travailler à la fourchette le beurre mou avec le sucre, le sucre vanillé et le cacao, puis ajouter les flocons d’avoine et le café froid. Préparer zeste d’orange, jus d’orange, sucre glace.",
+      "apres": "Travailler à la fourchette le beurre mou avec le sucre, le sucre vanillé et le cacao, puis ajouter les flocons d’avoine et le jus d’orange. Préparer zeste d’orange, sucre glace.",
+      "raison": "café froid retiré"
+    },
+    {
+      "id": "se-645-chokladbollar-apelsin",
+      "etape": 6,
+      "avant": "Servir les boules au chocolat à l’orange bien fraîches, deux par personne, avec un café ou un verre de lait.",
+      "apres": "Servir les boules au chocolat à l’orange bien fraîches, deux par personne, avec un verre de lait.",
+      "raison": "café retiré"
+    },
+    {
+      "id": "se-649-chokladbollar-vanilj",
+      "etape": 1,
+      "avant": "Travailler à la fourchette le beurre mou avec le sucre, le sucre vanillé et le cacao, puis ajouter les flocons d’avoine et le café froid. Préparer gousse de vanille, lait entier.",
+      "apres": "Travailler à la fourchette le beurre mou avec le sucre, le sucre vanillé et le cacao, puis ajouter les flocons d’avoine et le lait entier. Préparer gousse de vanille.",
+      "raison": "café froid retiré"
+    },
+    {
+      "id": "se-649-chokladbollar-vanilj",
+      "etape": 6,
+      "avant": "Servir les boules au chocolat à la vanille bien fraîches, deux par personne, avec un café ou un verre de lait.",
+      "apres": "Servir les boules au chocolat à la vanille bien fraîches, deux par personne, avec un verre de lait.",
+      "raison": "café retiré"
+    },
+    {
+      "id": "se-653-varm-macka-tomat-mozzarella",
+      "etape": 3,
+      "avant": "Répartir la garniture sur les tranches jusqu’aux bords, couvrir de fromage râpé puis saupoudrer d’origan et de poivre.",
+      "apres": "Répartir la garniture sur les tranches jusqu’aux bords, puis saupoudrer d’origan et de poivre.",
+      "raison": "fromage râpé retiré"
+    },
+    {
+      "id": "se-672-rulltarta-drommtarta",
+      "etape": 1,
+      "avant": "Préchauffer le four à 250 °C et couvrir une plaque de papier cuisson. Fouetter les œufs et le sucre jusqu’à un mélange très mousseux, puis incorporer délicatement la farine, la fécule et la levure tamisées. Préparer la garniture : cacao en poudre non sucré, beurre doux, sucre glace, sucre vanillé, jaune d’œuf.",
+      "apres": "Préchauffer le four à 250 °C et couvrir une plaque de papier cuisson. Fouetter les œufs et le sucre jusqu’à un mélange très mousseux, puis incorporer délicatement le cacao, la fécule et la levure tamisés. Préparer la garniture : beurre doux, sucre glace, sucre vanillé, jaune d’œuf.",
+      "raison": "farine retirée"
+    },
+    {
+      "id": "se-683-karleksmums-apelsin",
+      "etape": 3,
+      "avant": "Étaler la pâte dans le plat et cuire 15 à 20 minutes, jusqu’à ce qu’une pique ressorte à peine humide; pendant ce temps, faire fondre le beurre du glaçage et y fouetter le sucre glace, le cacao et le café.",
+      "apres": "Étaler la pâte dans le plat et cuire 15 à 20 minutes, jusqu’à ce qu’une pique ressorte à peine humide; pendant ce temps, faire fondre le beurre du glaçage et y fouetter le sucre glace, le cacao et le jus de l’orange.",
+      "raison": "café retiré"
+    },
+    {
+      "id": "se-683-karleksmums-apelsin",
+      "etape": 6,
+      "avant": "Servir les carrés chocolat-coco à l’orange un par personne, avec un verre de lait froid ou un café.",
+      "apres": "Servir les carrés chocolat-coco à l’orange un par personne, avec un verre de lait froid.",
+      "raison": "café retiré"
+    },
+    {
+      "id": "se-705-kladdkaka-vit-choklad",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C, beurrer un moule à manqué de 22 cm et le saupoudrer de cacao. Faire fondre le beurre dans une casserole puis la retirer du feu. Préparer à part chocolat blanc.",
+      "apres": "Préchauffer le four à 175 °C, beurrer un moule à manqué de 22 cm et le saupoudrer de farine. Faire fondre le beurre dans une casserole puis la retirer du feu. Préparer à part chocolat blanc.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "se-705-kladdkaka-vit-choklad",
+      "etape": 3,
+      "avant": "Hors du feu, mélanger dans la casserole le sucre, le cacao, le sucre vanillé, le sel et la farine dans le beurre fondu, puis incorporer les œufs un à un sans fouetter : la pâte doit rester dense.",
+      "apres": "Hors du feu, mélanger dans la casserole le sucre, le sucre vanillé, le sel et la farine dans le beurre fondu, puis incorporer les œufs un à un sans fouetter : la pâte doit rester dense.",
+      "raison": "cacao retiré"
+    },
+    {
+      "id": "se-713-semlor-vanilj",
+      "etape": 4,
+      "avant": "Découper un chapeau sur chaque pain, retirer un peu de mie, l’écraser avec la pâte d’amandes râpée jusqu’à une farce souple et en garnir les pains; fouetter la crème bien ferme et la pocher en couronne.",
+      "apres": "Découper un chapeau sur chaque pain, retirer un peu de mie, l’écraser avec la crème pâtissière à la vanille jusqu’à une farce souple et en garnir les pains; fouetter la crème bien ferme et la pocher en couronne.",
+      "raison": "pâte d’amandes retirée"
+    },
+    {
+      "id": "se-716-semlor-hasselnot",
+      "etape": 4,
+      "avant": "Découper un chapeau sur chaque pain, retirer un peu de mie, l’écraser avec la pâte d’amandes râpée jusqu’à une farce souple et en garnir les pains; fouetter la crème bien ferme et la pocher en couronne.",
+      "apres": "Découper un chapeau sur chaque pain, retirer un peu de mie, l’écraser avec la pâte de noisettes jusqu’à une farce souple et en garnir les pains; fouetter la crème bien ferme et la pocher en couronne.",
+      "raison": "pâte d’amandes retirée"
+    },
+    {
+      "id": "se-722-ostkaka-halsingland",
+      "etape": 3,
+      "avant": "Hacher les amandes, battre les œufs avec la crème et le sucre, mélanger au caillé égoutté avec les amandes, verser dans un plat beurré et cuire environ 1 heure à 175 °C jusqu’à ce que le flan soit pris et doré.",
+      "apres": "Battre les œufs avec la crème et le sucre, mélanger au caillé égoutté avec la cannelle, verser dans un plat beurré et cuire environ 1 heure à 175 °C jusqu’à ce que le flan soit pris et doré.",
+      "raison": "amandes retirées"
+    },
+    {
+      "id": "se-725-ostkaka-keso",
+      "etape": 1,
+      "avant": "Tiédir le lait entier à 37 °C, y fouetter la farine et la présure, laisser prendre 30 minutes sans bouger puis trancher le caillé et l’égoutter 15 minutes dans une passoire; si la recette utilise du fromage cottage, l’égoutter simplement. Préparer à part fromage cottage.",
+      "apres": "Égoutter le fromage cottage 15 minutes dans une passoire, puis le mixer brièvement avec la farine.",
+      "raison": "lait et présure retirés"
+    },
+    {
+      "id": "se-725-ostkaka-keso",
+      "etape": 3,
+      "avant": "Hacher les amandes, battre les œufs avec la crème et le sucre, mélanger au caillé égoutté avec les amandes, verser dans un plat beurré et cuire environ 1 heure à 175 °C jusqu’à ce que le flan soit pris et doré.",
+      "apres": "Hacher les amandes, battre les œufs avec la crème et le sucre, mélanger au fromage cottage égoutté avec les amandes, verser dans un plat beurré et cuire environ 1 heure à 175 °C jusqu’à ce que le flan soit pris et doré.",
+      "raison": "caillé à la présure retiré"
+    },
+    {
+      "id": "se-774-toscakaka-hasselnot",
+      "etape": 3,
+      "avant": "Verser la pâte dans le moule et cuire 20 minutes. Pendant ce temps, porter à frémissement dans une casserole le beurre, le sucre et la crème du nappage, puis ajouter les amandes et cuire 2 minutes.",
+      "apres": "Verser la pâte dans le moule et cuire 20 minutes. Pendant ce temps, porter à frémissement dans une casserole le beurre, le sucre et la crème du nappage, puis ajouter les noisettes et cuire 3 minutes.",
+      "raison": "amandes effilées retirées"
+    },
+    {
+      "id": "se-775-toscakaka-apelsin",
+      "etape": 1,
+      "avant": "Préchauffer le four à 175 °C et beurrer un moule à manqué de 24 cm. Fouetter les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter le beurre fondu tiède, le lait puis la farine mêlée à la levure. Préparer à part zeste d’orange, jus d’orange.",
+      "apres": "Préchauffer le four à 175 °C et beurrer un moule à manqué de 24 cm. Fouetter les œufs et le sucre jusqu’à ce qu’ils blanchissent, ajouter le beurre fondu tiède, le jus d’orange, le zeste puis la farine mêlée à la levure.",
+      "raison": "lait retiré"
+    },
+    {
+      "id": "se-779-toscakaka-pekannot",
+      "etape": 3,
+      "avant": "Verser la pâte dans le moule et cuire 20 minutes. Pendant ce temps, porter à frémissement dans une casserole le beurre, le sucre et la crème du nappage, puis ajouter les amandes et cuire 2 minutes.",
+      "apres": "Verser la pâte dans le moule et cuire 20 minutes. Pendant ce temps, porter à frémissement dans une casserole le beurre, le sucre et la crème du nappage, puis ajouter les noix de pécan et cuire 2 minutes.",
+      "raison": "amandes effilées retirées"
+    }
+  ],
+  "inchanges": [
+    {
+      "id": "se-221-artsoppa-flasklagg",
+      "raison": "« la viande » désigne le jarret de porc demi-sel, toujours présent"
+    },
+    {
+      "id": "se-222-artsoppa-rokt-flask",
+      "raison": "« la viande » désigne le lard fumé, toujours présent"
+    },
+    {
+      "id": "se-228-artsoppa-rokt-skinka",
+      "raison": "« la viande » désigne le jambon fumé, toujours présent"
+    },
+    {
+      "id": "se-459-fiskgratang-lax",
+      "raison": "« les filets de poisson » désignent le saumon, toujours présent"
+    },
+    {
+      "id": "se-690-karleksmums-stark-kaffe",
+      "raison": "« le café » du glaçage désigne l’espresso et le café soluble ajoutés"
+    }
+  ],
+  "relecture": {
+    "modifiees": 1,
+    "ajoutees": 0,
+    "retirees": 0,
+    "note": "se-004 étape 1 : les flocons de seigle remplacent les flocons d’avoine dans la casserole (sinon aucune étape ne les mettait à cuire). Les 116 autres corrections et les 5 fiches inchangées ont été vérifiées sans autre changement."
+  }
+}
