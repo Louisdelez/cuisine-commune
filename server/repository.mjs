@@ -348,6 +348,9 @@ export class PostgresRepository {
           VALUES ($1, $2, $3)
         `, [deletionId, userId, emailHash])
       }
+      await client.query("DELETE FROM cuisine.social_likes WHERE target IN (SELECT 'post:' || id::text FROM cuisine.posts WHERE user_id = $1)", [userId])
+      await client.query("DELETE FROM cuisine.social_comments WHERE target IN (SELECT 'post:' || id::text FROM cuisine.posts WHERE user_id = $1)", [userId])
+      await client.query("DELETE FROM cuisine.social_follows WHERE target = 'user:' || $1::text", [userId])
       const deleted = await client.query('DELETE FROM cuisine.users WHERE id = $1', [userId])
       await client.query('COMMIT')
       return { deleted: Boolean(deleted.rowCount), photoFiles: files.rows.map((row) => row.photo_file) }
@@ -429,11 +432,11 @@ export class PostgresRepository {
     return result.rows[0] ?? null
   }
 
-  async listPosts(before, limit) {
+  async listPosts(before, limit, authorId = null) {
     const result = await this.pool.query(`
-      SELECT * FROM cuisine.posts WHERE created_at < $1
+      SELECT * FROM cuisine.posts WHERE created_at < $1 AND ($3::uuid IS NULL OR user_id = $3::uuid)
       ORDER BY created_at DESC, id DESC LIMIT $2
-    `, [before, limit + 1])
+    `, [before, limit + 1, authorId])
     return { rows: result.rows.slice(0, limit), hasMore: result.rows.length > limit }
   }
 
@@ -469,12 +472,143 @@ export class PostgresRepository {
 
   async deletePost(postId, userId) {
     const result = await this.pool.query('DELETE FROM cuisine.posts WHERE id = $1 AND user_id = $2 RETURNING *', [postId, userId])
+    if (result.rows[0]) {
+      await this.pool.query('DELETE FROM cuisine.social_likes WHERE target = $1', [`post:${postId}`])
+      await this.pool.query('DELETE FROM cuisine.social_comments WHERE target = $1', [`post:${postId}`])
+    }
     return result.rows[0] ?? null
   }
 
   async postForPhoto(photoFile) {
     const result = await this.pool.query('SELECT * FROM cuisine.posts WHERE photo_file = $1', [photoFile])
     return result.rows[0] ?? null
+  }
+
+  async userSummary(userId) {
+    const result = await this.pool.query('SELECT id, name FROM cuisine.users WHERE id = $1', [userId])
+    return result.rows[0] ?? null
+  }
+
+  async postById(postId) {
+    const result = await this.pool.query('SELECT * FROM cuisine.posts WHERE id = $1', [postId])
+    return result.rows[0] ?? null
+  }
+
+  async countPosts(userId) {
+    const result = await this.pool.query('SELECT count(*)::integer AS total FROM cuisine.posts WHERE user_id = $1', [userId])
+    return result.rows[0].total
+  }
+
+  async setLike(target, userId, liked) {
+    if (liked) await this.pool.query('INSERT INTO cuisine.social_likes(target, user_id) VALUES ($1, $2) ON CONFLICT DO NOTHING', [target, userId])
+    else await this.pool.query('DELETE FROM cuisine.social_likes WHERE target = $1 AND user_id = $2', [target, userId])
+    return (await this.engagement([target], userId))[target]
+  }
+
+  async engagement(targets, viewerId) {
+    const summary = Object.fromEntries(targets.map((target) => [target, { likes: 0, comments: 0, liked: false, likedBy: null }]))
+    if (!targets.length) return summary
+    const likes = await this.pool.query(`
+      SELECT target, count(*)::integer AS total, bool_or(user_id = $2::uuid) AS liked
+      FROM cuisine.social_likes WHERE target = ANY($1) GROUP BY target
+    `, [targets, viewerId ?? null])
+    for (const row of likes.rows) Object.assign(summary[row.target], { likes: row.total, liked: Boolean(row.liked) })
+    const comments = await this.pool.query(`
+      SELECT target, count(*)::integer AS total FROM cuisine.social_comments WHERE target = ANY($1) GROUP BY target
+    `, [targets])
+    for (const row of comments.rows) summary[row.target].comments = row.total
+    const likedBy = await this.pool.query(`
+      SELECT DISTINCT ON (l.target) l.target, u.name
+      FROM cuisine.social_likes l JOIN cuisine.users u ON u.id = l.user_id
+      WHERE l.target = ANY($1) AND ($2::uuid IS NULL OR l.user_id <> $2::uuid)
+      ORDER BY l.target, l.created_at DESC
+    `, [targets, viewerId ?? null])
+    for (const row of likedBy.rows) summary[row.target].likedBy = row.name
+    return summary
+  }
+
+  async listComments(target, before, limit) {
+    const result = await this.pool.query(`
+      SELECT * FROM cuisine.social_comments WHERE target = $1 AND created_at < $2
+      ORDER BY created_at DESC, id DESC LIMIT $3
+    `, [target, before, limit + 1])
+    return { rows: result.rows.slice(0, limit), hasMore: result.rows.length > limit }
+  }
+
+  async addComment(comment, maxPerTarget) {
+    const client = await this.pool.connect()
+    try {
+      await client.query('BEGIN')
+      await client.query("SELECT pg_advisory_xact_lock(hashtext('cuisine-comments:' || $1))", [comment.target])
+      const count = await client.query('SELECT count(*)::integer AS total FROM cuisine.social_comments WHERE target = $1', [comment.target])
+      if (count.rows[0].total >= maxPerTarget) throw new HttpError(429, 'Cette publication a atteint le nombre maximal de commentaires.')
+      const result = await client.query(`
+        INSERT INTO cuisine.social_comments(id, target, user_id, author_name, body, created_at)
+        VALUES ($1, $2, $3, $4, $5, $6) RETURNING *
+      `, [comment.id, comment.target, comment.userId, comment.authorName, comment.body, comment.createdAt])
+      await client.query('COMMIT')
+      return result.rows[0]
+    } catch (error) {
+      await client.query('ROLLBACK').catch(() => undefined)
+      throw error
+    } finally {
+      client.release()
+    }
+  }
+
+  async deleteComment(commentId, userId) {
+    const result = await this.pool.query(`
+      DELETE FROM cuisine.social_comments c
+      WHERE c.id = $1 AND (c.user_id = $2 OR EXISTS (
+        SELECT 1 FROM cuisine.posts p WHERE c.target = 'post:' || p.id::text AND p.user_id = $2
+      )) RETURNING *
+    `, [commentId, userId])
+    return result.rows[0] ?? null
+  }
+
+  async setFollow(followerId, target, following, maxFollowing) {
+    if (!following) {
+      await this.pool.query('DELETE FROM cuisine.social_follows WHERE follower_id = $1 AND target = $2', [followerId, target])
+      return
+    }
+    const count = await this.pool.query('SELECT count(*)::integer AS total FROM cuisine.social_follows WHERE follower_id = $1', [followerId])
+    if (count.rows[0].total >= maxFollowing) throw new HttpError(429, `Vous pouvez suivre au maximum ${maxFollowing} comptes.`)
+    await this.pool.query('INSERT INTO cuisine.social_follows(follower_id, target) VALUES ($1, $2) ON CONFLICT DO NOTHING', [followerId, target])
+  }
+
+  async listFollowing(followerId) {
+    const result = await this.pool.query('SELECT target FROM cuisine.social_follows WHERE follower_id = $1 ORDER BY created_at DESC', [followerId])
+    return result.rows.map((row) => row.target)
+  }
+
+  async followStats(target, userId) {
+    const followers = await this.pool.query('SELECT count(*)::integer AS total FROM cuisine.social_follows WHERE target = $1', [target])
+    const following = userId
+      ? await this.pool.query('SELECT count(*)::integer AS total FROM cuisine.social_follows WHERE follower_id = $1', [userId])
+      : { rows: [{ total: 0 }] }
+    return { followers: followers.rows[0].total, following: following.rows[0].total }
+  }
+
+  async activity(userId, limit) {
+    const result = await this.pool.query(`
+      SELECT * FROM (
+        SELECT 'like' AS type, l.user_id AS actor_id, u.name AS actor_name, p.id AS post_id, p.photo_file, NULL::text AS body, l.created_at
+        FROM cuisine.social_likes l
+        JOIN cuisine.posts p ON l.target = 'post:' || p.id::text
+        JOIN cuisine.users u ON u.id = l.user_id
+        WHERE p.user_id = $1 AND l.user_id <> $1
+        UNION ALL
+        SELECT 'comment', c.user_id, c.author_name, p.id, p.photo_file, c.body, c.created_at
+        FROM cuisine.social_comments c
+        JOIN cuisine.posts p ON c.target = 'post:' || p.id::text
+        WHERE p.user_id = $1 AND c.user_id <> $1
+        UNION ALL
+        SELECT 'follow', f.follower_id, u.name, NULL::uuid, NULL::text, NULL::text, f.created_at
+        FROM cuisine.social_follows f JOIN cuisine.users u ON u.id = f.follower_id
+        WHERE f.target = 'user:' || $1::text
+      ) items ORDER BY created_at DESC LIMIT $2
+    `, [userId, limit])
+    return result.rows
   }
 
   async pruneExpiredStories(now) {
@@ -547,6 +681,9 @@ export class MemoryRepository {
     this.imports = new Set()
     this.stories = new Map()
     this.posts = new Map()
+    this.likes = new Map()
+    this.comments = new Map()
+    this.follows = new Map()
     this.legacyImportSources = new Set()
     this.accountDeletions = new Map()
     this.queue = Promise.resolve()
@@ -686,7 +823,14 @@ export class MemoryRepository {
   async deleteUser(userId, { deletionId, emailHash } = {}) {
     const files = [...this.stories.values(), ...this.posts.values()].filter((entry) => entry.user_id === userId).map((entry) => entry.photo_file)
     for (const [id, story] of this.stories) if (story.user_id === userId) this.stories.delete(id)
-    for (const [id, post] of this.posts) if (post.user_id === userId) this.posts.delete(id)
+    for (const [id, post] of this.posts) {
+      if (post.user_id !== userId) continue
+      this.posts.delete(id)
+      this.dropTargetInteractions(`post:${id}`)
+    }
+    for (const [key, like] of this.likes) if (like.user_id === userId) this.likes.delete(key)
+    for (const [id, comment] of this.comments) if (comment.user_id === userId) this.comments.delete(id)
+    for (const [key, follow] of this.follows) if (follow.follower_id === userId || follow.target === `user:${userId}`) this.follows.delete(key)
     for (const [hash, session] of this.sessions) if (session.userId === userId) this.sessions.delete(hash)
     const user = this.users.get(userId)
     if (!user) return { deleted: false, photoFiles: [] }
@@ -736,8 +880,8 @@ export class MemoryRepository {
     return story ? structuredClone(story) : null
   }
 
-  async listPosts(before, limit) {
-    const rows = [...this.posts.values()].filter((post) => Date.parse(post.created_at) < Date.parse(before))
+  async listPosts(before, limit, authorId = null) {
+    const rows = [...this.posts.values()].filter((post) => Date.parse(post.created_at) < Date.parse(before) && (!authorId || post.user_id === authorId))
       .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at) || b.id.localeCompare(a.id))
     return { rows: structuredClone(rows.slice(0, limit)), hasMore: rows.length > limit }
   }
@@ -762,12 +906,112 @@ export class MemoryRepository {
     const post = this.posts.get(postId)
     if (!post || post.user_id !== userId) return null
     this.posts.delete(postId)
+    this.dropTargetInteractions(`post:${postId}`)
     return structuredClone(post)
   }
 
   async postForPhoto(photoFile) {
     const post = [...this.posts.values()].find((entry) => entry.photo_file === photoFile)
     return post ? structuredClone(post) : null
+  }
+
+  async userSummary(userId) {
+    const user = this.users.get(userId)
+    return user ? { id: user.id, name: user.name } : null
+  }
+
+  async postById(postId) {
+    const post = this.posts.get(postId)
+    return post ? structuredClone(post) : null
+  }
+
+  async countPosts(userId) {
+    return [...this.posts.values()].filter((post) => post.user_id === userId).length
+  }
+
+  async setLike(target, userId, liked) {
+    const key = `${target}|${userId}`
+    if (liked) { if (!this.likes.has(key)) this.likes.set(key, { target, user_id: userId, created_at: new Date().toISOString() }) }
+    else this.likes.delete(key)
+    return (await this.engagement([target], userId))[target]
+  }
+
+  async engagement(targets, viewerId) {
+    const summary = Object.fromEntries(targets.map((target) => [target, { likes: 0, comments: 0, liked: false, likedBy: null }]))
+    const likes = [...this.likes.values()].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))
+    for (const like of likes) {
+      const entry = summary[like.target]
+      if (!entry) continue
+      entry.likes += 1
+      if (like.user_id === viewerId) entry.liked = true
+      else if (!entry.likedBy) entry.likedBy = this.users.get(like.user_id)?.name ?? null
+    }
+    for (const comment of this.comments.values()) if (summary[comment.target]) summary[comment.target].comments += 1
+    return summary
+  }
+
+  async listComments(target, before, limit) {
+    const rows = [...this.comments.values()].filter((comment) => comment.target === target && Date.parse(comment.created_at) < Date.parse(before))
+      .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at) || b.id.localeCompare(a.id))
+    return { rows: structuredClone(rows.slice(0, limit)), hasMore: rows.length > limit }
+  }
+
+  async addComment(comment, maxPerTarget) {
+    return this.serialize(() => {
+      if ([...this.comments.values()].filter((entry) => entry.target === comment.target).length >= maxPerTarget) throw new HttpError(429, 'Cette publication a atteint le nombre maximal de commentaires.')
+      const row = { id: comment.id, target: comment.target, user_id: comment.userId, author_name: comment.authorName, body: comment.body, created_at: comment.createdAt }
+      this.comments.set(row.id, row)
+      return structuredClone(row)
+    })
+  }
+
+  async deleteComment(commentId, userId) {
+    const comment = this.comments.get(commentId)
+    if (!comment) return null
+    const post = comment.target.startsWith('post:') ? this.posts.get(comment.target.slice(5)) : null
+    if (comment.user_id !== userId && post?.user_id !== userId) return null
+    this.comments.delete(commentId)
+    return structuredClone(comment)
+  }
+
+  async setFollow(followerId, target, following, maxFollowing) {
+    const key = `${followerId}|${target}`
+    if (!following) { this.follows.delete(key); return }
+    if (this.follows.has(key)) return
+    if ([...this.follows.values()].filter((entry) => entry.follower_id === followerId).length >= maxFollowing) throw new HttpError(429, `Vous pouvez suivre au maximum ${maxFollowing} comptes.`)
+    this.follows.set(key, { follower_id: followerId, target, created_at: new Date().toISOString() })
+  }
+
+  async listFollowing(followerId) {
+    return [...this.follows.values()].filter((entry) => entry.follower_id === followerId)
+      .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at)).map((entry) => entry.target)
+  }
+
+  async followStats(target, userId) {
+    const all = [...this.follows.values()]
+    return { followers: all.filter((entry) => entry.target === target).length, following: userId ? all.filter((entry) => entry.follower_id === userId).length : 0 }
+  }
+
+  async activity(userId, limit) {
+    const own = new Map([...this.posts.values()].filter((post) => post.user_id === userId).map((post) => [`post:${post.id}`, post]))
+    const items = []
+    for (const like of this.likes.values()) {
+      const post = own.get(like.target)
+      if (post && like.user_id !== userId) items.push({ type: 'like', actor_id: like.user_id, actor_name: this.users.get(like.user_id)?.name ?? '', post_id: post.id, photo_file: post.photo_file, body: null, created_at: like.created_at })
+    }
+    for (const comment of this.comments.values()) {
+      const post = own.get(comment.target)
+      if (post && comment.user_id !== userId) items.push({ type: 'comment', actor_id: comment.user_id, actor_name: comment.author_name, post_id: post.id, photo_file: post.photo_file, body: comment.body, created_at: comment.created_at })
+    }
+    for (const follow of this.follows.values()) {
+      if (follow.target === `user:${userId}`) items.push({ type: 'follow', actor_id: follow.follower_id, actor_name: this.users.get(follow.follower_id)?.name ?? '', post_id: null, photo_file: null, body: null, created_at: follow.created_at })
+    }
+    return items.sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at)).slice(0, limit)
+  }
+
+  dropTargetInteractions(target) {
+    for (const [key, like] of this.likes) if (like.target === target) this.likes.delete(key)
+    for (const [id, comment] of this.comments) if (comment.target === target) this.comments.delete(id)
   }
 
   async pruneExpiredStories(now) {

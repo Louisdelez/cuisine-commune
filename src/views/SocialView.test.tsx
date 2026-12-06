@@ -126,4 +126,19 @@ describe('SocialView', () => {
     fireEvent.click(screen.getByRole('button', { name: /Supprimer votre publication/ }))
     expect(onDeletePost).toHaveBeenCalledWith(post)
   })
+
+  it('ouvre le profil d’un compte pays depuis une publication, avec compteurs, Suivre et grille', () => {
+    renderView()
+    const autoPost = screen.getAllByRole('article')[1]
+    const author = within(autoPost).getAllByRole('button').find((button) => button.className.includes('social-post__author'))!
+    fireEvent.click(author)
+    const layer = document.querySelector('[data-social-profile-layer]') as HTMLElement
+    expect(layer).not.toBeNull()
+    expect(within(layer).getByText('publications')).toBeInTheDocument()
+    expect(within(layer).getByText('800')).toBeInTheDocument()
+    expect(within(layer).getByRole('button', { name: 'Suivre' })).toBeInTheDocument()
+    expect(layer.querySelectorAll('.ig-grid__tile').length).toBeGreaterThan(0)
+    fireEvent.click(within(layer).getByRole('button', { name: 'Retour' }))
+    expect(document.querySelector('[data-social-profile-layer]')).toBeNull()
+  })
 })

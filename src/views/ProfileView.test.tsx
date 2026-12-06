@@ -33,6 +33,7 @@ describe('ProfileView', () => {
     const { rerender } = render(
       <ProfileView user={user} syncStatus="pending" pendingSyncCount={2} onPreferences={vi.fn()} onExit={vi.fn()} onDelete={vi.fn()} canInstall={false} onInstall={vi.fn()} onToast={vi.fn()} />,
     )
+    fireEvent.click(screen.getByRole('button', { name: 'Paramètres et activité' }))
 
     expect(screen.getByText('2 modifications à synchroniser')).toBeInTheDocument()
     expect(screen.queryByText('Synchronisé')).toBeNull()
@@ -48,6 +49,24 @@ describe('ProfileView', () => {
     expect(screen.getByText('Synchronisé')).toBeInTheDocument()
   })
 
+  it('affiche un profil façon réseau photo avec compteurs, boutons, onglets et menu des paramètres', () => {
+    render(
+      <ProfileView user={user} onPreferences={vi.fn()} onExit={vi.fn()} onDelete={vi.fn()} canInstall={false} onInstall={vi.fn()} onToast={vi.fn()} />,
+    )
+    expect(screen.getByText('publications')).toBeInTheDocument()
+    expect(screen.getByText(/^abonnés?$/)).toBeInTheDocument()
+    expect(screen.getByText(/^abonnements?$/)).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Modifier le profil' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Partager le profil' })).toBeInTheDocument()
+    expect(screen.getByRole('tab', { name: 'Publications' })).toHaveAttribute('aria-selected', 'true')
+    fireEvent.click(screen.getByRole('tab', { name: 'Enregistrements' }))
+    expect(screen.getByRole('tab', { name: 'Enregistrements' })).toHaveAttribute('aria-selected', 'true')
+    fireEvent.click(screen.getByRole('button', { name: 'Paramètres et activité' }))
+    expect(screen.getByRole('heading', { name: 'Paramètres et activité' })).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Retour au profil' }))
+    expect(screen.getByRole('button', { name: 'Modifier le profil' })).toBeInTheDocument()
+  })
+
   it('laisse le landmark main unique au conteneur de l’application', () => {
     render(
       <ProfileView user={user} onPreferences={vi.fn()} onExit={vi.fn()} onDelete={vi.fn()} canInstall={false} onInstall={vi.fn()} onToast={vi.fn()} />,
@@ -61,6 +80,7 @@ describe('ProfileView', () => {
     render(
       <ProfileView user={user} onPreferences={vi.fn()} onExit={vi.fn()} onDelete={onDelete} canInstall={false} onInstall={vi.fn()} onToast={vi.fn()} />,
     )
+    fireEvent.click(screen.getByRole('button', { name: 'Paramètres et activité' }))
 
     fireEvent.click(screen.getByRole('button', { name: 'Supprimer ce compte' }))
     const password = screen.getByLabelText('Mot de passe actuel')
@@ -88,6 +108,7 @@ describe('ProfileView', () => {
         onToast={vi.fn()}
       />,
     )
+    fireEvent.click(screen.getByRole('button', { name: 'Paramètres et activité' }))
 
     expect(document.querySelector('.profile-view select')).toBeNull()
 

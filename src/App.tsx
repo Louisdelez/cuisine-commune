@@ -17,6 +17,7 @@ import { mealLabels, type MealType, type PublicUser, type Recipe, type UserPrefe
 import { AppNav, type AppView } from './components/AppNav'
 import { AuthWelcome } from './components/AuthWelcome'
 import { SocialStoryComposer, type SocialComposerKind } from './components/SocialStoryComposer'
+import { useSocialInteractions } from './lib/useSocialInteractions'
 import { AutoPlanModal, makePlannedMeal, QuickPlanModal, RecipePickerModal } from './components/PlanModals'
 import { HomeView } from './views/HomeView'
 import { CatalogView } from './views/CatalogView'
@@ -219,6 +220,7 @@ export default function App() {
   }, [])
 
   const showToast = useCallback((message: string) => setToast(message), [])
+  const socialInteractions = useSocialInteractions(user, online && socialServerAvailable, showToast)
   const relatedRecipes = useMemo(() => selectedRecipe
     ? recipes.filter((recipe) => recipe.country === selectedRecipe.country)
     : [], [selectedRecipe?.country])
@@ -623,10 +625,10 @@ export default function App() {
           {view === 'home' && <HomeView user={user} recipes={recipes} onNavigate={changeView} onExploreCountry={(country) => { setCatalogCountry(country); changeView('recipes') }} onOpenRecipe={openRecipe} onFavorite={toggleFavorite} onAutoPlan={() => { setAutoPlanDate(new Date()); changeView('planner'); setAutoPlanOpen(true) }} />}
           {view === 'recipes' && <CatalogView recipes={recipes} user={user} initialCountry={catalogCountry} onCountryChange={setCatalogCountry} onOpenRecipe={openRecipe} onFavorite={toggleFavorite} />}
           {view === 'planner' && <PlannerView user={user} recipes={recipes} weekDate={weekDate} onWeekChange={setWeekDate} onSavePlan={savePlan} onPick={(date, meal, occurrence) => setPickerTarget({ date, meal, occurrence })} onExtraMealCount={updateExtraMealCount} onRemoveExtraMeal={removeExtraMealSlot} onOpenRecipe={openRecipe} onAutoPlan={(date = weekDate) => { setAutoPlanDate(date); setAutoPlanOpen(true) }} />}
-          {view === 'social' && <SocialView user={user} recipes={recipes} stories={socialStories} posts={socialPosts} postsHasMore={socialPostsHasMore} currentAuthorId={communityAuthorId} loading={socialLoading} offline={!online || !socialServerAvailable} onCreate={(kind) => openStoryComposer(null, kind)} onDeleteStory={handleDeleteStory} onDeletePost={handleDeletePost} onLoadMorePosts={loadMoreSocialPosts} onOpenRecipe={(recipe, story) => (story ? openRecipeFromStory(recipe, story) : openRecipe(recipe))} onFavorite={toggleFavorite} onRepost={(recipe) => openStoryComposer(recipe, 'story')} />}
+          {view === 'social' && <SocialView user={user} recipes={recipes} stories={socialStories} posts={socialPosts} postsHasMore={socialPostsHasMore} currentAuthorId={communityAuthorId} loading={socialLoading} offline={!online || !socialServerAvailable} onCreate={(kind) => openStoryComposer(null, kind)} onDeleteStory={handleDeleteStory} onDeletePost={handleDeletePost} onLoadMorePosts={loadMoreSocialPosts} onOpenRecipe={(recipe, story) => (story ? openRecipeFromStory(recipe, story) : openRecipe(recipe))} onFavorite={toggleFavorite} onRepost={(recipe) => openStoryComposer(recipe, 'story')} interactions={socialInteractions} onToast={showToast} />}
           {view === 'shopping' && <ShoppingListView user={user} recipes={recipes} initialAnchor={weekDate} onToggleItem={toggleShoppingItem} onClearScope={clearShoppingScope} onOpenPlanner={(date) => { setWeekDate(date); changeView('planner') }} />}
           {view === 'favorites' && <CatalogView recipes={recipes} user={user} onOpenRecipe={openRecipe} onFavorite={toggleFavorite} favoritesOnly />}
-          {view === 'profile' && <ProfileView user={user} syncStatus={profileSyncStatus} pendingSyncCount={accountPendingSyncCount} onPreferences={savePreferences} onExit={handleExit} onDelete={handleDeleteAccount} canInstall={Boolean(installPrompt)} onInstall={handleInstall} onToast={showToast} />}
+          {view === 'profile' && <ProfileView user={user} syncStatus={profileSyncStatus} pendingSyncCount={accountPendingSyncCount} onPreferences={savePreferences} onExit={handleExit} onDelete={handleDeleteAccount} canInstall={Boolean(installPrompt)} onInstall={handleInstall} onToast={showToast} recipes={recipes} stories={socialStories} communityAuthorId={communityAuthorId} interactions={socialInteractions} onCreate={(kind) => openStoryComposer(null, kind)} onDeleteStory={handleDeleteStory} onDeletePost={handleDeletePost} onOpenRecipe={(recipe, story) => (story ? openRecipeFromStory(recipe, story) : openRecipe(recipe))} onFavorite={toggleFavorite} onRepost={(recipe) => openStoryComposer(recipe, 'story')} />}
         </main>
 
         <RecipePickerModal

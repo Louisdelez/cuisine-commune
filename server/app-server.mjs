@@ -226,6 +226,39 @@ function postJson(row) {
   }
 }
 
+const POST_TARGET = /^post:([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/
+const USER_TARGET = /^user:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
+
+/** Cible d’un J’aime ou d’un commentaire : une publication (« post:<uuid> ») ou une recette publiée par un compte pays. */
+function parseContentTarget(value) {
+  if (typeof value !== 'string' || value.length > 190) throw new HttpError(400, 'Publication invalide.')
+  const post = POST_TARGET.exec(value)
+  if (post) return { target: value, postId: post[1] }
+  if (value.startsWith('recipe:')) {
+    const recipeId = value.slice(7)
+    if (recipeId.length <= 176 && RECIPE_ID.test(recipeId) && KNOWN_COUNTRIES.has(recipeId.slice(0, 2).toUpperCase())) return { target: value, postId: null }
+  }
+  throw new HttpError(400, 'Publication invalide.')
+}
+
+/** Cible d’un abonnement : un compte (« user:<uuid> ») ou un compte pays (« country:JP »). */
+function parseFollowTarget(value) {
+  if (typeof value === 'string' && USER_TARGET.test(value)) return value
+  if (typeof value === 'string' && /^country:[A-Z]{2}$/.test(value) && KNOWN_COUNTRIES.has(value.slice(8))) return value
+  throw new HttpError(400, 'Compte invalide.')
+}
+
+function commentJson(row) {
+  return {
+    id: row.id,
+    target: row.target,
+    authorId: row.user_id,
+    authorName: row.author_name,
+    body: row.body,
+    createdAt: new Date(row.created_at).toISOString(),
+  }
+}
+
 function storyJson(row) {
   return {
     id: row.id,
@@ -318,6 +351,9 @@ export async function createApplicationServer({
   maxStoriesReturned = 1_000,
   postDiskLimitBytes = DEFAULT_POST_DISK_LIMIT_BYTES,
   maxPostsPerAuthor = 500,
+  maxCommentsPerTarget = 5_000,
+  maxFollowing = 5_000,
+  interactionRateLimit = 1_200,
   authRateLimit = 60,
   authGlobalRateLimit = 3_000,
   authConcurrency = 4,
@@ -388,6 +424,7 @@ export async function createApplicationServer({
   }
   const publishLimiter = createRateLimiter({ maximum: publishRateLimit })
   const storyLimiter = createRateLimiter({ maximum: storyReadRateLimit })
+  const interactionLimiter = createRateLimiter({ maximum: interactionRateLimit })
   const dummyPasswordHash = await hashPassword(randomBytes(24).toString('base64url'))
 
   const authenticate = async (request) => {
@@ -402,6 +439,26 @@ export async function createApplicationServer({
     const value = request.headers['x-csrf-token']
     if (typeof value !== 'string' || value.length > 128 || !safeEqual(sha256(value), session.csrfHash)
       || !safeEqual(value, session.csrfToken)) throw new HttpError(403, 'Jeton CSRF invalide.')
+  }
+
+  const optionalSession = async (request) => {
+    try { return await authenticate(request) } catch { return null }
+  }
+
+  const requireContentTarget = async (value) => {
+    const parsed = parseContentTarget(value)
+    if (parsed.postId && !(await repository.postById(parsed.postId))) throw new HttpError(404, 'Publication introuvable.')
+    return parsed
+  }
+
+  const requireFollowTarget = async (value, followerId) => {
+    const target = parseFollowTarget(value)
+    if (target.startsWith('user:')) {
+      const userId = target.slice(5)
+      if (userId === followerId) throw new HttpError(400, 'Vous ne pouvez pas vous suivre vous-même.')
+      if (!(await repository.userSummary(userId))) throw new HttpError(404, 'Profil introuvable.')
+    }
+    return target
   }
 
   const sessionResponse = (session, rawToken) => ({
@@ -687,7 +744,9 @@ export async function createApplicationServer({
         const before = beforeParam && Number.isFinite(Date.parse(beforeParam)) ? new Date(beforeParam).toISOString() : new Date(Date.now() + 60_000).toISOString()
         const requested = Number.parseInt(url.searchParams.get('limit') ?? '20', 10)
         const limit = Number.isFinite(requested) ? Math.min(50, Math.max(1, requested)) : 20
-        const listed = await repository.listPosts(before, limit)
+        const authorParam = url.searchParams.get('author')
+        if (authorParam && !UUID_PATTERN.test(authorParam)) throw new HttpError(400, 'Auteur invalide.')
+        const listed = await repository.listPosts(before, limit, authorParam || null)
         return sendJson(response, 200, { posts: listed.rows.map(postJson), hasMore: listed.hasMore, serverTime: new Date().toISOString() })
       }
 
@@ -733,6 +792,108 @@ export async function createApplicationServer({
       }
 
       if (url.pathname === '/api/social/posts') throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'GET, POST, OPTIONS' })
+
+      /* ---------- Interactions façon réseau photo : J'aime, commentaires, abonnements ---------- */
+      if (url.pathname === '/api/social/engagement' && request.method === 'GET') {
+        storyLimiter.check(requestAddress(request, trustProxy), 'Trop de consultations des publications.')
+        const raw = (url.searchParams.get('targets') ?? '').split(',').filter(Boolean)
+        if (raw.length > 60) throw new HttpError(400, 'Trop de publications demandées.')
+        const targets = [...new Set(raw.map((value) => parseContentTarget(value).target))]
+        const session = await optionalSession(request)
+        return sendJson(response, 200, { engagement: await repository.engagement(targets, session?.user.id ?? null) })
+      }
+
+      if (url.pathname === '/api/social/likes' && (request.method === 'POST' || request.method === 'DELETE')) {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        interactionLimiter.check(session.user.id, 'Trop d’actions en peu de temps. Réessayez plus tard.')
+        const body = request.method === 'POST' ? await readJson(request, 4_096) : { target: url.searchParams.get('target') }
+        const { target } = await requireContentTarget(body.target)
+        return sendJson(response, 200, { target, ...(await repository.setLike(target, session.user.id, request.method === 'POST')) })
+      }
+
+      if (url.pathname === '/api/social/comments' && request.method === 'GET') {
+        storyLimiter.check(requestAddress(request, trustProxy), 'Trop de consultations des publications.')
+        const { target } = parseContentTarget(url.searchParams.get('target'))
+        const beforeParam = url.searchParams.get('before')
+        const before = beforeParam && Number.isFinite(Date.parse(beforeParam)) ? new Date(beforeParam).toISOString() : new Date(Date.now() + 60_000).toISOString()
+        const listed = await repository.listComments(target, before, 50)
+        return sendJson(response, 200, { comments: listed.rows.map(commentJson), hasMore: listed.hasMore })
+      }
+
+      if (url.pathname === '/api/social/comments' && request.method === 'POST') {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        interactionLimiter.check(session.user.id, 'Trop d’actions en peu de temps. Réessayez plus tard.')
+        const body = await readJson(request, 8_192)
+        const { target } = await requireContentTarget(body.target)
+        const text = cleanText(body.body, 1_000, 'Commentaire', { required: true, multiline: true })
+        const stored = await repository.addComment({
+          id: randomUUID(), target, userId: session.user.id, authorName: session.user.name, body: text, createdAt: new Date().toISOString(),
+        }, maxCommentsPerTarget)
+        return sendJson(response, 201, { comment: commentJson(stored) })
+      }
+
+      const deleteCommentMatch = /^\/api\/social\/comments\/([a-f0-9-]{36})$/.exec(url.pathname)
+      if (deleteCommentMatch && request.method === 'DELETE') {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        const comment = await repository.deleteComment(deleteCommentMatch[1], session.user.id)
+        if (!comment) throw new HttpError(404, 'Commentaire introuvable ou non autorisé.')
+        return sendEmpty(response, 204)
+      }
+
+      if (url.pathname === '/api/social/follows' && request.method === 'GET') {
+        const session = await authenticate(request)
+        return sendJson(response, 200, { following: await repository.listFollowing(session.user.id) })
+      }
+
+      if (url.pathname === '/api/social/follows' && (request.method === 'POST' || request.method === 'DELETE')) {
+        const session = await authenticate(request)
+        requireCsrf(request, session)
+        interactionLimiter.check(session.user.id, 'Trop d’actions en peu de temps. Réessayez plus tard.')
+        const body = request.method === 'POST' ? await readJson(request, 4_096) : { target: url.searchParams.get('target') }
+        const target = await requireFollowTarget(body.target, session.user.id)
+        await repository.setFollow(session.user.id, target, request.method === 'POST', maxFollowing)
+        return sendJson(response, 200, { target, following: request.method === 'POST', ...(await repository.followStats(target, null)) })
+      }
+
+      if (url.pathname === '/api/social/profile' && request.method === 'GET') {
+        storyLimiter.check(requestAddress(request, trustProxy), 'Trop de consultations des publications.')
+        const target = parseFollowTarget(url.searchParams.get('target'))
+        const userId = target.startsWith('user:') ? target.slice(5) : null
+        let name = null
+        if (userId) {
+          const summary = await repository.userSummary(userId)
+          if (!summary) throw new HttpError(404, 'Profil introuvable.')
+          name = summary.name
+        }
+        const session = await optionalSession(request)
+        const stats = await repository.followStats(target, userId)
+        const viewerFollows = session ? (await repository.listFollowing(session.user.id)).includes(target) : false
+        return sendJson(response, 200, {
+          target, name, followers: stats.followers, following: stats.following,
+          posts: userId ? await repository.countPosts(userId) : null, viewerFollows,
+        })
+      }
+
+      if (url.pathname === '/api/social/activity' && request.method === 'GET') {
+        const session = await authenticate(request)
+        const rows = await repository.activity(session.user.id, 60)
+        return sendJson(response, 200, {
+          activity: rows.map((row) => ({
+            type: row.type, actorId: row.actor_id, actorName: row.actor_name,
+            ...(row.post_id ? { postId: row.post_id, photoUrl: `/uploads/${row.photo_file}` } : {}),
+            ...(row.body ? { body: row.body } : {}),
+            createdAt: new Date(row.created_at).toISOString(),
+          })),
+        })
+      }
+
+      if (['/api/social/engagement', '/api/social/likes', '/api/social/comments', '/api/social/follows', '/api/social/profile', '/api/social/activity'].includes(url.pathname)) {
+        throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'GET, POST, DELETE, OPTIONS' })
+      }
+
       if (url.pathname.startsWith('/api/')) throw new HttpError(404, 'Route API introuvable.')
       if (url.pathname.startsWith('/uploads/')) {
         if (!['GET', 'HEAD'].includes(request.method)) throw new HttpError(405, 'Méthode non autorisée.', { Allow: 'GET, HEAD, OPTIONS' })

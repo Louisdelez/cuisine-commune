@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react'
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from 'react'
 import { createPortal } from 'react-dom'
 import { BadgeCheck, BookOpen, NotebookPen, Trash2, X } from 'lucide-react'
 import { countries } from '../data/countries'
@@ -73,6 +73,80 @@ export function SocialStoryViewer({ groups, startGroup, onClose, onSeen, onOpenR
     return undefined
   }, [groupIndex, groups, itemIndex])
 
+  const nextGroup = useCallback(() => {
+    setProgress(0)
+    if (groupIndex + 1 < groups.length) {
+      setGroupIndex(groupIndex + 1)
+      setItemIndex(0)
+    } else onClose()
+  }, [groupIndex, groups.length, onClose])
+
+  const previousGroup = useCallback(() => {
+    setProgress(0)
+    if (groupIndex > 0) {
+      setGroupIndex(groupIndex - 1)
+      setItemIndex(0)
+    } else setItemIndex(0)
+  }, [groupIndex])
+
+  /* Gestes façon réseau photo : glisser vers le bas pour fermer, à gauche / à droite pour
+     changer de compte, appui long pour mettre en pause, toucher à gauche / à droite. */
+  const gesture = useRef<{ x: number; y: number; t: number; axis: '' | 'x' | 'y'; id: number } | null>(null)
+  const suppressTap = useRef(false)
+  const [drag, setDrag] = useState<{ x: number; y: number } | null>(null)
+  const [closing, setClosing] = useState(false)
+
+  const onPointerDown = (event: ReactPointerEvent<HTMLDivElement>) => {
+    if ((event.target as HTMLElement).closest('.story-viewer__icon, .story-viewer__recipe')) return
+    gesture.current = { x: event.clientX, y: event.clientY, t: performance.now(), axis: '', id: event.pointerId }
+    suppressTap.current = false
+    setPaused(true)
+  }
+
+  const onPointerMove = (event: ReactPointerEvent<HTMLDivElement>) => {
+    const start = gesture.current
+    if (!start || start.id !== event.pointerId) return
+    const dx = event.clientX - start.x
+    const dy = event.clientY - start.y
+    if (!start.axis && Math.hypot(dx, dy) > 10) {
+      start.axis = Math.abs(dy) > Math.abs(dx) ? 'y' : 'x'
+      try { event.currentTarget.setPointerCapture(event.pointerId) } catch { /* sans capture */ }
+    }
+    if (start.axis === 'y') setDrag({ x: 0, y: Math.max(0, dy) })
+    else if (start.axis === 'x') setDrag({ x: dx, y: 0 })
+  }
+
+  const onPointerEnd = (event: ReactPointerEvent<HTMLDivElement>) => {
+    const start = gesture.current
+    gesture.current = null
+    setPaused(false)
+    if (!start || start.id !== event.pointerId) return
+    const dx = event.clientX - start.x
+    const dy = event.clientY - start.y
+    const elapsed = performance.now() - start.t
+    if (start.axis || elapsed > 350) suppressTap.current = true
+    if (start.axis === 'y' && (dy > 110 || (dy > 40 && dy / elapsed > 0.5))) {
+      setClosing(true)
+      setDrag({ x: 0, y: window.innerHeight })
+      window.setTimeout(onClose, 200)
+      return
+    }
+    if (start.axis === 'x' && Math.abs(dx) > 70) {
+      if (dx < 0) nextGroup()
+      else previousGroup()
+    }
+    setDrag(null)
+  }
+
+  const tap = (direction: 'previous' | 'next') => {
+    if (suppressTap.current) {
+      suppressTap.current = false
+      return
+    }
+    if (direction === 'next') next()
+    else previous()
+  }
+
   useEffect(() => {
     if (item) onSeen(item.id)
   }, [item, onSeen])
@@ -117,8 +191,26 @@ export function SocialStoryViewer({ groups, startGroup, onClose, onSeen, onOpenR
   const countryName = group.country ? countries[group.country].name : ''
 
   return createPortal(
-    <div className="story-viewer" role="dialog" aria-modal="true" aria-label={`Stories de ${group.name}`} data-story-viewer>
-      <div className={`story-viewer__frame story-viewer__frame--${item.kind}`} style={recipe ? { '--story-accent': recipe.palette[0] } as CSSProperties : undefined}>
+    <div
+      className="story-viewer"
+      role="dialog"
+      aria-modal="true"
+      aria-label={`Stories de ${group.name}`}
+      data-story-viewer
+      style={{ backgroundColor: `rgba(13, 15, 14, ${drag?.y ? Math.max(0, 1 - drag.y / 500) : 1})` }}
+    >
+      <div
+        className={`story-viewer__frame story-viewer__frame--${item.kind}${drag ? ' is-dragging' : ''}${closing ? ' is-closing' : ''}`}
+        style={{
+          ...(recipe ? { '--story-accent': recipe.palette[0] } as CSSProperties : {}),
+          ...(drag ? { transform: `translate3d(${drag.x}px, ${drag.y}px, 0) scale(${drag.y ? Math.max(0.75, 1 - drag.y / 1200) : 1})`, borderRadius: drag.y ? 18 : undefined } : {}),
+        }}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerEnd}
+        onPointerCancel={onPointerEnd}
+        data-story-frame
+      >
         <div className="story-viewer__progress" aria-hidden="true">
           {group.items.map((entry, index) => (
             <span key={entry.id}><span style={{ transform: `scaleX(${index < itemIndex ? 1 : index === itemIndex ? progress : 0})` }} /></span>
@@ -141,8 +233,8 @@ export function SocialStoryViewer({ groups, startGroup, onClose, onSeen, onOpenR
           <button ref={closeRef} className="story-viewer__icon" type="button" aria-label="Fermer les stories" onClick={onClose}><X size={22} aria-hidden="true" /></button>
         </header>
 
-        <button className="story-viewer__zone story-viewer__zone--previous" type="button" aria-label="Story précédente" onClick={previous} onPointerDown={() => setPaused(true)} onPointerUp={() => setPaused(false)} onPointerLeave={() => setPaused(false)} />
-        <button className="story-viewer__zone story-viewer__zone--next" type="button" aria-label="Story suivante" onClick={next} onPointerDown={() => setPaused(true)} onPointerUp={() => setPaused(false)} onPointerLeave={() => setPaused(false)} />
+        <button className="story-viewer__zone story-viewer__zone--previous" type="button" aria-label="Story précédente" onClick={() => tap('previous')} />
+        <button className="story-viewer__zone story-viewer__zone--next" type="button" aria-label="Story suivante" onClick={() => tap('next')} />
 
         {item.kind === 'auto' && recipe ? (
           <>

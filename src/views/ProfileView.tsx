@@ -1,12 +1,17 @@
 import { useEffect, useState } from 'react'
-import { Bell, Check, ChevronRight, Database, Download, Globe2, LoaderCircle, LogOut, Palette, Plus, RefreshCw, Save, ShieldAlert, ShieldCheck, Smartphone, Trash2, UserRound, UsersRound, WifiOff } from 'lucide-react'
+import { Bell, Check, ChevronLeft, ChevronRight, Database, Download, Globe2, LoaderCircle, LogOut, Palette, Plus, RefreshCw, Save, ShieldAlert, ShieldCheck, Smartphone, Trash2, UserRound, UsersRound, WifiOff } from 'lucide-react'
 import { exportUserData } from '../lib/auth'
 import { isIOSDevice, isStandaloneMode } from '../lib/platform'
-import type { PublicUser, UserPreferences } from '../types'
+import type { PublicUser, Recipe, UserPreferences } from '../types'
+import { SocialHost, type SocialCreateKind, type SocialProfileRef } from '../components/SocialHost'
+import { SocialProfileScreen } from '../components/SocialProfileScreen'
+import type { SocialPost } from '../lib/socialApi'
+import type { SocialStory } from '../lib/socialStories'
+import { useSocialInteractions, type SocialInteractions } from '../lib/useSocialInteractions'
 import { MeshiSelectField } from '../components/MeshiSelectField'
 import { Modal } from '../components/Modal'
 
-interface ProfileViewProps {
+interface ProfileSettingsProps {
   user: PublicUser
   syncStatus?: 'local' | 'syncing' | 'synced' | 'pending' | 'offline' | 'error'
   pendingSyncCount?: number
@@ -16,6 +21,71 @@ interface ProfileViewProps {
   canInstall: boolean
   onInstall: () => void
   onToast: (message: string) => void
+  onBack?: () => void
+}
+
+export interface ProfileViewProps extends Omit<ProfileSettingsProps, 'onBack'> {
+  recipes?: Recipe[]
+  stories?: SocialStory[]
+  communityAuthorId?: string | null
+  interactions?: SocialInteractions
+  onCreate?: (kind: SocialCreateKind) => void
+  onDeleteStory?: (story: SocialStory) => void
+  onDeletePost?: (post: SocialPost) => void
+  onOpenRecipe?: (recipe: Recipe, story?: SocialStory) => void
+  onFavorite?: (recipeId: string) => void
+  onRepost?: (recipe: Recipe) => void
+}
+
+const noop = () => undefined
+
+/**
+ * Profil façon réseau photo : en-tête, compteurs, grille de publications et enregistrements.
+ * Le menu ☰ ouvre « Paramètres et activité » (foyer, allergènes, application, données, compte).
+ */
+export function ProfileView(props: ProfileViewProps) {
+  const [settingsOpen, setSettingsOpen] = useState(false)
+  const fallback = useSocialInteractions(null, false, props.onToast)
+  const interactions = props.interactions ?? fallback
+  const { user } = props
+  const own = props.communityAuthorId ?? user.id
+
+  useEffect(() => { window.scrollTo({ top: 0 }) }, [settingsOpen])
+
+  if (settingsOpen) return <ProfileSettings {...props} onBack={() => setSettingsOpen(false)} />
+
+  const renderProfile = (ref: SocialProfileRef, onBack: () => void) => (
+    <SocialProfileScreen profile={ref} isOwn={ref.target === `user:${own}`} onBack={onBack} />
+  )
+
+  return (
+    <SocialHost
+      user={user}
+      recipes={props.recipes ?? []}
+      stories={props.stories ?? []}
+      ownAuthorId={props.communityAuthorId}
+      interactions={interactions}
+      onCreate={props.onCreate ?? noop}
+      onDeleteStory={props.onDeleteStory ?? noop}
+      onDeletePost={props.onDeletePost}
+      onOpenRecipe={props.onOpenRecipe ?? noop}
+      onFavorite={props.onFavorite ?? noop}
+      onRepost={props.onRepost}
+      onToast={props.onToast}
+      renderProfile={renderProfile}
+    >
+      <div className="view social-view social-view--feed profile-view--ig">
+        <SocialProfileScreen profile={{ target: `user:${own}`, name: user.name }} isOwn onOpenSettings={() => setSettingsOpen(true)} />
+        {user.id === 'guest' && (
+          <section className="ig-profile__guest">
+            <strong>Créez votre compte</strong>
+            <p>Publiez vos plats, suivez d’autres comptes et retrouvez votre profil sur tous vos appareils.</p>
+            <button type="button" className="ig-profile__button ig-profile__button--primary" onClick={props.onExit}>Créer un compte</button>
+          </section>
+        )}
+      </div>
+    </SocialHost>
+  )
 }
 
 function syncBadge(status: NonNullable<ProfileViewProps['syncStatus']>, pending: number) {
@@ -59,7 +129,7 @@ const dietOptions = ['Tous', 'Végétarien', 'Végétalien', 'Pescétarien'].map
 const budgetOptions = ['Tous', 'Petit', 'Moyen', 'Généreux'].map((value) => ({ value, label: value }))
 const varietyOptions = ['Douce', 'Équilibrée', 'Maximale'].map((value) => ({ value, label: value }))
 
-export function ProfileView({ user, syncStatus, pendingSyncCount = 0, onPreferences, onExit, onDelete, canInstall, onInstall, onToast }: ProfileViewProps) {
+function ProfileSettings({ user, syncStatus, pendingSyncCount = 0, onPreferences, onExit, onDelete, canInstall, onInstall, onToast, onBack }: ProfileSettingsProps) {
   const [preferences, setPreferences] = useState(user.preferences)
   const [deleting, setDeleting] = useState(false)
   const [deleteOpen, setDeleteOpen] = useState(false)
@@ -121,9 +191,13 @@ export function ProfileView({ user, syncStatus, pendingSyncCount = 0, onPreferen
   }
 
   return (
-    <div className="view profile-view">
+    <div className="view profile-view" data-profile-settings-page>
+      <header className="profile-settings-bar">
+        <button type="button" className="profile-settings-bar__back" aria-label="Retour au profil" onClick={onBack}><ChevronLeft size={28} aria-hidden="true" /></button>
+        <h1>Paramètres et activité</h1>
+      </header>
       <header className="page-intro profile-intro">
-        <div><p className="eyebrow">Votre espace</p><h1>Profil & préférences<span className="title-dot">.</span></h1><p>Adaptez Cuisine Commune à votre foyer et à vos habitudes.</p></div>
+        <div><p className="eyebrow">Votre espace</p><h2 className="profile-intro__title">Profil & préférences<span className="title-dot">.</span></h2><p>Adaptez Cuisine Commune à votre foyer et à vos habitudes.</p></div>
       </header>
 
       <section className="profile-card profile-identity">

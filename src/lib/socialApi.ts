@@ -122,6 +122,113 @@ export async function removeSocialPost(user: Pick<PublicUser, 'id' | 'name'>, po
   await readApiResponse<ApiErrorPayload>(response)
 }
 
+/* ---------- Interactions façon réseau photo ---------- */
+
+/** Cible d’un J’aime ou d’un commentaire : publication d’un compte ou recette d’un compte pays. */
+export type SocialContentTarget = `post:${string}` | `recipe:${string}`
+/** Cible d’un abonnement : un compte ou un compte pays. */
+export type SocialFollowTarget = `user:${string}` | `country:${string}`
+
+export interface SocialEngagement {
+  likes: number
+  comments: number
+  liked: boolean
+  likedBy: string | null
+}
+
+export interface SocialComment {
+  id: string
+  target: SocialContentTarget
+  authorId: string
+  authorName: string
+  body: string
+  createdAt: string
+}
+
+export interface SocialProfileStats {
+  target: SocialFollowTarget
+  name: string | null
+  followers: number
+  following: number
+  posts: number | null
+  viewerFollows: boolean
+}
+
+export interface SocialActivityItem {
+  type: 'like' | 'comment' | 'follow'
+  actorId: string
+  actorName: string
+  postId?: string
+  photoUrl?: string
+  body?: string
+  createdAt: string
+}
+
+export async function fetchSocialEngagement(targets: SocialContentTarget[]): Promise<Record<string, SocialEngagement>> {
+  if (!targets.length) return {}
+  const response = await apiFetch(`/api/social/engagement?${new URLSearchParams({ targets: targets.join(',') })}`, { headers: { Accept: 'application/json' } })
+  return (await readApiResponse<{ engagement: Record<string, SocialEngagement> }>(response)).engagement
+}
+
+export async function setSocialLike(user: Pick<PublicUser, 'id' | 'name'>, target: SocialContentTarget, liked: boolean): Promise<SocialEngagement> {
+  await ensureSocialSession(user)
+  const response = liked
+    ? await apiFetch('/api/social/likes', { method: 'POST', headers: { 'Content-Type': 'application/json', ...csrfHeader() }, body: JSON.stringify({ target }) })
+    : await apiFetch(`/api/social/likes?${new URLSearchParams({ target })}`, { method: 'DELETE', headers: csrfHeader() })
+  return readApiResponse<SocialEngagement>(response)
+}
+
+export async function fetchSocialComments(target: SocialContentTarget, before?: string): Promise<{ comments: SocialComment[]; hasMore: boolean }> {
+  const response = await apiFetch(`/api/social/comments?${new URLSearchParams({ target, ...(before ? { before } : {}) })}`, { headers: { Accept: 'application/json' } })
+  return readApiResponse<{ comments: SocialComment[]; hasMore: boolean }>(response)
+}
+
+export async function addSocialComment(user: Pick<PublicUser, 'id' | 'name'>, target: SocialContentTarget, body: string): Promise<SocialComment> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/social/comments', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', ...csrfHeader() }, body: JSON.stringify({ target, body }),
+  })
+  return (await readApiResponse<{ comment: SocialComment }>(response)).comment
+}
+
+export async function removeSocialComment(user: Pick<PublicUser, 'id' | 'name'>, commentId: string): Promise<void> {
+  await ensureSocialSession(user)
+  const response = await apiFetch(`/api/social/comments/${encodeURIComponent(commentId)}`, { method: 'DELETE', headers: csrfHeader() })
+  if (response.status === 204) return
+  await readApiResponse<ApiErrorPayload>(response)
+}
+
+export async function fetchSocialFollowing(user: Pick<PublicUser, 'id' | 'name'>): Promise<SocialFollowTarget[]> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/social/follows', { headers: { Accept: 'application/json' } })
+  return (await readApiResponse<{ following: SocialFollowTarget[] }>(response)).following
+}
+
+export async function setSocialFollow(user: Pick<PublicUser, 'id' | 'name'>, target: SocialFollowTarget, following: boolean): Promise<{ followers: number }> {
+  await ensureSocialSession(user)
+  const response = following
+    ? await apiFetch('/api/social/follows', { method: 'POST', headers: { 'Content-Type': 'application/json', ...csrfHeader() }, body: JSON.stringify({ target }) })
+    : await apiFetch(`/api/social/follows?${new URLSearchParams({ target })}`, { method: 'DELETE', headers: csrfHeader() })
+  return readApiResponse<{ followers: number }>(response)
+}
+
+export async function fetchSocialProfile(target: SocialFollowTarget): Promise<SocialProfileStats> {
+  const response = await apiFetch(`/api/social/profile?${new URLSearchParams({ target })}`, { headers: { Accept: 'application/json' } })
+  return readApiResponse<SocialProfileStats>(response)
+}
+
+export async function fetchSocialAuthorPosts(authorId: string, before?: string): Promise<{ posts: SocialPost[]; hasMore: boolean }> {
+  const query = new URLSearchParams({ author: authorId, limit: '30', ...(before ? { before } : {}) })
+  const response = await apiFetch(`/api/social/posts?${query}`, { headers: { Accept: 'application/json' } })
+  return readApiResponse<{ posts: SocialPost[]; hasMore: boolean }>(response)
+}
+
+export async function fetchSocialActivity(user: Pick<PublicUser, 'id' | 'name'>): Promise<SocialActivityItem[]> {
+  await ensureSocialSession(user)
+  const response = await apiFetch('/api/social/activity', { headers: { Accept: 'application/json' } })
+  return (await readApiResponse<{ activity: SocialActivityItem[] }>(response)).activity
+}
+
 export function resetSocialSessionCache(): void {
   // Kept for backwards-compatible call sites. Sessions now live in an
   // HttpOnly cookie and are intentionally not cached in JavaScript.

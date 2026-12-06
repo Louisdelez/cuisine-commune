@@ -12,7 +12,7 @@ import {
   normalizeSnapshot,
   verifyPassword,
 } from './domain.mjs'
-import { MemoryRepository } from './repository.mjs'
+import { MemoryRepository, createPostgresRepository } from './repository.mjs'
 
 const ORIGIN = 'https://cuisine.delez.ovh'
 const POST_PNG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAAH0CAIAAACcuOzXAAAGfElEQVR42u3UMQ0AIQDAwOdN4IMd/7awwEaa3Cno1DH3+gAK/tcBALcMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwgw7CADMMCMgwLyDAsIMOwgAzDAjIMC8gwLCDDsIAMwwIyDAvIMCwg4wDFSgRu1NS2kwAAAABJRU5ErkJggg=='
@@ -43,7 +43,10 @@ async function fixture(context, options = {}) {
   const distDir = join(root, 'dist')
   await mkdir(distDir)
   await writeFile(join(distDir, 'index.html'), '<!doctype html><title>Cuisine Commune</title>')
-  const repository = new MemoryRepository()
+  // TEST_API_DATABASE_URL : rejoue les tests de l’API contre un vrai PostgreSQL jetable.
+  const repository = process.env.TEST_API_DATABASE_URL
+    ? await createPostgresRepository({ connectionString: process.env.TEST_API_DATABASE_URL, migrationsDir: join(import.meta.dirname, 'migrations'), logger: { warn() {}, error() {}, info() {} } })
+    : new MemoryRepository()
   const app = await createApplicationServer({
     repository, dataDir: join(root, 'data'), distDir, allowedOrigins: [ORIGIN], cleanupIntervalMs: 60_000,
     ...options,
@@ -51,6 +54,7 @@ async function fixture(context, options = {}) {
   const address = await app.listen(0)
   context.after(async () => {
     await app.close()
+    await repository.pool?.end().catch(() => undefined)
     await rm(root, { recursive: true, force: true })
   })
   return { app, repository, baseUrl: `http://127.0.0.1:${address.port}` }
@@ -387,4 +391,72 @@ test('publie, liste, sert et supprime les publications 4:5 de chaque compte', as
   assert.equal(ownDelete.response.status, 204)
   assert.equal((await fetch(`${baseUrl}${created.payload.post.photoUrl}`)).status, 404)
   assert.equal((await api(baseUrl, '/api/social/posts')).payload.posts.length, 0)
+})
+
+test('gère les J’aime, commentaires, abonnements, profils et l’activité comme un réseau photo', async (context) => {
+  const { baseUrl, repository } = await fixture(context)
+  const alice = await register(baseUrl, 'social-alice')
+  const bob = await register(baseUrl, 'social-bob')
+  const aliceId = alice.payload?.user?.id ?? (await api(baseUrl, '/api/auth/session', { cookie: alice.cookie })).payload.user.id
+  const bobId = bob.payload?.user?.id ?? (await api(baseUrl, '/api/auth/session', { cookie: bob.cookie })).payload.user.id
+
+  const created = await api(baseUrl, '/api/social/posts', {
+    method: 'POST', cookie: alice.cookie, csrf: alice.csrf, body: { photoDataUrl: POST_PNG, caption: 'Mon gratin' },
+  })
+  const postTarget = `post:${created.payload.post.id}`
+  const recipeTarget = 'recipe:jp-001-tamagoyaki-nature'
+
+  assert.equal((await api(baseUrl, '/api/social/likes', { method: 'POST', body: { target: postTarget } })).response.status, 401)
+  assert.equal((await api(baseUrl, '/api/social/likes', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: 'post:../x' } })).response.status, 400)
+  const liked = await api(baseUrl, '/api/social/likes', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: postTarget } })
+  assert.equal(liked.response.status, 200)
+  assert.equal(liked.payload.likes, 1)
+  assert.equal(liked.payload.liked, true)
+  await api(baseUrl, '/api/social/likes', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: postTarget } })
+  await api(baseUrl, '/api/social/likes', { method: 'POST', cookie: alice.cookie, csrf: alice.csrf, body: { target: recipeTarget } })
+
+  const engagement = await api(baseUrl, `/api/social/engagement?targets=${encodeURIComponent(`${postTarget},${recipeTarget}`)}`, { cookie: alice.cookie })
+  assert.equal(engagement.payload.engagement[postTarget].likes, 1)
+  assert.equal(engagement.payload.engagement[postTarget].liked, false)
+  assert.equal(engagement.payload.engagement[postTarget].likedBy, 'social-bob')
+  assert.equal(engagement.payload.engagement[recipeTarget].liked, true)
+
+  const comment = await api(baseUrl, '/api/social/comments', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: postTarget, body: 'Ça a l’air délicieux' } })
+  assert.equal(comment.response.status, 201)
+  assert.equal(comment.payload.comment.body, 'Ça a l’air délicieux')
+  const empty = await api(baseUrl, '/api/social/comments', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: postTarget, body: '   ' } })
+  assert.equal(empty.response.status, 400)
+  const comments = await api(baseUrl, `/api/social/comments?target=${encodeURIComponent(postTarget)}`)
+  assert.equal(comments.payload.comments.length, 1)
+
+  assert.equal((await api(baseUrl, '/api/social/follows', { method: 'POST', cookie: alice.cookie, csrf: alice.csrf, body: { target: `user:${aliceId}` } })).response.status, 400)
+  const followed = await api(baseUrl, '/api/social/follows', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: `user:${aliceId}` } })
+  assert.equal(followed.response.status, 200)
+  assert.equal(followed.payload.followers, 1)
+  await api(baseUrl, '/api/social/follows', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: 'country:JP' } })
+  assert.deepEqual((await api(baseUrl, '/api/social/follows', { cookie: bob.cookie })).payload.following.sort(), ['country:JP', `user:${aliceId}`].sort())
+
+  const profile = await api(baseUrl, `/api/social/profile?target=${encodeURIComponent(`user:${aliceId}`)}`, { cookie: bob.cookie })
+  assert.equal(profile.payload.followers, 1)
+  assert.equal(profile.payload.posts, 1)
+  assert.equal(profile.payload.viewerFollows, true)
+  const bobProfile = await api(baseUrl, `/api/social/profile?target=${encodeURIComponent(`user:${bobId}`)}`)
+  assert.equal(bobProfile.payload.following, 2)
+  const byAuthor = await api(baseUrl, `/api/social/posts?author=${aliceId}`)
+  assert.equal(byAuthor.payload.posts.length, 1)
+
+  const activity = await api(baseUrl, '/api/social/activity', { cookie: alice.cookie })
+  assert.deepEqual(activity.payload.activity.map((item) => item.type).sort(), ['comment', 'follow', 'like'])
+
+  const strangerDelete = await api(baseUrl, `/api/social/comments/${comment.payload.comment.id}`, { method: 'DELETE', cookie: alice.cookie, csrf: alice.csrf })
+  assert.equal(strangerDelete.response.status, 204, 'l’auteur de la publication peut retirer un commentaire')
+
+  const unliked = await api(baseUrl, `/api/social/likes?target=${encodeURIComponent(postTarget)}`, { method: 'DELETE', cookie: bob.cookie, csrf: bob.csrf })
+  assert.equal(unliked.payload.likes, 0)
+
+  await api(baseUrl, '/api/social/likes', { method: 'POST', cookie: bob.cookie, csrf: bob.csrf, body: { target: postTarget } })
+  await api(baseUrl, `/api/social/posts/${created.payload.post.id}`, { method: 'DELETE', cookie: alice.cookie, csrf: alice.csrf })
+  const afterDelete = await api(baseUrl, `/api/social/engagement?targets=${encodeURIComponent(postTarget)}`)
+  assert.equal(afterDelete.payload.engagement[postTarget].likes, 0)
+  assert.ok(repository)
 })
