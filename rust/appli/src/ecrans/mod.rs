@@ -3,6 +3,6 @@ pub mod divers;
 pub mod explorer;
 pub mod fiche;
 
-pub use divers::{Accueil, Courses, Parametres, Planning, Profil};
+pub use divers::{Courses, Parametres, Planning, Profil};
 pub use explorer::Explorer;
 pub use fiche::{AncienLien, FicheRecette, ModeCuisine};

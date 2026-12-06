@@ -356,7 +356,7 @@ impl App {
                 [
                     "default-src 'self'", "base-uri 'self'", "connect-src 'self'", "font-src 'self'",
                     "form-action 'self'", "frame-ancestors 'none'", "img-src 'self' data: blob:",
-                    "manifest-src 'self'", "object-src 'none'", "script-src 'self'",
+                    "manifest-src 'self'", "object-src 'none'", "script-src 'self' 'wasm-unsafe-eval'",
                     "style-src 'self' 'unsafe-inline'", "worker-src 'self' blob:",
                 ]
                 .join("; "),

@@ -22,7 +22,7 @@ if [ "$PROFILE" != dev ] && command -v wasm-opt >/dev/null 2>&1; then
   wasm-opt -Oz --enable-bulk-memory --enable-nontrapping-float-to-int --enable-sign-ext --enable-mutable-globals --enable-reference-types -o "$OUT/pkg/opt.wasm" "$OUT/pkg/cuisine_appli_bg.wasm"
   mv "$OUT/pkg/opt.wasm" "$OUT/pkg/cuisine_appli_bg.wasm"
 fi
-cp web/index.html web/boot.mjs web/sw.js web/style.css web/manifest.webmanifest "$OUT/"
+cp web/index.html web/boot.mjs web/sw.js web/style.css web/compte.css web/social.css web/manifest.webmanifest "$OUT/"
 cp -R "$REPO/public/flags" "$OUT/flags"
 cp "$REPO/public/pwa-192x192.png" "$REPO/public/pwa-512x512.png" "$REPO/public/favicon.svg" "$OUT/"
 # Catalogue à la demande (index par pays, fiches, pays.json) depuis l’export identique.
@@ -31,7 +31,7 @@ SUM=$(sha256sum "$OUT/pkg/cuisine_appli_bg.wasm" | cut -c1-10)
 VERSION="$(date -u +%Y%m%d%H%M)-$SUM"
 SHELL_LIST=$(cd "$OUT" && find . -type f ! -name sw.js ! -path './flags/*' ! -path './catalogue/*' | sed 's|^\.||' | sort | awk 'BEGIN{printf "[\"/\""} {printf ",\"%s\"", $0} END{printf ",\"/catalogue/pays.json\"]"}')
 for f in index.html boot.mjs sw.js; do sed -i "s/__VERSION__/$VERSION/g" "$OUT/$f"; done
-SHELL_LIST=$(echo "$SHELL_LIST" | sed "s|\"/pkg/cuisine_appli.js\"|\"/pkg/cuisine_appli.js?v=$VERSION\"|; s|\"/pkg/cuisine_appli_bg.wasm\"|\"/pkg/cuisine_appli_bg.wasm?v=$VERSION\"|; s|\"/boot.mjs\"|\"/boot.mjs?v=$VERSION\"|; s|\"/style.css\"|\"/style.css?v=$VERSION\"|")
+SHELL_LIST=$(echo "$SHELL_LIST" | sed "s|\"/pkg/cuisine_appli.js\"|\"/pkg/cuisine_appli.js?v=$VERSION\"|; s|\"/pkg/cuisine_appli_bg.wasm\"|\"/pkg/cuisine_appli_bg.wasm?v=$VERSION\"|; s|\"/boot.mjs\"|\"/boot.mjs?v=$VERSION\"|; s|\"/style.css\"|\"/style.css?v=$VERSION\"|; s|\"/compte.css\"|\"/compte.css?v=$VERSION\"|; s|\"/social.css\"|\"/social.css?v=$VERSION\"|")
 sed -i "s|__SHELL__|$SHELL_LIST|" "$OUT/sw.js"
 W="$OUT/pkg/cuisine_appli_bg.wasm"
 echo "version $VERSION"

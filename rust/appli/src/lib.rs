@@ -5,9 +5,13 @@
 //! `#recette/<PAYS>/<slug>` mènent toujours à la bonne fiche.
 #[allow(dead_code)] // Appareil photo : lot 6.
 mod appareil;
+mod api;
 mod catalogue;
+mod compte;
+mod connexion;
 mod ecrans;
 mod icones;
+mod social;
 mod theme;
 
 use catalogue::{Fiche, Ligne, Meta};
@@ -16,7 +20,9 @@ use std::collections::HashMap;
 use std::rc::Rc;
 use wasm_bindgen::prelude::*;
 
+pub use connexion::Connexion;
 pub use ecrans::*;
+pub use social::{Accueil, Notifications, Publication, Stories};
 
 #[wasm_bindgen(start)]
 pub fn start() {
@@ -75,7 +81,15 @@ pub enum Route {
         FicheRecette { id: String },
         #[route("/recette/lien/:pays/:slug")]
         AncienLien { pays: String, slug: String },
+        #[route("/notifications")]
+        Notifications {},
+        #[route("/p/:id")]
+        Publication { id: String },
     #[end_layout]
+    #[route("/connexion")]
+    Connexion {},
+    #[route("/stories/:compte")]
+    Stories { compte: String },
     #[route("/recette/:id/cuisiner")]
     ModeCuisine { id: String },
     #[route("/:..reste")]
@@ -153,6 +167,7 @@ fn App() -> Element {
     let requete = use_signal(String::new);
     let theme = use_signal(theme::lire);
     use_context_provider(|| Etat { meta, index, fiches, erreur, requete, theme });
+    compte::fournir();
     let filtres = use_signal(ecrans::explorer::Filtres::default);
     let defilement = use_signal(|| 0);
     let panneau = use_signal(|| false);
