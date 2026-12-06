@@ -24,7 +24,7 @@
 // CUISINE_COMMUNE_AUTH_ADDRESS_RATE_LIMIT.
 import { after, before, describe, test } from 'node:test'
 import {
-  ADMIN_EMAIL, ADMIN_PASSWORD, CSP, ISO, ORIGIN, PASSWORD, PASSWORD_ERROR, POST_PNG, REMOTE, RUN, SQUARE_PNG,
+  ADMIN_EMAIL, ADMIN_PASSWORD, COUNTRIES, CSP, ISO, ORIGIN, PASSWORD, PASSWORD_ERROR, POST_PNG, REMOTE, RUN, SQUARE_PNG,
   STATIC_FIXTURE, STORY_PNG, TOKEN, UUID, assert, client, cookieOf, dataUrlBytes, defaultSnapshot, emailFor,
   expect405, expectClearedCookie, expectCors, expectEmpty, expectError, expectJson, expectNoCors,
   expectSecurityHeaders, keys, login, pause, randomId, register, startServer, stats, storyJpeg, storyWebp,
@@ -303,7 +303,7 @@ describe('Contrat HTTP Cuisine Commune', () => {
     expectError(await put({ baseRevision: 0, mutationId, snapshot: { ...snapshot, activeCountry: 'XX' } }), 400, 'Le pays actif est invalide.')
     expectError(await put({ baseRevision: 0, mutationId, snapshot: { ...snapshot, preferences: { ...snapshot.preferences, householdSize: 9 } } }), 400, 'Préférences invalides.')
     expectError(await put({ baseRevision: 0, mutationId, snapshot: { ...snapshot, favorites: ['../../secret'] } }), 400, 'Favoris contient une recette invalide.')
-    expectError(await put({ baseRevision: 0, mutationId, snapshot: { ...snapshot, mealCountsByCountry: { JP: { snacksPerDay: 1, dessertsPerDay: 1 } } } }), 400, 'Quantités TH est invalide.')
+    expectError(await put({ baseRevision: 0, mutationId, snapshot: { ...snapshot, mealCountsByCountry: { JP: { snacksPerDay: 1, dessertsPerDay: 1 }, TH: 'x' } } }), 400, 'Quantités TH est invalide.')
     expectError(await put({ baseRevision: 0, mutationId, snapshot: { ...snapshot, plans: { 'semaine-1': { slots: {} } } } }), 400, 'Une semaine du planning est invalide.')
     expectError(await put({
       baseRevision: 0, mutationId,
@@ -389,6 +389,27 @@ describe('Contrat HTTP Cuisine Commune', () => {
     const session = await call('/api/auth/session', { cookie: account.cookie })
     assert.equal(session.body.revision, 2)
     assert.deepEqual(session.body.user, { ...expectedUser, favorites: [] })
+  })
+
+  test('synchronisation : un appareil pas encore à jour (pays inconnus) n’est pas bloqué', async () => {
+    // Un ancien appareil ne connaît que les dix premiers pays : le serveur complète les autres
+    // avec les goûters et desserts des préférences au lieu de refuser tout l’envoi.
+    const account = await register(call, 'ancien-appareil')
+    const ancien = structuredClone(account.user)
+    ancien.preferences = { ...ancien.preferences, snacksPerDay: 2, dessertsPerDay: 0 }
+    ancien.mealCountsByCountry = Object.fromEntries(COUNTRIES.slice(0, 10).map((c) => [c, { snacksPerDay: 3, dessertsPerDay: 1 }]))
+    ancien.favorites = ['jp-001-a']
+    const reponse = await call('/api/sync', { method: 'PUT', json: { baseRevision: 0, mutationId: randomId(), snapshot: ancien }, ...authed(account) })
+    expectJson(reponse, 200)
+    assert.equal(reponse.body.revision, 1)
+    // Ordre des clés : celui d’insertion en mémoire, celui de jsonb avec PostgreSQL (Node comme Rust).
+    assert.deepEqual(Object.keys(reponse.body.user.mealCountsByCountry).sort(), [...COUNTRIES].sort())
+    for (const c of COUNTRIES.slice(0, 10)) assert.deepEqual(reponse.body.user.mealCountsByCountry[c], { snacksPerDay: 3, dessertsPerDay: 1 })
+    for (const c of COUNTRIES.slice(10)) assert.deepEqual(reponse.body.user.mealCountsByCountry[c], { snacksPerDay: 2, dessertsPerDay: 0 })
+    assert.deepEqual(reponse.body.user.favorites, ['jp-001-a'])
+    // L’appareil à jour relit l’ensemble complet.
+    const relu = await call('/api/sync', { cookie: account.cookie })
+    assert.deepEqual(relu.body.user.mealCountsByCountry, reponse.body.user.mealCountsByCountry)
   })
 
   /* ------------------------------------------------------------------ */

@@ -34,7 +34,8 @@ PID1=$!
 for _ in $(seq 1 50); do curl -fs http://127.0.0.1:18787/api/health >/dev/null 2>&1 && break; sleep 0.2; done
 cd "$REPO"
 CONTRAT_URL=http://127.0.0.1:18787 CONTRAT_ORIGIN=$ORIGINE CONTRAT_ADMIN_EMAIL=contrat-admin@example.test CONTRAT_STATIQUES=1 \
-  node --test server/contrat/contrat.test.mjs 2>&1 | tail -9
+  node --test server/contrat/contrat.test.mjs > "$TMP/contrat.log" 2>&1 || grep -B2 -A25 "not ok\|✖" "$TMP/contrat.log" | head -80
+tail -9 "$TMP/contrat.log"
 kill "$PID1"; PID1=
 # Limites : serveur neuf aux limites basses (valeurs du README de la suite).
 export CUISINE_COMMUNE_AUTH_RATE_LIMIT=3 CUISINE_COMMUNE_AUTH_ADDRESS_RATE_LIMIT=12 CUISINE_COMMUNE_AUTH_GLOBAL_RATE_LIMIT=1000 \
@@ -43,4 +44,5 @@ DATABASE_URL_FILE="$TMP/url" CUISINE_COMMUNE_PORT=18789 CUISINE_COMMUNE_ALLOWED_
   CUISINE_COMMUNE_DIST_DIR="$REPO/server/contrat/dist-essai" CUISINE_COMMUNE_DATA_DIR="$TMP/donnees2" "$BIN" >"$TMP/serveur2.log" 2>&1 &
 PID2=$!
 for _ in $(seq 1 50); do curl -fs http://127.0.0.1:18789/api/health >/dev/null 2>&1 && break; sleep 0.2; done
-CONTRAT_LIMITES=1 CONTRAT_URL=http://127.0.0.1:18789 CONTRAT_ORIGIN=$ORIGINE node --test server/contrat/limites.test.mjs 2>&1 | tail -9
+CONTRAT_LIMITES=1 CONTRAT_URL=http://127.0.0.1:18789 CONTRAT_ORIGIN=$ORIGINE node --test server/contrat/limites.test.mjs > "$TMP/limites.log" 2>&1 || grep -B2 -A25 "not ok\|✖" "$TMP/limites.log" | head -80
+tail -9 "$TMP/limites.log"

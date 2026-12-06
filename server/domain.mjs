@@ -154,10 +154,16 @@ function normalizePreferences(value) {
   }
 }
 
-function normalizeMealCounts(value) {
+// Un pays absent (appareil pas encore à jour quand un pays est ajouté) est complété avec les
+// goûters et desserts des préférences, comme le fait l’application : l’envoi n’est plus refusé.
+function normalizeMealCounts(value, preferences) {
   const candidate = record(value, 'Quantités par pays')
   const output = {}
   for (const country of COUNTRIES) {
+    if (candidate[country] === undefined) {
+      output[country] = { snacksPerDay: preferences.snacksPerDay, dessertsPerDay: preferences.dessertsPerDay }
+      continue
+    }
     const count = record(candidate[country], `Quantités ${country}`)
     if (!Number.isInteger(count.snacksPerDay) || count.snacksPerDay < 0 || count.snacksPerDay > 3
       || !Number.isInteger(count.dessertsPerDay) || count.dessertsPerDay < 0 || count.dessertsPerDay > 3) {
@@ -244,7 +250,7 @@ export function normalizeSnapshot(value, user) {
     createdAt: new Date(user.createdAt).toISOString(),
     activeCountry: candidate.activeCountry,
     preferences,
-    mealCountsByCountry: normalizeMealCounts(candidate.mealCountsByCountry),
+    mealCountsByCountry: normalizeMealCounts(candidate.mealCountsByCountry, preferences),
     favorites: recipeIdList(candidate.favorites, 'Favoris'),
     plans: normalizePlans(candidate.plans),
     recentlyViewed: recipeIdList(candidate.recentlyViewed, 'Historique récent'),

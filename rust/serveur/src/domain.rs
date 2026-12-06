@@ -295,10 +295,19 @@ fn normalize_preferences(value: Option<&Value>) -> Result<Value, HttpError> {
     Ok(Value::Object(out))
 }
 
-fn normalize_meal_counts(value: Option<&Value>) -> Result<Value, HttpError> {
+/// Un pays absent (appareil pas encore à jour quand un pays est ajouté) est complété avec les
+/// goûters et desserts des préférences, comme le fait l’application : l’envoi n’est plus refusé.
+fn normalize_meal_counts(value: Option<&Value>, preferences: &Value) -> Result<Value, HttpError> {
     let candidate = record(value, "Quantités par pays")?;
     let mut out = Map::new();
     for country in COUNTRIES {
+        if candidate.get(country).is_none() {
+            let mut entry = Map::new();
+            entry.insert("snacksPerDay".into(), preferences["snacksPerDay"].clone());
+            entry.insert("dessertsPerDay".into(), preferences["dessertsPerDay"].clone());
+            out.insert(country.into(), Value::Object(entry));
+            continue;
+        }
         let count = record(candidate.get(country), &format!("Quantités {country}"))?;
         let snacks = int_in(count.get("snacksPerDay"), 0.0, 3.0);
         let desserts = int_in(count.get("dessertsPerDay"), 0.0, 3.0);
@@ -436,8 +445,9 @@ pub fn normalize_snapshot(value: Option<&Value>, user: &User) -> Result<Map<Stri
     snapshot.insert("email".into(), user.email.clone().into());
     snapshot.insert("createdAt".into(), js::iso(user.created_at).into());
     snapshot.insert("activeCountry".into(), active.into());
+    let meal_counts = normalize_meal_counts(candidate.get("mealCountsByCountry"), &preferences)?;
     snapshot.insert("preferences".into(), preferences);
-    snapshot.insert("mealCountsByCountry".into(), normalize_meal_counts(candidate.get("mealCountsByCountry"))?);
+    snapshot.insert("mealCountsByCountry".into(), meal_counts);
     snapshot.insert("favorites".into(), recipe_id_list(candidate.get("favorites"), "Favoris")?.into());
     snapshot.insert("plans".into(), normalize_plans(candidate.get("plans"))?);
     snapshot.insert("recentlyViewed".into(), recipe_id_list(candidate.get("recentlyViewed"), "Historique récent")?.into());
