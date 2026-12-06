@@ -1,0 +1,43 @@
+# Vérifications automatiques à chaque envoi (étape 0b de la refonte, 6 décembre 2026).
+# Types, tests de l’application et tests du serveur. Les images (≈ 1,2 Go) ne sont
+# pas téléchargées : les tests n’en ont pas besoin. La construction complète, qui
+# vérifie les images, reste faite sur epic-01 avant chaque mise en ligne.
+name: Vérifications
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verifications-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/public/recipe-illustrations/*/160/
+            !/public/recipe-illustrations/*/480/
+            !/public/recipe-illustrations/*/960/
+            !/public/recipe-images/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Types
+        run: npx tsc -b
+      - name: Tests de l’application
+        run: npm test
+      - name: Tests du serveur
+        run: npm run server:test
