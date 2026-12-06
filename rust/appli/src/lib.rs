@@ -71,6 +71,8 @@ pub enum Route {
         Explorer {},
         #[route("/planning")]
         Planning {},
+        #[route("/planning/reglages")]
+        ReglagesPlanning {},
         #[route("/courses")]
         Courses {},
         #[route("/profil")]
@@ -123,12 +125,40 @@ pub struct Etat {
     pub meta: Signal<Option<Rc<Meta>>>,
     pub index: Signal<Index>,
     pub fiches: Signal<HashMap<String, Rc<HashMap<String, Rc<Fiche>>>>>,
+    /// Champs du planning et des courses, par pays (`<CC>.planning.json`).
+    pub planning: Signal<HashMap<String, Rc<Vec<cuisine_coeur::recette::Recette>>>>,
     pub erreur: Signal<Option<String>>,
     pub requete: Signal<String>,
     pub theme: Signal<theme::Theme>,
 }
 
 impl Etat {
+    /// Recettes d’un pays pour le planning et les courses, téléchargées une fois.
+    pub async fn recettes_de(self, pays: &str) -> Result<Rc<Vec<cuisine_coeur::recette::Recette>>, String> {
+        if let Some(r) = self.planning.peek().get(pays) {
+            return Ok(r.clone());
+        }
+        while self.meta.peek().is_none() && self.erreur.peek().is_none() {
+            crate::ecrans::fiche::dormir(50).await;
+        }
+        let meta = self.meta.peek().clone().ok_or("catalogue indisponible")?;
+        let texte = catalogue::telecharger(&catalogue::adresse(&meta, &format!("{pays}.planning.json"))).await?;
+        let recettes: Vec<cuisine_coeur::recette::Recette> = serde_json::from_str(&texte).map_err(|e| e.to_string())?;
+        let recettes = Rc::new(recettes);
+        let mut signal = self.planning;
+        signal.write().insert(pays.to_owned(), recettes.clone());
+        Ok(recettes)
+    }
+
+    /// Recettes de plusieurs pays, dans l’ordre du catalogue.
+    pub async fn recettes_des(self, pays: &[String]) -> Result<Vec<cuisine_coeur::recette::Recette>, String> {
+        let mut toutes = Vec::new();
+        for p in pays {
+            toutes.extend(self.recettes_de(p).await?.iter().cloned());
+        }
+        Ok(toutes)
+    }
+
     /// Fiches complètes d’un pays, téléchargées une fois.
     pub async fn fiches_de(self, pays: &str) -> Result<Rc<HashMap<String, Rc<Fiche>>>, String> {
         if let Some(f) = self.fiches.peek().get(pays) {
@@ -163,10 +193,11 @@ fn App() -> Element {
     let meta = use_signal(|| None::<Rc<Meta>>);
     let index = use_signal(Index::default);
     let fiches = use_signal(HashMap::new);
+    let planning = use_signal(HashMap::new);
     let erreur = use_signal(|| None::<String>);
     let requete = use_signal(String::new);
     let theme = use_signal(theme::lire);
-    use_context_provider(|| Etat { meta, index, fiches, erreur, requete, theme });
+    use_context_provider(|| Etat { meta, index, fiches, planning, erreur, requete, theme });
     compte::fournir();
     let filtres = use_signal(ecrans::explorer::Filtres::default);
     let defilement = use_signal(|| 0);

@@ -3,6 +3,7 @@
 //!
 //! - `pays.json` : ordre, noms, pays qui publient (toutes leurs images), fichiers et empreintes ;
 //! - `<CC>.index.json` : une ligne par recette pour les listes, filtres et la recherche instantanée ;
+//! - `<CC>.planning.json` : les champs du générateur de planning et des courses ;
 //! - `<CC>.fiches.json` : les fiches complètes, chargées à l’ouverture d’une recette et en
 //!   arrière-plan pour le hors-ligne ;
 //!
@@ -104,9 +105,12 @@ fn main() {
         }
         let texte_index = serde_json::to_string(&json!({ "version": 1, "pays": code, "colonnes": ["id", "titre", "local", "moments", "minutes", "image", "categorie", "regimes", "allergenes", "difficulte", "slug", "mots"], "recettes": lignes })).unwrap();
         let texte_fiches = serde_json::to_string(&recettes).unwrap();
+        // Champs du planning et des courses seulement (sans étapes ni textes) : générateur et liste.
+        let pour_planning: Vec<cuisine_coeur::recette::Recette> = recettes.iter().map(|r| serde_json::from_value(r.clone()).expect("recette")).collect();
+        let texte_planning = serde_json::to_string(&pour_planning).unwrap();
         octets_index += texte_index.len();
         octets_fiches += texte_fiches.len();
-        for (nom, texte) in [(format!("{code}.index.json"), &texte_index), (format!("{code}.fiches.json"), &texte_fiches)] {
+        for (nom, texte) in [(format!("{code}.index.json"), &texte_index), (format!("{code}.fiches.json"), &texte_fiches), (format!("{code}.planning.json"), &texte_planning)] {
             fs::write(sortie.join(&nom), texte).expect("écriture");
             fichiers.insert(nom, Value::String(empreinte(texte.as_bytes())));
         }

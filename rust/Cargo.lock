@@ -537,6 +537,7 @@ dependencies = [
  "console_error_panic_hook",
  "cuisine-coeur",
  "dioxus",
+ "indexmap",
  "js-sys",
  "serde",
  "serde_json",

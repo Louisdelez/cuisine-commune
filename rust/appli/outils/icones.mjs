@@ -9,6 +9,9 @@ const noms = {
   signet: 'bookmark', options: 'ellipsis', filtres: 'sliders-horizontal', horloge: 'clock', lecture: 'play',
   planifier: 'calendar-plus', fermer: 'x', coche: 'check', suivant: 'chevron-right', soleil: 'sun', lune: 'moon',
   ecran: 'monitor', partager: 'share', hors_ligne: 'wifi-off', avertissement: 'triangle-alert', menu: 'menu',
+  gouter: 'cookie', dessert: 'ice-cream-cone', etincelles: 'sparkles', relancer: 'refresh-cw', deplacer: 'move',
+  personnes: 'users', cadenas: 'lock', cadenas_ouvert: 'lock-open', livre: 'book-open', corbeille: 'trash-2', chevron_bas: 'chevron-down',
+  bouclier: 'shield-alert', globe: 'globe', ajouter: 'circle-plus', liste: 'list', grille: 'layout-grid', calendrier_mois: 'calendar-days',
 }
 const racine = 'node_modules/lucide-react/dist/esm/icons/'
 let sortie = '//! Icônes Lucide (licence ISC), générées par `outils/icones.mjs` : ne pas modifier à la main.\n\n/// Contenu SVG (24 × 24) d’une icône.\npub fn trace(nom: &str) -> &\'static str {\n    match nom {\n'

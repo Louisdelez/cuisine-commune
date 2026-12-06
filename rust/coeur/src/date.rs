@@ -53,6 +53,11 @@ impl Jour {
         civil_depuis_jours(self.n)
     }
 
+    /// Nombre de jours de `autre` à `self`.
+    pub fn ecart(self, autre: Jour) -> i64 {
+        self.n - autre.n
+    }
+
     pub fn plus(self, jours: i64) -> Self {
         Jour { n: self.n + jours }
     }
