@@ -65,6 +65,8 @@ fn partager(f: &Fiche) {
 #[component]
 pub fn FicheRecette(id: String) -> Element {
     let etat = use_context::<Etat>();
+    let compte = crate::compte::use_compte();
+    let favori = compte.est_favori(&id);
     let (ligne, fiche) = use_fiche(id.clone());
     let mut portions = use_signal(|| None::<f64>);
     let meta = etat.meta.read().clone();
@@ -100,6 +102,16 @@ pub fn FicheRecette(id: String) -> Element {
                 Visuel { ligne: ligne.clone(), titre: f.title.clone() }
                 div { class: "acts",
                     button { class: "bouton-icone", "aria-label": "Partager la recette", onclick: move |_| partager(&f2), {icone("envoyer")} }
+                    span { class: "sp" }
+                    if compte.utilisateur.read().is_some() {
+                        button {
+                            class: if favori { "bouton-icone actif" } else { "bouton-icone" },
+                            "aria-label": if favori { "Retirer des enregistrements" } else { "Enregistrer la recette" },
+                            "aria-pressed": "{favori}",
+                            onclick: { let id = f.id.clone(); move |_| compte.basculer_favori(&id) },
+                            {icone("signet")}
+                        }
+                    }
                 }
                 div { class: "pad",
                     h2 { class: "title", "{f.title}" }
