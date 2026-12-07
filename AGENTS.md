@@ -247,4 +247,4 @@ Sur demande de Louis (« enlève-le »), après la mise en ligne de la version R
 
 - Le catalogue exporté devient la référence : `rust/coeur/donnees/catalogue/` (+ `empreintes.json`, recalculées par `cargo run -p cuisine-coeur --features outils --bin empreintes`), `pays.json`, `images/` (index des photos et illustrations ; la table des images est construite en Rust). Le catalogue fabriqué à partir de ces données est identique octet pour octet à celui mis en ligne. Les cas de parité exportés de l’ancien code TypeScript sont figés dans `rust/coeur/tests/donnees/`.
 - Le fichier hors ligne garde désormais les illustrations de tous les pays (règle générale, plus seulement th/kr/dz).
-- Retour arrière encore possible : l’ancienne image `176abee1efbf` reste sur epic-01 ; le code de la première version reste dans l’historique Git.
+- Les huit anciennes images Node ont été supprimées d’epic-01 le 7 décembre 2026 (demande de Louis) : seule `db0246fe8bc9` reste. Un retour vers Node exigerait de reconstruire l’image depuis l’historique Git (`176abee1efbf`, `Dockerfile.node`).
