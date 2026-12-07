@@ -147,8 +147,78 @@ pub fn Moderation() -> Element {
     rsx! {
         div { class: "profil",
             Haut { titre: "Signalements", retour: true }
-            div { class: "defile", {contenu} }
+            div { class: "defile", {contenu} if admin() == Some(true) { MessagesContact {} } }
             Couches {}
         }
     }
+}
+
+#[derive(Clone, Debug, Deserialize, PartialEq)]
+#[serde(rename_all = "camelCase")]
+struct MessageContact {
+    id: String,
+    subject: String,
+    message: String,
+    #[serde(default)]
+    author_name: Option<String>,
+    #[serde(default)]
+    reply_to: Option<String>,
+    created_at: String,
+    #[serde(default)]
+    handled_at: Option<String>,
+}
+
+fn sujet(code: &str) -> &'static str {
+    match code {
+        "donnees" => "Données personnelles",
+        "signalement" => "Signalement",
+        "question" => "Question",
+        _ => "Autre",
+    }
+}
+
+/// Messages reçus par le formulaire « Nous écrire » (administrateur).
+#[component]
+fn MessagesContact() -> Element {
+    let compte = use_social();
+    let mut liste = use_signal(|| None::<Result<Vec<MessageContact>, String>>);
+    let mut recharger = move || {
+        spawn(async move {
+            match appeler(Methode::Get, "/api/v2/admin/messages", None, None).await {
+                Ok(v) => liste.set(Some(Ok(v.get("messages").and_then(Value::as_array).into_iter().flatten().filter_map(|m| serde_json::from_value(m.clone()).ok()).collect()))),
+                Err(e) => liste.set(Some(Err(message(&e, "Messages indisponibles.")))),
+            }
+        });
+    };
+    use_hook(move || recharger());
+    let corps = match liste() {
+        None => rsx! { p { class: "attente", "Chargement…" } },
+        Some(Err(e)) => rsx! { p { class: "attente", "{e}" } },
+        Some(Ok(l)) if l.is_empty() => rsx! { p { class: "muted pad", "Aucun message reçu." } },
+        Some(Ok(l)) => rsx! {
+            ul { class: "moderation",
+                for m in l {
+                    li { key: "{m.id}", class: if m.handled_at.is_some() { "signalement traite" } else { "signalement" },
+                        div { class: "signalement-corps",
+                            p { b { "{sujet(&m.subject)}" } " · {m.created_at.get(..10).unwrap_or_default()}" if let Some(a) = &m.author_name { " · {a}" } }
+                            p { class: "signalement-texte", "{m.message}" }
+                            if let Some(r) = &m.reply_to { p { class: "muted petit", "Répondre à : " a { href: "mailto:{r}", "{r}" } } }
+                            if m.handled_at.is_none() {
+                                div { class: "signalement-actions",
+                                    button { class: "btn g", onclick: { let id = m.id.clone(); move |_| {
+                                        let id = id.clone();
+                                        spawn(async move {
+                                            let _ = appeler(Methode::Post, "/api/v2/admin/messages", Some(&json!({ "id": id })), compte.csrf().as_deref()).await;
+                                            recharger();
+                                        });
+                                    } }, "Marquer comme traité" }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+    };
+    rsx! { section { class: "messages-contact", h2 { class: "aisle", span { "Messages reçus" } } {corps} } }
 }

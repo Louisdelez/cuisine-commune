@@ -129,3 +129,7 @@ section.carte { padding: 12px 16px; display: grid; gap: 6px; }
 .muted.petit { font-size: 12px; line-height: 16px; }
 .signalement-actions { display: flex; gap: 8px; margin-top: 6px; }
 .btn.rouge { background: #b3261e; border-color: #b3261e; color: #fff; }
+
+.messages-contact { margin-top: 16px; border-top: 1px solid var(--border); }
+.signalement.traite { opacity: .55; }
+.muted.pad { padding: 8px 12px; }

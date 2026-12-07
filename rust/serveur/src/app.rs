@@ -19,6 +19,7 @@ use std::sync::LazyLock;
 use std::time::{Duration, Instant};
 use uuid::Uuid;
 
+mod contact;
 mod fil;
 mod profil;
 
@@ -1257,6 +1258,10 @@ impl App {
         }
         // Étape 5, lot 5 : profil, listes d'abonnés, recherche de comptes, blocage.
         if let Some(response) = self.route_profil(ctx, p, &method).await? {
+            return Ok(response);
+        }
+        // Formulaire « Nous écrire » des pages légales.
+        if let Some(response) = self.route_contact(ctx, p, &method).await? {
             return Ok(response);
         }
         if p.starts_with("/api/") {
