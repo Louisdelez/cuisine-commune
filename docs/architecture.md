@@ -1,35 +1,35 @@
 # Architecture
 
-Cuisine Commune est une **PWA mobile-first** servie avec son API sur une seule origine HTTPS. Depuis décembre 2026, l’application et le serveur sont écrits en Rust (Dioxus + WebAssembly, axum + sqlx) : voir [rust.md](rust.md). Ce qui suit décrit aussi l’ancienne application (React + TypeScript + Vite, API Node.js), qui reste dans le dépôt pour fabriquer le catalogue et servir de référence.
+Cuisine Commune est une **application web installable** (PWA) servie avec son API sur une seule origine HTTPS. Tout est écrit en Rust.
 
 ```text
-Navigateur (PWA)                         Serveur Node (server/)
-├─ src/views      écrans                 ├─ app-server.mjs   API /api, /uploads, fichiers statiques
-├─ src/components composants             ├─ domain.mjs       validation, mots de passe, identifiants
-├─ src/lib        planning, courses,     ├─ repository.mjs   accès PostgreSQL (schéma « cuisine »)
-│                 comptes, synchro       ├─ migrations/      SQL appliqué sous verrou au démarrage
-├─ src/data       catalogue de recettes  └─ index.mjs        configuration et lancement
-└─ service worker cache hors ligne
+Navigateur                                   Serveur (rust/serveur, axum + sqlx)
+├─ rust/appli   application Dioxus           ├─ API /api (routes historiques) et /api/v2
+│               compilée en WebAssembly      ├─ fichiers de l’application et images des recettes
+├─ web/sw.js    fichier hors ligne           ├─ /uploads : photos des stories, publications, profils
+└─ catalogue    chargé à la demande          └─ PostgreSQL (schéma « cuisine ») + Supabase Auth
+        ▲
+rust/coeur : recherche, planning, courses, synchronisation, rayons (partagé)
 ```
 
-## Données des recettes
+## Catalogue
 
-Le catalogue est **entièrement embarqué** dans le bundle : il est généré de façon déterministe à partir des fichiers `src/data/*-recipes.ts` (voir [catalogue-recettes.md](catalogue-recettes.md)). Aucune base de données n’est nécessaire pour consulter les recettes, ce qui permet un fonctionnement complet hors ligne.
+Les 23 200 recettes sont des **données de référence** (`rust/coeur/donnees/catalogue/<PAYS>.json`). `fabriquer-catalogue` en tire, à chaque construction, des fichiers servis à l’application : un index léger par pays (listes, filtres, recherche instantanée), les champs du planning et des courses, et les fiches complètes. Chaque fichier porte son empreinte dans son adresse (`?v=`), ce qui permet de le garder hors ligne sans jamais servir une version périmée. Voir [catalogue-recettes.md](catalogue-recettes.md).
 
 ## Comptes et synchronisation
 
-- PostgreSQL est la source de vérité des comptes, sessions, snapshots synchronisés, mutations idempotentes, stories et consentements.
-- Mots de passe : PBKDF2-SHA-256 à 600 000 itérations ; sessions opaques en cookie `HttpOnly`, `Secure`, `SameSite=Strict` ; vérification d’Origin et jeton CSRF.
-- Le navigateur garde un snapshot serveur et un **journal de mutations granulaires** ; en cas de conflit `409`, il rebase ses mutations sur la dernière révision au lieu d’écraser le profil.
+- PostgreSQL est la source de vérité des comptes, sessions, données synchronisées, mutations idempotentes, contenus sociaux et consentements. En production, les comptes passent par **Supabase Auth** ; les anciens comptes locaux y sont reliés à leur connexion suivante.
+- Sessions opaques en cookie `__Host-cuisine_session` (`HttpOnly`, `Secure`, `SameSite=Strict`), Origin exact et jeton CSRF.
+- Le navigateur garde l’instantané du serveur et un **journal de changements par ressource** (favori, créneau du planning, note…). Sur conflit, les changements sont rejoués sur la version du serveur. Un changement refusé est mis de côté et signalé ; un vieux changement n’écrase pas une valeur modifiée depuis sur un autre appareil.
 
 ## Social
 
-Stories verticales 9:16 visibles 24 heures. Les médias vivent sous `/data/uploads`, validés côté serveur (signature, dimensions, 2 Mo maximum) et rendus inaccessibles dès l’expiration.
+Stories verticales 9:16 visibles 24 heures, publications 4:5 permanentes sur le profil. Les photos sont validées par le serveur (signature, dimensions, 2 Mo au plus) et vivent sous `/data/uploads`.
 
 ## Hors ligne
 
-Le service worker (vite-plugin-pwa / Workbox) précache l’application, les drapeaux et les emplacements d’image, puis met en cache **à la demande** les photos et illustrations consultées.
+À son installation, le fichier hors ligne télécharge l’application et **tout le catalogue** ; la nouvelle version ne prend la main qu’ensuite. Les images des recettes sont gardées à la demande dans des caches dont les noms n’ont pas changé depuis la première version.
 
 ## Compatibilité
 
-Certains identifiants techniques historiques (`meshi.*`, `miatlas.*`, cache `meshi-recipe-photos-v3`, variables `MESHI_*`/`MIATLAS_*`) sont conservés volontairement pour ne perdre aucune donnée des installations existantes. Ne pas les renommer sans migration.
+Des identifiants techniques historiques (`meshi.*`, `miatlas.*`, cache `meshi-recipe-photos-v3`, cookie `__Host-cuisine_session`, champ de santé `service: 'miatlas-social'`) sont gardés volontairement : les installations existantes en dépendent. Ne pas les renommer sans migration testée.

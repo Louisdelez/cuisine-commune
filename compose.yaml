@@ -1,6 +1,6 @@
 name: cuisine
 
-# Production sur epic-01 (depuis le 3 décembre 2026) : base PostgreSQL de Supabase
+# Production sur epic-01 (depuis le 3 décembre 2026 ; serveur et application en Rust depuis le 7 décembre 2026) : base PostgreSQL de Supabase
 # (schéma « cuisine », rôle « cuisine » sans privilège global), domaine cuisine.dowze.ch.
 # Chaîne réseau : Internet → edge-01 (Traefik SNI → nginx TLS, X-Real-IP écrasé)
 # → WireGuard 10.0.0.4:30884 → ce conteneur. Le port n’est ouvert qu’à 10.0.0.1.
@@ -14,7 +14,6 @@ services:
     read_only: true
     user: "1000:1000"
     environment:
-      NODE_ENV: production
       TZ: Europe/Zurich
       CUISINE_COMMUNE_HOST: 0.0.0.0
       CUISINE_COMMUNE_PORT: "8787"
@@ -48,8 +47,8 @@ services:
     mem_limit: 768m
     pids_limit: 120
     stop_grace_period: 30s
+    # Contrôle de santé défini par l’image (« cuisine-serveur --sante »).
     healthcheck:
-      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/api/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
       interval: 30s
       timeout: 5s
       start_period: 15s

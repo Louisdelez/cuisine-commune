@@ -3,10 +3,11 @@
 
 Même méthode que la collection japonaise : recadrage centré 4:3, WebP 160/480/960
 (qualité 82/86/89), nom d’actif `<recette>-<12 premiers caractères du SHA-256 source>`,
-index compact embarqué dans l’application et manifeste public de provenance.
+index compact (rust/coeur/donnees/images/illustrations/<pays>.json) et manifeste public de
+provenance. Ensuite : rust/appli/build.sh, et le pays publie dans le fil dès que ses 800 recettes ont une image.
 
 Usage :
-  python3 scripts/build-recipe-illustrations.py cn <dossier des états JSON> <collection> <description>
+  python3 scripts/build-recipe-illustrations.py <pays, ex. fr> <dossier des états JSON> <collection> <description>
 
 Chaque état JSON doit contenir : recipeId, title, master (PNG source), sha256, generator,
 prompt, generatedAt (le prompt va dans output/imagegen/prompts/<code>.json, privé). Le script refuse toute source absente, altérée ou partagée.
@@ -21,7 +22,8 @@ import sys
 
 PROJECT = Path(__file__).resolve().parent.parent
 SIZES = [(160, 120, 82), (480, 360, 86), (960, 720, 89)]
-INDEX_NAMES = {'jp': 'japanese', 'cn': 'chinese', 'th': 'thai', 'kr': 'korean', 'dz': 'algerian'}
+# Pays possibles : ceux du catalogue (rust/coeur/donnees/pays.json), code en minuscules.
+PAYS = {c.lower() for c in json.loads((PROJECT / 'rust/coeur/donnees/pays.json').read_text())['ordre']}
 
 
 def sha256(path: Path) -> str:
@@ -39,7 +41,7 @@ def convert(job):
 
 def main():
     code, state_dir, collection, description = sys.argv[1:5]
-    assert code in INDEX_NAMES, f'collection inconnue : {code}'
+    assert code in PAYS, f'pays inconnu : {code} (attendu : {sorted(PAYS)})'
     rows = sorted((json.loads(p.read_text()) for p in Path(state_dir).glob('*.json')), key=lambda r: r['recipeId'])
     assert len(rows) == 800, f'{len(rows)} états au lieu de 800'
     assert len({r['recipeId'] for r in rows}) == 800 and len({r['sha256'] for r in rows}) == 800, 'recette ou source dupliquée'
@@ -75,7 +77,8 @@ def main():
                                  'generatedAt': row['generatedAt'], 'generator': row['generator'], 'files': files}
         prompts[recipe_id] = row['prompt']
     full = {**compact, 'generatedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'description': description, 'items': full_items}
-    (PROJECT / f'src/data/{INDEX_NAMES[code]}-illustrations.json').write_text(json.dumps(compact, ensure_ascii=False, separators=(',', ':')) + '\n')
+    # Index lu par le fabricant du catalogue (rust/coeur), qui en tire la table des images.
+    (PROJECT / f'rust/coeur/donnees/images/illustrations/{code}.json').write_text(json.dumps(compact, ensure_ascii=False, separators=(',', ':')) + '\n')
     (public / 'manifest.json').write_text(json.dumps(full, ensure_ascii=False, indent=2) + '\n')
     # Textes de génération : fichier privé (output/ est ignoré par Git), jamais dans le manifeste public.
     private = PROJECT / 'output' / 'imagegen' / 'prompts'

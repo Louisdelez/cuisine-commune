@@ -1,5 +1,5 @@
 //! Cuisine Commune — serveur Rust (étape 3 de la refonte), port à l'identique de
-//! `server/index.mjs` + `server/app-server.mjs`.
+//! l’ancien `server/index.mjs` + `server/app-server.mjs` (première version, retirée ; voir l’historique Git).
 
 mod app;
 mod domain;

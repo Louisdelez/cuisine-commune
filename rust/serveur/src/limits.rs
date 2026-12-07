@@ -1,5 +1,5 @@
 //! Limites en mémoire (une seule instance) : `createRateLimiter`, `createConcurrencyGate`,
-//! `requestAddress`, `addressBucket` de `server/app-server.mjs`.
+//! `requestAddress`, `addressBucket` de l’ancien `server/app-server.mjs` (première version, retirée ; voir l’historique Git).
 
 use crate::error::HttpError;
 use crate::js;

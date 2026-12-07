@@ -1,7 +1,8 @@
 #!/bin/sh
-# Comptes en mode Supabase Auth : serveur Node et serveur Rust branchés sur le même GoTrue
-# (supabase/gotrue v2.196.0, version de la production) et le même PostgreSQL 17, tous jetables.
-# Joue le même parcours sur les deux et compare. Rien n’est conservé à la fin.
+# Comptes en mode Supabase Auth : serveur Rust branché sur un vrai GoTrue (supabase/gotrue
+# v2.196.0, version de la production) et un PostgreSQL 17, tous jetables. Joue le parcours des
+# comptes et le compare à la référence (réponses de l’ancien serveur Node, identiques le 7 décembre
+# 2026). Rien n’est conservé à la fin.
 #   rust/serveur/outils/essai-supabase.sh
 set -eu
 REPO=$(cd "$(dirname "$0")/../../.." && pwd)
@@ -10,7 +11,7 @@ export CARGO_HOME="${CARGO_HOME:-$HOME/.local/share/cuisine-rust/cargo}"
 export PATH="$CARGO_HOME/bin:$PATH"
 TMP=$(mktemp -d)
 PG=cuisine-essai-sb-pg-$$; AUTH=cuisine-essai-sb-auth-$$
-PORT_PG=55610; PORT_AUTH=59999; PORT_NODE=4301; PORT_RUST=4302
+PORT_PG=55610; PORT_AUTH=59999; PORT_RUST=4302
 ORIGINE=https://cuisine.example.test
 nettoyer() {
   for p in ${PIDS:-}; do kill "$p" 2>/dev/null || true; done
@@ -40,8 +41,8 @@ printf 'postgres://postgres:%s@127.0.0.1:%s/cuisine?sslmode=disable' "$MDP" "$PO
 chmod 600 "$TMP/cle" "$TMP/url"
 (cd "$REPO/rust" && cargo build -q -p cuisine-serveur --release -j "${JOBS:-3}")
 BIN=${SERVEUR:-$REPO/rust/target/release/cuisine-serveur}
-mkdir -p "$TMP/n" "$TMP/r" "$TMP/l"
-commun() { env DATABASE_URL_FILE="$TMP/url" CUISINE_COMMUNE_ALLOWED_ORIGINS="$ORIGINE" CUISINE_COMMUNE_AUTH_RATE_LIMIT=100000 CUISINE_COMMUNE_AUTH_ADDRESS_RATE_LIMIT=100000 "$@"; }
+mkdir -p "$TMP/r" "$TMP/l"
+commun() { exec env DATABASE_URL_FILE="$TMP/url" CUISINE_COMMUNE_ALLOWED_ORIGINS="$ORIGINE" CUISINE_COMMUNE_AUTH_RATE_LIMIT=100000 CUISINE_COMMUNE_AUTH_ADDRESS_RATE_LIMIT=100000 "$@"; }
 attendre() { for _ in $(seq 1 100); do curl -fs "http://127.0.0.1:$1/api/health" >/dev/null 2>&1 && return 0; sleep 0.2; done; return 1; }
 # Anciens comptes : créés AVANT Supabase (empreinte locale), pour vérifier leur reprise.
 commun CUISINE_COMMUNE_PORT=4303 CUISINE_COMMUNE_DATA_DIR="$TMP/l" CUISINE_COMMUNE_DIST_DIR="$REPO/server/contrat/dist-essai" "$BIN" >"$TMP/l.log" 2>&1 & PIDS="$!"
@@ -51,8 +52,6 @@ for qui in node rust; do
     --data-raw "{\"name\":\"Ancien\",\"email\":\"ancien-$qui@example.test\",\"password\":\"Mot-de-passe-supabase-2026\",\"intent\":\"create\"}"
 done
 kill $PIDS; wait 2>/dev/null || true; PIDS=""
-commun SUPABASE_AUTH_URL="http://127.0.0.1:$PORT_AUTH" SUPABASE_SERVICE_KEY_FILE="$TMP/cle" CUISINE_COMMUNE_PORT=$PORT_NODE CUISINE_COMMUNE_DATA_DIR="$TMP/n" node "$REPO/server/index.mjs" >"$TMP/n.log" 2>&1 & PIDS="$!"
-commun SUPABASE_AUTH_URL="http://127.0.0.1:$PORT_AUTH" SUPABASE_SERVICE_KEY_FILE="$TMP/cle" CUISINE_COMMUNE_PORT=$PORT_RUST CUISINE_COMMUNE_DATA_DIR="$TMP/r" CUISINE_COMMUNE_DIST_DIR="$REPO/server/contrat/dist-essai" "$BIN" >"$TMP/r.log" 2>&1 & PIDS="$PIDS $!"
-attendre $PORT_NODE || { echo "Node ne démarre pas"; tail -20 "$TMP/n.log"; exit 1; }
+commun SUPABASE_AUTH_URL="http://127.0.0.1:$PORT_AUTH" SUPABASE_SERVICE_KEY_FILE="$TMP/cle" CUISINE_COMMUNE_PORT=$PORT_RUST CUISINE_COMMUNE_DATA_DIR="$TMP/r" CUISINE_COMMUNE_DIST_DIR="$REPO/server/contrat/dist-essai" "$BIN" >"$TMP/r.log" 2>&1 & PIDS="$!"
 attendre $PORT_RUST || { echo "Rust ne démarre pas"; tail -20 "$TMP/r.log"; exit 1; }
-ANCIENS=1 node "$REPO/rust/serveur/outils/essai-supabase.mjs" "http://127.0.0.1:$PORT_NODE" "http://127.0.0.1:$PORT_RUST" "$ORIGINE"
+ANCIENS=1 node "$REPO/rust/serveur/outils/essai-supabase.mjs" "http://127.0.0.1:$PORT_RUST" "$ORIGINE"

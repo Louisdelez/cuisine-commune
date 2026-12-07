@@ -1,4 +1,4 @@
-//! Port de `createApplicationServer` (`server/app-server.mjs`) : mêmes routes, même ordre de
+//! Port de `createApplicationServer` (ancien `server/app-server.mjs`, retiré) : mêmes routes, même ordre de
 //! vérification, mêmes codes, textes, formes JSON et en-têtes.
 
 use crate::domain::{self, SESSION_COOKIE, User};

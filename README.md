@@ -4,18 +4,13 @@
 
 Cuisine Commune est une application web installable (PWA) pour téléphone, tablette et ordinateur. Elle réunit 23 200 recettes de vingt-neuf pays, un fil social façon réseau photo (stories, publications, J’aime, commentaires, abonnements), un planning qui se remplit en une touche et une liste de courses rangée par rayons.
 
-**Depuis le 7 décembre 2026, l’application est écrite en Rust** : interface web en [Dioxus](https://dioxuslabs.com/) compilée en WebAssembly (`rust/appli`) et serveur [axum](https://github.com/tokio-rs/axum) + [sqlx](https://github.com/launchbadge/sqlx) (`rust/serveur`), avec un cœur partagé (`rust/coeur`) qui reprend à l’identique la recherche, le planning, les courses et la synchronisation de la version précédente. L’ancienne application (React + Node, `src/` et `server/`) reste dans le dépôt : elle fabrique le catalogue de recettes et sert de référence aux tests de parité.
+L’application est écrite en **Rust** : interface web en [Dioxus](https://dioxuslabs.com/) compilée en WebAssembly (`rust/appli`), serveur [axum](https://github.com/tokio-rs/axum) + [sqlx](https://github.com/launchbadge/sqlx) (`rust/serveur`) et cœur partagé (`rust/coeur`). La première version (React + Node) a été retirée le 7 décembre 2026, après la mise en ligne de la version Rust ; elle reste consultable dans l’historique Git.
 
 ## Démarrer le projet
 
-### Nouvelle application (Rust)
-
-Prérequis : Rust 1.100 avec la cible `wasm32-unknown-unknown`, `wasm-bindgen-cli` 0.2.130, Node.js 22 (export du catalogue), `brotli`, et podman ou Docker pour la base d’essai. `binaryen` (`wasm-opt`) est facultatif.
+Prérequis : Rust 1.100 avec la cible `wasm32-unknown-unknown`, `wasm-bindgen-cli` 0.2.130, `brotli`, podman ou Docker pour la base d’essai, et Node.js 22 pour les essais navigateur. `binaryen` (`wasm-opt`) est facultatif.
 
 ```bash
-npm ci
-node scripts/export-catalogue.mjs            # 23 200 recettes → rust/donnees/catalogue
-node scripts/export-images-pays.mjs          # images et pays → rust/donnees/images-pays.json
 rust/appli/build.sh                          # application → rust/appli/dist (PROFILE=dev pour aller vite)
 rust/appli/outils/serveur-local.sh 4180      # serveur Rust + PostgreSQL jetable + application : http://127.0.0.1:4180/
 ```
@@ -23,46 +18,17 @@ rust/appli/outils/serveur-local.sh 4180      # serveur Rust + PostgreSQL jetable
 Vérifications :
 
 ```bash
-cd rust && cargo test -p cuisine-coeur --release   # parité avec le code TypeScript (recettes, plannings, courses, recherche, synchronisation)
+cd rust && cargo test -p cuisine-coeur --release   # catalogue (23 200 recettes) et parité avec la première version
 cargo test -p cuisine-appli -p cuisine-serveur
-cd .. && node --test server/contrat/                # contrat HTTP (22 scénarios) contre le serveur Node
-rust/serveur/outils/essai-contrat.sh                # même contrat contre le serveur Rust (PostgreSQL jetable)
-rust/serveur/outils/essai-supabase.sh               # comptes Supabase Auth : Node et Rust comparés sur un vrai GoTrue
-rust/appli/outils/essai-bascule.sh                  # passage de l’ancienne application à la nouvelle (et retour)
-node scripts/mesures-appli.mjs rust/appli/dist dist # vitesse, mémoire, hors ligne
+cd .. && rust/serveur/outils/essai-contrat.sh       # contrat HTTP (22 scénarios) sur PostgreSQL jetable
+rust/serveur/outils/essai-supabase.sh               # comptes Supabase Auth sur un vrai GoTrue
+npm ci && node rust/appli/outils/essai-responsive.mjs http://127.0.0.1:4180   # 14 écrans × 12 formats × 2 thèmes
+node scripts/mesures-appli.mjs rust/appli/dist      # vitesse, mémoire, hors ligne
 ```
 
-L’image de production se construit avec le `Dockerfile` (export du catalogue, application, serveur, puis une image Debian minimale). L’ancienne image se construit avec `Dockerfile.node`.
+Les autres essais navigateur sont dans `rust/appli/outils/` (`essai-compte`, `essai-social`, `essai-profil`, `essai-creation`, `essai-finitions`). L’image de production se construit avec le `Dockerfile`.
 
-### Ancienne application (React + Node)
-
-Prérequis : Node.js 22 ou plus récent et PostgreSQL 17. La régénération des photos demande aussi ImageMagick 7 (`magick`).
-
-```bash
-npm ci
-DATABASE_URL_FILE=/chemin/vers/cuisine_database_url npm run dev:all
-```
-
-`dev:all` lance Vite et l’API Node. Le fichier désigné par `DATABASE_URL_FILE` contient l’URL PostgreSQL complète et n’est jamais journalisé. Le serveur applique sous verrou les migrations de `server/migrations/` avant d’écouter. Pour travailler uniquement sur l’interface, `npm run dev` reste disponible.
-
-Vérifications de production :
-
-```bash
-npm test
-npm run server:test
-npm run build
-DATABASE_URL_FILE=/chemin/vers/cuisine_database_url npm start
-```
-
-Après le build, `npm start` sert l’application, l’API et les photos sociales sur `http://127.0.0.1:8787`. `TEST_DATABASE_URL=... npm run server:test` active en plus le test d’intégration PostgreSQL réel (il reste explicitement ignoré sans cette variable). Pour un essai sur téléphone ou tablette du même réseau :
-
-```bash
-CUISINE_COMMUNE_HOST=0.0.0.0 DATABASE_URL_FILE=/chemin/vers/cuisine_database_url npm run dev:all
-```
-
-Le déploiement public utilise HTTPS et la même origine `https://cuisine.dowze.ch` pour l’application, `/api` et `/uploads`. `CUISINE_COMMUNE_PORT`, `CUISINE_COMMUNE_DATA_DIR` et `CUISINE_COMMUNE_ALLOWED_ORIGINS` adaptent le port, le stockage et l’unique allowlist d’Origin. N’activer `CUISINE_COMMUNE_TRUST_PROXY=true` que derrière Nginx Proxy Manager maîtrisé, inaccessible directement depuis Internet et configuré pour **écraser** `X-Real-IP` : l’API ignore `X-Forwarded-For`, qui reste contrôlable par le client. Si cette frontière n’est pas garantie, laisser `TRUST_PROXY=false`. Les anciennes variables frontend `MIATLAS_*` restent reconnues pour préserver les installations existantes.
-
-Les quotas se règlent avec `CUISINE_COMMUNE_AUTH_RATE_LIMIT` (clé IP + e-mail), `CUISINE_COMMUNE_AUTH_GLOBAL_RATE_LIMIT`, `CUISINE_COMMUNE_PUBLISH_RATE_LIMIT` et `CUISINE_COMMUNE_STORY_READ_RATE_LIMIT`. `CUISINE_COMMUNE_AUTH_CONCURRENCY` (4 par défaut) borne aussi les dérivations PBKDF2 simultanées et répond `429 auth_busy` à un burst excédentaire. `CUISINE_COMMUNE_MAX_SESSIONS_PER_USER` plafonne et évince atomiquement les anciennes sessions. Cette combinaison évite qu’une adresse proxy partagée (`10.0.0.1`) impose à tous les visiteurs un petit quota commun sans laisser un burst de mots de passe saturer la file de travail Node.
+Réglages du serveur (variables d’environnement) : voir [docs/deploiement.md](docs/deploiement.md). N’activer `CUISINE_COMMUNE_TRUST_PROXY=true` que derrière un proxy maîtrisé, inaccessible directement depuis Internet et qui **écrase** `X-Real-IP` : le serveur ignore `X-Forwarded-For`, contrôlable par le client.
 
 ## Fonctionnalités
 
@@ -100,9 +66,9 @@ Il n’existe pas encore de récupération de mot de passe par e-mail. Une story
 - `GET /api/sync`, `PUT /api/sync` avec `baseRevision` + `mutationId`, et `POST /api/sync/legacy-import`.
 - `DELETE /api/account` avec mot de passe + identifiant idempotent, et `POST /api/account/deletion-status` pour résoudre une réponse perdue.
 - `GET|POST /api/social/stories`, `DELETE /api/social/stories/:id`, `GET|HEAD /uploads/:fichier`, ainsi que publications, J’aime, commentaires, abonnements, profils, activité, signalements et modération sous `/api/social/…` et `/api/admin/…`.
-- Routes de la nouvelle application, serveur Rust seulement (`/api/v2/…`) : fil (comptes suivis d’abord), publications, stories, commentaires et activité avec photo d’auteur, profil (nom d’utilisateur, bio, photo), abonnés, recherche de comptes, blocage, formulaire de contact et messages reçus (administrateur).
+- Routes ajoutées par la version Rust (`/api/v2/…`) : fil (comptes suivis d’abord), publications, stories, commentaires et activité avec photo d’auteur, profil (nom d’utilisateur, bio, photo), abonnés, recherche de comptes, blocage, formulaire de contact et messages reçus (administrateur).
 
-Les routes historiques sont figées par une suite de contrat (`server/contrat/`) que les deux serveurs passent à l’identique.
+Les routes historiques sont figées par une suite de contrat (`server/contrat/`), écrite contre la première version et que le serveur Rust passe à l’identique.
 
 ### Production : epic-01 et Supabase
 
@@ -116,33 +82,20 @@ Le schéma `cuisine` de Supabase et le volume `/data` doivent être sauvegardés
 
 ```text
 rust/
-  coeur/             cœur partagé : recherche, planning, courses, synchronisation, rayons, catalogue
-  appli/             nouvelle application web (Dioxus, WebAssembly), fichier hors ligne, essais navigateur
+  coeur/             cœur partagé : recherche, planning, courses, synchronisation, rayons
+    donnees/         données de référence : catalogue (23 200 recettes), pays, images, rayons, corrections
+    src/bin/         fabriquer-catalogue (fichiers servis à l’application), empreintes
+  appli/             application web (Dioxus, WebAssembly), fichier hors ligne, essais navigateur
   serveur/           serveur axum + sqlx : API, sécurité, fichiers statiques, migrations embarquées
-  prototype/         prototype de l’étape 2 (mesures)
-src/
-  components/       composants partagés et modales
-  data/             catalogue déterministe des 23 200 recettes
-  lib/              comptes, dates, planning, stockage et client social
-  views/            accueil, catalogue, planning, social, courses, profil et recette
-  App.tsx            orchestration et état de l’application
-  styles.css         système visuel responsive
-public/
-  recipe-images/     photos WebP optimisées et manifeste public des crédits
-  recipe-placeholders/ emplacement gris uni des recettes en attente d’image
 server/
-  index.mjs          configuration, secret PostgreSQL et lancement
-  app-server.mjs     API même origine, sécurité, uploads et fichiers statiques
-  domain.mjs         validation stricte et primitives d’authentification
-  repository.mjs     repositories PostgreSQL et mémoire de test
-  migrations/        migrations SQL automatiques sous verrou
-  social-server.mjs  import/validation du format social historique
-scripts/
-  fetch-recipe-photos.mjs  recherche, téléchargement et optimisation des photos
-  social-smoke.mjs         parcours social réel dans Chrome
+  migrations/        migrations SQL (appliquées sous verrou au démarrage)
+  contrat/           suite de contrat HTTP des routes historiques
+public/
+  recipe-images/     photos WebP et manifeste public des crédits
+  recipe-illustrations/  illustrations WebP par pays et manifestes de provenance
+  flags/             drapeaux SVG des 29 pays
+scripts/             intégration des illustrations, liste des corrections, mesures
 ```
-
-Les photos peuvent être régénérées avec `npm run photos:fetch`, puis contrôlées avec `npm run photos:verify` (ImageMagick est requis). Une sélection d’essai (`--select-only` ou `--limit`) reste dans `/tmp` et ne remplace jamais le manifeste publié. Les images ne sont pas toutes précachées lors de l’installation : le service worker les conserve à la demande dans un cache plafonné à 8 000 fichiers.
 
 ## Méthode éditoriale
 
@@ -171,14 +124,14 @@ Références de cadrage :
 - [Le repas gastronomique des Français, UNESCO](https://ich.unesco.org/fr/RL/le-repas-gastronomique-des-francais-00437)
 - [Patrimoine culinaire suisse](https://www.patrimoineculinaire.ch/)
 
-Les textes de recettes sont originaux. Les photographies proviennent de [Wikimedia Commons](https://commons.wikimedia.org/) et sont limitées aux licences CC0, domaine public, CC BY ou CC BY-SA. L’auteur, la licence et la page source sont affichés sur les fiches. `src/data/photo-credits.json` est l’index compact dédupliqué chargé par l’application ; `public/recipe-images/credits.json` conserve le manifeste complet, recette par recette, pour la provenance et la rétrocompatibilité.
+Les textes de recettes sont originaux. Les photographies proviennent de [Wikimedia Commons](https://commons.wikimedia.org/) et sont limitées aux licences CC0, domaine public, CC BY ou CC BY-SA. L’auteur, la licence et la page source sont affichés sur les fiches. `rust/coeur/donnees/images/photos.json` est l’index compact dédupliqué des photos ; `public/recipe-images/credits.json` conserve le manifeste complet, recette par recette, pour la provenance et la rétrocompatibilité.
 
 Certaines variantes du catalogue sont des compositions éditoriales sans photographie publique exacte. Dans ce cas, Cuisine Commune réutilise une photo réelle et contrôlée de la même famille culinaire plutôt que d’afficher une image approximative ou hors sujet.
 
 ## Documentation
 
 - [Architecture](docs/architecture.md)
-- [Catalogue de recettes et ajout d’un pays](docs/catalogue-recettes.md)
+- [Catalogue de recettes, corrections et ajout d’un pays](docs/catalogue-recettes.md)
 - [Images, crédits et emplacements en attente](docs/images.md)
 - [Déploiement](docs/deploiement.md)
 - [Refonte en Rust](docs/rust.md)

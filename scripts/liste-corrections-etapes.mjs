@@ -6,9 +6,9 @@ import { resolve } from 'node:path'
 const sortie = resolve(process.argv[2] ?? 'docs/refonte/corrections-etapes.html')
 const dossier = 'rust/coeur/donnees/corrections-etapes/'
 const titres = new Map()
-for (const f of readdirSync('rust/donnees/catalogue')) {
+for (const f of readdirSync('rust/coeur/donnees/catalogue')) {
   if (f === 'empreintes.json') continue
-  for (const r of JSON.parse(readFileSync(`rust/donnees/catalogue/${f}`, 'utf8'))) titres.set(r.id, [r.title, r.dietary.join(', ')])
+  for (const r of JSON.parse(readFileSync(`rust/coeur/donnees/catalogue/${f}`, 'utf8'))) titres.set(r.id, [r.title, r.dietary.join(', ')])
 }
 const echapper = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 let total = 0

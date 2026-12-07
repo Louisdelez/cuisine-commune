@@ -3,13 +3,12 @@
 ## Construire et vérifier
 
 ```bash
-npm ci
-npm test
-npm run server:test
-npm run build        # contrôle aussi photos et illustrations avant le build
+cd rust && cargo test -p cuisine-coeur --release && cargo test -p cuisine-appli -p cuisine-serveur
+cd .. && rust/serveur/outils/essai-contrat.sh && rust/serveur/outils/essai-supabase.sh
+rust/appli/build.sh
 ```
 
-`npm start` sert ensuite l’application, l’API et les médias sociaux sur `http://127.0.0.1:8787`.
+`rust/appli/outils/serveur-local.sh 4180` sert l’application, l’API et les médias sur `http://127.0.0.1:4180` avec une base jetable.
 
 ## Production actuelle
 
@@ -17,7 +16,7 @@ Depuis le 3 décembre 2026 : serveur epic-01, base PostgreSQL de Supabase (sché
 
 ## Conteneur
 
-Le `Dockerfile` produit l’image de la refonte : export du catalogue (Node), construction de l’application WebAssembly et du serveur Rust, puis une image Debian minimale qui ne contient que le binaire `cuisine-serveur`, l’application et les images des recettes (contrôle de santé : `cuisine-serveur --sante`). `Dockerfile.node` produit l’ancienne image Node non-root ; `compose.yaml` montre une configuration durcie : système de fichiers en lecture seule, `cap_drop: ALL`, `no-new-privileges`, aucun port publié sur l’hôte (accès par reverse proxy), limites mémoire et processus, healthcheck sur `/api/health`.
+Le `Dockerfile` construit l’application WebAssembly et le serveur Rust à partir des données de `rust/coeur/donnees`, puis une image Debian minimale qui ne contient que le binaire `cuisine-serveur`, l’application et les images des recettes (utilisateur 1000, contrôle de santé `cuisine-serveur --sante`) ; `compose.yaml` montre une configuration durcie : système de fichiers en lecture seule, `cap_drop: ALL`, `no-new-privileges`, aucun port publié sur l’hôte (accès par reverse proxy), limites mémoire et processus, healthcheck sur `/api/health`.
 
 Utiliser un **tag d’image immuable** par livraison et conserver le précédent pour un retour arrière.
 
@@ -25,7 +24,7 @@ Utiliser un **tag d’image immuable** par livraison et conserver le précédent
 
 | Variable | Rôle |
 |---|---|
-| `DATABASE_URL_FILE` | Fichier contenant l’URL PostgreSQL (secret monté, jamais une variable en clair). |
+| `DATABASE_URL_FILE` | Fichier contenant l’URL PostgreSQL (secret monté, jamais une variable en clair). Les migrations de `server/migrations/` sont appliquées au démarrage. |
 | `CUISINE_COMMUNE_HOST`, `CUISINE_COMMUNE_PORT` | Adresse et port d’écoute (8787 par défaut). |
 | `CUISINE_COMMUNE_DATA_DIR` | Stockage des médias sociaux (`/data`). |
 | `CUISINE_COMMUNE_ALLOWED_ORIGINS` | Origine HTTPS publique autorisée. |

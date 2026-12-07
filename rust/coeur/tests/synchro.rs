@@ -1,11 +1,12 @@
 //! La synchronisation Rust doit produire les mêmes journaux et les mêmes fusions que
-//! `src/lib/accountApi.ts`. Données : `node scripts/export-references-synchro.mjs`.
+//! `src/lib/accountApi.ts` (ancienne application, retirée le 7 décembre 2026) : cas de référence
+//! exportés de son code et figés dans `tests/donnees/references-synchro.json`.
 use cuisine_coeur::synchro::{appliquer_delta, calculer_delta, compacter, lire_journal, Delta, Entree};
 use serde_json::{json, Value};
 
 fn references() -> Value {
-    let chemin = concat!(env!("CARGO_MANIFEST_DIR"), "/../donnees/references-synchro.json");
-    serde_json::from_str(&std::fs::read_to_string(chemin).expect("lancer scripts/export-references-synchro.mjs")).unwrap()
+    let chemin = concat!(env!("CARGO_MANIFEST_DIR"), "/tests/donnees/references-synchro.json");
+    serde_json::from_str(&std::fs::read_to_string(chemin).expect("tests/donnees/references-synchro.json")).unwrap()
 }
 
 /// Comparaison dans l’ordre des clés, comme `JSON.stringify`.

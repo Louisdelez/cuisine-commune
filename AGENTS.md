@@ -2,6 +2,8 @@
 
 Ce fichier est la mémoire opérationnelle du projet pour les prochains agents. Le produit et les commandes générales sont décrits dans [README.md](README.md) ; ne pas dupliquer inutilement ce contenu ici.
 
+> **Depuis le 7 décembre 2026, tout est en Rust** (`rust/coeur`, `rust/appli`, `rust/serveur`) et la première version (React + Node : `src/`, `server/*.mjs`, `vite.config.ts`, scripts `npm`) a été **retirée** après la mise en ligne de la version Rust. Les sections historiques ci-dessous citent encore ces fichiers : elles restent pour mémoire (décisions, invariants), mais les chemins et commandes à utiliser sont ceux du README, de `docs/` et des sections « Refonte en Rust » en bas de ce fichier. Catalogue de référence : `rust/coeur/donnees/` (voir `docs/catalogue-recettes.md`) ; images : `docs/images.md` ; vérifications : `.github/workflows/verifications.yml`.
+
 ## Identité et intention produit
 
 - Le produit s'appelle **Cuisine Commune** depuis le 2 septembre 2026. Ce nom, choisi par l'utilisateur, remplace les anciennes marques « Miatlas » et « Meshi » dans toute l'interface et les métadonnées PWA.
@@ -72,16 +74,17 @@ Ce fichier est la mémoire opérationnelle du projet pour les prochains agents. 
 
 ## Validation attendue
 
-Avant de déclarer une modification importante terminée, exécuter en proportion du risque :
+Avant de déclarer une modification importante terminée, exécuter en proportion du risque (depuis le 7 décembre 2026) :
 
 ```bash
-npm test
-npm run server:test
-npm run build
-npm run smoke
-npm run social:smoke
-npm run responsive
+cd rust && cargo test -p cuisine-coeur --release && cargo test -p cuisine-appli -p cuisine-serveur
+cd .. && rust/serveur/outils/essai-contrat.sh
+rust/serveur/outils/essai-supabase.sh                       # si les comptes sont touchés
+PROFILE=dev rust/appli/build.sh && rust/appli/outils/serveur-local.sh 4180   # puis les essais rust/appli/outils/essai-*.mjs
+node rust/appli/outils/essai-responsive.mjs http://127.0.0.1:4180
 ```
+
+Les validations datées ci-dessous (Vitest, `npm run …`) concernent la première version, retirée.
 
 Utiliser `npm run chrome:open` pour le contrôle visuel dans Chrome. Baseline complète du 2 septembre 2026 avant le dernier rebranding : 130/130 tests Vitest, 6/6 tests serveur, build PWA réussi, smokes Chrome général et social réussis, et matrice responsive validée de 320×568 à 1920×1080.
 
@@ -237,3 +240,11 @@ Depuis le soir du 6 décembre, Louis demande de travailler **uniquement en local
 ## Refonte en Rust EN LIGNE — 7 décembre 2026 (09:47)
 
 Sur demande de Louis (« commit, push, mets à jour la description, readme, doc… et mets-le en ligne »), production uniquement sur **epic-01** avec sa **Supabase** (base `cuisine` et Supabase Auth ; rien sur le NAS). Image `delez/cuisine-commune-pwa:db0246fe8bc9` (nouveau `Dockerfile` : serveur Rust + nouvelle application + images ; l’ancienne image se construit avec `Dockerfile.node`). Mise en ligne par `/root/cuisine-deploy-epic01.sh` après `/root/cuisine-build-epic01.sh` (jamais enchaînés), sauvegarde avant, retour possible vers `176abee1efbf` (serveur Node) : `.env.avant-db0246fe8bc9`. edge-01 compresse désormais `application/wasm` et le JSON sous `/catalogue/` seulement. Vérifié : santé et base « ok », nouvelle application, `sw.js` 200, WebAssembly 765 Ko transférés, catalogue compressé, illustrations, 2 min stables, 5,9 Mo de mémoire. Fiche : `prod-control/docs/changes/cuisine-refonte-rust-20261207.md`. Comptes Supabase : parcours vérifié identique à Node sur un vrai GoTrue v2.196.0 (`rust/serveur/outils/essai-supabase.sh`).
+
+## Première version retirée — 7 décembre 2026
+
+Sur demande de Louis (« enlève-le »), après la mise en ligne de la version Rust : suppression de l’application React (`src/`, `index.html`, Vite, TypeScript), du serveur Node (`server/*.mjs` et ses tests), de `Dockerfile.node`, des scripts de l’ancienne chaîne (exports, smokes, photos, vérifications) et du prototype `rust/prototype`. Gardés : `server/migrations/` (embarquées par le serveur Rust), `server/contrat/` (contrat HTTP, désormais seulement contre un serveur donné par `CONTRAT_URL`), les images et manifestes de `public/`, les outils `scripts/build-recipe-illustrations.py` (écrit maintenant `rust/coeur/donnees/images/illustrations/<pays>.json`, tous pays), `liste-corrections-etapes.mjs`, `mesures-appli.mjs`, `profil-recherche.mjs`, `export-ingredients-a-classer.mjs`.
+
+- Le catalogue exporté devient la référence : `rust/coeur/donnees/catalogue/` (+ `empreintes.json`, recalculées par `cargo run -p cuisine-coeur --features outils --bin empreintes`), `pays.json`, `images/` (index des photos et illustrations ; la table des images est construite en Rust). Le catalogue fabriqué à partir de ces données est identique octet pour octet à celui mis en ligne. Les cas de parité exportés de l’ancien code TypeScript sont figés dans `rust/coeur/tests/donnees/`.
+- Le fichier hors ligne garde désormais les illustrations de tous les pays (règle générale, plus seulement th/kr/dz).
+- Retour arrière encore possible : l’ancienne image `176abee1efbf` reste sur epic-01 ; le code de la première version reste dans l’historique Git.

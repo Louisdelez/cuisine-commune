@@ -4,7 +4,7 @@
 //    d’une recherche, même mesure pour l’application actuelle.
 // 2. Hors ligne : après une visite (fichier hors ligne installé, catalogue téléchargé), le serveur
 //    est ARRÊTÉ pour de vrai, puis chaque écran est rouvert.
-//   node scripts/mesures-appli.mjs <dist nouvelle> <dist actuelle>
+//   node scripts/mesures-appli.mjs <dist nouvelle> [dist d’une autre version, pour comparer]
 import { spawn } from 'node:child_process'
 import puppeteer from 'puppeteer-core'
 import { browserPath } from './browser-path.mjs'
@@ -14,7 +14,7 @@ const pause = (ms) => new Promise((r) => setTimeout(r, ms))
 const RECETTE = 'kr-201-bibimbap-jeonju'
 
 function servir(dossier, port) {
-  const p = spawn('node', ['rust/prototype/outils/serveur.mjs', String(port), dossier], { stdio: 'ignore' })
+  const p = spawn('node', ['rust/appli/outils/serveur-statique.mjs', String(port), dossier], { stdio: 'ignore' })
   return { arreter: () => new Promise((r) => { p.once('exit', r); p.kill() }) }
 }
 async function attendre(adresse) {
@@ -58,16 +58,15 @@ async function mesurer(adresse, chemin, pret) {
 
 const resultats = {}
 const nouvelle = servir(distNouvelle, 4191)
-const actuelle = servir(distActuelle, 4192)
+const actuelle = distActuelle ? servir(distActuelle, 4192) : null
 await attendre('http://127.0.0.1:4191/')
-await attendre('http://127.0.0.1:4192/')
+if (actuelle) await attendre('http://127.0.0.1:4192/')
 
 // 1. Mesures, trois fois chacune (médiane).
 const mediane = (l, c) => l.map((x) => x[c]).sort((a, b) => a - b)[Math.floor(l.length / 2)]
 for (const [nom, adresse, chemin, pret] of [
   ['nouvelle — Explorer', 'http://127.0.0.1:4191', '/explorer', () => document.querySelectorAll('.tile').length > 0],
   ['nouvelle — fiche', 'http://127.0.0.1:4191', `/recette/${RECETTE}`, () => Boolean(document.querySelector('.title'))],
-  ['actuelle — accueil', 'http://127.0.0.1:4192', '/', () => Boolean(document.querySelector('.auth-page, .home-view, .app-nav'))],
 ]) {
   const essais = []
   for (let i = 0; i < 3; i += 1) essais.push(await mesurer(adresse, chemin, pret))
@@ -143,6 +142,6 @@ for (const [nom, adresse, chemin, pret] of [
   resultats['hors ligne'] = { fichiers_du_catalogue_en_cache: fichiers, ecrans }
   await contexte.close()
 }
-await actuelle.arreter()
+await actuelle?.arreter()
 await browser.close()
 console.log(JSON.stringify(resultats, null, 2))

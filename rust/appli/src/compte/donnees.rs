@@ -7,7 +7,7 @@
 //! normalisations qu’elles appellent (`userPreferences.ts`, `countryStorage.ts`, `recipeNotes.ts`).
 use serde_json::{json, Map, Number, Value};
 
-/// `countryCodes` de `src/data/countries.ts`, dans le même ordre.
+/// `countryCodes` de l’ancien `src/data/countries.ts` (retiré), dans le même ordre.
 pub const PAYS: [&str; 29] = [
     "JP", "TH", "CN", "KR", "DZ", "IT", "IN", "BR", "RU", "IL", "FR", "CH", "DE", "GR", "PT", "SE", "NO", "BE", "ES",
     "UA", "GB", "MA", "US", "CA", "AU", "VN", "MX", "BO", "NP",

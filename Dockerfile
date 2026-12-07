@@ -1,19 +1,8 @@
-# Cuisine Commune — image de production de la refonte (7 décembre 2026) : serveur Rust (axum,
-# sqlx) + nouvelle application web Rust (Dioxus, WebAssembly) + images des recettes.
-# L’ancienne image (serveur Node + application React) se construit avec Dockerfile.node.
+# Cuisine Commune — image de production : serveur Rust (axum, sqlx) + application web Rust
+# (Dioxus, WebAssembly) + images des recettes. Le catalogue vient des données de référence
+# de rust/coeur/donnees (aucun Node ni JavaScript à la construction).
 
-# 1. Export du catalogue depuis les sources (programmes de recettes actuels, inchangés).
-FROM node:22.23.0-trixie-slim AS donnees
-WORKDIR /app
-COPY package.json package-lock.json ./
-RUN npm ci --ignore-scripts
-COPY index.html tsconfig.json tsconfig.app.json tsconfig.node.json vite.config.ts ./
-COPY src ./src
-COPY scripts ./scripts
-RUN node scripts/export-catalogue.mjs rust/donnees/catalogue \
-    && node scripts/export-images-pays.mjs rust/donnees/images-pays.json
-
-# 2. Nouvelle application (WebAssembly) et serveur Rust.
+# 1. Application (WebAssembly) et serveur Rust.
 FROM rust:1.100.1-slim-trixie AS rust
 RUN apt-get update \
     && apt-get install -y --no-install-recommends brotli \
@@ -25,12 +14,11 @@ COPY server/migrations ./server/migrations
 COPY public/flags ./public/flags
 COPY public/pwa-192x192.png public/pwa-512x512.png public/favicon.svg ./public/
 COPY rust ./rust
-COPY --from=donnees /app/rust/donnees ./rust/donnees
 RUN cd rust \
     && OUT=/app/dist JOBS=4 ./appli/build.sh \
     && cargo build --release --locked -j 4 -p cuisine-serveur
 
-# 3. Image finale : le binaire, l’application et les images, rien d’autre.
+# 2. Image finale : le binaire, l’application et les images, rien d’autre.
 FROM debian:trixie-20261123-slim
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates \

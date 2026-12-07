@@ -22,5 +22,9 @@ outils = ["dep:sha2"]
 name = "fabriquer-catalogue"
 required-features = ["outils"]
 
+[[bin]]
+name = "empreintes"
+required-features = ["outils"]
+
 [dev-dependencies]
 sha2 = "0.10"

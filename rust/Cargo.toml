@@ -1,6 +1,6 @@
-# Espace de travail Rust de Cuisine Commune (refonte, étape 2 : prototype).
+# Espace de travail Rust de Cuisine Commune (serveur, application web et cœur partagé).
 [workspace]
-members = ["prototype", "coeur", "appli", "serveur"]
+members = ["coeur", "appli", "serveur"]
 resolver = "3"
 
 [workspace.package]

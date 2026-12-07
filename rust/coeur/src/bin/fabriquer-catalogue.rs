@@ -46,15 +46,53 @@ fn corrections(dossier: &Path) -> HashMap<String, Vec<(usize, String, String)>> 
     toutes
 }
 
+/// Table des images (référence de chaque recette vers sa photo ou son illustration), comme
+/// `getRecipePhotoPath` / `getRecipePhotoCredit` de l’ancienne application : une illustration
+/// passe avant une photo.
+fn table_images(donnees: &Path) -> Map<String, Value> {
+    let mut images = Map::new();
+    let photos = lire(&donnees.join("images/photos.json"));
+    let suffixe = photos["assetSuffix"].as_str().expect("assetSuffix");
+    for (id, sha1) in photos["recipePhotos"].as_object().expect("recipePhotos") {
+        let sha1 = sha1.as_str().expect("empreinte");
+        let source = &photos["photos"][sha1];
+        let texte = |cle: &str| Value::String(source.get(cle).and_then(Value::as_str).unwrap_or_default().to_owned());
+        images.insert(id.clone(), json!({
+            "chemin": format!("/recipe-images/{{taille}}/{sha1}-{suffixe}.webp"),
+            "genre": "photo", "auteur": texte("author"), "licence": texte("license"), "source": texte("sourceUrl"),
+        }));
+    }
+    let mut collections: Vec<PathBuf> = fs::read_dir(donnees.join("images/illustrations")).map(|d| d.filter_map(|f| f.ok().map(|f| f.path())).collect()).unwrap_or_default();
+    collections.sort();
+    for fichier in collections.into_iter().filter(|p| p.extension().is_some_and(|e| e == "json")) {
+        let code = fichier.file_stem().and_then(|s| s.to_str()).expect("nom de collection").to_owned();
+        for (id, entree) in lire(&fichier)["illustrations"].as_object().expect("illustrations") {
+            let actif = entree["assetId"].as_str().expect("assetId");
+            images.insert(id.clone(), json!({ "chemin": format!("/recipe-illustrations/{code}/{{taille}}/{actif}.webp"), "genre": "illustration" }));
+        }
+    }
+    images
+}
+
 fn main() {
     let args: Vec<String> = std::env::args().collect();
-    let donnees = PathBuf::from(args.get(1).map_or("rust/donnees", String::as_str));
+    // Données de référence (figées depuis le retrait de l’ancienne application, 7 décembre 2026).
+    let donnees = args.get(1).map_or_else(|| PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("donnees"), PathBuf::from);
     let sortie = PathBuf::from(args.get(2).map_or("rust/appli/dist/catalogue", String::as_str));
+    // Facultatif : dossier public des images, pour vérifier que chaque image référencée existe.
+    let public = args.get(3).map(PathBuf::from);
     fs::create_dir_all(&sortie).expect("dossier de sortie");
 
     let index = lire(&donnees.join("catalogue/empreintes.json"));
-    let images_pays = lire(&donnees.join("images-pays.json"));
-    let images = images_pays["images"].as_object().expect("images");
+    let pays_meta = lire(&donnees.join("pays.json"));
+    let table = table_images(&donnees);
+    if let Some(public) = &public {
+        let manquantes: Vec<String> = table.values().flat_map(|i| ["160", "480", "960"].map(|t| i["chemin"].as_str().unwrap().replace("{taille}", t))).filter(|c| !public.join(c.trim_start_matches('/')).is_file()).collect();
+        assert!(manquantes.is_empty(), "{} images absentes de {}, par exemple {:?}", manquantes.len(), public.display(), manquantes.iter().take(3).collect::<Vec<_>>());
+        println!("{} images vérifiées sur le disque (3 tailles chacune)", table.len());
+    }
+    let images = &table;
+    let images_pays = json!({ "ordre": pays_meta["ordre"], "pays": pays_meta["pays"] });
     let mut a_corriger = corrections(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("donnees/corrections-etapes"));
     let nb_corrections: usize = a_corriger.values().map(Vec::len).sum();
 

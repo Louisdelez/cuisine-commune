@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "ordre": [
+  "JP",
+  "TH",
+  "CN",
+  "KR",
+  "DZ",
+  "IT",
+  "IN",
+  "BR",
+  "RU",
+  "IL",
+  "FR",
+  "CH",
+  "DE",
+  "GR",
+  "PT",
+  "SE",
+  "NO",
+  "BE",
+  "ES",
+  "UA",
+  "GB",
+  "MA",
+  "US",
+  "CA",
+  "AU",
+  "VN",
+  "MX",
+  "BO",
+  "NP"
+ ],
+ "pays": {
+  "JP": {
+   "nom": "Japon",
+   "adjectif": "japonaise",
+   "langue": "ja"
+  },
+  "TH": {
+   "nom": "Thaïlande",
+   "adjectif": "thaïlandaise",
+   "langue": "th"
+  },
+  "CN": {
+   "nom": "Chine",
+   "adjectif": "chinoise",
+   "langue": "zh"
+  },
+  "KR": {
+   "nom": "Corée du Sud",
+   "adjectif": "sud-coréenne",
+   "langue": "ko"
+  },
+  "DZ": {
+   "nom": "Algérie",
+   "adjectif": "algérienne",
+   "langue": "ar"
+  },
+  "IT": {
+   "nom": "Italie",
+   "adjectif": "italienne",
+   "langue": "it"
+  },
+  "IN": {
+   "nom": "Inde",
+   "adjectif": "indienne",
+   "langue": "hi"
+  },
+  "BR": {
+   "nom": "Brésil",
+   "adjectif": "brésilienne",
+   "langue": "pt"
+  },
+  "RU": {
+   "nom": "Russie",
+   "adjectif": "russe",
+   "langue": "ru"
+  },
+  "IL": {
+   "nom": "Israël",
+   "adjectif": "israélienne",
+   "langue": "he"
+  },
+  "FR": {
+   "nom": "France",
+   "adjectif": "française",
+   "langue": "fr"
+  },
+  "CH": {
+   "nom": "Suisse",
+   "adjectif": "suisse",
+   "langue": "de"
+  },
+  "DE": {
+   "nom": "Allemagne",
+   "adjectif": "allemande",
+   "langue": "de"
+  },
+  "GR": {
+   "nom": "Grèce",
+   "adjectif": "grecque",
+   "langue": "el"
+  },
+  "PT": {
+   "nom": "Portugal",
+   "adjectif": "portugaise",
+   "langue": "pt"
+  },
+  "SE": {
+   "nom": "Suède",
+   "adjectif": "suédoise",
+   "langue": "sv"
+  },
+  "NO": {
+   "nom": "Norvège",
+   "adjectif": "norvégienne",
+   "langue": "nb"
+  },
+  "BE": {
+   "nom": "Belgique",
+   "adjectif": "belge",
+   "langue": "nl"
+  },
+  "ES": {
+   "nom": "Espagne",
+   "adjectif": "espagnole",
+   "langue": "es"
+  },
+  "UA": {
+   "nom": "Ukraine",
+   "adjectif": "ukrainienne",
+   "langue": "uk"
+  },
+  "GB": {
+   "nom": "Royaume-Uni",
+   "adjectif": "britannique",
+   "langue": "en"
+  },
+  "MA": {
+   "nom": "Maroc",
+   "adjectif": "marocaine",
+   "langue": "ar"
+  },
+  "US": {
+   "nom": "États-Unis",
+   "adjectif": "américaine",
+   "langue": "en"
+  },
+  "CA": {
+   "nom": "Canada",
+   "adjectif": "canadienne",
+   "langue": "en"
+  },
+  "AU": {
+   "nom": "Australie",
+   "adjectif": "australienne",
+   "langue": "en"
+  },
+  "VN": {
+   "nom": "Vietnam",
+   "adjectif": "vietnamienne",
+   "langue": "vi"
+  },
+  "MX": {
+   "nom": "Mexique",
+   "adjectif": "mexicaine",
+   "langue": "es"
+  },
+  "BO": {
+   "nom": "Bolivie",
+   "adjectif": "bolivienne",
+   "langue": "es"
+  },
+  "NP": {
+   "nom": "Népal",
+   "adjectif": "népalaise",
+   "langue": "ne"
+  }
+ }
+}

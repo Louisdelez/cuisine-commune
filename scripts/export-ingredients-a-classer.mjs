@@ -1,10 +1,10 @@
 // Étape 4 de la refonte : les libellés d’ingrédients les plus fréquents (80 % des lignes), à
 // classer par rayon dans rust/coeur/donnees/ingredients.json (voir rust/coeur/donnees/outils/).
-//   node scripts/export-ingredients-a-classer.mjs [part]   (défaut 0.8 ; lit rust/donnees/catalogue/)
+//   node scripts/export-ingredients-a-classer.mjs [part]   (défaut 0.8 ; lit rust/coeur/donnees/catalogue/)
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 
 const part = Number(process.argv[2] ?? 0.8)
-const dossier = 'rust/donnees/catalogue/'
+const dossier = 'rust/coeur/donnees/catalogue/'
 const cle = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/\s+/g, ' ').trim()
 const compte = new Map()
 let lignes = 0

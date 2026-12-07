@@ -2,29 +2,23 @@
 
 Chaque fiche affiche une image au format **4:3**, déclinée en WebP 160, 480 et 960 px.
 
-| Source | Pays | Emplacement | Index |
+| Source | Pays | Fichiers | Index |
 |---|---|---|---|
-| Photographies Wikimedia Commons (CC0, domaine public, CC BY, CC BY-SA) | tous sauf exceptions ci-dessous | `public/recipe-images/{160,480,960}/` (non versionné, régénérable) | `src/data/photo-credits.json` (compact) et `public/recipe-images/credits.json` (complet) |
-| Illustrations originales générées par IA | Japon | `public/recipe-illustrations/jp/{160,480,960}/` | `src/data/japanese-illustrations.json` et `public/recipe-illustrations/jp/manifest.json` |
-| Illustrations originales générées par IA | Chine | `public/recipe-illustrations/cn/{160,480,960}/` | `src/data/chinese-illustrations.json` et `public/recipe-illustrations/cn/manifest.json` |
-| Illustrations originales générées par IA | Thaïlande, Corée du Sud, Algérie | `public/recipe-illustrations/{th,kr,dz}/{160,480,960}/` | `src/data/{thai,korean,algerian}-illustrations.json` et `public/recipe-illustrations/{th,kr,dz}/manifest.json` |
+| Illustrations originales générées par IA | Japon, Chine, Thaïlande, Corée du Sud, Algérie | `public/recipe-illustrations/<pays>/{160,480,960}/` et `manifest.json` (provenance) | `rust/coeur/donnees/images/illustrations/<pays>.json` |
+| Photographies Wikimedia Commons (CC0, domaine public, CC BY, CC BY-SA) | Italie, Inde, Brésil, Russie, Israël | `public/recipe-images/{160,480,960}/` et `credits.json` (provenance complète) | `rust/coeur/donnees/images/photos.json` (index compact) |
 
-`src/lib/recipePhotos.ts` choisit l’image d’une recette : illustration si elle existe, sinon photographie. Les crédits (auteur, licence, page source) s’affichent discrètement sous l’image de la fiche.
-
-## Commandes
+`fabriquer-catalogue` construit la table des images à partir de ces index : une illustration passe avant une photo. L’auteur et la licence d’une photo s’affichent discrètement sous l’image. Avec un troisième argument (le dossier `public/`), il vérifie que chaque image existe dans les trois tailles :
 
 ```bash
-npm run photos:fetch     # recherche et télécharge les photos Commons (ImageMagick 7 requis)
-npm run photos:verify    # vérifie manifestes, licences, fichiers et dimensions
-npm run illustrations:verify
+cd rust && cargo run --release -p cuisine-coeur --features outils --bin fabriquer-catalogue -- coeur/donnees /tmp/catalogue ../public
 ```
 
-Les photos ne sont pas toutes précachées : le service worker les garde à la demande.
+Une recette sans image s’affiche avec un fond gris. Un pays ne publie dans le fil et les stories que lorsque **toutes** ses recettes ont une image.
 
-## Recettes en attente d’image
+## Intégrer les illustrations d’un pays
 
-Une recette sans photo ni illustration affiche un **emplacement gris uni** (`public/recipe-placeholders/image-a-venir.png`, 960×720), précaché pour le hors-ligne. Pour brancher de nouvelles images, ajouter un index et un manifeste sur le modèle des illustrations japonaises, puis étendre `src/lib/recipePhotos.ts`.
+```bash
+python3 scripts/build-recipe-illustrations.py <pays, ex. fr> <dossier des états JSON> <collection> <description>
+```
 
-## Intégrer une nouvelle collection d’illustrations
-
-`scripts/build-recipe-illustrations.py <code> <dossier des états JSON> <collection> <description>` reprend la méthode japonaise : recadrage centré 4:3, WebP 160/480/960 (qualité 82/86/89), nom d’actif `<recette>-<SHA-256 court>`, index embarqué et manifeste public. Ajouter ensuite la collection dans `src/lib/recipePhotos.ts`, une règle de cache dans `vite.config.ts` et un script de vérification appelé par `illustrations:verify`.
+Le script (ImageMagick 7 requis) refuse toute source absente, altérée ou partagée entre deux recettes, recadre au centre en 4:3, produit les WebP 160/480/960 (qualité 82/86/89, nom `<recette>-<SHA-256 court>`), écrit l’index `rust/coeur/donnees/images/illustrations/<pays>.json` et le manifeste public `public/recipe-illustrations/<pays>/manifest.json`. Les textes de génération restent privés (`output/imagegen/prompts/<pays>.json`, hors de Git). Ensuite : vérifier avec `fabriquer-catalogue` (ci-dessus), reconstruire l’application et mettre en ligne ; le fichier hors ligne garde déjà les illustrations de tous les pays.

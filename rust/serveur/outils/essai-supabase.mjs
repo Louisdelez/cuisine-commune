@@ -1,8 +1,10 @@
-// Parcours des comptes en mode Supabase Auth, joué à l’identique contre deux serveurs (Node et
-// Rust) branchés sur le même GoTrue et la même base ; les réponses normalisées doivent être égales.
-//   node rust/serveur/outils/essai-supabase.mjs <adresse Node> <adresse Rust> <origine>
+// Parcours des comptes en mode Supabase Auth contre le serveur Rust branché sur un vrai GoTrue.
+// Le 7 décembre 2026, ce parcours a été joué contre l’ancien serveur Node et le serveur Rust :
+// réponses identiques. Depuis le retrait de Node, les codes de cette exécution servent de référence.
+//   node rust/serveur/outils/essai-supabase.mjs <adresse Rust> <origine>
 //   (lancé par rust/serveur/outils/essai-supabase.sh)
-const [node, rust, origine] = process.argv.slice(2)
+const [rust, origine] = process.argv.slice(2)
+const REFERENCE = [201, 200, 409, 401, 204, 200, 200, 403, 204, 200, 401, 200, 200]
 const MDP = 'Mot-de-passe-supabase-2026'
 
 async function appel(base, methode, chemin, { corps, cookie, csrf } = {}) {
@@ -61,19 +63,13 @@ async function ancien(base, qui) {
   return { email, etapes }
 }
 
-const a = await parcours(node, 'node')
 const b = await parcours(rust, 'rust')
-if (process.env.ANCIENS) {
-  a.etapes.push(...(await ancien(node, 'node')).etapes)
-  b.etapes.push(...(await ancien(rust, 'rust')).etapes)
-}
+if (process.env.ANCIENS) b.etapes.push(...(await ancien(rust, 'rust')).etapes)
 let ecarts = 0
-for (let i = 0; i < a.etapes.length; i += 1) {
-  const [nom, sa, fa] = a.etapes[i]
-  const [, sb, fb] = b.etapes[i]
-  const egal = sa === sb && JSON.stringify(fa) === JSON.stringify(fb)
-  if (!egal) ecarts += 1
-  console.log(`${egal ? 'identique' : 'ÉCART    '}  ${nom.padEnd(36)} Node ${sa}  Rust ${sb}${egal ? '' : `\n    Node : ${JSON.stringify(fa).slice(0, 300)}\n    Rust : ${JSON.stringify(fb).slice(0, 300)}`}`)
-}
-console.log(ecarts ? `${ecarts} écart(s)` : 'Parcours identique sur les deux serveurs.')
+b.etapes.forEach(([nom, statut], i) => {
+  const attendu = REFERENCE[i]
+  if (statut !== attendu) ecarts += 1
+  console.log(`${statut === attendu ? 'conforme' : 'ÉCART   '}  ${nom.padEnd(36)} ${statut} (référence ${attendu})`)
+})
+console.log(ecarts ? `${ecarts} écart(s)` : 'Parcours conforme à la référence (identique à l’ancien serveur).')
 process.exitCode = ecarts ? 1 : 0

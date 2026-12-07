@@ -2,8 +2,6 @@
 // Aucune dépendance au code du serveur en mode CONTRAT_URL : la suite ne parle qu'en HTTP.
 import baseAssert from 'node:assert/strict'
 import { randomBytes, randomUUID } from 'node:crypto'
-import { mkdtemp, rm } from 'node:fs/promises'
-import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { setTimeout as delay } from 'node:timers/promises'
 
@@ -106,31 +104,13 @@ export function defaultSnapshot({ id, name, email, createdAt }) {
  * Mode CONTRAT_URL : renvoie simplement l'adresse fournie.
  * Sinon : démarre le serveur Node en mémoire (comme `fixture` dans app-server.test.mjs).
  */
-export async function startServer(options = {}) {
-  if (REMOTE) return { baseUrl: REMOTE_URL, async close() {} }
-  const [{ createApplicationServer }, { MemoryRepository }] = await Promise.all([
-    import('../app-server.mjs'),
-    import('../repository.mjs'),
-  ])
-  const root = await mkdtemp(join(tmpdir(), 'cuisine-contrat-'))
-  const repository = new MemoryRepository()
-  const app = await createApplicationServer({
-    repository,
-    dataDir: join(root, 'data'),
-    distDir: DIST_ESSAI,
-    allowedOrigins: [ORIGIN],
-    adminEmails: [ADMIN_EMAIL],
-    cleanupIntervalMs: 60_000,
-    ...options,
-  })
-  const address = await app.listen(0)
-  return {
-    baseUrl: `http://127.0.0.1:${address.port}`,
-    async close() {
-      await app.close()
-      await rm(root, { recursive: true, force: true })
-    },
-  }
+/**
+ * Serveur visé : celui de CONTRAT_URL (depuis le retrait du serveur Node le 7 décembre 2026, la
+ * suite ne démarre plus de serveur elle-même ; voir rust/serveur/outils/essai-contrat.sh).
+ */
+export async function startServer() {
+  if (!REMOTE) throw new Error('CONTRAT_URL est obligatoire : lancer rust/serveur/outils/essai-contrat.sh')
+  return { baseUrl: REMOTE_URL, async close() {} }
 }
 
 /* ---------- Client HTTP ---------- */

@@ -1,7 +1,7 @@
-# Vérifications automatiques à chaque envoi (étape 0b de la refonte, 6 décembre 2026).
-# Types, tests de l’application et tests du serveur. Les images (≈ 1,2 Go) ne sont
-# pas téléchargées : les tests n’en ont pas besoin. La construction complète, qui
-# vérifie les images, reste faite sur epic-01 avant chaque mise en ligne.
+# Vérifications automatiques à chaque envoi : cœur, application et serveur en Rust, puis la suite
+# de contrat HTTP contre le serveur Rust sur un vrai PostgreSQL. Les images (≈ 1,3 Go) ne sont pas
+# téléchargées : les tests n’en ont pas besoin. La construction complète de l’image, qui les
+# embarque, se fait sur epic-01 avant chaque mise en ligne.
 name: Vérifications
 
 on:
@@ -18,7 +18,18 @@ concurrency:
 jobs:
   verifier:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
+    services:
+      postgres:
+        image: postgres:17.11-bookworm
+        env:
+          POSTGRES_PASSWORD: essai-ci
+          POSTGRES_DB: cuisine
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d cuisine"
+          --health-interval 5s --health-timeout 5s --health-retries 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,14 +41,46 @@ jobs:
             !/public/recipe-illustrations/*/480/
             !/public/recipe-illustrations/*/960/
             !/public/recipe-images/
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.100.1
+          targets: wasm32-unknown-unknown
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            rust/target
+          key: cargo-${{ hashFiles('rust/Cargo.lock') }}
+      - name: Cœur (parité avec l’ancienne application, 23 200 recettes)
+        working-directory: rust
+        run: cargo test --locked -p cuisine-coeur --release
+      - name: Application et serveur
+        working-directory: rust
+        run: cargo test --locked -p cuisine-appli -p cuisine-serveur
+      - name: Application en WebAssembly
+        working-directory: rust
+        run: cargo build --locked -p cuisine-appli --lib --target wasm32-unknown-unknown
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: npm
-      - run: npm ci --ignore-scripts
-      - name: Types
-        run: npx tsc -b
-      - name: Tests de l’application
-        run: npm test
-      - name: Tests du serveur
-        run: npm run server:test
+      - name: Contrat HTTP contre le serveur Rust
+        env:
+          ORIGINE: https://cuisine.example.test
+        run: |
+          (cd rust && cargo build --locked -p cuisine-serveur --release)
+          printf 'postgres://postgres:essai-ci@127.0.0.1:5432/cuisine?sslmode=disable' > "$RUNNER_TEMP/url"
+          mkdir -p "$RUNNER_TEMP/d1" "$RUNNER_TEMP/d2"
+          DATABASE_URL_FILE="$RUNNER_TEMP/url" CUISINE_COMMUNE_PORT=18787 CUISINE_COMMUNE_ALLOWED_ORIGINS=$ORIGINE \
+            CUISINE_COMMUNE_ADMIN_EMAILS=contrat-admin@example.test CUISINE_COMMUNE_DIST_DIR="$PWD/server/contrat/dist-essai" \
+            CUISINE_COMMUNE_DATA_DIR="$RUNNER_TEMP/d1" rust/target/release/cuisine-serveur &
+          for i in $(seq 1 60); do curl -fs http://127.0.0.1:18787/api/health >/dev/null && break; sleep 1; done
+          CONTRAT_URL=http://127.0.0.1:18787 CONTRAT_ORIGIN=$ORIGINE CONTRAT_ADMIN_EMAIL=contrat-admin@example.test CONTRAT_STATIQUES=1 \
+            node --test server/contrat/contrat.test.mjs
+          DATABASE_URL_FILE="$RUNNER_TEMP/url" CUISINE_COMMUNE_PORT=18789 CUISINE_COMMUNE_ALLOWED_ORIGINS=$ORIGINE \
+            CUISINE_COMMUNE_DIST_DIR="$PWD/server/contrat/dist-essai" CUISINE_COMMUNE_DATA_DIR="$RUNNER_TEMP/d2" \
+            CUISINE_COMMUNE_AUTH_RATE_LIMIT=3 CUISINE_COMMUNE_AUTH_ADDRESS_RATE_LIMIT=12 CUISINE_COMMUNE_AUTH_GLOBAL_RATE_LIMIT=1000 \
+            CUISINE_COMMUNE_AUTH_CONCURRENCY=1 CUISINE_COMMUNE_MAX_SESSIONS_PER_USER=2 CUISINE_COMMUNE_PUBLISH_RATE_LIMIT=2 \
+            CUISINE_COMMUNE_STORY_READ_RATE_LIMIT=5 rust/target/release/cuisine-serveur &
+          for i in $(seq 1 60); do curl -fs http://127.0.0.1:18789/api/health >/dev/null && break; sleep 1; done
+          CONTRAT_LIMITES=1 CONTRAT_URL=http://127.0.0.1:18789 CONTRAT_ORIGIN=$ORIGINE node --test server/contrat/limites.test.mjs

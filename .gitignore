@@ -13,3 +13,4 @@ coverage
 /public/recipe-images/160/
 /public/recipe-images/480/
 /public/recipe-images/960/
+__pycache__/

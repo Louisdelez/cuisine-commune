@@ -1,24 +1,15 @@
+# Ni les compilations, ni les exports locaux, ni les sources d’images n’entrent dans l’image.
 node_modules
 dist
-server/data
 data/**
-!src/data/**
 secrets
 .DS_Store
 **/.DS_Store
 .env
 .env.*
 *.local
-*.tsbuildinfo
-refinement-sessions
-pro-exemplars
-learning-data
-build-projects
-voxel-flow
-# Refonte en Rust : ni les compilations ni les exports locaux n’entrent dans l’image.
 rust/target
 rust/donnees
 rust/appli/dist
-rust/prototype/dist
 docs/refonte
 output

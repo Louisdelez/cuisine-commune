@@ -1,5 +1,6 @@
 //! Le cœur Rust doit donner exactement les mêmes résultats que le code TypeScript actuel.
-//! Données : `node scripts/export-catalogue.mjs` et `node scripts/export-references-coeur.mjs`.
+//! Le catalogue figé (`donnees/catalogue/`) et les cas de référence exportés du code TypeScript
+//! (`tests/donnees/references-coeur.json`) sont gardés depuis le retrait de l’ancienne application.
 use cuisine_coeur::courses::{agreger, periode, quantite_lisible};
 use cuisine_coeur::date::Jour;
 use cuisine_coeur::planning::{generer_periode, Options, Preferences, Semaine};
@@ -13,11 +14,11 @@ use std::path::PathBuf;
 use std::sync::OnceLock;
 
 fn donnees() -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../donnees")
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("donnees")
 }
 
 fn lire(chemin: PathBuf) -> Value {
-    serde_json::from_str(&std::fs::read_to_string(&chemin).unwrap_or_else(|_| panic!("{} absent : lancer les scripts d’export", chemin.display()))).unwrap()
+    serde_json::from_str(&std::fs::read_to_string(&chemin).unwrap_or_else(|_| panic!("{} absent", chemin.display()))).unwrap()
 }
 
 /// Les 23 200 recettes, dans l’ordre du catalogue actuel, en valeurs JSON brutes.
@@ -42,7 +43,7 @@ fn recettes() -> &'static Vec<Recette> {
 
 fn references() -> &'static Value {
     static R: OnceLock<Value> = OnceLock::new();
-    R.get_or_init(|| lire(donnees().join("references-coeur.json")))
+    R.get_or_init(|| lire(PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("tests/donnees/references-coeur.json")))
 }
 
 /// Écriture JSON « à la JavaScript » : clés dans leur ordre, entiers sans « .0 ».

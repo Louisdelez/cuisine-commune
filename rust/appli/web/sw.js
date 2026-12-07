@@ -7,7 +7,8 @@ const FICHIERS = __SHELL__
 const IMAGES = [
   [/^\/recipe-illustrations\/jp\/(?:160|480|960)\/[^/]+\.webp$/, 'cuisine-japanese-illustrations-v1'],
   [/^\/recipe-illustrations\/cn\/(?:160|480|960)\/[^/]+\.webp$/, 'cuisine-chinese-illustrations-v1'],
-  [/^\/recipe-illustrations\/(?:th|kr|dz)\/(?:160|480|960)\/[^/]+\.webp$/, 'cuisine-recipe-illustrations-v1'],
+  // Tous les autres pays (Thaïlande, Corée, Algérie, puis chaque pays qui reçoit ses illustrations).
+  [/^\/recipe-illustrations\/(?!jp\/|cn\/)[a-z]{2}\/(?:160|480|960)\/[^/]+\.webp$/, 'cuisine-recipe-illustrations-v1'],
   [/^\/recipe-images\/(?:160|480|960)\/[^/]+\.webp$/, 'meshi-recipe-photos-v3'],
 ]
 // Catalogue : chaque fichier porte son empreinte (?v=) ; on garde la dernière version de chacun.

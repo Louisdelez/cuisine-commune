@@ -6,7 +6,7 @@
 // - Sans CONTRAT_URL : la suite démarre elle-même un serveur Node en mémoire avec ces limites
 //   (aucune attente, aucun réglage à faire) ; elle tourne donc toujours.
 // - Avec CONTRAT_URL : elle ne tourne qu'avec CONTRAT_LIMITES=1, contre un serveur fraîchement
-//   démarré avec exactement ces variables d'environnement (noms de server/index.mjs) :
+//   démarré avec exactement ces variables d'environnement (noms historiques du serveur) :
 //
 //     CUISINE_COMMUNE_AUTH_RATE_LIMIT=3
 //     CUISINE_COMMUNE_AUTH_ADDRESS_RATE_LIMIT=12

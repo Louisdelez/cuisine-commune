@@ -3,7 +3,7 @@
 import { spawn } from 'node:child_process'
 import puppeteer from 'puppeteer-core'
 import { browserPath } from './browser-path.mjs'
-const srv = spawn('node', ['rust/prototype/outils/serveur.mjs', '4194', process.argv[2]], { stdio: 'ignore' })
+const srv = spawn('node', ['rust/appli/outils/serveur-statique.mjs', '4194', process.argv[2]], { stdio: 'ignore' })
 await new Promise((r) => setTimeout(r, 1500))
 const b = await puppeteer.launch({ executablePath: browserPath(), headless: true, args: ['--no-sandbox'] })
 const p = await b.newPage(); await p.setViewport({ width: 390, height: 844 })

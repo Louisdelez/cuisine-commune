@@ -1,8 +1,8 @@
 #!/bin/sh
 # Construit la nouvelle application dans dist/ (étapes 4 et 5 de la refonte).
 #   PROFILE=dev ./build.sh  → construction rapide non optimisée
-# Prérequis : les exports de rust/donnees/ (scripts/export-catalogue.mjs, export-images-pays.mjs)
-# et les corrections d’étapes relues (rust/donnees/corrections-etapes/).
+# Données : catalogue, pays et images de référence dans rust/coeur/donnees/ (figés depuis le
+# retrait de l’ancienne application), corrections d’étapes relues dans rust/coeur/donnees/corrections-etapes/.
 set -e
 cd "$(dirname "$0")"
 export RUSTUP_HOME="${RUSTUP_HOME:-$HOME/.local/share/cuisine-rust/rustup}"
@@ -29,7 +29,7 @@ cp web/index.html web/boot.mjs web/sw.js web/style.css web/compte.css web/social
 cp -R "$REPO/public/flags" "$OUT/flags"
 cp "$REPO/public/pwa-192x192.png" "$REPO/public/pwa-512x512.png" "$REPO/public/favicon.svg" "$OUT/"
 # Catalogue à la demande (index par pays, fiches, pays.json) depuis l’export identique.
-cargo run --release -q -p cuisine-coeur --features outils --bin fabriquer-catalogue -j "${JOBS:-3}" -- "$PWD/../donnees" "$OUT/catalogue"
+cargo run --release -q -p cuisine-coeur --features outils --bin fabriquer-catalogue -j "${JOBS:-3}" -- "$PWD/../coeur/donnees" "$OUT/catalogue"
 SUM=$(sha256sum "$OUT/pkg/cuisine_appli_bg.wasm" | cut -c1-10)
 VERSION="$(date -u +%Y%m%d%H%M)-$SUM"
 SHELL_LIST=$(cd "$OUT" && find . -type f ! -name sw.js ! -path './flags/*' ! -path './catalogue/*' | sed 's|^\.||' | sort | awk 'BEGIN{printf "[\"/\""} {printf ",\"%s\"", $0} END{printf ",\"/catalogue/pays.json\"]"}')
