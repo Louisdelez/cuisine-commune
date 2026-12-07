@@ -135,6 +135,46 @@ pub fn retoucher(cible: &str, changement: impl Fn(&mut Infos)) {
     }
 }
 
+thread_local! {
+    /// Profils déjà demandés pour leur photo (une seule demande par compte et par chargement).
+    static PHOTOS_DEMANDEES: std::cell::RefCell<std::collections::HashSet<String>> = std::cell::RefCell::new(std::collections::HashSet::new());
+}
+
+/// Photo de profil à montrer pour un membre : celle du profil déjà chargé ici (la plus récente,
+/// par exemple juste après l’avoir changée), sinon celle que le serveur a jointe au contenu.
+pub fn photo_membre(id: &str, fournie: Option<&String>) -> Option<String> {
+    match PROFILS.read().get(&format!("user:{id}")) {
+        Some(p) => p.photo_url.clone(),
+        None => fournie.cloned(),
+    }
+}
+
+/// Photo de profil de la personne connectée (`None` : pas de photo, ou pas de session). Le profil
+/// est demandé une fois s’il n’est pas encore là.
+pub fn use_ma_photo() -> Option<String> {
+    let compte = crate::compte::use_compte();
+    let id = if *compte.connecte.read() { compte.id().filter(|i| i != "guest") } else { None };
+    let cle = id.as_ref().map(|i| format!("user:{i}"));
+    let demande = cle.clone();
+    use_effect(use_reactive!(|demande| {
+        let Some(c) = demande else { return };
+        if PROFILS.peek().contains_key(&c) || !PHOTOS_DEMANDEES.with(|d| d.borrow_mut().insert(c.clone())) {
+            return;
+        }
+        dioxus::core::spawn_forever(async move {
+            if charger(&c).await.is_err() {
+                PHOTOS_DEMANDEES.with(|d| d.borrow_mut().remove(&c));
+            }
+        });
+    }));
+    cle.and_then(|c| PROFILS.read().get(&c).and_then(|p| p.photo_url.clone()))
+}
+
+/// Style d’un rond d’avatar fait main (`span.av`, anneau de story) : la photo en fond, couvrante.
+pub fn fond_photo(photo: Option<&String>) -> String {
+    photo.map(|p| format!("background:url({p}) center/cover no-repeat")).unwrap_or_default()
+}
+
 /// Ce que désigne l’adresse `/u/<compte>`.
 #[derive(Clone, Debug, PartialEq)]
 pub enum Qui {

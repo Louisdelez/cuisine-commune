@@ -30,8 +30,6 @@ const FICHIER_GALERIE: &str = "creer-fichier-galerie";
 const PUBLIC: &str = "Visible par tout le monde, même sans compte.";
 
 thread_local! {
-    /// Recette à lier à la prochaine story (bouton « Partager en story » d’une fiche).
-    static RECETTE_A_LIER: RefCell<Option<String>> = const { RefCell::new(None) };
     /// Numéro de la dernière ouverture de caméra : une réponse tardive d’une ouverture
     /// abandonnée (écran quitté, caméra retournée) est aussitôt arrêtée.
     static GENERATION: Cell<u32> = const { Cell::new(0) };
@@ -47,10 +45,30 @@ pub fn ouvrir_panneau() {
     *PANNEAU.write() = true;
 }
 
-/// Ouvre l’appareil photo de la story, avec une recette déjà liée (fiche) ou sans.
+/// Ouvre l’appareil photo de la story, avec une recette déjà liée (fiche) ou sans. La recette
+/// est dans l’adresse (`/creer/story?recette=<id>`) : elle reste liée après un rechargement.
 pub fn creer_story(navigateur: Navigator, recette: Option<String>) {
-    RECETTE_A_LIER.with(|r| *r.borrow_mut() = recette);
-    navigateur.push(Route::Creer { genre: "story".into() });
+    navigateur.push(adresse("story", recette.as_deref()));
+}
+
+/// Adresse de création : `/creer/<genre>`, ou `/creer/<genre>?recette=<id>` avec une recette liée
+/// (écrite à la main : la route mettrait un « ? » seul au bout de l’adresse sans recette).
+pub fn adresse(genre: &str, recette: Option<&str>) -> String {
+    match recette {
+        Some(r) => {
+            let code: String = r.bytes().map(|b| if b.is_ascii_alphanumeric() || b == b'-' || b == b'_' { char::from(b).to_string() } else { format!("%{b:02X}") }).collect();
+            format!("/creer/{genre}?recette={code}")
+        }
+        None => format!("/creer/{genre}"),
+    }
+}
+
+/// Recette de l’adresse : un identifiant de recette (`jp-001-…`), sinon rien.
+fn recette_de_l_adresse(recette: Option<&String>) -> Option<String> {
+    recette
+        .map(|r| r.trim())
+        .filter(|r| (5..=200).contains(&r.len()) && r.as_bytes()[2] == b'-' && r.bytes().all(|b| b.is_ascii_lowercase() || b.is_ascii_digit() || b == b'-'))
+        .map(str::to_owned)
 }
 
 fn nouvelle_generation() -> u32 {
@@ -186,12 +204,12 @@ enum EtatCamera {
     Indisponible,
 }
 
-/// `/creer/story` ou `/creer/publication`, plein écran.
+/// `/creer/story` ou `/creer/publication`, plein écran ; `?recette=<id>` : recette liée.
 #[component]
-pub fn Creer(genre: String) -> Element {
+pub fn Creer(genre: String, recette: Option<String>) -> Element {
     let compte = use_compte();
     if *compte.connecte.read() {
-        rsx! { Createur { genre } }
+        rsx! { Createur { genre, recette } }
     } else {
         rsx! { Invitation {} }
     }
@@ -219,7 +237,7 @@ fn Invitation() -> Element {
 }
 
 #[component]
-fn Createur(genre: String) -> Element {
+fn Createur(genre: String, recette: Option<String>) -> Element {
     let etat = use_context::<Etat>();
     let compte = use_compte();
     let navigateur = use_navigator();
@@ -237,7 +255,30 @@ fn Createur(genre: String) -> Element {
     let mut traitement = use_signal(|| false);
     let mut sequence = use_signal(|| 0u32);
     let mut legende = use_signal(String::new);
-    let recette = use_signal(|| RECETTE_A_LIER.with(|r| r.borrow_mut().take()));
+    let recette_adresse = recette_de_l_adresse(recette.as_ref());
+    let mut recette = use_signal(|| recette_adresse.clone());
+    // Adresse changée de l’extérieur (retour, lien) : la recette suit.
+    use_effect(use_reactive!(|recette_adresse| if *recette.peek() != recette_adresse { recette.set(recette_adresse) }));
+    // Et l’inverse : le genre et la recette choisis sont gardés dans l’adresse (rechargement).
+    use_effect(move || {
+        let (genre, recette) = (mode().nom(), recette());
+        if dioxus::router::router().current::<Route>() != (Route::Creer { genre: genre.into(), recette: recette.clone() }) {
+            navigateur.replace(adresse(genre, recette.as_deref()));
+        }
+    });
+    // Recette inconnue (lien abîmé, recette retirée) : oubliée dès que son pays est chargé.
+    use_effect(move || {
+        let Some(id) = recette() else { return };
+        let pays = crate::catalogue::pays_de(&id);
+        let index = etat.index.read();
+        let inconnu = match etat.meta.read().as_ref() {
+            Some(m) => !m.ordre.contains(&pays) || (index.a(&pays) && index.trouver(&id).is_none()),
+            None => false,
+        };
+        if inconnu {
+            recette.set(None);
+        }
+    });
     let mut choisir = use_signal(|| false);
     let mut partager_note = use_signal(|| false);
     let mut envoi = use_signal(|| false);
@@ -436,6 +477,7 @@ fn Createur(genre: String) -> Element {
     };
     let p = photo();
     let nom = compte.nom().unwrap_or_default();
+    let ma_photo = crate::profil::use_ma_photo();
     let occupe = traitement() || envoi();
 
     rsx! {
@@ -556,7 +598,11 @@ fn Createur(genre: String) -> Element {
                     div { class: "partage",
                         p { class: "public", "{PUBLIC}" }
                         button { class: "votre-story", disabled: occupe, "data-publier": "", onclick: publier,
-                            span { class: "av", "aria-hidden": "true", "{initiale(&nom)}" }
+                            if ma_photo.is_some() {
+                                span { class: "av", "aria-hidden": "true", style: crate::profil::fond_photo(ma_photo.as_ref()), "data-photo-profil": "" }
+                            } else {
+                                span { class: "av", "aria-hidden": "true", "{initiale(&nom)}" }
+                            }
                             if envoi() { "Partage…" } else { "Votre story" }
                             if envoi() { {ico("roue")} } else { {ico("suivant")} }
                         }
@@ -704,7 +750,7 @@ pub fn PanneauCreer() -> Element {
         if genre == "story" {
             creer_story(navigateur, None);
         } else {
-            navigateur.push(Route::Creer { genre: genre.into() });
+            navigateur.push(adresse(genre, None));
         }
     };
     rsx! {
@@ -740,5 +786,24 @@ pub fn PartageStory(id: String) -> Element {
             }
             button { class: "btn g", "data-partage-story": "{id}", onclick: move |_| creer_story(navigateur, Some(id.clone())), {ico("appareil")} "Partager en story" }
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn recette_dans_l_adresse() {
+        assert_eq!(adresse("story", None), "/creer/story");
+        assert_eq!(adresse("publication", Some("jp-001-ramen-shoyu")), "/creer/publication?recette=jp-001-ramen-shoyu");
+        assert_eq!(adresse("story", Some("a b&c")), "/creer/story?recette=a%20b%26c");
+        let lire = |t: &str| recette_de_l_adresse(Some(&t.to_owned()));
+        assert_eq!(lire("jp-001-ramen-shoyu"), Some("jp-001-ramen-shoyu".into()));
+        assert_eq!(lire(" kr-120-bibimbap "), Some("kr-120-bibimbap".into()));
+        for invalide in ["", "jp", "jp001", "JP-001-x", "jp-001-x&y", "../x", "jp-0%2F"] {
+            assert_eq!(lire(invalide), None, "{invalide}");
+        }
+        assert_eq!(recette_de_l_adresse(None), None);
     }
 }

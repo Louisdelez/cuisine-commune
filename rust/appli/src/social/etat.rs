@@ -16,13 +16,18 @@ use std::cell::RefCell;
 use std::collections::{HashMap, HashSet};
 use std::rc::Rc;
 
-/// Publication d’un compte (forme de `GET /api/social/posts`).
+/// Publication d’un compte (forme de `GET /api/social/posts`, plus le profil de l’auteur que
+/// donnent les routes `/api/v2/…`).
 #[derive(Clone, Debug, Deserialize, PartialEq)]
 #[serde(rename_all = "camelCase")]
 pub struct Post {
     pub id: String,
     pub author_id: String,
     pub author_name: String,
+    #[serde(default)]
+    pub author_username: Option<String>,
+    #[serde(default)]
+    pub author_photo_url: Option<String>,
     pub photo_url: String,
     #[serde(default)]
     pub caption: String,
@@ -35,13 +40,18 @@ pub struct Post {
     pub created_at: String,
 }
 
-/// Story d’un compte (forme de `GET /api/social/stories`).
+/// Story d’un compte (forme de `GET /api/social/stories`, plus le profil de l’auteur que donne
+/// `GET /api/v2/stories`).
 #[derive(Clone, Debug, Deserialize, PartialEq)]
 #[serde(rename_all = "camelCase")]
 pub struct Story {
     pub id: String,
     pub author_id: String,
     pub author_name: String,
+    #[serde(default)]
+    pub author_username: Option<String>,
+    #[serde(default)]
+    pub author_photo_url: Option<String>,
     pub photo_url: String,
     #[serde(default)]
     pub caption: String,
@@ -409,9 +419,18 @@ pub async fn charger_bloques() {
     }
 }
 
+/// `GET` d’une route nouvelle (`/api/v2/…`, avec le profil des auteurs) ; un serveur qui ne la
+/// connaît pas encore (404) est relu par la route existante, de même forme.
+pub async fn lire_v2(nouvelle: &str, existante: &str) -> Result<Value, ErreurApi> {
+    match appeler(Methode::Get, nouvelle, None, None).await {
+        Err(e) if e.statut == 404 => appeler(Methode::Get, existante, None, None).await,
+        r => r,
+    }
+}
+
 /// Stories actives de la communauté ; gardées sur l’appareil pour l’affichage hors ligne.
 pub async fn charger_stories() {
-    let Ok(v) = appeler(Methode::Get, "/api/social/stories", None, None).await else {
+    let Ok(v) = lire_v2("/api/v2/stories", "/api/social/stories").await else {
         if STORIES.peek().is_none() {
             *STORIES.write() = Some(Vec::new());
         }
@@ -419,7 +438,19 @@ pub async fn charger_stories() {
     };
     let brutes: Vec<Value> = v.get("stories").and_then(Value::as_array).cloned().unwrap_or_default();
     if let Some(s) = stockage() {
-        let _ = s.set_item(CLE_STORIES, &Value::Array(brutes.clone()).to_string());
+        // Clé de l’application actuelle : la forme exacte de `GET /api/social/stories`.
+        let telles_quelles: Vec<Value> = brutes
+            .iter()
+            .cloned()
+            .map(|mut x| {
+                if let Some(m) = x.as_object_mut() {
+                    m.remove("authorUsername");
+                    m.remove("authorPhotoUrl");
+                }
+                x
+            })
+            .collect();
+        let _ = s.set_item(CLE_STORIES, &Value::Array(telles_quelles).to_string());
     }
     let liste = brutes.into_iter().filter_map(|x| serde_json::from_value::<Story>(x).ok()).map(Rc::new).collect();
     *STORIES.write() = Some(liste);

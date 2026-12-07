@@ -1,7 +1,9 @@
 //! Étape 4 de la refonte : le fil servi par le serveur, comptes suivis d'abord.
 //!
 //! Routes nouvelles, réservées à la nouvelle application (`rust/appli`) ; aucune route existante
-//! ne change. Les publications ont exactement la forme de `GET /api/social/posts`.
+//! ne change. Les publications ont la forme de `GET /api/social/posts`, avec en plus le nom
+//! d'utilisateur et la photo de profil de l'auteur (`authorUsername`, `authorPhotoUrl` ; voir
+//! `auteurs.rs`).
 //!
 //! - `GET /api/v2/fil?before=<curseur>&limit=<n>` : d'abord les publications des comptes suivis
 //!   par la personne connectée (et les siennes), puis toutes les autres ; sans session, toutes les
@@ -141,7 +143,7 @@ impl App {
             let demande = js::parse_int10(ctx.param("limit").unwrap_or("20"));
             let limite = if demande.is_finite() { demande.max(1.0).min(50.0) as i64 } else { 20 };
             let (lignes, suivant) = self.repo.fil(lecteur.as_deref(), curseur, limite).await?;
-            let posts: Vec<Value> = lignes.iter().map(post_json).collect();
+            let posts = self.avec_auteurs(lignes.iter().map(post_json).collect(), "author").await?;
             let next = suivant.as_ref().map_or(Value::Null, |c| c.ecrire().into());
             return Ok(Some(json_response(
                 200,
@@ -160,7 +162,8 @@ impl App {
             let Some(ligne) = self.repo.publication(&captures[1]).await? else {
                 return Err(HttpError::new(404, "Publication introuvable.").into());
             };
-            return Ok(Some(json_response(200, &json!({ "post": post_json(&ligne) }), &[])));
+            let post = self.avec_auteurs(vec![post_json(&ligne)], "author").await?.pop().unwrap_or_default();
+            return Ok(Some(json_response(200, &json!({ "post": post }), &[])));
         }
         Ok(None)
     }

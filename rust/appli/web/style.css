@@ -372,3 +372,16 @@ ol.etapes .num { flex: 0 0 26px; height: 26px; border-radius: 50%; background: v
   .hero { max-height: 62dvh; width: auto; max-width: 100%; margin: 0 auto; }
   .fiche .defile { display: block; }
 }
+/* Explorer : comptes et pays trouvés par la recherche (maquette 20). */
+.grille { position: relative; }
+.onglets-recherche { padding-bottom: 8px; }
+.resultats-comptes { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.apercu-comptes { padding: 2px 0 6px; }
+.apercu-comptes h2 { margin: 0; font-size: 16px; font-weight: 700; }
+.apercu-tete { display: flex; align-items: center; justify-content: space-between; max-width: 600px; margin: 0 auto; padding: 4px 14px 0; min-height: 40px; }
+.apercu-comptes .apercu-recettes { max-width: 600px; margin: 0 auto; padding: 8px 14px 4px; }
+/* Nom d’utilisateur sur une ligne, coupé par « … » comme dans Instagram. */
+:is(.apercu-comptes, .resultats-comptes) .ligne-sociale .tx b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:is(.apercu-comptes, .resultats-comptes) .ligne-sociale .tx b .certifie { vertical-align: -2px; margin-left: 4px; }
+:is(.apercu-comptes, .resultats-comptes) .ligne-sociale .tx br { display: none; }
+:is(.apercu-comptes, .resultats-comptes) .ligne-sociale .tx small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

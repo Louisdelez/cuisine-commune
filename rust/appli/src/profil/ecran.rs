@@ -210,7 +210,7 @@ pub(super) fn Ecran(demande: String, propre: bool, #[props(default)] onglet: boo
                 }
                 span { class: "droite",
                     if propre {
-                        Link { to: Route::Creer { genre: "publication".into() }, class: "bouton-icone", "aria-label": "Créer une publication", {ico("carre_plus")} }
+                        Link { to: crate::creation::adresse("publication", None), class: "bouton-icone", "aria-label": "Créer une publication", {ico("carre_plus")} }
                         Link { to: Route::Parametres {}, class: "bouton-icone", "aria-label": "Paramètres et activité", "data-parametres": "", {ico("menu")} }
                     } else if membre_autre {
                         button { class: "bouton-icone", "aria-label": "Options du profil", "data-options-profil": "", onclick: move |_| menu.set(true), {ico("options")} }
@@ -242,14 +242,14 @@ pub(super) fn Ecran(demande: String, propre: bool, #[props(default)] onglet: boo
                                 let g = groupe.clone();
                                 move |_| match (&g, story) {
                                     (Some(g), Some(_)) => ouvrir_story(navigateur, g),
-                                    _ if propre => { navigateur.push(Route::Creer { genre: "story".into() }); }
+                                    _ if propre => { navigateur.push(crate::creation::adresse("story", None)); }
                                     _ => {}
                                 }
                             },
                             Avatar { photo: infos.photo_url.clone(), pays: pays.clone(), nom: if nom.is_empty() { pseudo.clone() } else { nom.clone() }, classe: "grand" }
                         }
                         if propre && story.is_none() {
-                            Link { to: Route::Creer { genre: "story".into() }, class: "plus-bleu", "aria-label": "Ajouter à votre story", {ico("plus")} }
+                            Link { to: crate::creation::adresse("story", None), class: "plus-bleu", "aria-label": "Ajouter à votre story", {ico("plus")} }
                         }
                     }
                     dl { class: "profil-chiffres",
@@ -323,7 +323,7 @@ pub(super) fn Ecran(demande: String, propre: bool, #[props(default)] onglet: boo
                                 if propre {
                                     b { "Partager des photos" }
                                     p { "Quand vous partagez des photos, elles apparaissent sur votre profil." }
-                                    Link { to: Route::Creer { genre: "publication".into() }, class: "lien-texte", "Partager votre première photo" }
+                                    Link { to: crate::creation::adresse("publication", None), class: "lien-texte", "Partager votre première photo" }
                                 } else {
                                     b { "Aucune publication pour le moment" }
                                 }

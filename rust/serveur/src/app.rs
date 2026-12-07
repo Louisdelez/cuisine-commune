@@ -6,7 +6,7 @@ use crate::error::{AppError, AppResult, HttpError};
 use crate::js;
 use crate::limits::{ConcurrencyGate, RateLimiter, address_bucket, is_ip};
 use crate::photos::{self, POST_PHOTO_RATIO, STORY_PHOTO_RATIO};
-use crate::repository::{CommentRow, Engagement, NewPost, NewStory, PostRow, PutSync, Repository, Session, StoryRow, sha256_hex};
+use crate::repository::{ActivityRow, CommentRow, Engagement, NewPost, NewStory, PostRow, PutSync, Repository, Session, StoryRow, sha256_hex};
 use crate::supabase::SupabaseAuth;
 use axum::body::Body;
 use axum::http::{HeaderMap, HeaderName, HeaderValue, Method, Response, StatusCode};
@@ -19,6 +19,7 @@ use std::sync::LazyLock;
 use std::time::{Duration, Instant};
 use uuid::Uuid;
 
+mod auteurs;
 mod contact;
 mod fil;
 mod profil;
@@ -239,6 +240,22 @@ fn comment_json(row: &CommentRow) -> Value {
         "id": row.id, "target": row.target, "authorId": row.user_id, "authorName": row.author_name,
         "body": row.body, "createdAt": js::iso(row.created_at),
     })
+}
+
+fn activity_json(row: &ActivityRow) -> Value {
+    let mut out = Map::new();
+    out.insert("type".into(), row.kind.clone().into());
+    out.insert("actorId".into(), row.actor_id.clone().into());
+    out.insert("actorName".into(), row.actor_name.clone().into());
+    if let Some(post_id) = &row.post_id {
+        out.insert("postId".into(), post_id.clone().into());
+        out.insert("photoUrl".into(), format!("/uploads/{}", row.photo_file.clone().unwrap_or_else(|| "null".into())).into());
+    }
+    if let Some(body) = row.body.as_ref().filter(|b| !b.is_empty()) {
+        out.insert("body".into(), body.clone().into());
+    }
+    out.insert("createdAt".into(), js::iso(row.created_at).into());
+    Value::Object(out)
 }
 
 fn engagement_json(engagement: &Engagement) -> Map<String, Value> {
@@ -1125,24 +1142,7 @@ impl App {
         if p == "/api/social/activity" && method == Method::GET {
             let auth = self.authenticate(ctx).await?;
             let rows = self.repo.activity(&auth.session.user.id, 60).await?;
-            let activity: Vec<Value> = rows
-                .iter()
-                .map(|row| {
-                    let mut out = Map::new();
-                    out.insert("type".into(), row.kind.clone().into());
-                    out.insert("actorId".into(), row.actor_id.clone().into());
-                    out.insert("actorName".into(), row.actor_name.clone().into());
-                    if let Some(post_id) = &row.post_id {
-                        out.insert("postId".into(), post_id.clone().into());
-                        out.insert("photoUrl".into(), format!("/uploads/{}", row.photo_file.clone().unwrap_or_else(|| "null".into())).into());
-                    }
-                    if let Some(body) = row.body.as_ref().filter(|b| !b.is_empty()) {
-                        out.insert("body".into(), body.clone().into());
-                    }
-                    out.insert("createdAt".into(), js::iso(row.created_at).into());
-                    Value::Object(out)
-                })
-                .collect();
+            let activity: Vec<Value> = rows.iter().map(activity_json).collect();
             return Ok(json_response(200, &json!({ "activity": activity }), &[]));
         }
 
@@ -1254,6 +1254,10 @@ impl App {
 
         // Étape 4 de la refonte : routes nouvelles de la nouvelle application (le fil).
         if let Some(response) = self.route_v2(ctx, p, &method).await? {
+            return Ok(response);
+        }
+        // Photos de profil partout : stories, commentaires et activité avec le profil des auteurs.
+        if let Some(response) = self.route_auteurs(ctx, p, &method).await? {
             return Ok(response);
         }
         // Étape 5, lot 5 : profil, listes d'abonnés, recherche de comptes, blocage.

@@ -235,6 +235,9 @@ struct Commentaire {
     id: String,
     author_id: String,
     author_name: String,
+    /// Photo de profil de l’auteur (`GET /api/v2/commentaires`).
+    #[serde(default)]
+    author_photo_url: Option<String>,
     body: String,
     created_at: String,
 }
@@ -251,10 +254,12 @@ fn Commentaires(cible: String, auteur_publication: Option<String>) -> Element {
     let moi = compte.id();
     let connecte = *compte.connecte.read();
     let nom = compte.nom().unwrap_or_default();
+    let ma_photo = crate::profil::use_ma_photo();
     let c1 = cible.clone();
     use_hook(move || {
         spawn(async move {
-            if let Ok(v) = appeler(Methode::Get, &format!("/api/social/comments?target={}", encoder(&c1)), None, None).await {
+            let requete = format!("target={}", encoder(&c1));
+            if let Ok(v) = etat::lire_v2(&format!("/api/v2/commentaires?{requete}"), &format!("/api/social/comments?{requete}")).await {
                 liste.set(lire_commentaires(&v));
                 encore.set(v.get("hasMore").and_then(Value::as_bool).unwrap_or(false));
             }
@@ -293,8 +298,8 @@ fn Commentaires(cible: String, auteur_publication: Option<String>) -> Element {
             let Some(dernier) = liste.peek().last().cloned() else { return };
             let cible = cible.clone();
             spawn(async move {
-                let chemin = format!("/api/social/comments?target={}&before={}", encoder(&cible), encoder(&dernier.created_at));
-                if let Ok(v) = appeler(Methode::Get, &chemin, None, None).await {
+                let requete = format!("target={}&before={}", encoder(&cible), encoder(&dernier.created_at));
+                if let Ok(v) = etat::lire_v2(&format!("/api/v2/commentaires?{requete}"), &format!("/api/social/comments?{requete}")).await {
                     liste.write().extend(lire_commentaires(&v));
                     encore.set(v.get("hasMore").and_then(Value::as_bool).unwrap_or(false));
                 }
@@ -316,7 +321,17 @@ fn Commentaires(cible: String, auteur_publication: Option<String>) -> Element {
             }
             for c in visibles {
                 div { key: "{c.id}", class: "ligne-sociale", "data-commentaire": "{c.id}",
-                    button { onclick: { let a = c.author_id.clone(); move |_| quitter_vers(navigateur, Route::ProfilCompte { compte: a.clone() }) }, class: if moi.as_deref() == Some(c.author_id.as_str()) { "av moi" } else { "av" }, "aria-label": "Profil de {c.author_name}", "{initiale(&c.author_name)}" }
+                    {
+                        let photo = crate::profil::photo_membre(&c.author_id, c.author_photo_url.as_ref());
+                        let classe = if moi.as_deref() == Some(c.author_id.as_str()) { "av moi" } else { "av" };
+                        let a = c.author_id.clone();
+                        rsx! {
+                            button { onclick: move |_| quitter_vers(navigateur, Route::ProfilCompte { compte: a.clone() }), class: classe, "aria-label": "Profil de {c.author_name}",
+                                style: crate::profil::fond_photo(photo.as_ref()), "data-photo-profil": photo.is_some().then_some(""),
+                                if photo.is_none() { "{initiale(&c.author_name)}" }
+                            }
+                        }
+                    }
                     p { class: "tx",
                         b { button { onclick: { let a = c.author_id.clone(); move |_| quitter_vers(navigateur, Route::ProfilCompte { compte: a.clone() }) }, class: "nom-profil", "{c.author_name}" } } " " small { "{court(etat::date_ms(&c.created_at), maintenant)}" }
                         br {}
@@ -354,7 +369,11 @@ fn Commentaires(cible: String, auteur_publication: Option<String>) -> Element {
         if connecte {
             form { class: "composer",
                 onsubmit: move |e: FormEvent| { e.prevent_default(); envoyer(); },
-                span { class: "av moi", "{initiale(&nom)}" }
+                if ma_photo.is_some() {
+                    span { class: "av moi", style: crate::profil::fond_photo(ma_photo.as_ref()), role: "img", "aria-label": "Votre photo de profil", "data-photo-profil": "" }
+                } else {
+                    span { class: "av moi", "{initiale(&nom)}" }
+                }
                 input {
                     r#type: "text", value: "{brouillon}", maxlength: 1000, placeholder: "Ajouter un commentaire…",
                     "aria-label": "Ajouter un commentaire", autocomplete: "off", enterkeyhint: "send",

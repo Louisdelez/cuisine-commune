@@ -37,11 +37,18 @@ pub struct Groupe {
     /// Sous l’anneau : nom du pays ou du compte.
     pub etiquette: String,
     pub pays: Option<String>,
+    /// Photo de profil jointe par le serveur (`GET /api/v2/stories`).
+    pub photo: Option<String>,
     pub propre: bool,
     pub items: Vec<ItemStory>,
 }
 
 impl Groupe {
+    /// Photo de profil à montrer (membre seulement ; `None` : l’initiale ou le drapeau).
+    pub fn photo_affichee(&self) -> Option<String> {
+        self.id.strip_prefix("user-").and_then(|id| crate::profil::photo_membre(id, self.photo.as_ref()))
+    }
+
     pub fn vu(&self, vus: &HashSet<String>) -> bool {
         self.items.iter().all(|i| vus.contains(&i.id))
     }
@@ -70,7 +77,15 @@ pub fn calculer(meta: &Meta, index: &Index, stories: &[Rc<Story>], propre: Optio
             Some(g) => g.items.push(item),
             None => {
                 let est_moi = propre == Some(s.author_id.as_str());
-                groupes.push(Groupe { id, nom: s.author_name.clone(), etiquette: if est_moi { "Votre story".into() } else { s.author_name.clone() }, pays: None, propre: est_moi, items: vec![item] });
+                groupes.push(Groupe {
+                    id,
+                    nom: s.author_name.clone(),
+                    etiquette: if est_moi { "Votre story".into() } else { s.author_name.clone() },
+                    pays: None,
+                    photo: s.author_photo_url.clone(),
+                    propre: est_moi,
+                    items: vec![item],
+                });
             }
         }
     }
@@ -81,6 +96,7 @@ pub fn calculer(meta: &Meta, index: &Index, stories: &[Rc<Story>], propre: Optio
             nom: pseudo_pays(meta, &a.pays),
             etiquette: meta.nom(&a.pays).to_owned(),
             pays: Some(a.pays.clone()),
+            photo: None,
             propre: false,
             items: vec![ItemStory { id: a.id, image: a.ligne.image(960).unwrap_or_default(), cree: a.cree, legende: String::new(), note: None, ligne: Some(a.ligne), titre_recette: None, story: None }],
         });
@@ -290,7 +306,13 @@ fn Visionneuse(groupes: Groupes, position: usize) -> Element {
             }
             header { class: "story-tete",
                 span { class: "mini",
-                    if let Some(p) = &groupe.pays { img { src: "{drapeau(p)}", alt: "" } } else { "{initiale(&groupe.nom)}" }
+                    if let Some(p) = &groupe.pays {
+                        img { src: "{drapeau(p)}", alt: "" }
+                    } else if let Some(photo) = groupe.photo_affichee() {
+                        img { src: "{photo}", alt: "", "data-photo-profil": "" }
+                    } else {
+                        "{initiale(&groupe.nom)}"
+                    }
                 }
                 b { "{groupe.nom}" if groupe.pays.is_some() { {ico("certifie", "certifie")} } }
                 small { "{court(item.cree, maintenant)}" }

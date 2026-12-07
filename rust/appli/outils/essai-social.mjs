@@ -266,6 +266,9 @@ try {
   // Sans compte : on regarde, aimer invite à se connecter.
   const invite = await nouvellePage(390, 844, null)
   await invite.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' })
+  // Un visiteur arrive sur l’écran d’arrivée (maquette 34) : « Découvrir sans compte ».
+  await invite.waitForFunction(() => [...document.querySelectorAll('button')].some((b) => b.textContent.trim() === 'Découvrir sans compte'), { timeout: 60_000 })
+  await invite.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.textContent.trim() === 'Découvrir sans compte').click())
   await attendreFil(invite)
   await invite.$eval('article.post [data-aimer]', (b) => b.click())
   await invite.waitForSelector('.feuille .invite')

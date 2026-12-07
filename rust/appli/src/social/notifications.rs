@@ -5,7 +5,6 @@ use super::couches::{ouvrir, Couche, Couches};
 use super::etat::{activite_lue, date_ms, suivre, use_social, SUIVIS};
 use super::icones::ico;
 use super::pays::{court, initiale, maintenant};
-use crate::api::{appeler, Methode};
 use crate::{Haut, Route};
 use dioxus::prelude::*;
 use serde::Deserialize;
@@ -18,6 +17,9 @@ struct Activite {
     genre: String,
     actor_id: String,
     actor_name: String,
+    /// Photo de profil de la personne (`GET /api/v2/activite`).
+    #[serde(default)]
+    actor_photo_url: Option<String>,
     #[serde(default)]
     post_id: Option<String>,
     #[serde(default)]
@@ -57,7 +59,7 @@ pub fn Notifications() -> Element {
             return;
         }
         spawn(async move {
-            match appeler(Methode::Get, "/api/social/activity", None, None).await {
+            match super::etat::lire_v2("/api/v2/activite", "/api/social/activity").await {
                 Ok(v) => {
                     let l: Vec<Activite> = v.get("activity").and_then(Value::as_array).into_iter().flatten().filter_map(|a| serde_json::from_value(a.clone()).ok()).collect();
                     activite_lue(l.iter().map(|a| date_ms(&a.created_at)).fold(0.0, f64::max).max(maintenant()));
@@ -112,7 +114,15 @@ pub fn Notifications() -> Element {
                                 };
                                 rsx! {
                                     div { key: "{titre}-{i}", class: "ligne-sociale notification", "data-activite": "{a.genre}",
-                                        Link { to: Route::ProfilCompte { compte: a.actor_id.clone() }, class: "av", "aria-label": "Profil de {a.actor_name}", "{initiale(&a.actor_name)}" }
+                                        {
+                                            let photo = crate::profil::photo_membre(&a.actor_id, a.actor_photo_url.as_ref());
+                                            rsx! {
+                                                Link { to: Route::ProfilCompte { compte: a.actor_id.clone() }, class: "av", "aria-label": "Profil de {a.actor_name}",
+                                                    style: crate::profil::fond_photo(photo.as_ref()), "data-photo-profil": photo.is_some().then_some(""),
+                                                    if photo.is_none() { "{initiale(&a.actor_name)}" }
+                                                }
+                                            }
+                                        }
                                         p { class: "tx", b { Link { to: Route::ProfilCompte { compte: a.actor_id.clone() }, class: "nom-profil", "{a.actor_name}" } } "{texte}" small { "{court(date_ms(&a.created_at), maintenant)}" } }
                                         if a.genre == "follow" {
                                             button { class: if suivi { "btn g" } else { "btn p" }, onclick: move |_| suivre(compte, cible.clone()), if suivi { "Abonné(e)" } else { "Suivre" } }

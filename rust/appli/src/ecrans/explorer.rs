@@ -1,9 +1,94 @@
 //! Explorer (maquettes 2, 20 et 21) : recherche instantanée dans les recettes déjà chargées,
 //! puces de filtres rapides, panneau « Filtres » qui monte du bas, grille de trois colonnes.
-use crate::catalogue::{chercher, melange_du_jour, Ligne, MOMENTS};
+//!
+//! La recherche en haut trouve aussi les comptes (plan §2.4, maquette 20) : dès qu’on tape, les
+//! onglets « Recettes », « Comptes » et « Pays » apparaissent. Les recettes restent la grille
+//! principale, précédée des meilleurs comptes et pays trouvés ; « Comptes » liste les membres
+//! (`GET /api/v2/comptes?q=`), « Pays » les comptes officiels `cuisine.<pays>`. Chaque ligne ouvre
+//! le profil (`/u/<compte>`) et permet de suivre le compte.
+use crate::api::{appeler, encoder, Methode};
+use crate::catalogue::{chercher, melange_du_jour, Ligne, Meta, MOMENTS};
+use crate::ecrans::fiche::dormir;
+use crate::profil::{route_de, Avatar, Ligne as Compte};
+use crate::social::{pseudo_pays, suivre, use_social, Couches, SUIVIS};
 use crate::{element, icone, Etat, Index, Route};
+use cuisine_coeur::texte::{cle, commence_un_mot};
 use dioxus::prelude::*;
+use serde_json::Value;
+use std::cell::Cell;
 use std::rc::Rc;
+
+/// Onglet des résultats d’une recherche (maquette 20).
+#[derive(Clone, Copy, Debug, PartialEq)]
+enum Onglet {
+    Recettes,
+    Comptes,
+    Pays,
+}
+
+/// Onglet choisi, gardé quand on ouvre un profil ou une fiche puis revient.
+static ONGLET: GlobalSignal<Onglet> = Signal::global(|| Onglet::Recettes);
+
+/// Comptes trouvés par le serveur pour une recherche (`pour`) ; `Err` : serveur indisponible.
+#[derive(Clone, Debug, PartialEq)]
+struct Trouves {
+    pour: String,
+    comptes: Result<Vec<Compte>, String>,
+}
+
+static TROUVES: GlobalSignal<Option<Trouves>> = Signal::global(|| None);
+
+thread_local! {
+    /// Numéro de la dernière recherche de comptes : une réponse plus ancienne est ignorée.
+    static RECHERCHE: Cell<u32> = const { Cell::new(0) };
+}
+
+/// Texte envoyé à la recherche de comptes (sans `@`, 60 caractères au plus comme le serveur).
+fn texte_comptes(requete: &str) -> String {
+    requete.trim().trim_start_matches('@').trim().chars().take(60).collect()
+}
+
+/// Comptes pays dont le nom (« Corée du Sud »), le nom d’utilisateur (« cuisine.coree_du_sud »)
+/// ou le code (« KR ») correspond à la recherche, dans l’ordre du catalogue.
+fn pays_trouves(meta: &Meta, requete: &str) -> Vec<String> {
+    let q = cle(requete.trim().trim_start_matches('@'));
+    if q.is_empty() {
+        return Vec::new();
+    }
+    meta.ordre
+        .iter()
+        .filter(|code| commence_un_mot(&cle(meta.nom(code)), &q) || commence_un_mot(&cle(&pseudo_pays(meta, code)), &q) || code.eq_ignore_ascii_case(&q))
+        .cloned()
+        .collect()
+}
+
+/// Lance (après une courte pause de frappe) la recherche de comptes de `requete`.
+fn chercher_comptes(requete: &str) {
+    let q = texte_comptes(requete);
+    let numero = RECHERCHE.with(|r| {
+        r.set(r.get().wrapping_add(1));
+        r.get()
+    });
+    if q.is_empty() || TROUVES.peek().as_ref().is_some_and(|t| t.pour == q && t.comptes.is_ok()) {
+        return;
+    }
+    spawn(async move {
+        dormir(250).await;
+        if RECHERCHE.with(Cell::get) != numero {
+            return;
+        }
+        let resultat = appeler(Methode::Get, &format!("/api/v2/comptes?q={}", encoder(&q)), None, None).await;
+        if RECHERCHE.with(Cell::get) != numero {
+            return;
+        }
+        let comptes = match resultat {
+            Ok(v) => Ok(v.get("comptes").and_then(Value::as_array).into_iter().flatten().filter_map(|c| serde_json::from_value::<Compte>(c.clone()).ok()).collect()),
+            Err(e) if e.hors_ligne() => Err("Recherche de comptes indisponible hors ligne.".to_owned()),
+            Err(e) => Err(if e.message.is_empty() { "Recherche de comptes indisponible.".to_owned() } else { e.message }),
+        };
+        *TROUVES.write() = Some(Trouves { pour: q, comptes });
+    });
+}
 
 #[derive(Clone, Debug, Default, PartialEq)]
 pub struct Filtres {
@@ -67,25 +152,92 @@ pub fn Explorer() -> Element {
     let mut filtres = explorer.filtres;
     let mut panneau = explorer.panneau;
     let liste = use_memo(move || Liste(Rc::new(resultats(&etat.index.read(), &requete.read(), &filtres.read()))));
+    let compte = use_social();
+    use_effect(move || chercher_comptes(&requete.read()));
     let meta = etat.meta.read().clone();
     let charges = etat.index.read().0.len();
     let total_pays = meta.as_ref().map_or(0, |m| m.ordre.len());
     let f = filtres.read().clone();
     let nombre = liste.read().0.len();
     let puce = |actif: bool| if actif { "chip on" } else { "chip" };
+    let q = texte_comptes(&requete.read());
+    let recherche = !q.is_empty();
+    let onglet = if recherche { ONGLET() } else { Onglet::Recettes };
+    let pays: Vec<String> = meta.as_ref().map(|m| pays_trouves(m, &q)).unwrap_or_default();
+    let trouves = TROUVES.read().clone().filter(|t| t.pour == q);
+    let membres: Option<Result<Vec<Compte>, String>> = trouves.map(|t| t.comptes);
+    let moi = if *compte.connecte.read() { compte.id() } else { None };
+    // Aperçu au-dessus de la grille des recettes : les pays d’abord, puis les membres (3 au plus).
+    let mut apercu: Vec<Element> = Vec::new();
+    if recherche {
+        if let Some(m) = meta.as_ref() {
+            for code in pays.iter().take(3) {
+                apercu.push(ligne_pays(m, code));
+            }
+        }
+        if let Some(Ok(l)) = &membres {
+            for c in l.iter().take(3usize.saturating_sub(apercu.len())) {
+                apercu.push(ligne_membre(c, moi.as_deref()));
+            }
+        }
+    }
+    let nombre_comptes = pays.len() + membres.as_ref().and_then(|r| r.as_ref().ok()).map_or(0, Vec::len);
+    let entete = if apercu.is_empty() {
+        None
+    } else {
+        let tout = if !pays.is_empty() && membres.as_ref().is_none_or(|r| r.as_ref().map_or(true, Vec::is_empty)) { Onglet::Pays } else { Onglet::Comptes };
+        Some(rsx! {
+            section { class: "apercu-comptes", "aria-label": "Comptes", "data-apercu-comptes": "",
+                header { class: "apercu-tete",
+                    h2 { "Comptes" }
+                    if nombre_comptes > apercu.len() {
+                        button { class: "lien-texte", "data-voir-comptes": "", onclick: move |_| *ONGLET.write() = tout, "Voir tout" }
+                    }
+                }
+                div { class: "liste-comptes", {apercu.into_iter()} }
+                h2 { class: "apercu-recettes", "Recettes" }
+            }
+        })
+    };
     rsx! {
         div { class: "explorer",
             div { class: "search",
                 {icone("loupe")}
                 input {
-                    r#type: "search", value: "{requete}", placeholder: "Rechercher une recette, un pays, un ingrédient",
-                    "aria-label": "Rechercher une recette", autocomplete: "off", enterkeyhint: "search",
+                    r#type: "search", value: "{requete}", placeholder: "Rechercher une recette, un pays, un compte",
+                    "aria-label": "Rechercher une recette, un pays ou un compte", autocomplete: "off", enterkeyhint: "search",
                     oninput: move |e| requete.set(e.value()),
                 }
                 if !requete.read().is_empty() {
                     button { class: "effacer", "aria-label": "Effacer la recherche", onclick: move |_| requete.set(String::new()), {icone("fermer")} }
                 }
             }
+            if recherche {
+                div { class: "chips onglets-recherche", role: "tablist", "aria-label": "Résultats",
+                    for (o, nom) in [(Onglet::Recettes, "Recettes"), (Onglet::Comptes, "Comptes"), (Onglet::Pays, "Pays")] {
+                        button { key: "{nom}", role: "tab", class: puce(onglet == o), "aria-selected": "{onglet == o}", "data-onglet-recherche": "{nom}",
+                            onclick: move |_| *ONGLET.write() = o, "{nom}" }
+                    }
+                }
+            }
+            if onglet == Onglet::Comptes {
+                div { class: "defile resultats-comptes", "data-resultats": "comptes",
+                    match membres.clone() {
+                        None => rsx! { p { class: "attente", "Recherche des comptes…" } },
+                        Some(Err(e)) => rsx! { p { class: "attente", "{e}" } },
+                        Some(Ok(l)) if l.is_empty() => rsx! { p { class: "attente", "Aucun compte trouvé pour « {q} »." } },
+                        Some(Ok(l)) => rsx! { div { class: "liste-comptes", for c in l.iter() { {ligne_membre(c, moi.as_deref())} } } },
+                    }
+                }
+            } else if onglet == Onglet::Pays {
+                div { class: "defile resultats-comptes", "data-resultats": "pays",
+                    if pays.is_empty() {
+                        p { class: "attente", "Aucun pays ne correspond à « {q} »." }
+                    } else if let Some(m) = meta.as_ref() {
+                        div { class: "liste-comptes", for code in pays.iter() { {ligne_pays(m, code)} } }
+                    }
+                }
+            } else {
             div { class: "chips", role: "toolbar", "aria-label": "Filtres rapides",
                 button { class: puce(f.nombre() > 0), onclick: move |_| panneau.set(true),
                     {icone("filtres")} "Filtres"
@@ -121,8 +273,10 @@ pub fn Explorer() -> Element {
                     "{nombre_lisible(nombre)} recettes"
                 }
             }
-            Grille { liste: liste.read().clone() }
+            Grille { liste: liste.read().clone(), entete }
+            }
             if panneau() { PanneauFiltres {} }
+            Couches {}
         }
     }
 }
@@ -134,7 +288,7 @@ fn colonnes(largeur: f64) -> usize {
 
 /// Grille fenêtrée : seuls les rangs visibles (et deux de marge) existent dans la page.
 #[component]
-fn Grille(liste: Liste) -> Element {
+fn Grille(liste: Liste, entete: Option<Element>) -> Element {
     let explorer = use_context::<EtatExplorer>();
     let mut defilement = explorer.defilement;
     // (premier rang, dernier rang, côté d’une tuile, colonnes)
@@ -146,7 +300,10 @@ fn Grille(liste: Liste) -> Element {
             let par_rang = colonnes(largeur);
             let tuile = (largeur / par_rang as f64).max(1.0);
             let rangs = total.div_ceil(par_rang);
-            let haut = f64::from(e.scroll_top());
+            // Les comptes trouvés passent au-dessus des tuiles : on compte depuis le début des tuiles.
+            // (`.grille` est positionnée : c’est elle qui sert de référence à `offsetTop`.)
+            let decalage = element("grille-espace").and_then(|x| wasm_bindgen::JsCast::dyn_into::<web_sys::HtmlElement>(x).ok()).map_or(0.0, |x| f64::from(x.offset_top()));
+            let haut = (f64::from(e.scroll_top()) - decalage).max(0.0);
             let premier = ((haut / tuile).floor() as usize).saturating_sub(2);
             let dernier = (((haut + f64::from(e.client_height())) / tuile).ceil() as usize + 2).min(rangs);
             let nouvelle = (premier, dernier, tuile, par_rang);
@@ -187,7 +344,8 @@ fn Grille(liste: Liste) -> Element {
                 if let Some(e) = element("grille") { defilement.set(e.scroll_top()); }
                 mesurer()
             },
-            div { class: "grille-espace", style: "height:{rangs as f64 * tuile}px",
+            {entete}
+            div { id: "grille-espace", class: "grille-espace", style: "height:{rangs as f64 * tuile}px",
                 for i in debut..fin {
                     Tuile { key: "{liste.0[i].id}", ligne: liste.0[i].clone(), x: (i % par_rang) as f64 * tuile, y: (i / par_rang) as f64 * tuile, cote: tuile }
                 }
@@ -268,5 +426,69 @@ fn PanneauFiltres() -> Element {
                 }
             }
         }
+    }
+}
+
+/// Une ligne de résultat : un membre (photo de profil, sinon initiale).
+fn ligne_membre(c: &Compte, moi: Option<&str>) -> Element {
+    let titre = c.username.clone().or(c.name.clone()).unwrap_or_default();
+    let sous_titre = if c.username.is_some() { c.name.clone().unwrap_or_default() } else { String::new() };
+    // L’adresse lisible du profil : le nom d’utilisateur s’il existe.
+    let route = match &c.username {
+        Some(u) => Route::ProfilCompte { compte: u.clone() },
+        None => route_de(&c.target, None),
+    };
+    let propre = c.id.is_some() && c.id.as_deref() == moi;
+    rsx! {
+        LigneCompte { key: "{c.target}", cible: c.target.clone(), route, titre: titre.clone(), sous_titre, photo: c.photo_url.clone(), pays: None::<String>, certifie: false, propre }
+    }
+}
+
+/// Une ligne de résultat : le compte officiel d’un pays.
+fn ligne_pays(meta: &Meta, code: &str) -> Element {
+    let cible = format!("country:{code}");
+    rsx! {
+        LigneCompte {
+            key: "{cible}", route: route_de(&cible, Some(meta)), cible: cible.clone(), titre: pseudo_pays(meta, code),
+            sous_titre: format!("{} · Compte officiel", meta.nom(code)), photo: None::<String>, pays: Some(code.to_owned()), certifie: true, propre: false,
+        }
+    }
+}
+
+#[component]
+fn LigneCompte(cible: String, route: Route, titre: String, sous_titre: String, photo: Option<String>, pays: Option<String>, certifie: bool, propre: bool) -> Element {
+    let compte = crate::compte::use_compte();
+    let suivi = SUIVIS.read().contains(&cible);
+    let a_suivre = cible.clone();
+    rsx! {
+        div { class: "ligne-sociale", "data-compte": "{cible}",
+            Link { to: route.clone(), class: "lien-avatar", "aria-label": "Profil de {titre}", Avatar { photo, pays, nom: titre.clone(), classe: "moyen" } }
+            Link { to: route, class: "tx",
+                b { "{titre}" if certifie { span { class: "certifie", "aria-label": "Compte officiel", {crate::social::ico("certifie", "")} } } }
+                if !sous_titre.is_empty() { br {} small { "{sous_titre}" } }
+            }
+            if !propre {
+                button { class: if suivi { "btn g" } else { "btn p" }, "data-suivre": "{cible}", onclick: move |_| suivre(compte, a_suivre.clone()),
+                    if suivi { "Abonné(e)" } else { "Suivre" }
+                }
+            }
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn texte_de_la_recherche_de_comptes() {
+        assert_eq!(texte_comptes("  @marie.cuisine "), "marie.cuisine");
+        assert_eq!(texte_comptes("@"), "");
+        assert_eq!(texte_comptes(&"x".repeat(80)).chars().count(), 60);
+        // Les clés de recherche des pays : accents, majuscules et points ignorés.
+        assert!(commence_un_mot(&cle("Corée du Sud"), &cle("coree")));
+        assert!(commence_un_mot(&cle("cuisine.coree_du_sud"), &cle("cuisine.cor")));
+        assert!(commence_un_mot(&cle("Corée du Sud"), &cle("sud")));
+        assert!(!commence_un_mot(&cle("Corée du Sud"), &cle("ree")));
     }
 }

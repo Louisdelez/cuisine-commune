@@ -112,6 +112,7 @@ pub fn Accueil() -> Element {
     let tire = tirer();
     let hauteur_tirer = if rafraichit() { 48.0 } else { tire };
     let nom_cote = compte.nom().unwrap_or_else(|| "Mode découverte".into());
+    let ma_photo = crate::profil::use_ma_photo();
     rsx! {
         div { class: "accueil-social",
             header { class: "fil-haut",
@@ -177,7 +178,11 @@ pub fn Accueil() -> Element {
                 aside { class: "fil-cote",
                     // Ordinateur : la barre de gauche n’a pas encore « Notifications » (lib.rs).
                     div { class: "ligne-sociale moi-cote",
-                        span { class: "av moi", "{initiale(&nom_cote)}" }
+                        if ma_photo.is_some() {
+                            span { class: "av moi", style: crate::profil::fond_photo(ma_photo.as_ref()), role: "img", "aria-label": "Votre photo de profil", "data-photo-profil": "" }
+                        } else {
+                            span { class: "av moi", "{initiale(&nom_cote)}" }
+                        }
                         p { class: "tx", b { "{nom_cote}" } }
                         Link { to: Route::Notifications {}, class: if ACTIVITE_NOUVELLE() { "lien-texte point" } else { "lien-texte" }, "Notifications" }
                     }
@@ -199,13 +204,18 @@ fn Rail(groupes: Groupes) -> Element {
     let connecte = *compte.connecte.read();
     let a_le_sien = groupes.0.iter().any(|g| g.propre);
     let nom = compte.nom().unwrap_or_default();
+    let ma_photo = crate::profil::use_ma_photo();
     rsx! {
         nav { class: "rail", "aria-label": "Stories",
             // Votre story : sans story active, le cercle (et son petit « + » bleu) ouvre l’appareil photo.
             if connecte && !a_le_sien {
                 div { class: "st",
                     button { class: "anneau moi", "aria-label": "Créer votre story", "data-votre-story": "", onclick: move |_| crate::creation::creer_story(navigateur, None),
-                        i { "{initiale(&nom)}" }
+                        if ma_photo.is_some() {
+                            i { style: crate::profil::fond_photo(ma_photo.as_ref()), "data-photo-profil": "" }
+                        } else {
+                            i { "{initiale(&nom)}" }
+                        }
                         span { class: "plus-story", "aria-hidden": "true", {ico("plus", "")} }
                     }
                     span { class: "n muted", "Votre story" }
@@ -220,6 +230,8 @@ fn Rail(groupes: Groupes) -> Element {
                         onclick: { let id = g.id.clone(); move |_| ouvrir_story(navigateur, &id) },
                         if let Some(p) = &g.pays {
                             i { style: "background-image:url({drapeau(p)})" }
+                        } else if let Some(photo) = g.photo_affichee() {
+                            i { style: crate::profil::fond_photo(Some(&photo)), "data-photo-profil": "" }
                         } else {
                             i { "{initiale(&g.nom)}" }
                         }
@@ -321,6 +333,10 @@ pub fn Carte(item: Item, position: usize, anneau: Option<bool>) -> Element {
         Item::Pays(p) => Some(p.pays.clone()),
         _ => None,
     };
+    let photo_auteur = match &item {
+        Item::Membre { post, .. } => crate::profil::photo_membre(&post.author_id, post.author_photo_url.as_ref()),
+        Item::Pays(_) => None,
+    };
     let c_aime = cible.clone();
     let c_double = cible.clone();
     let it_comm = item.clone();
@@ -331,10 +347,10 @@ pub fn Carte(item: Item, position: usize, anneau: Option<bool>) -> Element {
                 match anneau {
                     Some(vu) => rsx! {
                         button { class: if vu { "mini vu" } else { "mini" }, "aria-label": "Voir la story de {nom}", onclick: { let g = groupe.clone(); move |_| ouvrir_story(navigateur, &g) },
-                            Avatar { pays: pays_drapeau.clone(), nom: nom.clone() }
+                            Avatar { pays: pays_drapeau.clone(), photo: photo_auteur.clone(), nom: nom.clone() }
                         }
                     },
-                    None => rsx! { Link { to: crate::profil::route_de(&auteur, meta.as_deref()), class: "mini sans", "aria-label": "Profil de {nom}", Avatar { pays: pays_drapeau.clone(), nom: nom.clone() } } },
+                    None => rsx! { Link { to: crate::profil::route_de(&auteur, meta.as_deref()), class: "mini sans", "aria-label": "Profil de {nom}", Avatar { pays: pays_drapeau.clone(), photo: photo_auteur.clone(), nom: nom.clone() } } },
                 }
                 span { class: "who",
                     b { Link { to: crate::profil::route_de(&auteur, meta.as_deref()), class: "nom-profil", "data-profil-lien": "{auteur}", "{nom}" } if matches!(item, Item::Pays(_)) { span { class: "certifie", "aria-label": "Compte officiel", {ico("certifie", "")} } } }
@@ -401,11 +417,13 @@ pub fn Carte(item: Item, position: usize, anneau: Option<bool>) -> Element {
     }
 }
 
+/// Rond de l’en-tête d’une publication : drapeau d’un compte pays, photo de profil, ou initiale.
 #[component]
-fn Avatar(pays: Option<String>, nom: String) -> Element {
-    match pays {
-        Some(p) => rsx! { i { style: "background-image:url({drapeau(&p)})" } },
-        None => rsx! { i { "{initiale(&nom)}" } },
+fn Avatar(pays: Option<String>, photo: Option<String>, nom: String) -> Element {
+    match (pays, photo) {
+        (Some(p), _) => rsx! { i { style: "background-image:url({drapeau(&p)})" } },
+        (None, Some(photo)) => rsx! { i { style: crate::profil::fond_photo(Some(&photo)), "data-photo-profil": "" } },
+        (None, None) => rsx! { i { "{initiale(&nom)}" } },
     }
 }
 

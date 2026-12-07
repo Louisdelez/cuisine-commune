@@ -106,8 +106,9 @@ pub enum Route {
         #[route("/contact")]
         Contact {},
     #[end_layout]
-    #[route("/creer/:genre")]
-    Creer { genre: String },
+    // `?recette=<id>` : recette liée gardée dans l’adresse (rechargement, lien partagé).
+    #[route("/creer/:genre?:recette")]
+    Creer { genre: String, recette: Option<String> },
     #[route("/connexion")]
     Connexion {},
     #[route("/stories/:compte")]
@@ -316,7 +317,7 @@ fn Cadre() -> Element {
                     }
                 }
                 Link { to: Route::Notifications {}, class: if matches!(route, Route::Notifications {}) { "lien actif" } else { "lien" }, {icone("coeur")} span { "Notifications" } }
-                Link { to: Route::Creer { genre: "publication".into() }, class: "lien", {icone("ajouter")} span { "Créer" } }
+                Link { to: crate::creation::adresse("publication", None), class: "lien", {icone("ajouter")} span { "Créer" } }
                 span { class: "vide" }
                 Link { to: Route::Parametres {}, class: "lien", {icone("menu")} span { "Plus" } }
             }
