@@ -152,11 +152,13 @@ pub fn Accueil() -> Element {
                     div { class: "tirer", style: "height: {hauteur_tirer}px",
                         span { class: if rafraichit() { "roue tourne" } else { "roue" }, style: "transform: rotate({tire * 4.0}deg); opacity: {(tire / 60.0).min(1.0)}", {ico("rotation", "")} }
                     }
+                    // Comme Instagram : la rangée de stories (avec « Votre story ») reste en haut,
+                    // même pour un compte neuf qui ne suit encore personne.
+                    Rail { groupes: groupes() }
                     if bienvenue {
                         Bienvenue {}
                     }
                     if !(bienvenue && personne_suivie) {
-                        Rail { groupes: groupes() }
                         if f.hors_ligne {
                             p { class: "statut-fil", {ico("hors_ligne", "")} "Hors ligne : les comptes pays restent visibles." }
                         }

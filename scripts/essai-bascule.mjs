@@ -227,7 +227,7 @@ async function essai(browser, nom, profil) {
 }
 
 const choisis = (process.env.PROFILS ?? Object.keys(PROFILS).join(',')).split(',')
-const browser = await puppeteer.launch({ executablePath: browserPath(), headless: true, args: ['--no-sandbox', '--disable-dev-shm-usage'] })
+const browser = await puppeteer.launch({ executablePath: browserPath(), headless: true, timeout: 180_000, protocolTimeout: 300_000, args: ['--no-sandbox', '--disable-dev-shm-usage'] })
 const bilan = {}
 for (const nom of choisis) {
   bilan[nom] = { reussis: 0, essais, echecs: [] }

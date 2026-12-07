@@ -193,6 +193,9 @@ async fn main() {
     let max_sessions_per_user = positive_integer("CUISINE_COMMUNE_MAX_SESSIONS_PER_USER", 10);
     let publish_rate_limit = positive_integer("CUISINE_COMMUNE_PUBLISH_RATE_LIMIT", 30);
     let story_read_rate_limit = positive_integer("CUISINE_COMMUNE_STORY_READ_RATE_LIMIT", 10_000);
+    // Publications : permanentes, comme Instagram (décision de Louis du 7 décembre 2026). Seule
+    // la place totale des photos sur le serveur est bornée, réglable selon le disque (en Mo).
+    let post_disk_limit_mb = positive_integer("CUISINE_COMMUNE_POST_DISK_LIMIT_MB", 4 * 1024);
 
     if let Err(message) = validate_origins(&allowed_origins) {
         fail(format!("TypeError: {message}"));
@@ -227,8 +230,8 @@ async fn main() {
         max_stories: 5_000,
         max_stories_per_author: 30,
         max_stories_returned: 1_000,
-        post_disk_limit_bytes: 4 * 1024 * 1024 * 1024,
-        max_posts_per_author: 500,
+        post_disk_limit_bytes: i64::try_from(post_disk_limit_mb.saturating_mul(1024 * 1024)).unwrap_or(i64::MAX),
+        max_posts_per_author: 10_000,
         max_comments_per_target: 5_000,
         max_following: 5_000,
         interaction_rate_limit: 1_200,

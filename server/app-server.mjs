@@ -398,7 +398,7 @@ export async function createApplicationServer({
   maxStoriesPerAuthor = 30,
   maxStoriesReturned = 1_000,
   postDiskLimitBytes = DEFAULT_POST_DISK_LIMIT_BYTES,
-  maxPostsPerAuthor = 500,
+  maxPostsPerAuthor = 10_000,
   maxCommentsPerTarget = 5_000,
   maxFollowing = 5_000,
   interactionRateLimit = 1_200,

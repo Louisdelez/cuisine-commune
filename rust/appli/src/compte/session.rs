@@ -402,6 +402,17 @@ async fn envoyer_journal(id: &str, pas: &dyn Fn()) -> Result<Value, Erreur> {
     };
     let mut c = s::contexte().filter(|c| c.user_id == id).ok_or("Session distante introuvable.")?;
     let mut entrees = s::journal(id);
+    // Date de dernière modification du serveur inconnue (contexte écrit par l’application
+    // actuelle ou par la vérification de session) : on la demande avant d’envoyer, pour qu’un
+    // vieux changement n’écrase pas une valeur modifiée depuis.
+    if c.maj.is_none() && !entrees.is_empty() {
+        if let Ok(r) = appeler(Methode::Get, "/api/sync", None, None).await {
+            actif()?;
+            s::enregistrer_reponse(&r, Some(&c.csrf))?;
+            c = s::contexte().ok_or(SESSION_FERMEE)?;
+            entrees = s::journal(id);
+        }
+    }
     while let Some(entree) = entrees.first().cloned() {
         actif()?;
         // Un changement plus ancien que la dernière modification du serveur n’écrase pas une
