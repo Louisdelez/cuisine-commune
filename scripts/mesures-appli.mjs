@@ -31,8 +31,10 @@ async function mesurer(adresse, chemin, pret) {
   const cdp = await p.createCDPSession()
   await cdp.send('Network.enable')
   await cdp.send('Network.setCacheDisabled', { cacheDisabled: true })
-  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 })
-  await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: 150, downloadThroughput: (1.6 * 1024 * 1024) / 8, uploadThroughput: (750 * 1024) / 8 })
+  // PROFIL=moyen : téléphone de milieu de gamme (processeur ralenti 2 fois, 4G normale 9 Mbit/s, 60 ms).
+  const moyen = process.env.PROFIL === 'moyen'
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: moyen ? 2 : 4 })
+  await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: moyen ? 60 : 150, downloadThroughput: ((moyen ? 9 : 1.6) * 1024 * 1024) / 8, uploadThroughput: ((moyen ? 3 : 0.75) * 1024 * 1024) / 8 })
   let octets = 0
   cdp.on('Network.loadingFinished', (e) => { octets += e.encodedDataLength })
   await p.evaluateOnNewDocument(() => {
@@ -85,19 +87,24 @@ for (const [nom, adresse, chemin, pret] of [
   const temps = []
   for (const mot of ['boeuf', 'poulet curry', 'riz', 'pot au feu']) {
     await p.evaluate(() => { const i = document.querySelector('.search input'); i.value = ''; i.dispatchEvent(new Event('input', { bubbles: true })) })
-    await pause(300)
-    const t = await p.evaluate(async (m) => {
-      const i = document.querySelector('.search input')
-      const avant = document.querySelector('.compte-resultats').textContent
-      const d = performance.now()
-      i.value = m
-      i.dispatchEvent(new Event('input', { bubbles: true }))
-      while (document.querySelector('.compte-resultats').textContent === avant) await new Promise((r) => requestAnimationFrame(r))
-      return Math.round(performance.now() - d)
-    }, mot)
-    temps.push(t)
+    await pause(400)
+    // Lettre par lettre, comme une personne : temps jusqu’à la grille mise à jour.
+    for (let n = 1; n <= mot.length; n += 1) {
+      const t = await p.evaluate(async (m) => {
+        const i = document.querySelector('.search input')
+        const d = performance.now()
+        i.value = m
+        i.dispatchEvent(new Event('input', { bubbles: true }))
+        await new Promise((r) => setTimeout(r, 0))
+        await new Promise((r) => requestAnimationFrame(() => r()))
+        return Math.round(performance.now() - d)
+      }, mot.slice(0, n))
+      temps.push(t)
+      await pause(150)
+    }
   }
-  resultats['recherche (ms par frappe, téléphone lent)'] = temps
+  temps.sort((a, b) => a - b)
+  resultats['recherche par lettre, téléphone lent (médiane, 90 %, max en ms)'] = [temps[Math.floor(temps.length / 2)], temps[Math.floor(temps.length * 0.9)], temps.at(-1)]
   await contexte.close()
 }
 

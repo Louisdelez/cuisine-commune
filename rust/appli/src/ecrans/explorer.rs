@@ -7,7 +7,7 @@
 //! (`GET /api/v2/comptes?q=`), « Pays » les comptes officiels `cuisine.<pays>`. Chaque ligne ouvre
 //! le profil (`/u/<compte>`) et permet de suivre le compte.
 use crate::api::{appeler, encoder, Methode};
-use crate::catalogue::{chercher, melange_du_jour, Ligne, Meta, MOMENTS};
+use crate::catalogue::{melange_du_jour, Ligne, Meta, MOMENTS};
 use crate::ecrans::fiche::dormir;
 use crate::profil::{route_de, Avatar, Ligne as Compte};
 use crate::social::{pseudo_pays, suivre, use_social, Couches, SUIVIS};
@@ -136,8 +136,38 @@ pub fn aujourdhui() -> String {
     format!("{:04}-{:02}-{:02}", d.get_full_year(), d.get_month() + 1, d.get_date())
 }
 
+thread_local! {
+    /// Dernière recherche : (requête en clé, filtres, index, positions trouvées dans l’ordre).
+    /// Quand on ajoute des lettres, les résultats ne peuvent que se restreindre : on ne cherche
+    /// alors que parmi les précédents (même ordre final qu’une recherche complète).
+    static DERNIERE: std::cell::RefCell<Option<(String, Filtres, usize, Vec<u32>)>> = const { std::cell::RefCell::new(None) };
+}
+
 fn resultats(index: &Index, requete: &str, filtres: &Filtres) -> Vec<Rc<Ligne>> {
-    let mut liste = chercher(index.lignes(), requete, |l| filtres.garde(l));
+    let toutes: Vec<&Rc<Ligne>> = index.lignes().collect();
+    let cle_requete = cuisine_coeur::texte::cle(requete);
+    let adresse_index = Rc::as_ptr(&index.0) as usize;
+    let candidats: Option<Vec<u32>> = DERNIERE.with(|d| {
+        d.borrow().as_ref().filter(|(c, f, a, _)| *a == adresse_index && f == filtres && !c.is_empty() && cle_requete.starts_with(c.as_str())).map(|x| x.3.clone())
+    });
+    let m = cuisine_coeur::texte::mots(requete);
+    let positions: Box<dyn Iterator<Item = u32>> = match candidats {
+        Some(c) => Box::new(c.into_iter()),
+        None => Box::new(0..toutes.len() as u32),
+    };
+    let mut trouves: Vec<(u32, u32)> = positions
+        .filter(|&i| filtres.garde(toutes[i as usize]))
+        .filter_map(|i| {
+            let s = toutes[i as usize].score(&m);
+            (s > 0).then_some((s, i))
+        })
+        .collect();
+    let garder = trouves.iter().map(|x| x.1).collect();
+    DERNIERE.with(|d| *d.borrow_mut() = Some((cle_requete, filtres.clone(), adresse_index, garder)));
+    if !m.is_empty() {
+        trouves.sort_by(|a, b| b.0.cmp(&a.0).then(a.1.cmp(&b.1)));
+    }
+    let mut liste: Vec<Rc<Ligne>> = trouves.into_iter().map(|(_, i)| toutes[i as usize].clone()).collect();
     if requete.trim().is_empty() {
         melange_du_jour(&mut liste, &aujourdhui());
     }

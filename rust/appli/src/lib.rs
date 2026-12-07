@@ -250,12 +250,9 @@ fn App() -> Element {
             }
         }
         marquer("cuisine-catalogue-pret");
-        // Hors ligne : toutes les fiches sont téléchargées en arrière-plan (le service worker les
-        // garde) pour que chaque recette, le planning et les courses restent lisibles sans réseau.
-        crate::ecrans::fiche::dormir(3000).await;
-        for pays in m.ordre.iter() {
-            let _ = catalogue::telecharger(&catalogue::adresse(&m, &format!("{pays}.fiches.json"))).await;
-        }
+        // Hors ligne : le fichier hors ligne (sw.js) télécharge tout le catalogue à son installation ;
+        // l’application ne relit plus les fiches en arrière-plan (80 Mo de texte copiés pour rien,
+        // qui ralentissaient la frappe pendant la première minute).
     });
     rsx! { Router::<Route> {} }
 }

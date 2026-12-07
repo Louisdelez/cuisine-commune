@@ -7,7 +7,7 @@ set -e
 cd "$(dirname "$0")"
 export RUSTUP_HOME="${RUSTUP_HOME:-$HOME/.local/share/cuisine-rust/rustup}"
 export CARGO_HOME="${CARGO_HOME:-$HOME/.local/share/cuisine-rust/cargo}"
-export PATH="$CARGO_HOME/bin:$PATH"
+export PATH="$CARGO_HOME/bin:${BINARYEN:-$HOME/.local/share/cuisine-rust/binaryen}/bin:$PATH"
 export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$PWD/../target}"
 PROFILE="${PROFILE:-wasm-release}"
 OUT="${OUT:-$PWD/dist}"
@@ -18,9 +18,12 @@ cargo build --lib --target wasm32-unknown-unknown --profile "$PROFILE" -p cuisin
 mkdir -p "$OUT"
 find "$OUT" -mindepth 1 -maxdepth 1 -exec rm -rf {} +
 wasm-bindgen --target web --no-typescript --out-dir "$OUT/pkg" "$CARGO_TARGET_DIR/wasm32-unknown-unknown/$DIR/cuisine_appli.wasm"
+# wasm-opt (binaryen, installé dans ~/.local/share/cuisine-rust/binaryen) : gardé seulement s’il
+# réduit vraiment le fichier une fois compressé (ce n’est pas toujours le cas).
 if [ "$PROFILE" != dev ] && command -v wasm-opt >/dev/null 2>&1; then
-  wasm-opt -Oz --enable-bulk-memory --enable-nontrapping-float-to-int --enable-sign-ext --enable-mutable-globals --enable-reference-types -o "$OUT/pkg/opt.wasm" "$OUT/pkg/cuisine_appli_bg.wasm"
-  mv "$OUT/pkg/opt.wasm" "$OUT/pkg/cuisine_appli_bg.wasm"
+  W="$OUT/pkg/cuisine_appli_bg.wasm"
+  wasm-opt -Oz --converge --enable-bulk-memory --enable-nontrapping-float-to-int --enable-sign-ext --enable-mutable-globals --enable-reference-types --enable-multivalue -o "$OUT/pkg/opt.wasm" "$W"
+  if [ "$(brotli -q 11 -c "$OUT/pkg/opt.wasm" | wc -c)" -lt "$(brotli -q 11 -c "$W" | wc -c)" ]; then mv "$OUT/pkg/opt.wasm" "$W"; else rm -f "$OUT/pkg/opt.wasm"; fi
 fi
 cp web/index.html web/boot.mjs web/sw.js web/style.css web/compte.css web/social.css web/profil.css web/creation.css web/manifest.webmanifest "$OUT/"
 cp -R "$REPO/public/flags" "$OUT/flags"

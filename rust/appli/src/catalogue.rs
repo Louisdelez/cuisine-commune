@@ -3,7 +3,7 @@
 //! complètes d’un pays quand on ouvre une de ses recettes. Les adresses portent l’empreinte du
 //! fichier (`?v=`) : le service worker les garde hors ligne sans jamais servir une version périmée.
 use cuisine_coeur::recette::Ingredient;
-use cuisine_coeur::recherche::{score, Champs};
+use cuisine_coeur::texte::commence_un_mot;
 use cuisine_coeur::texte::{cle, mots};
 use serde::Deserialize;
 use std::collections::HashMap;
@@ -52,7 +52,7 @@ pub struct Ligne {
     pub allergenes: Vec<String>,
     pub difficulte: String,
     pub slug: String,
-    champs: Champs,
+    champs: ChampsRapides,
 }
 
 impl PartialEq for Ligne {
@@ -69,7 +69,7 @@ impl Ligne {
         self.regimes.iter().any(|r| r == "Végétarien" || r == "Végétalien")
     }
     pub fn score(&self, mots: &[String]) -> u32 {
-        score(&self.champs, mots)
+        self.champs.score(mots)
     }
 }
 
@@ -86,10 +86,104 @@ pub fn lire_index(texte: &str, meta: &Meta) -> Result<Vec<Rc<Ligne>>, String> {
         // Mêmes champs que la recherche actuelle ; les mots hors titre sont déjà des clés.
         let tout = format!("{} {} {} {} {mots_hors_titre}", cle(&titre), cle(&categorie), cle(&pays.nom), cle(&pays.adjectif));
         Rc::new(Ligne {
-            champs: Champs { titre: cle(&titre), tout },
+            champs: ChampsRapides::new(cle(&titre), &tout),
             id, pays: f.pays.clone(), titre, local, moments, minutes: minutes as u32, image, categorie, regimes, allergenes, difficulte, slug,
         })
     }).collect())
+}
+
+/// Champs de recherche prêts pour une recherche rapide : même résultat que
+/// `cuisine_coeur::recherche::score` (titre 10, reste 3, +5 si le titre commence par la
+/// requête), mais les mots hors titre sont gardés triés et cherchés par dichotomie au lieu de
+/// parcourir tout le texte à chaque lettre tapée. Un mot de requête n’a jamais d’espace :
+/// « commence un mot du texte » équivaut à « préfixe d’un des mots du texte ».
+pub struct ChampsRapides {
+    titre: String,
+    /// Mots distincts du texte complet, triés, séparés par une espace.
+    tries: String,
+    /// Début de chaque mot dans `tries`.
+    debuts: Vec<u32>,
+}
+
+impl ChampsRapides {
+    pub fn new(titre: String, tout: &str) -> Self {
+        let mut liste: Vec<&str> = tout.split(' ').filter(|m| !m.is_empty()).collect();
+        liste.sort_unstable();
+        liste.dedup();
+        let mut tries = String::with_capacity(tout.len());
+        let mut debuts = Vec::with_capacity(liste.len());
+        for m in liste {
+            if !tries.is_empty() {
+                tries.push(' ');
+            }
+            debuts.push(tries.len() as u32);
+            tries.push_str(m);
+        }
+        ChampsRapides { titre, tries, debuts }
+    }
+
+    fn mot(&self, i: usize) -> &str {
+        let d = self.debuts[i] as usize;
+        let f = self.debuts.get(i + 1).map_or(self.tries.len(), |n| *n as usize - 1);
+        &self.tries[d..f]
+    }
+
+    /// Un mot du texte commence-t-il par `mot` ?
+    pub fn commence(&self, mot: &str) -> bool {
+        let (mut bas, mut haut) = (0usize, self.debuts.len());
+        while bas < haut {
+            let milieu = (bas + haut) / 2;
+            if self.mot(milieu) < mot { bas = milieu + 1 } else { haut = milieu }
+        }
+        bas < self.debuts.len() && self.mot(bas).starts_with(mot)
+    }
+
+    pub fn score(&self, mots: &[String]) -> u32 {
+        if mots.is_empty() {
+            return 1;
+        }
+        let mut total = 0;
+        for mot in mots {
+            if commence_un_mot(&self.titre, mot) {
+                total += 10;
+            } else if self.commence(mot) {
+                total += 3;
+            } else {
+                return 0;
+            }
+        }
+        if self.titre.starts_with(&mots.join(" ")) {
+            total += 5;
+        }
+        total
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::ChampsRapides;
+    use cuisine_coeur::recherche::{score, Champs};
+    use cuisine_coeur::texte::{cle, mots};
+
+    #[test]
+    fn meme_score_que_le_coeur() {
+        let textes = [
+            ("Bœuf bourguignon classique", "boeuf bourguignon classique plat mijote france francaise paleron de boeuf carottes oignons vin rouge lardons"),
+            ("Pad thaï aux crevettes", "pad thai aux crevettes nouilles de riz thailande thailandaise crevettes cacahuetes tamarin oeufs"),
+            ("Pot-au-feu", "pot au feu plat france francaise boeuf poireaux navets carottes os a moelle"),
+            ("Œufs brouillés", "oeufs brouilles petit dejeuner oeufs beurre ciboulette sel poivre"),
+        ];
+        let requetes = ["boeuf", "oeuf", "pot au feu", "carotte", "riz", "thai crevettes", "x", "c", "fr", "boeuf bourg", "os", "a", "moelle os", "zz"];
+        for (titre, tout) in textes {
+            let tout = format!("{} {tout}", cle(titre));
+            let rapide = ChampsRapides::new(cle(titre), &tout);
+            let reference = Champs { titre: cle(titre), tout: tout.clone() };
+            for q in requetes {
+                let m = mots(q);
+                assert_eq!(rapide.score(&m), score(&reference, &m), "« {q} » dans « {titre} »");
+            }
+        }
+    }
 }
 
 /// Fiche complète (même forme JSON que l’application actuelle, champs utiles à l’écran).

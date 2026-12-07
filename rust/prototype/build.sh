@@ -7,7 +7,7 @@ set -e
 cd "$(dirname "$0")"
 export RUSTUP_HOME="${RUSTUP_HOME:-$HOME/.local/share/cuisine-rust/rustup}"
 export CARGO_HOME="${CARGO_HOME:-$HOME/.local/share/cuisine-rust/cargo}"
-export PATH="$CARGO_HOME/bin:$PATH"
+export PATH="$CARGO_HOME/bin:${BINARYEN:-$HOME/.local/share/cuisine-rust/binaryen}/bin:$PATH"
 export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$PWD/../target}"
 PROFILE="${PROFILE:-wasm-release}"
 OUT="$PWD/dist"
