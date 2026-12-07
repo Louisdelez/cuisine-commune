@@ -32,7 +32,7 @@ createServer(async (requete, reponse) => {
   try {
     if ((await stat(fichier)).isDirectory()) fichier = join(fichier, 'index.html')
   } catch {
-    if (extname(chemin)) { reponse.writeHead(404, securite).end('introuvable'); return }
+    if (types[extname(chemin)] && !chemin.startsWith('/u/')) { reponse.writeHead(404, securite).end('introuvable'); return }
     fichier = join(racine, 'index.html')
   }
   try {

@@ -248,8 +248,8 @@ ol.etapes .num { flex: 0 0 26px; height: 26px; border-radius: 50%; background: v
 .strip button b { font-size: 16px; color: var(--text); }
 .strip button.on { background: var(--text); color: var(--bg); }
 .strip button.on b { color: var(--bg); }
-.strip .point { width: 5px; height: 5px; border-radius: 50%; background: var(--success); }
-.strip .point.vide { background: transparent; }
+.strip .jour-point { width: 5px; height: 5px; border-radius: 50%; background: var(--success); }
+.strip .jour-point.vide { background: transparent; }
 .jour-titre { padding: 4px 12px 6px; font: 600 13px/18px system-ui, sans-serif; color: var(--text-2); }
 .jour-titre::first-letter { text-transform: uppercase; }
 .meal { display: flex; align-items: center; gap: 12px; padding: 8px 12px; min-height: 72px; width: 100%; text-align: left; }
@@ -367,3 +367,8 @@ ol.etapes .num { flex: 0 0 26px; height: 26px; border-radius: 50%; background: v
 .champ-bloc textarea, .champ-bloc input { width: 100%; border-radius: 10px; border: 1px solid var(--surface-3); background: var(--bg); color: var(--text); padding: 10px 12px; font: 400 16px/22px system-ui, sans-serif; resize: vertical; }
 .bandeau.ok { color: var(--success); }
 .bandeau.erreur { color: var(--like); }
+/* Téléphone couché : la photo de la fiche ne prend pas tout l’écran. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hero { max-height: 62dvh; width: auto; max-width: 100%; margin: 0 auto; }
+  .fiche .defile { display: block; }
+}

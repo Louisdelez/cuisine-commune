@@ -483,7 +483,7 @@ fn VueJour(ancre: Signal<Jour>, plans: Rc<Value>, prefs: Preferences, propositio
                 button { key: "{i}", role: "tab", "aria-selected": "{lundi.plus(i) == jour}", class: if lundi.plus(i) == jour { "on" } else { "" },
                     onclick: move |_| ancre.set(lundi.plus(i)),
                     span { "{JOURS_COURTS[i as usize]}" } b { "{lundi.plus(i).civil().2}" }
-                    if rempli(lundi.plus(i)) { i { class: "point" } } else { i { class: "point vide" } }
+                    if rempli(lundi.plus(i)) { i { class: "jour-point" } } else { i { class: "jour-point vide" } }
                 }
             }
         }
