@@ -167,6 +167,7 @@ fn Arrivee(on_mode: EventHandler<Mode>) -> Element {
                         "Découvrir sans compte"
                     }
                 }
+                crate::legal::LiensLegaux {}
             }
         }
     }

@@ -99,6 +99,8 @@ pub static SUIVIS: GlobalSignal<HashSet<String>> = Signal::global(HashSet::new);
 /// Les abonnements de la session sont chargés (pour distinguer « aucun » de « pas encore »).
 pub static SUIVIS_CHARGES: GlobalSignal<bool> = Signal::global(|| false);
 pub static SIGNALES: GlobalSignal<HashSet<String>> = Signal::global(HashSet::new);
+/// Comptes bloqués par la personne connectée (identifiants), masqués partout pour elle (lot 5).
+pub static BLOQUES: GlobalSignal<HashSet<String>> = Signal::global(HashSet::new);
 pub static VUS: GlobalSignal<HashSet<String>> = Signal::global(lire_vus);
 pub static STORIES: GlobalSignal<Option<Vec<Rc<Story>>>> = Signal::global(lire_stories_appareil);
 pub static FIL: GlobalSignal<Fil> = Signal::global(Fil::default);
@@ -203,6 +205,7 @@ pub fn use_social() -> Compte {
         ENGAGEMENT.write().clear();
         SUIVIS.write().clear();
         SIGNALES.write().clear();
+        BLOQUES.write().clear();
         *SUIVIS_CHARGES.write() = false;
         *ACTIVITE_NOUVELLE.write() = false;
         if FIL.peek().pour.as_ref() != Some(&cle) {
@@ -224,6 +227,7 @@ pub fn use_social() -> Compte {
                         }
                     }
                 }
+                charger_bloques().await;
                 verifier_activite().await;
             });
         }
@@ -393,7 +397,16 @@ pub fn signaler(compte: Compte, cible: String, motif: &'static str) {
 
 pub fn masque(cible: &str, auteur: Option<&str>) -> bool {
     let s = SIGNALES.read();
-    s.contains(cible) || auteur.is_some_and(|a| s.contains(&format!("user:{a}")))
+    let b = BLOQUES.read();
+    s.contains(cible) || auteur.is_some_and(|a| s.contains(&format!("user:{a}")) || b.contains(a))
+}
+
+/// Comptes bloqués de la session (`GET /api/v2/blocages`) ; sans réponse, la liste reste telle quelle.
+pub async fn charger_bloques() {
+    if let Ok(v) = appeler(Methode::Get, "/api/v2/blocages", None, None).await {
+        let ids: HashSet<String> = v.get("comptes").and_then(Value::as_array).into_iter().flatten().filter_map(|c| c.get("id").and_then(Value::as_str).map(str::to_owned)).collect();
+        *BLOQUES.write() = ids;
+    }
 }
 
 /// Stories actives de la communauté ; gardées sur l’appareil pour l’affichage hors ligne.

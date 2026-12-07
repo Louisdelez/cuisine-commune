@@ -1,0 +1,131 @@
+/* Profil, listes d’abonnés, modifier le profil, paramètres, signalements
+   (maquettes 17, 18, 19, 30, 31, 32, 56, 57). Variables et boutons : style.css. */
+
+.profil { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.profil > .defile > * { max-width: 935px; margin-left: auto; margin-right: auto; }
+
+/* Barre du haut : pseudo au centre, actions à droite */
+.profil-barre { flex: 0 0 auto; display: grid; grid-template-columns: 88px minmax(0, 1fr) 88px; align-items: center; height: 44px; margin-top: env(safe-area-inset-top); padding: 0 6px; }
+.profil-barre > :first-child { justify-self: start; }
+.profil-barre h1 { display: flex; align-items: center; justify-content: center; gap: 4px; min-width: 0; font: 700 18px/22px system-ui, sans-serif; }
+.profil-barre h1 .pseudo { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profil-barre .certifie .ic { width: 16px; height: 16px; }
+.profil-barre .droite { display: flex; justify-content: flex-end; }
+.profil-barre.texte { grid-template-columns: 88px minmax(0, 1fr) 88px; }
+.profil-barre.texte h1 { font-size: 16px; }
+.profil-barre.texte > :last-child { justify-self: end; font-size: 16px; padding: 0 8px; }
+.profil-barre.texte > :first-child { font-size: 16px; padding: 0 8px; }
+
+/* Avatars */
+.avatar { display: grid; place-items: center; border-radius: 50%; background: var(--surface-3) center/cover no-repeat; color: #fff; font-weight: 700; flex: 0 0 auto; overflow: hidden; }
+.avatar.lettre { background: var(--action-fill); }
+.avatar.pays { background-color: #fff; background-size: cover; }
+.avatar.grand { width: 100%; height: 100%; font-size: 34px; }
+.avatar.moyen { width: 44px; height: 44px; font-size: 17px; }
+.avatar.moyen-grand { width: 80px; height: 80px; font-size: 34px; }
+
+/* En-tête : avatar et compteurs */
+.profil-tete { display: flex; align-items: center; gap: 20px; padding: 10px 16px 12px; }
+.profil-avatar { position: relative; flex: 0 0 auto; width: 86px; height: 86px; }
+.anneau-profil { display: block; width: 86px; height: 86px; border-radius: 50%; padding: 3px; background: var(--ring); }
+.anneau-profil.vu { background: var(--surface-3); padding: 2px; }
+.anneau-profil.sans { background: transparent; padding: 0; }
+.anneau-profil > .avatar { border: 3px solid var(--bg); }
+.anneau-profil.sans > .avatar { border: 0; }
+.plus-bleu { position: absolute; right: -2px; bottom: -2px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--action-fill); color: #fff; border: 3px solid var(--bg); }
+.plus-bleu .ic { width: 14px; height: 14px; stroke-width: 3; }
+.profil-chiffres { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; text-align: center; }
+.profil-chiffres > * { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 44px; min-width: 0; }
+.profil-chiffres dd { margin: 0; font: 700 17px/21px system-ui, sans-serif; }
+.profil-chiffres dt { font-size: 13px; line-height: 16px; color: var(--text-2); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profil-texte { padding: 0 16px; display: grid; gap: 2px; }
+.profil-nom { font-weight: 700; font-size: 14px; line-height: 18px; }
+.profil-bio { font-size: 14px; line-height: 19px; white-space: pre-line; overflow-wrap: anywhere; }
+.profil-boutons { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 12px 16px 14px; }
+.profil-boutons .btn { min-height: 34px; border-radius: 8px; padding: 0 8px; font-size: 14px; }
+.profil-boutons .btn.g { background: var(--surface-2); }
+
+/* Onglets et grille */
+.profil-onglets { display: flex; border-top: 1px solid var(--border); }
+.profil-onglets button { flex: 1; display: grid; place-items: center; height: 44px; color: var(--text-2); border-bottom: 1px solid transparent; }
+.profil-onglets button.actif { color: var(--text); border-bottom-color: var(--text); }
+.profil-grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+.profil-tuile { position: relative; display: block; aspect-ratio: 1 / 1; overflow: hidden; background: var(--vide); }
+.profil-tuile img { width: 100%; height: 100%; object-fit: cover; }
+.profil-tuile.sans-image { display: flex; align-items: flex-end; padding: 6px; font-size: 12px; line-height: 15px; font-weight: 600; }
+.profil-tuile.sans-image span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.profil-vide { display: grid; justify-items: center; gap: 10px; padding: 40px 24px; text-align: center; }
+.profil-vide b { font: 800 22px/28px system-ui, sans-serif; }
+.profil-vide p { color: var(--text-2); font-size: 14px; line-height: 19px; max-width: 340px; }
+.profil-vide .rond { width: 72px; height: 72px; border-radius: 50%; border: 2px solid var(--text); display: grid; place-items: center; }
+.profil-vide .rond .ic { width: 34px; height: 34px; stroke-width: 1.5; }
+.profil-intertitre { padding: 16px 16px 8px; font: 700 16px/22px system-ui, sans-serif; }
+.profil-invite { min-height: 50vh; }
+.nom-profil { font: inherit; font-weight: 700; color: inherit; }
+button.av { display: grid; place-items: center; }
+@media (min-width: 768px) {
+  .profil-tete { gap: 64px; padding: 24px 32px 16px; }
+  .profil-avatar, .anneau-profil { width: 150px; height: 150px; }
+  .avatar.grand { font-size: 56px; }
+  .profil-chiffres { flex: 0 1 380px; }
+  .profil-texte, .profil-boutons { padding-left: 32px; padding-right: 32px; }
+  .profil .profil-boutons { grid-template-columns: repeat(2, minmax(0, 230px)); }
+  .profil-grille { gap: 4px; }
+}
+
+@media (max-width: 359px) {
+  .profil-tete { gap: 10px; padding-left: 12px; padding-right: 12px; }
+  .profil-avatar, .anneau-profil { width: 66px; height: 66px; }
+  .avatar.grand { font-size: 26px; }
+  .profil-chiffres dd { font-size: 16px; }
+  .profil-chiffres dt { font-size: 12px; letter-spacing: -.2px; }
+}
+
+/* Listes d’abonnés et d’abonnements */
+.listes-onglets { flex: 0 0 auto; display: flex; border-bottom: 1px solid var(--border); }
+.listes-onglets button { flex: 1; height: 44px; color: var(--text-2); border-bottom: 1px solid transparent; font-size: 14px; }
+.listes-onglets button.actif { color: var(--text); border-bottom-color: var(--text); }
+.liste-comptes { max-width: 600px; margin: 0 auto; padding: 4px 0; }
+.liste-comptes .tx { display: block; }
+.liste-comptes .lien-avatar { flex: 0 0 auto; }
+
+/* Modifier le profil */
+.modifier .defile > * { max-width: 600px; margin-left: auto; margin-right: auto; }
+.modifier-photo { display: grid; justify-items: center; gap: 2px; padding: 16px 16px 12px; }
+.modifier-photo .lien-texte { display: inline-flex; align-items: center; min-height: 40px; cursor: pointer; }
+.cache { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; pointer-events: none; }
+.modifier-champs { padding: 0 16px 24px; }
+.champ textarea { width: 100%; min-width: 0; border: 0; background: transparent; color: var(--text); font: 400 16px/22px system-ui, sans-serif; outline: none; padding: 0; resize: none; }
+.compteur-bio { justify-self: end; color: var(--text-2); font-size: 12px; }
+.note-profil { font-size: 13px; line-height: 18px; }
+
+/* Paramètres et activité (une seule page) */
+.parametres.activite .defile { padding: 8px 12px 24px; }
+.reglages-colonne { display: grid; gap: 12px; max-width: 640px; margin: 0 auto; }
+.carte { list-style: none; margin: 0; padding: 0; border-radius: 14px; background: var(--surface); overflow: hidden; }
+section.carte { padding: 12px 16px; display: grid; gap: 6px; }
+.carte h3 { font-size: 12px; line-height: 16px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); font-weight: 700; }
+.carte > li + li { border-top: 1px solid var(--border); }
+.reglage { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 52px; padding: 0 16px; text-align: left; font-size: 15px; color: var(--text); }
+.reglage .libelle { flex: 1; min-width: 0; }
+.reglage .valeur { color: var(--text-2); }
+.reglage > .ic:last-child { width: 18px; height: 18px; color: var(--text-2); }
+.carte.apparence .segments { grid-template-columns: repeat(3, 1fr); gap: 0; padding: 3px; border-radius: 10px; background: var(--surface-2); }
+.carte.apparence .seg { display: flex; justify-content: center; align-items: center; gap: 6px; padding: 0 4px; min-height: 36px; border-radius: 8px; background: transparent; color: var(--text-2); font-size: 14px; }
+.carte.apparence .seg .ic { width: 15px; height: 15px; }
+.carte.apparence .seg.on { background: var(--bg); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,.2); }
+.compte-carte .groupe { border-bottom: 0; padding: 12px 16px; max-width: none; }
+.compte-carte .groupe h3 { font-size: 12px; line-height: 16px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+.bloques { padding: 0 0 8px; }
+.bloques > p { padding: 4px 16px 8px; }
+
+/* Signalements (administrateur) */
+.moderation { list-style: none; margin: 0 auto; padding: 8px 0; max-width: 640px; }
+.signalement { display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px; }
+.signalement-photo { width: 64px; height: 64px; border-radius: 8px; object-fit: cover; flex: 0 0 auto; background: var(--vide); }
+.signalement .avatar.moyen { margin: 0 10px; }
+.signalement-corps { flex: 1; min-width: 0; display: grid; gap: 3px; font-size: 14px; line-height: 19px; overflow-wrap: anywhere; }
+.signalement-texte { font-size: 14px; }
+.muted.petit { font-size: 12px; line-height: 16px; }
+.signalement-actions { display: flex; gap: 8px; margin-top: 6px; }
+.btn.rouge { background: #b3261e; border-color: #b3261e; color: #fff; }

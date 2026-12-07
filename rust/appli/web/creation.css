@@ -1,0 +1,144 @@
+/* Création (étape 5, lot 6 ; maquettes 13 à 16) : panneau « Créer », appareil photo, story,
+   publication, partage en story depuis une fiche. L’écran de création est toujours sombre, comme
+   un appareil photo ; sur ordinateur, il garde la largeur d’un téléphone au centre. */
+
+/* Panneau « Créer » */
+.creer-feuille { outline: none; }
+.creer-options { display: grid; padding: 4px 0 8px; }
+.creer-options button { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 8px 18px; text-align: left; }
+.creer-options button:hover { background: var(--surface-2); }
+.creer-options span { display: grid; gap: 2px; min-width: 0; }
+.creer-options b { font: 600 16px/20px system-ui, sans-serif; }
+.creer-options small { color: var(--text-2); font-size: 13px; line-height: 16px; }
+
+/* « Votre story » sans story active : petit + bleu */
+.anneau.moi { position: relative; }
+.plus-story { position: absolute; right: 0; bottom: 0; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--action-fill); color: #fff; border: 2px solid var(--bg); }
+.plus-story .ic { width: 14px; height: 14px; stroke-width: 3; }
+
+/* Écran plein */
+.creer { position: fixed; inset: 0; z-index: 25; display: flex; flex-direction: column; background: #000; color: #f5f5f5; outline: none;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  --rl: 9; --rh: 16; }
+.creer > * { width: 100%; max-width: 520px; margin-left: auto; margin-right: auto; }
+.creer .ic.tourne { animation: creer-tourne .8s linear infinite; }
+@keyframes creer-tourne { to { transform: rotate(360deg); } }
+.creer-fichier { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.creer .rond { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #fff; flex: 0 0 auto; }
+.creer .rond .ic { width: 26px; height: 26px; filter: drop-shadow(0 1px 2px rgba(0,0,0,.5)); }
+.creer .rond[aria-pressed="true"] .ic { fill: currentColor; }
+
+/* Zone de l’image : la plus grande au format voulu (9:16 ou 4:5), en haut, coins arrondis */
+.scene { flex: 1; min-height: 0; container-type: size; display: flex; justify-content: center; align-items: flex-start; }
+.viseur { position: relative; overflow: hidden; container-type: inline-size; border-radius: 0 0 16px 16px; background: #111;
+  width: min(100cqw, 100cqh * var(--rl) / var(--rh)); height: min(100cqh, 100cqw * var(--rh) / var(--rl)); }
+.viseur > video, .viseur > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.viseur > video.miroir { transform: scaleX(-1); }
+.creer-haut { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px; z-index: 2; }
+.declic { position: absolute; inset: 0; background: #fff; opacity: 0; animation: creer-declic .2s ease-out; pointer-events: none; z-index: 3; }
+@keyframes creer-declic { from { opacity: .85; } to { opacity: 0; } }
+.camera-message { position: absolute; inset: 0; display: grid; align-content: center; justify-items: center; gap: 12px; padding: 64px 24px 24px; text-align: center; color: #ddd; font-size: 15px; line-height: 21px; }
+.camera-message > .ic { width: 36px; height: 36px; }
+.camera-message p { display: flex; align-items: center; gap: 8px; max-width: 300px; }
+.actions-camera { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.actions-camera .btn { color: #fff; border-color: rgba(255,255,255,.5); }
+.pastille-recette { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; align-items: center; gap: 6px; max-width: calc(100% - 32px); padding: 6px 12px; border-radius: 16px; background: rgba(0,0,0,.55); font-size: 13px; z-index: 2; }
+.pastille-recette img, .sticker img { width: 18px; height: 13px; border-radius: 2px; flex: 0 0 auto; object-fit: cover; box-shadow: 0 0 0 1px rgba(0,0,0,.18); }
+.pastille-recette b, .sticker b { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Commandes de l’appareil photo (maquette 14) */
+.commandes { flex: 0 0 auto; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 14px 28px 6px; }
+.galerie { justify-self: start; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 8px; border: 2px solid #fff; color: #fff; }
+.galerie .ic { width: 22px; height: 22px; }
+.declencheur { display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; border: 4px solid #fff; padding: 4px; color: #fff; }
+.declencheur > span { display: block; width: 100%; height: 100%; border-radius: 50%; background: #fff; transition: transform .1s; }
+.declencheur:active > span { transform: scale(.92); }
+.declencheur .ic { width: 30px; height: 30px; }
+.retourner { justify-self: end; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #fff; }
+.retourner .ic { width: 28px; height: 28px; }
+.modes { flex: 0 0 auto; display: flex; justify-content: center; gap: 22px; padding: 6px 0 10px; }
+.modes button { min-height: 36px; padding: 0 4px; font: 700 13px/1 system-ui, sans-serif; letter-spacing: .6px; text-transform: uppercase; color: #8e8e8e; }
+.modes button.actif { color: #fff; }
+
+/* Story : retouche (maquette 15) */
+.outil { display: inline-flex; align-items: center; gap: 8px; height: 36px; max-width: 70%; padding: 0 14px; border-radius: 10px; background: rgba(0,0,0,.6); color: #fff; font: 600 14px/1 system-ui, sans-serif; white-space: nowrap; }
+.outil .ic { width: 20px; height: 20px; }
+.outil span { overflow: hidden; text-overflow: ellipsis; }
+/* Viseur étroit (petit téléphone, consentement affiché) : outils et légende plus compacts. */
+@container (max-width: 260px) {
+  .outil span { display: none; }
+  .outil { padding: 0 10px; }
+  .legende-sur textarea { font-size: 13px; padding: 10px 12px; min-height: 38px; }
+  .legende-sur textarea::placeholder { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sticker { font-size: 13px; padding: 6px 10px; }
+}
+.sticker { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-3deg); display: flex; align-items: center; gap: 8px; max-width: calc(100% - 40px); padding: 8px 14px; border-radius: 10px; background: #fff; color: #111; font-size: 15px; box-shadow: 0 2px 10px rgba(0,0,0,.35); z-index: 2; }
+.sticker img { width: 20px; height: 14px; }
+.legende-sur { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 2; display: block; }
+.legende-sur textarea { display: block; width: 100%; min-height: 42px; max-height: 120px; padding: 11px 16px; border-radius: 21px; border: 1px solid rgba(255,255,255,.55); background: rgba(0,0,0,.35); color: #fff; font: 15px/20px system-ui, sans-serif; resize: none; outline: none; }
+.legende-sur textarea::placeholder { color: rgba(255,255,255,.8); }
+.creer > .consentement { flex: 0 0 auto; margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: #1c1c1c; width: calc(100% - 24px); }
+.consentement label { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+.consentement input { width: 20px; height: 20px; margin: 1px 0 0; flex: 0 0 auto; accent-color: var(--action-fill); }
+.consentement span { display: grid; gap: 3px; }
+.consentement b { font-size: 14px; }
+.consentement small { display: flex; align-items: center; gap: 4px; color: #a8a8a8; font-size: 12px; line-height: 16px; }
+.consentement small .ic { width: 12px; height: 12px; }
+.consentement blockquote { margin: 8px 0 0 30px; padding-left: 10px; border-left: 2px solid #363636; color: #d0d0d0; font-size: 13px; line-height: 18px; max-height: 72px; overflow-y: auto; white-space: pre-wrap; }
+.partage { flex: 0 0 auto; display: grid; gap: 10px; padding: 12px; }
+.public { text-align: center; color: #a8a8a8; font-size: 13px; line-height: 17px; }
+.votre-story { justify-self: end; display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px 0 6px; border-radius: 22px; background: #fff; color: #111; font: 600 15px/1 system-ui, sans-serif; }
+.votre-story .av { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--action-fill); color: #fff; font-size: 14px; }
+.votre-story .ic { width: 20px; height: 20px; }
+
+/* Publication : aperçu puis détails (maquette 16) */
+.creer-publication { --rl: 4; --rh: 5; }
+.creer-tete { flex: 0 0 auto; display: grid; grid-template-columns: 44px 1fr minmax(44px, auto); align-items: center; gap: 4px; height: 50px; padding: 0 6px; }
+.creer-tete h2 { text-align: center; font: 700 16px/20px system-ui, sans-serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.creer-tete .suivant { justify-self: end; height: 40px; padding: 0 8px; color: var(--action); font: 700 15px/1 system-ui, sans-serif; }
+.etape-retouche.creer-publication .viseur { border-radius: 0; }
+.sources { flex: 0 0 auto; display: flex; gap: 8px; padding: 10px 12px; }
+.sources .tuile { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; height: 52px; border-radius: 10px; background: #1c1c1c; color: #fff; font-weight: 600; }
+.details { flex: 1; min-height: 0; overflow-y: auto; padding: 8px 12px; display: grid; align-content: start; gap: 16px; }
+.details-legende { display: flex; gap: 12px; align-items: flex-start; }
+.details-legende img { width: 72px; height: 90px; border-radius: 6px; object-fit: cover; flex: 0 0 auto; }
+.details-legende textarea { flex: 1; min-width: 0; min-height: 90px; border: 0; background: transparent; color: #f5f5f5; font: 15px/20px system-ui, sans-serif; resize: vertical; outline: none; padding: 4px 0; }
+.details-legende textarea::placeholder { color: #a8a8a8; }
+.ligne-recette { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 8px 12px; border-radius: 12px; background: #1c1c1c; color: #f5f5f5; text-align: left; }
+.ligne-recette .tx { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.ligne-recette small { color: #a8a8a8; font-size: 12px; line-height: 15px; }
+.ligne-recette b { font: 600 15px/19px system-ui, sans-serif; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.partage .partager { width: 100%; }
+
+/* Messages */
+.creer > .creer-erreur { position: fixed; left: 50%; top: calc(56px + env(safe-area-inset-top)); transform: translateX(-50%); z-index: 28; width: min(92%, 480px); padding: 10px 14px; border-radius: 10px; background: #3a1418; color: #ffd7da; font-size: 14px; line-height: 19px; text-align: center; margin: 0; }
+.creer > .creer-occupe { position: fixed; left: 50%; bottom: calc(120px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 28; display: flex; align-items: center; gap: 8px; width: auto; padding: 8px 14px; border-radius: 18px; background: rgba(0,0,0,.75); font-size: 14px; margin: 0; }
+.creer-occupe .ic { width: 18px; height: 18px; }
+.creer-invite .message-plein { color: #f5f5f5; }
+
+/* « Lier une recette » (au-dessus de l’écran de création) */
+.creer > .voile, .creer > .choix-recette { max-width: none; margin: 0; }
+.creer > .choix-recette { width: auto; color: var(--text); }
+@media (min-width: 768px) { .creer > .choix-recette { width: 520px; } }
+.retirer-recette { display: flex; align-items: center; gap: 6px; margin: 0 12px 6px; height: 36px; color: var(--like); font-weight: 600; }
+.retirer-recette .ic { width: 16px; height: 16px; }
+.pays-choix { display: flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 12px; line-height: 16px; }
+.pays-choix img { width: 16px; height: 12px; border-radius: 2px; }
+.choix-recette .meal .tx b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Fiche recette : « Partager en story », dans les marges du contenu */
+.partage-story { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: start; margin-top: 18px; padding: 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); }
+.partage-story .pastille-ic { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--surface-2); }
+.partage-story .pastille-ic .ic { width: 20px; height: 20px; }
+.partage-story .tx { display: grid; gap: 3px; min-width: 0; }
+.partage-story .surtitre { color: var(--text-2); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .4px; }
+.partage-story h3 { font: 700 15px/20px system-ui, sans-serif; }
+.partage-story .tx p:last-child { color: var(--text-2); font-size: 13px; line-height: 18px; }
+.partage-story .btn { grid-column: 1 / -1; width: 100%; min-height: 40px; margin-top: 6px; }
+
+@media (min-width: 768px) {
+  .viseur { border-radius: 16px; }
+  .scene { padding-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .declic, .creer .ic.tourne { animation: none; } }

@@ -10,7 +10,7 @@ export CARGO_HOME="${CARGO_HOME:-$HOME/.local/share/cuisine-rust/cargo}"
 export PATH="$CARGO_HOME/bin:$PATH"
 export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$PWD/../target}"
 PROFILE="${PROFILE:-wasm-release}"
-OUT="$PWD/dist"
+OUT="${OUT:-$PWD/dist}"
 case "$PROFILE" in dev) DIR=debug ;; *) DIR="$PROFILE" ;; esac
 REPO="$PWD/../.."
 

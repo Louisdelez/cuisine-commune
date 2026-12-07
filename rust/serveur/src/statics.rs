@@ -1,7 +1,7 @@
 //! Service des photos (`/uploads/…`) et des fichiers statiques (`dist/`, dossier d'images
 //! séparé facultatif, repli sur `index.html`) : port de `serveUpload` et `serveStatic`.
 
-use crate::app::{App, Ctx, PHOTO_FILE_PATTERN, header};
+use crate::app::{App, Ctx, PHOTO_FILE_PATTERN, PROFILE_PHOTO_RATIO, header};
 use crate::error::{AppResult, HttpError};
 use crate::js;
 use crate::photos::{POST_PHOTO_RATIO, STORY_PHOTO_RATIO, inspect_photo_buffer};
@@ -50,7 +50,9 @@ impl App {
         if !PHOTO_FILE_PATTERN.is_match(file_name) {
             return Err(not_found().into());
         }
-        let owned = self.repo.active_story_for_photo(file_name, js::now_ms()).await? || self.repo.post_for_photo(file_name).await?;
+        let owned = self.repo.active_story_for_photo(file_name, js::now_ms()).await?
+            || self.repo.post_for_photo(file_name).await?
+            || self.repo.photo_de_profil(file_name).await?;
         if !owned {
             return Err(not_found().into());
         }
@@ -61,7 +63,7 @@ impl App {
             }
             _ => return Err(not_found().into()),
         };
-        let Some(content_type) = inspect_photo_buffer(file_name, &bytes, &[STORY_PHOTO_RATIO, POST_PHOTO_RATIO]) else {
+        let Some(content_type) = inspect_photo_buffer(file_name, &bytes, &[STORY_PHOTO_RATIO, POST_PHOTO_RATIO, PROFILE_PHOTO_RATIO]) else {
             return Err(not_found().into());
         };
         let length = bytes.len();
@@ -103,7 +105,10 @@ impl App {
             None => {
                 let accept = header(&ctx.headers, "accept").unwrap_or_default();
                 let accepts_html = accept.split(',').any(|part| js::trim(part).split(';').next().unwrap_or("").to_lowercase() == "text/html");
-                if !js::extname(&requested).is_empty() || !accepts_html {
+                // Refonte, lot 5 : `/u/<nom d'utilisateur>` (« marie.cuisine », « cuisine.japon ») est une
+                // page de l'application malgré le point, pas un fichier.
+                let profil = requested.starts_with("u/") && requested.matches('/').count() <= 2;
+                if (!js::extname(&requested).is_empty() && !profil) || !accepts_html {
                     return Err(HttpError::new(404, "Fichier introuvable.").into());
                 }
                 let index = format!("{}/index.html", self.cfg.dist_dir.trim_end_matches('/'));

@@ -16,6 +16,11 @@ use std::rc::Rc;
 
 /// Position du fil, gardée quand on ouvre une fiche puis revient.
 static DEFILEMENT: GlobalSignal<i32> = Signal::global(|| 0);
+
+/// Après une publication (lot 6) : le fil reprend en haut, où elle vient d’apparaître.
+pub(super) fn revenir_en_haut() {
+    *DEFILEMENT.write() = 0;
+}
 /// Bienvenue (fil vide, maquette 42) montrée pendant cette session : elle reste jusqu’au départ.
 static BIENVENUE: GlobalSignal<bool> = Signal::global(|| false);
 
@@ -110,8 +115,8 @@ pub fn Accueil() -> Element {
     rsx! {
         div { class: "accueil-social",
             header { class: "fil-haut",
-                // « + » de création : construit avec le lot de la création (appareil photo).
-                span { class: "bouton-icone", "aria-hidden": "true" }
+                // « + » de création : panneau « Créer » (Publication, Story ; maquette 13).
+                button { class: "bouton-icone", "aria-label": "Créer", "data-creer": "", onclick: move |_| crate::creation::ouvrir_panneau(), {ico("plus", "")} }
                 h1 { class: "marque", "cuisine commune" }
                 Link { to: Route::Notifications {}, class: if ACTIVITE_NOUVELLE() { "bouton-icone point" } else { "bouton-icone" }, "aria-label": "Notifications", "data-notifications": "", {ico("coeur", "")} }
             }
@@ -178,6 +183,7 @@ pub fn Accueil() -> Element {
                 }
             }
             Couches {}
+            crate::creation::PanneauCreer {}
         }
     }
 }
@@ -193,10 +199,13 @@ fn Rail(groupes: Groupes) -> Element {
     let nom = compte.nom().unwrap_or_default();
     rsx! {
         nav { class: "rail", "aria-label": "Stories",
-            // Votre story : sans story active, la création (lot suivant) n’est pas encore là.
+            // Votre story : sans story active, le cercle (et son petit « + » bleu) ouvre l’appareil photo.
             if connecte && !a_le_sien {
                 div { class: "st",
-                    span { class: "anneau moi", i { "{initiale(&nom)}" } }
+                    button { class: "anneau moi", "aria-label": "Créer votre story", "data-votre-story": "", onclick: move |_| crate::creation::creer_story(navigateur, None),
+                        i { "{initiale(&nom)}" }
+                        span { class: "plus-story", "aria-hidden": "true", {ico("plus", "")} }
+                    }
                     span { class: "n muted", "Votre story" }
                 }
             }
@@ -323,10 +332,10 @@ pub fn Carte(item: Item, position: usize, anneau: Option<bool>) -> Element {
                             Avatar { pays: pays_drapeau.clone(), nom: nom.clone() }
                         }
                     },
-                    None => rsx! { span { class: "mini sans", Avatar { pays: pays_drapeau.clone(), nom: nom.clone() } } },
+                    None => rsx! { Link { to: crate::profil::route_de(&auteur, meta.as_deref()), class: "mini sans", "aria-label": "Profil de {nom}", Avatar { pays: pays_drapeau.clone(), nom: nom.clone() } } },
                 }
                 span { class: "who",
-                    b { "{nom}" if matches!(item, Item::Pays(_)) { span { class: "certifie", "aria-label": "Compte officiel", {ico("certifie", "")} } } }
+                    b { Link { to: crate::profil::route_de(&auteur, meta.as_deref()), class: "nom-profil", "data-profil-lien": "{auteur}", "{nom}" } if matches!(item, Item::Pays(_)) { span { class: "certifie", "aria-label": "Compte officiel", {ico("certifie", "")} } } }
                     if !sous_titre.is_empty() { small { "{sous_titre}" } }
                 }
                 if !propre && !suivi {
@@ -425,7 +434,7 @@ fn Legende(item: Item, nom: String, ouverte: bool, ouvrir: EventHandler<()>) -> 
         return rsx! {
             div { class: "cap legende fermee", "data-legende": "fermee",
                 p {
-                    b { "{nom}" }
+                    b { Link { to: crate::profil::route_de(&item.auteur(), etat.meta.read().as_deref()), class: "nom-profil", "{nom}" } }
                     if let Some(p) = &drapeau_pays { img { class: "f", src: "{drapeau(p)}", alt: "" } }
                     " {texte_court}"
                 }
@@ -436,7 +445,7 @@ fn Legende(item: Item, nom: String, ouverte: bool, ouvrir: EventHandler<()>) -> 
     rsx! {
         div { class: "cap legende", "data-legende": "ouverte",
             p {
-                b { "{nom}" }
+                b { Link { to: crate::profil::route_de(&item.auteur(), etat.meta.read().as_deref()), class: "nom-profil", "{nom}" } }
                 if let Some(p) = &drapeau_pays { img { class: "f", src: "{drapeau(p)}", alt: "" } }
                 " {tete}"
             }

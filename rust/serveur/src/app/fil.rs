@@ -7,6 +7,7 @@
 //!   par la personne connectée (et les siennes), puis toutes les autres ; sans session, toutes les
 //!   publications, des plus récentes aux plus anciennes. Le curseur (`next`) est opaque pour le
 //!   client : `s` (comptes suivis) ou `a` (autres), suivi de la dernière publication renvoyée.
+//!   Les comptes que la personne connectée a bloqués n'y apparaissent pas (lot 5).
 //! - `GET /api/v2/publications/<id>` : une publication seule (lien `/p/<id>`).
 use super::*;
 use crate::repository::row_post;
@@ -83,6 +84,8 @@ impl Repository {
       SELECT p.* FROM cuisine.posts p
       WHERE (p.user_id IN (SELECT user_id FROM suivis)) = $2
         AND ($3::timestamptz IS NULL OR (p.created_at, p.id) < ($3::timestamptz, $4::uuid))
+        AND ($1::uuid IS NULL OR NOT EXISTS (
+          SELECT 1 FROM cuisine.social_blocks b WHERE b.blocker_id = $1::uuid AND b.blocked_id = p.user_id))
       ORDER BY p.created_at DESC, p.id DESC LIMIT $5
     ",
         )

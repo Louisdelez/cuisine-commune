@@ -747,6 +747,7 @@ impl Repository {
             "
         SELECT photo_file FROM cuisine.stories WHERE user_id = $1::uuid
         UNION ALL SELECT photo_file FROM cuisine.posts WHERE user_id = $1::uuid
+        UNION ALL SELECT photo_file FROM cuisine.profiles WHERE user_id = $1::uuid AND photo_file IS NOT NULL
       ",
         )
         .bind(user_id)
@@ -1427,5 +1428,6 @@ mod tests {
         assert_eq!(versions, sorted);
         assert_eq!(versions.first(), Some(&"001_initial"));
         assert!(versions.contains(&"008_social_reports"));
+        assert!(versions.contains(&"009_profils_et_blocages"));
     }
 }

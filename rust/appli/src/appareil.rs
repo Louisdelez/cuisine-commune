@@ -1,5 +1,5 @@
 //! Relecture des données de l’application actuelle sur l’appareil (lecture seule : rien n’est
-//! modifié ni supprimé), essais de l’appareil photo et de l’écran allumé.
+//! modifié ni supprimé), appareil photo (création, lot 6) et écran allumé.
 use serde_json::Value;
 use wasm_bindgen::{JsCast, JsValue};
 use wasm_bindgen_futures::JsFuture;
@@ -88,36 +88,114 @@ pub fn relire() -> Releve {
     releve
 }
 
-/// Ouvre la caméra arrière dans l’élément `<video id=…>`. Renvoie un message lisible en cas d’échec.
-pub async fn ouvrir_camera(video_id: &str) -> Result<(), String> {
-    let fenetre = web_sys::window().ok_or("pas de fenêtre")?;
-    let medias = fenetre.navigator().media_devices().map_err(|_| "appareil photo indisponible dans ce navigateur")?;
-    let contraintes = web_sys::MediaStreamConstraints::new();
+/// Échec d’ouverture de la caméra intégrée.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum ErreurCamera {
+    /// Accès refusé par la personne ou par le navigateur (`NotAllowedError`, `SecurityError`).
+    Refusee,
+    /// Pas de caméra, contexte non sécurisé ou navigateur sans `getUserMedia`.
+    Indisponible,
+}
+
+/// Demande le flux de la caméra `face` (« environment » = arrière, « user » = avant), sans son.
+pub async fn demander_camera(face: &str) -> Result<web_sys::MediaStream, ErreurCamera> {
+    let fenetre = web_sys::window().ok_or(ErreurCamera::Indisponible)?;
+    if !fenetre.is_secure_context() {
+        return Err(ErreurCamera::Indisponible);
+    }
+    let navigateur = fenetre.navigator();
+    // `mediaDevices` est absent hors contexte sécurisé ou sur les très vieux navigateurs.
+    if js_sys::Reflect::get(&navigateur, &"mediaDevices".into()).map_or(true, |m| m.is_undefined() || m.is_null()) {
+        return Err(ErreurCamera::Indisponible);
+    }
+    let medias = navigateur.media_devices().map_err(|_| ErreurCamera::Indisponible)?;
+    let ideal = |valeur: JsValue| {
+        let o = js_sys::Object::new();
+        let _ = js_sys::Reflect::set(&o, &"ideal".into(), &valeur);
+        o
+    };
     let video = js_sys::Object::new();
-    let _ = js_sys::Reflect::set(&video, &"facingMode".into(), &"environment".into());
+    let _ = js_sys::Reflect::set(&video, &"facingMode".into(), &ideal(face.into()));
+    let _ = js_sys::Reflect::set(&video, &"width".into(), &ideal(1920.into()));
+    let _ = js_sys::Reflect::set(&video, &"height".into(), &ideal(1920.into()));
+    let contraintes = web_sys::MediaStreamConstraints::new();
     contraintes.set_video(&video);
     contraintes.set_audio(&JsValue::FALSE);
-    let promesse = medias.get_user_media_with_constraints(&contraintes).map_err(|e| format!("{e:?}"))?;
-    let flux: web_sys::MediaStream = JsFuture::from(promesse)
-        .await
-        .map_err(|_| "accès à l’appareil photo refusé ou impossible : l’appareil photo du téléphone prendra le relais")?
-        .dyn_into()
-        .map_err(|_| "flux vidéo invalide")?;
-    let element: web_sys::HtmlVideoElement = fenetre
-        .document()
-        .and_then(|d| d.get_element_by_id(video_id))
-        .ok_or("élément vidéo absent")?
-        .dyn_into()
-        .map_err(|_| "élément vidéo invalide")?;
-    element.set_src_object(Some(&flux));
+    let promesse = medias.get_user_media_with_constraints(&contraintes).map_err(|_| ErreurCamera::Indisponible)?;
+    match JsFuture::from(promesse).await {
+        Ok(flux) => flux.dyn_into().map_err(|_| ErreurCamera::Indisponible),
+        Err(e) => {
+            let nom = js_sys::Reflect::get(&e, &"name".into()).ok().and_then(|n| n.as_string()).unwrap_or_default();
+            Err(if nom == "NotAllowedError" || nom == "SecurityError" { ErreurCamera::Refusee } else { ErreurCamera::Indisponible })
+        }
+    }
+}
+
+fn video(video_id: &str) -> Option<web_sys::HtmlVideoElement> {
+    web_sys::window()?.document()?.get_element_by_id(video_id)?.dyn_into().ok()
+}
+
+/// Branche le flux sur `<video id=…>` (muet, lu en ligne) ; `false` si l’élément n’existe plus.
+pub fn brancher(video_id: &str, flux: &web_sys::MediaStream) -> bool {
+    let Some(element) = video(video_id) else { return false };
+    element.set_muted(true);
+    let _ = element.set_attribute("playsinline", "");
+    element.set_src_object(Some(flux));
     let _ = element.play();
-    Ok(())
+    true
+}
+
+/// Première piste vidéo du flux.
+fn piste(flux: &web_sys::MediaStream) -> Option<web_sys::MediaStreamTrack> {
+    flux.get_video_tracks().get(0).dyn_into().ok()
+}
+
+/// La caméra a une lampe (flash continu) pilotable.
+pub fn torche_disponible(flux: &web_sys::MediaStream) -> bool {
+    let Some(p) = piste(flux) else { return false };
+    let Ok(lire) = js_sys::Reflect::get(&p, &"getCapabilities".into()).and_then(|f| f.dyn_into::<js_sys::Function>()) else { return false };
+    lire.call0(&p).ok().and_then(|c| js_sys::Reflect::get(&c, &"torch".into()).ok()).is_some_and(|t| t.is_truthy())
+}
+
+/// Allume ou éteint la lampe ; `false` si l’appareil refuse.
+pub async fn regler_torche(flux: &web_sys::MediaStream, allumee: bool) -> bool {
+    let Some(p) = piste(flux) else { return false };
+    let reglage = js_sys::Object::new();
+    let _ = js_sys::Reflect::set(&reglage, &"torch".into(), &allumee.into());
+    let contraintes = js_sys::Object::new();
+    let _ = js_sys::Reflect::set(&contraintes, &"advanced".into(), &js_sys::Array::of1(&reglage));
+    let Ok(appliquer) = js_sys::Reflect::get(&p, &"applyConstraints".into()).and_then(|f| f.dyn_into::<js_sys::Function>()) else { return false };
+    let Ok(promesse) = appliquer.call1(&p, &contraintes).and_then(|r| r.dyn_into::<js_sys::Promise>()) else { return false };
+    JsFuture::from(promesse).await.is_ok()
+}
+
+/// Arrête toutes les pistes du flux (éteint le voyant de l’appareil).
+pub fn arreter(flux: &web_sys::MediaStream) {
+    for piste in flux.get_tracks().iter() {
+        if let Ok(piste) = piste.dyn_into::<web_sys::MediaStreamTrack>() {
+            piste.stop();
+        }
+    }
+}
+
+/// Ouvre la caméra arrière dans l’élément `<video id=…>`. Renvoie un message lisible en cas d’échec.
+pub async fn ouvrir_camera(video_id: &str) -> Result<(), String> {
+    let flux = demander_camera("environment").await.map_err(|e| match e {
+        ErreurCamera::Refusee => "accès à l’appareil photo refusé : l’appareil photo du téléphone prendra le relais".to_owned(),
+        ErreurCamera::Indisponible => "appareil photo indisponible dans ce navigateur".to_owned(),
+    })?;
+    if brancher(video_id, &flux) {
+        Ok(())
+    } else {
+        arreter(&flux);
+        Err("élément vidéo absent".into())
+    }
 }
 
 /// Prend une photo depuis la vidéo et renvoie une image JPEG en data URL.
 pub fn photographier(video_id: &str) -> Result<String, String> {
     let document = web_sys::window().and_then(|w| w.document()).ok_or("pas de document")?;
-    let video: web_sys::HtmlVideoElement = document.get_element_by_id(video_id).ok_or("vidéo absente")?.dyn_into().map_err(|_| "vidéo invalide")?;
+    let video = video(video_id).ok_or("vidéo absente")?;
     let (largeur, hauteur) = (video.video_width(), video.video_height());
     if largeur == 0 {
         return Err("la caméra n’a pas encore d’image".into());
@@ -136,22 +214,12 @@ pub fn photographier(video_id: &str) -> Result<String, String> {
     canevas.to_data_url_with_type("image/jpeg").map_err(|e| format!("{e:?}"))
 }
 
-/// Arrête la caméra (libère le voyant de l’appareil).
+/// Arrête la caméra branchée sur `<video id=…>` (libère le voyant de l’appareil).
 pub fn fermer_camera(video_id: &str) {
-    let Some(video) = web_sys::window()
-        .and_then(|w| w.document())
-        .and_then(|d| d.get_element_by_id(video_id))
-        .and_then(|e| e.dyn_into::<web_sys::HtmlVideoElement>().ok())
-    else {
-        return;
-    };
+    let Some(video) = video(video_id) else { return };
     if let Some(flux) = video.src_object() {
         if let Ok(flux) = flux.dyn_into::<web_sys::MediaStream>() {
-            for piste in flux.get_tracks().iter() {
-                if let Ok(piste) = piste.dyn_into::<web_sys::MediaStreamTrack>() {
-                    piste.stop();
-                }
-            }
+            arreter(&flux);
         }
     }
     video.set_src_object(None);

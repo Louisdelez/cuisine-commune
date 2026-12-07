@@ -242,6 +242,7 @@ struct Commentaire {
 #[component]
 fn Commentaires(cible: String, auteur_publication: Option<String>) -> Element {
     let compte = use_compte();
+    let navigateur = use_navigator();
     let mut liste = use_signal(Vec::<Rc<Commentaire>>::new);
     let mut encore = use_signal(|| false);
     let mut charge = use_signal(|| true);
@@ -315,9 +316,9 @@ fn Commentaires(cible: String, auteur_publication: Option<String>) -> Element {
             }
             for c in visibles {
                 div { key: "{c.id}", class: "ligne-sociale", "data-commentaire": "{c.id}",
-                    span { class: if moi.as_deref() == Some(c.author_id.as_str()) { "av moi" } else { "av" }, "{initiale(&c.author_name)}" }
+                    button { onclick: { let a = c.author_id.clone(); move |_| quitter_vers(navigateur, Route::ProfilCompte { compte: a.clone() }) }, class: if moi.as_deref() == Some(c.author_id.as_str()) { "av moi" } else { "av" }, "aria-label": "Profil de {c.author_name}", "{initiale(&c.author_name)}" }
                     p { class: "tx",
-                        b { "{c.author_name}" } " " small { "{court(etat::date_ms(&c.created_at), maintenant)}" }
+                        b { button { onclick: { let a = c.author_id.clone(); move |_| quitter_vers(navigateur, Route::ProfilCompte { compte: a.clone() }) }, class: "nom-profil", "{c.author_name}" } } " " small { "{court(etat::date_ms(&c.created_at), maintenant)}" }
                         br {}
                         span { class: "corps", "{c.body}" }
                     }

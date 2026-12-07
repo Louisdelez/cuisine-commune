@@ -170,6 +170,7 @@ pub fn FicheRecette(id: String) -> Element {
                     if !f.cultural_note.is_empty() {
                         div { class: "conseil", h3 { "Dans son pays" } p { "{f.cultural_note}" } }
                     }
+                    crate::creation::PartageStory { id: f.id.clone() }
                 }
             }
         }

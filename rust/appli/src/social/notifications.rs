@@ -112,8 +112,8 @@ pub fn Notifications() -> Element {
                                 };
                                 rsx! {
                                     div { key: "{titre}-{i}", class: "ligne-sociale notification", "data-activite": "{a.genre}",
-                                        span { class: "av", "{initiale(&a.actor_name)}" }
-                                        p { class: "tx", b { "{a.actor_name}" } "{texte}" small { "{court(date_ms(&a.created_at), maintenant)}" } }
+                                        Link { to: Route::ProfilCompte { compte: a.actor_id.clone() }, class: "av", "aria-label": "Profil de {a.actor_name}", "{initiale(&a.actor_name)}" }
+                                        p { class: "tx", b { Link { to: Route::ProfilCompte { compte: a.actor_id.clone() }, class: "nom-profil", "{a.actor_name}" } } "{texte}" small { "{court(date_ms(&a.created_at), maintenant)}" } }
                                         if a.genre == "follow" {
                                             button { class: if suivi { "btn g" } else { "btn p" }, onclick: move |_| suivre(compte, cible.clone()), if suivi { "Abonné(e)" } else { "Suivre" } }
                                         } else if let (Some(post), Some(photo)) = (a.post_id.clone(), a.photo_url.clone()) {

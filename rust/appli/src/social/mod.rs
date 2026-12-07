@@ -19,9 +19,41 @@ pub use notifications::Notifications;
 pub use publication::{ActionsRecette, Publication};
 pub use stories::Stories;
 
+// Profil (lot 5, `crate::profil`) : mêmes abonnements, signalements, blocages, stories et icônes.
+pub(crate) use couches::{ouvrir, Couche, Couches};
+pub(crate) use etat::{exiger_compte, partager, suivre, toast, use_social, BLOQUES, SUIVIS, SUIVIS_CHARGES};
+pub(crate) use icones::ico;
+pub(crate) use pays::{compteur, drapeau, initiale, pays_publiant, pseudo_pays};
+pub(crate) use stories::{anneau, ouvrir_story, use_groupes};
+
 use crate::catalogue::{Ligne, Meta};
 use etat::Post;
 use std::rc::Rc;
+
+/// Création (lot 6) : la story ou la publication que le serveur vient d’accepter apparaît tout de
+/// suite (story en tête de la rangée, publication en haut du fil).
+pub fn ajouter_creation(story: bool, valeur: Option<&serde_json::Value>) {
+    use dioxus::prelude::*;
+    if story {
+        if let Some(s) = valeur.and_then(|v| serde_json::from_value::<etat::Story>(v.clone()).ok()) {
+            let mut liste = etat::STORIES.peek().clone().unwrap_or_default();
+            liste.retain(|x| x.id != s.id);
+            // Même ordre que `GET /api/social/stories` : la plus récente d’abord.
+            liste.insert(0, Rc::new(s));
+            *etat::STORIES.write() = Some(liste);
+        }
+        dioxus::core::spawn_forever(etat::charger_stories());
+        etat::toast("Story partagée");
+    } else {
+        if let Some(p) = valeur.and_then(|v| serde_json::from_value::<Post>(v.clone()).ok()) {
+            let mut fil = etat::FIL.write();
+            fil.posts.retain(|x| x.id != p.id);
+            fil.posts.insert(0, Rc::new(p));
+        }
+        fil::revenir_en_haut();
+        etat::toast("Publication partagée");
+    }
+}
 
 /// Une publication du fil : celle d’un compte, ou une recette d’un compte pays.
 #[derive(Clone, PartialEq)]

@@ -24,4 +24,5 @@ web-sys = { version = "0.3", features = [
   "MediaDevices", "MediaStream", "MediaStreamTrack", "MediaStreamConstraints", "HtmlVideoElement",
   "HtmlCanvasElement", "CanvasRenderingContext2d", "Response", "Performance", "Location", "console",
   "MediaQueryList", "History", "Clipboard", "RequestInit", "RequestCredentials", "Headers", "Crypto",
+  "File", "FileList", "Blob", "ImageBitmap", "ImageBitmapOptions", "HtmlImageElement", "Url",
 ] }

@@ -12,6 +12,7 @@ mod connexion;
 mod creation;
 mod ecrans;
 mod icones;
+mod legal;
 mod profil;
 mod social;
 mod theme;
@@ -23,6 +24,7 @@ use std::rc::Rc;
 use wasm_bindgen::prelude::*;
 
 pub use connexion::Connexion;
+pub use legal::{Contact, Legal};
 pub use creation::Creer;
 pub use profil::{Abonnes, Moderation, ModifierProfil, ProfilCompte};
 pub use ecrans::*;
@@ -99,6 +101,10 @@ pub enum Route {
         ModifierProfil {},
         #[route("/moderation")]
         Moderation {},
+        #[route("/legal/:page")]
+        Legal { page: String },
+        #[route("/contact")]
+        Contact {},
     #[end_layout]
     #[route("/creer/:genre")]
     Creer { genre: String },

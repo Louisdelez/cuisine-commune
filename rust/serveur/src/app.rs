@@ -20,6 +20,9 @@ use std::time::{Duration, Instant};
 use uuid::Uuid;
 
 mod fil;
+mod profil;
+
+pub use profil::PROFILE_PHOTO_RATIO;
 
 pub const DEFAULT_JSON_LIMIT: usize = 4 * 1024 * 1024;
 pub const DEFAULT_PHOTO_LIMIT: usize = 2 * 1024 * 1024;
@@ -1071,6 +1074,14 @@ impl App {
                 ctx.param("target").map(str::to_string)
             };
             let target = self.require_follow_target(target_value.as_deref(), &auth.session.user.id).await?;
+            // Refonte, lot 5 (serveur Rust seulement) : pas d'abonnement entre deux comptes dont l'un a bloqué l'autre.
+            if method == Method::POST {
+                if let Some(user_id) = target.strip_prefix("user:") {
+                    if self.repo.blocage_entre(&auth.session.user.id, user_id).await? {
+                        return Err(HttpError::new(403, "Vous ne pouvez pas suivre ce compte.").into());
+                    }
+                }
+            }
             self.repo.set_follow(&auth.session.user.id, &target, method == Method::POST, self.cfg.max_following).await?;
             let (followers, following) = self.repo.follow_stats(&target, None).await?;
             // `{ target, following: …, ...followStats }` : la statistique écrase le booléen (0), à la même place.
@@ -1242,6 +1253,10 @@ impl App {
 
         // Étape 4 de la refonte : routes nouvelles de la nouvelle application (le fil).
         if let Some(response) = self.route_v2(ctx, p, &method).await? {
+            return Ok(response);
+        }
+        // Étape 5, lot 5 : profil, listes d'abonnés, recherche de comptes, blocage.
+        if let Some(response) = self.route_profil(ctx, p, &method).await? {
             return Ok(response);
         }
         if p.starts_with("/api/") {
