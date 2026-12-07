@@ -15,3 +15,10 @@ pro-exemplars
 learning-data
 build-projects
 voxel-flow
+# Refonte en Rust : ni les compilations ni les exports locaux n’entrent dans l’image.
+rust/target
+rust/donnees
+rust/appli/dist
+rust/prototype/dist
+docs/refonte
+output

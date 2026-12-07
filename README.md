@@ -2,9 +2,39 @@
 
 **Site : [cuisine.dowze.ch](https://cuisine.dowze.ch)** · Licence : [MIT](LICENSE) · Documentation : [docs/](docs/README.md)
 
-Cuisine Commune est une PWA mobile-first pour iOS, Android et ordinateur. Elle réunit 23 200 recettes de vingt-neuf pays, un accueil personnalisé, un catalogue global, des favoris, un planning multi-pays, une liste de courses et des stories culinaires verticales reliées aux recettes.
+Cuisine Commune est une application web installable (PWA) pour téléphone, tablette et ordinateur. Elle réunit 23 200 recettes de vingt-neuf pays, un fil social façon réseau photo (stories, publications, J’aime, commentaires, abonnements), un planning qui se remplit en une touche et une liste de courses rangée par rayons.
+
+**Depuis le 7 décembre 2026, l’application est écrite en Rust** : interface web en [Dioxus](https://dioxuslabs.com/) compilée en WebAssembly (`rust/appli`) et serveur [axum](https://github.com/tokio-rs/axum) + [sqlx](https://github.com/launchbadge/sqlx) (`rust/serveur`), avec un cœur partagé (`rust/coeur`) qui reprend à l’identique la recherche, le planning, les courses et la synchronisation de la version précédente. L’ancienne application (React + Node, `src/` et `server/`) reste dans le dépôt : elle fabrique le catalogue de recettes et sert de référence aux tests de parité.
 
 ## Démarrer le projet
+
+### Nouvelle application (Rust)
+
+Prérequis : Rust 1.100 avec la cible `wasm32-unknown-unknown`, `wasm-bindgen-cli` 0.2.130, Node.js 22 (export du catalogue), `brotli`, et podman ou Docker pour la base d’essai. `binaryen` (`wasm-opt`) est facultatif.
+
+```bash
+npm ci
+node scripts/export-catalogue.mjs            # 23 200 recettes → rust/donnees/catalogue
+node scripts/export-images-pays.mjs          # images et pays → rust/donnees/images-pays.json
+rust/appli/build.sh                          # application → rust/appli/dist (PROFILE=dev pour aller vite)
+rust/appli/outils/serveur-local.sh 4180      # serveur Rust + PostgreSQL jetable + application : http://127.0.0.1:4180/
+```
+
+Vérifications :
+
+```bash
+cd rust && cargo test -p cuisine-coeur --release   # parité avec le code TypeScript (recettes, plannings, courses, recherche, synchronisation)
+cargo test -p cuisine-appli -p cuisine-serveur
+cd .. && node --test server/contrat/                # contrat HTTP (22 scénarios) contre le serveur Node
+rust/serveur/outils/essai-contrat.sh                # même contrat contre le serveur Rust (PostgreSQL jetable)
+rust/serveur/outils/essai-supabase.sh               # comptes Supabase Auth : Node et Rust comparés sur un vrai GoTrue
+rust/appli/outils/essai-bascule.sh                  # passage de l’ancienne application à la nouvelle (et retour)
+node scripts/mesures-appli.mjs rust/appli/dist dist # vitesse, mémoire, hors ligne
+```
+
+L’image de production se construit avec le `Dockerfile` (export du catalogue, application, serveur, puis une image Debian minimale). L’ancienne image se construit avec `Dockerfile.node`.
+
+### Ancienne application (React + Node)
 
 Prérequis : Node.js 22 ou plus récent et PostgreSQL 17. La régénération des photos demande aussi ImageMagick 7 (`magick`).
 
@@ -36,23 +66,16 @@ Les quotas se règlent avec `CUISINE_COMMUNE_AUTH_RATE_LIMIT` (clé IP + e-mail)
 
 ## Fonctionnalités
 
-- 800 recettes par pays — 600 repas, 100 goûters et 100 desserts — avec nom français, écriture locale, romanisation, ingrédients quantifiés, étapes, temps, saison, budget, allergènes et repères nutritionnels.
-- Une photographie culinaire réelle (ou une illustration pour le Japon) pour les 8 000 fiches des dix premiers pays — les 15 200 fiches des dix-neuf pays ajoutés ensuite affichent pour l’instant un emplacement gris uni en attendant leurs images — déclinée en WebP 160, 480 et 960 px avec source, auteur et licence conservés.
-- Trois recherches discrètes sur chaque recette : TikTok, YouTube et Google Images. Google Images s’ouvre dans un nouvel onglet avec le nom du plat déjà saisi, sans importer ni recopier d’image distante dans l’application.
-- Accueil global avec recommandations liées au profil, repas à venir, aperçu de la semaine, historique récent et découverte des vingt-neuf cuisines.
-- Recherche par plat, ingrédient, romanisation ou pays, avec filtres matin/midi/goûter/soir/dessert, catégorie, durée et alimentation.
-- Favoris réunis dans une seule vue, filtrables et triables par pays comme le catalogue.
-- Planning multi-pays configurable avec 0 à 3 goûters et 0 à 3 desserts par jour, ajout et remplacement manuel, choix de cuisine dans chaque sélecteur, verrouillage et navigation par semaine.
-- Génération automatique par jour, semaine ou mois, avec une cuisine pour toute la période ou un pays différent pour chaque journée, aperçu, taille du foyer, temps maximal, régime et niveau de variété.
-- Liste de courses par jour, semaine ou mois, quantités regroupées depuis le planning et cases cochées conservées par profil.
-- Favoris, historique, préférences, plannings, courses et notes isolés par compte, synchronisés entre appareils et disponibles hors ligne via un journal de mutations.
-- Comptes serveur avec PBKDF2-SHA-256 à 600 000 itérations et sel aléatoire ; sessions opaques en cookie `HttpOnly`, `Secure`, `SameSite=Strict`, protection Origin + CSRF et aucun mot de passe en clair.
-- Manifest, icônes, service worker, cache hors ligne et interface respectant les zones sûres iOS.
-- Rubrique Social placée au centre de la barre basse, avec un flux de stories strictement verticales au format 9:16.
-- Prise de photo ou galerie depuis une recette, cadrage et compression sur l’appareil, légende facultative et recette déjà associée.
-- Partage facultatif d’une **copie** de la note personnelle, désactivé par défaut ; la note privée d’origine n’est jamais modifiée ni publiée automatiquement.
-- Stories et photos supprimées côté serveur après 24 heures, suppression anticipée réservée à l’auteur et ancienne URL rendue inaccessible dès l’expiration.
-- Export JSON des données du profil.
+- **Accueil : le fil**, comme un réseau photo. Rangée de stories (la vôtre, la communauté, un compte officiel par pays), publications des comptes suivis d’abord, puis des comptes pays (une recette illustrée chaque jour, recette complète dans la description). J’aime, commentaires, « Aimé par… », abonnements, notifications, signalement, blocage, tirer pour rafraîchir. Seuls les pays dont toutes les recettes ont leur image publient.
+- **Création** : appareil photo en direct (caméra arrière, retournement, flash), photothèque, story 9:16 visible 24 heures avec recette liée, publication 4:5 permanente sur le profil. Une copie de la note personnelle n’est partagée qu’avec un consentement explicite.
+- **Explorer** : recherche instantanée dans les 23 200 recettes (accents, ligatures et plusieurs mots compris), comptes et pays, filtres rapides et panneau de filtres, grille de 3 à 6 colonnes.
+- **Fiche recette** : photo, allergènes sous le titre, Planifier (jour puis repas, deux touches), Courses (ajoute vraiment les ingrédients), Cuisiner (une étape à la fois, minuteur, écran allumé), portions, J’aime et commentaires, recherches TikTok, YouTube et Google Images.
+- **Planning** : la semaine sur un écran, vue jour et vue mois, « Remplir ma semaine » en une touche (proposition en pointillé, rien n’est enregistré avant « Garder »), menu de chaque repas (autre idée, déplacer, portions, verrouiller, retirer), réglages mémorisés : cuisines, pays selon les jours, foyer, temps, régime, goûters, desserts, allergènes et ingrédients à éviter.
+- **Courses** : par jour, semaine ou mois, rangées par rayons dans l’ordre d’un supermarché, produits identiques regroupés, ajout à la main, « À vérifier chez vous », « Dans le panier », partage de la liste.
+- **Profil** : photo, nom d’utilisateur, bio, compteurs réels, grille des publications, enregistrements, abonnés et abonnements. Paramètres sur une page : thème sombre, clair ou automatique, compte, comptes bloqués, pages légales. Écran de modération pour l’administrateur.
+- **Hors ligne** : tout le catalogue est téléchargé à l’installation ; recettes, planning et courses restent lisibles sans réseau. Les changements faits hors ligne partent au retour du réseau.
+- **Comptes** : mode découverte sans compte, ou compte synchronisé entre appareils (Supabase Auth en production, PBKDF2-SHA-256 sinon), sessions en cookie sécurisé, protection Origin et CSRF.
+- **Pages légales** : mentions, confidentialité, conditions d’utilisation et formulaire « Nous écrire ».
 
 ## Installation sur téléphone
 
@@ -76,19 +99,27 @@ Il n’existe pas encore de récupération de mot de passe par e-mail. Une story
 - `GET /api/health`, `GET /api/auth/session`, `POST /api/auth/register` avec `intent: "create" | "legacy-migration"`, `POST /api/auth/login`, `POST /api/auth/logout`.
 - `GET /api/sync`, `PUT /api/sync` avec `baseRevision` + `mutationId`, et `POST /api/sync/legacy-import`.
 - `DELETE /api/account` avec mot de passe + identifiant idempotent, et `POST /api/account/deletion-status` pour résoudre une réponse perdue.
-- `GET|POST /api/social/stories`, `DELETE /api/social/stories/:id`, `GET|HEAD /uploads/:fichier`.
+- `GET|POST /api/social/stories`, `DELETE /api/social/stories/:id`, `GET|HEAD /uploads/:fichier`, ainsi que publications, J’aime, commentaires, abonnements, profils, activité, signalements et modération sous `/api/social/…` et `/api/admin/…`.
+- Routes de la nouvelle application, serveur Rust seulement (`/api/v2/…`) : fil (comptes suivis d’abord), publications, stories, commentaires et activité avec photo d’auteur, profil (nom d’utilisateur, bio, photo), abonnés, recherche de comptes, blocage, formulaire de contact et messages reçus (administrateur).
+
+Les routes historiques sont figées par une suite de contrat (`server/contrat/`) que les deux serveurs passent à l’identique.
 
 ### Production : epic-01 et Supabase
 
-Depuis le 3 décembre 2026, le service tourne sur le serveur epic-01 (ancien hébergement : NAS, domaine `cuisine.delez.ovh`, désormais redirigé). La base est le PostgreSQL de Supabase : schéma `cuisine` appartenant au rôle `cuisine`, sans privilège global, non exposé par l’API REST de Supabase. Le conteneur rejoint le réseau `supabase_default` (hôte `db`) et publie seulement `10.0.0.4:30884`, joignable uniquement depuis edge-01 par WireGuard ; edge-01 termine le TLS de `cuisine.dowze.ch` et écrase `X-Real-IP`.
+Image de production : serveur Rust et nouvelle application (`Dockerfile`), contrôle de santé `cuisine-serveur --sante`. Depuis le 3 décembre 2026, le service tourne sur le serveur epic-01 (ancien hébergement : NAS, domaine `cuisine.delez.ovh`, désormais redirigé). La base est le PostgreSQL de Supabase : schéma `cuisine` appartenant au rôle `cuisine`, sans privilège global, non exposé par l’API REST de Supabase. Le conteneur rejoint le réseau `supabase_default` (hôte `db`) et publie seulement `10.0.0.4:30884`, joignable uniquement depuis edge-01 par WireGuard ; edge-01 termine le TLS de `cuisine.dowze.ch` et écrase `X-Real-IP`.
 
 Le seul secret est l’URL PostgreSQL du rôle `cuisine`, montée en lecture seule sous `/run/secrets/database_url` (fichier `root:1000`, `0440`, généré sur le serveur et jamais versionné). Le volume `/srv/epicube/cuisine/data` contient uniquement les médias sociaux. Chaque livraison utilise un tag d’image immuable ; le précédent reste disponible pour un retour arrière.
 
-Le schéma `cuisine` de Supabase et le volume `/data` doivent être sauvegardés ensemble. Vérifications minimales avant mise en ligne : `docker compose config --quiet`, lecture du secret par l’UID 1000, santé `/api/health`, présence des migrations 001–004 et absence de port PostgreSQL exposé.
+Le schéma `cuisine` de Supabase et le volume `/data` doivent être sauvegardés ensemble. Vérifications minimales avant mise en ligne : `docker compose config --quiet`, lecture du secret par l’UID 1000, santé `/api/health`, présence des migrations 001–010 et absence de port PostgreSQL exposé.
 
 ## Structure
 
 ```text
+rust/
+  coeur/             cœur partagé : recherche, planning, courses, synchronisation, rayons, catalogue
+  appli/             nouvelle application web (Dioxus, WebAssembly), fichier hors ligne, essais navigateur
+  serveur/           serveur axum + sqlx : API, sécurité, fichiers statiques, migrations embarquées
+  prototype/         prototype de l’étape 2 (mesures)
 src/
   components/       composants partagés et modales
   data/             catalogue déterministe des 23 200 recettes
@@ -150,6 +181,7 @@ Certaines variantes du catalogue sont des compositions éditoriales sans photogr
 - [Catalogue de recettes et ajout d’un pays](docs/catalogue-recettes.md)
 - [Images, crédits et emplacements en attente](docs/images.md)
 - [Déploiement](docs/deploiement.md)
+- [Refonte en Rust](docs/rust.md)
 
 ## Licence
 

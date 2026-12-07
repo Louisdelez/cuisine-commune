@@ -1,6 +1,6 @@
 # Architecture
 
-Cuisine Commune est une **PWA mobile-first** (React + TypeScript + Vite) servie avec son **API Node.js** sur une seule origine HTTPS.
+Cuisine Commune est une **PWA mobile-first** servie avec son API sur une seule origine HTTPS. Depuis décembre 2026, l’application et le serveur sont écrits en Rust (Dioxus + WebAssembly, axum + sqlx) : voir [rust.md](rust.md). Ce qui suit décrit aussi l’ancienne application (React + TypeScript + Vite, API Node.js), qui reste dans le dépôt pour fabriquer le catalogue et servir de référence.
 
 ```text
 Navigateur (PWA)                         Serveur Node (server/)

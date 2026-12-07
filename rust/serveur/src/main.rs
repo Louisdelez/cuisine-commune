@@ -127,8 +127,32 @@ async fn shutdown_signal() {
     }
 }
 
+/// `cuisine-serveur --sante` : contrôle de santé du conteneur (pas de Node ni de curl dans
+/// l'image). Interroge `/api/health` sur le port local et sort en 0 si la réponse est 200.
+fn controle_de_sante() -> i32 {
+    use std::io::{Read, Write};
+    let port = std::env::var("CUISINE_COMMUNE_PORT").ok().and_then(|p| p.parse::<u16>().ok()).unwrap_or(8787);
+    let Ok(mut flux) = std::net::TcpStream::connect_timeout(&std::net::SocketAddr::from(([127, 0, 0, 1], port)), std::time::Duration::from_secs(3)) else { return 1 };
+    let _ = flux.set_read_timeout(Some(std::time::Duration::from_secs(4)));
+    if flux.write_all(b"GET /api/health HTTP/1.1\r\nHost: 127.0.0.1\r\nConnection: close\r\n\r\n").is_err() {
+        return 1;
+    }
+    let mut debut = [0u8; 12];
+    match flux.read_exact(&mut debut) {
+        Ok(()) if debut.starts_with(b"HTTP/1.1 200") || debut.starts_with(b"HTTP/1.0 200") => 0,
+        _ => 1,
+    }
+}
+
+fn main() {
+    if std::env::args().nth(1).as_deref() == Some("--sante") {
+        std::process::exit(controle_de_sante());
+    }
+    lancer();
+}
+
 #[tokio::main]
-async fn main() {
+async fn lancer() {
     #[allow(deprecated)]
     let _ = rustls::crypto::ring::default_provider().install_default();
 
