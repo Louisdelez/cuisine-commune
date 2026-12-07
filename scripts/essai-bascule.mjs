@@ -18,6 +18,16 @@ const IMAGES = ['/recipe-illustrations/jp/160/jp-001-ochazuke-saumon-grille-b21e
 const CLES = ['cuisine.account.context.v1', 'cuisine.account.pending-logout.v1', 'cuisine.account.pending-delete.v1', 'meshi.guest.v1', 'meshi.guest.active', 'cuisine.social.seen.v1', 'miatlas.social.stories.v1', 'meshi.users.v1']
 
 const uuid = () => crypto.randomUUID()
+// Au changement de version, l’application se recharge d’elle-même : une navigation lancée au même
+// instant est interrompue (ERR_ABORTED). On la relance, c’est ce que verrait la personne.
+async function aller(page, url) {
+  for (let i = 0; ; i += 1) {
+    try { return await page.goto(url, { waitUntil: 'load' }) } catch (e) {
+      if (i >= 3 || !/ERR_ABORTED|frame was detached|Navigating frame/.test(e.message)) throw e
+      await new Promise((r) => setTimeout(r, 1500))
+    }
+  }
+}
 const invite = (extra = {}) => ({
   id: 'guest', name: 'Invité', email: '', createdAt: '2026-12-01T10:00:00.000Z', activeCountry: 'JP',
   preferences: { householdSize: 2, snacksPerDay: 1, dessertsPerDay: 1, maxMinutes: 45, budget: 'Tous', diet: 'Tous', excludedAllergens: [], excludedIngredients: [], variety: 'Équilibrée' },
@@ -67,10 +77,10 @@ const PROFILS = {
   invite: {
     async preparer(page) { await ecrire(page, [['meshi.guest.v1', JSON.stringify(invite())], ['meshi.guest.active', '1']]) },
     async verifier(page, constats) {
-      await page.goto(`${adresse}/recette/${FAV_A}`, { waitUntil: 'load' }); await nouvelleApp(page); await pause(1500)
+      await aller(page, `${adresse}/recette/${FAV_A}`); await nouvelleApp(page); await pause(1500)
       const enregistre = await page.evaluate(() => document.querySelector('[aria-label="Retirer des enregistrements"]') !== null)
       if (!enregistre) constats.push('invité : le favori n’apparaît pas comme enregistré')
-      await page.goto(`${adresse}/courses`, { waitUntil: 'load' }); await nouvelleApp(page)
+      await aller(page, `${adresse}/courses`); await nouvelleApp(page)
       const p = await page.evaluate(() => ({ g: JSON.parse(localStorage.getItem('meshi.guest.v1') ?? '{}') }))
       if (!p.g.plans?.['2026-W50']?.slots?.['2026-12-10:dinner']) constats.push('invité : planning perdu')
       if (p.g.recipeNotes?.[FAV_A] !== 'Moins de sel') constats.push('invité : note perdue')
@@ -87,7 +97,7 @@ const PROFILS = {
     async verifier(page, constats) {
       const s = await api(page, 'GET', '/api/auth/session')
       if (s.statut !== 200) constats.push(`connecté : session perdue (${s.statut})`)
-      await page.goto(`${adresse}/recette/${FAV_A}`, { waitUntil: 'load' }); await nouvelleApp(page); await pause(1500)
+      await aller(page, `${adresse}/recette/${FAV_A}`); await nouvelleApp(page); await pause(1500)
       if (!(await page.evaluate(() => document.querySelector('[aria-label="Retirer des enregistrements"]') !== null))) constats.push('connecté : favori non affiché')
     },
   },
@@ -161,7 +171,7 @@ async function essai(browser, nom, profil) {
   const ctx = {}
   try {
     servir(distActuelle)
-    await page.goto(adresse, { waitUntil: 'load' })
+    await aller(page, adresse)
     await ancienneApp(page)
     await page.evaluate(() => navigator.serviceWorker.ready)
     await page.setRequestInterception(true)
@@ -193,7 +203,7 @@ async function essai(browser, nom, profil) {
     bloquer = false
     await page.evaluate(async () => { await (await navigator.serviceWorker.getRegistration('/')).update() })
     await page.waitForFunction(async () => (await caches.keys()).some((n) => n.startsWith('cuisine-coquille-')) && !(await caches.keys()).some((n) => n.startsWith('workbox-precache')), { timeout: 180_000, polling: 500 })
-    await page.goto(adresse, { waitUntil: 'load' })
+    await aller(page, adresse)
     await nouvelleApp(page)
     if (!(await estNouvelle(page))) constats.push('la nouvelle application ne s’est pas ouverte')
     const apres = await etat(page)
@@ -209,7 +219,7 @@ async function essai(browser, nom, profil) {
     await page.evaluate(async () => { await (await navigator.serviceWorker.getRegistration('/')).update() })
     await page.waitForFunction(async () => (await caches.keys()).some((n) => n.startsWith('workbox-precache')), { timeout: 120_000, polling: 500 })
     await pause(800)
-    await page.goto(adresse, { waitUntil: 'load' })
+    await aller(page, adresse)
     await ancienneApp(page)
     const retour = await etat(page)
     for (const [cle, v] of Object.entries(pendant.stockage)) if (cle.startsWith('meshi.') && retour.stockage[cle] !== v) constats.push(`retour : ${cle} modifiée`)
